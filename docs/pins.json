@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:13:26.906Z",
+ "updated": "2026-12-17T10:29:31.020Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,7 +36,7 @@
   "wired"
  ],
  "stats": {
-  "fetched": 813,
+  "fetched": 812,
   "kept": 777,
   "dropped": {
    "noimage": 12,
@@ -76,7 +76,7 @@
    "highsnobiety": 24,
    "hodinkee": 25,
    "topgear": 25,
-   "wired": 23
+   "wired": 22
   },
   "failed": []
  },
