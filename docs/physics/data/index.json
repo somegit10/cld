@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:27:03.577224+00:00",
+ "updated": "2026-12-17T09:22:58.035799+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -111,6 +111,14 @@
    "title": "If the electron's charge were a little smaller",
    "topic": "Coulomb's law, neutrality and gravity",
    "course": "8.02",
+   "steps": 8
+  },
+  {
+   "slug": "15-rod-pendulum-tap",
+   "number": 15,
+   "title": "A hanging rod given a tap",
+   "topic": "Physical pendulum (small oscillations)",
+   "course": "8.03",
    "steps": 8
   }
  ]
