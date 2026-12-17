@@ -3,8 +3,12 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const root = new URL('..', import.meta.url);
-const feeds = (await readFile(new URL('feeds.txt', root), 'utf8'))
-  .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+// feeds.txt lines: "user/board | Topic"
+const lines = (await readFile(new URL('feeds.txt', root), 'utf8'))
+  .split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('#'))
+  .map(l => { const [src, cat] = l.split('|').map(x => x.trim()); return { src, cat: cat || 'Mixed' }; });
+const feeds = lines.map(l => l.src);
+const perSource = 30; // cap per feed so no single topic floods the wall
 const f = JSON.parse(await readFile(new URL('filters.json', root), 'utf8'));
 const outFile = new URL('docs/pins.json', root);
 
@@ -38,12 +42,13 @@ try { old = JSON.parse(await readFile(outFile, 'utf8')).pins || []; } catch {}
 
 const seen = new Set();
 const pins = [];
-const stats = { fetched: 0, kept: 0, dropped: {} };
+const stats = { fetched: 0, kept: 0, dropped: {}, bySource: {}, failed: [] };
 
-for (const src of feeds) {
+for (const { src, cat } of lines) {
+  let n = 0;
   try {
     const res = await fetch(urlFor(src), { headers: { 'user-agent': 'Mozilla/5.0 (Driftboard RSS reader)' } });
-    if (!res.ok) { console.warn(`! ${src}: HTTP ${res.status}`); continue; }
+    if (!res.ok) { console.warn(`! ${src}: HTTP ${res.status}`); stats.failed.push(src); continue; }
     const xml = await res.text();
     for (const [item] of xml.matchAll(/<item>[\s\S]*?<\/item>/g)) {
       stats.fetched++;
@@ -58,21 +63,26 @@ for (const src of feeds) {
         img: img ? bigger(img) : '',
         out: /pinterest\.com\/pin\//.test(out) ? '' : out,
         date: new Date(tag(item, 'pubDate') || Date.now()).toISOString(),
-        board: src
+        board: src,
+        cat
       };
       const key = pin.img.split('/').pop() || pin.id;
       let why = !pin.img ? 'noimage' : seen.has(key) ? 'duplicate' : noisy(pin);
       if (why) { stats.dropped[why] = (stats.dropped[why] || 0) + 1; continue; }
-      seen.add(key); pins.push(pin);
+      if (n >= perSource) { stats.dropped.cap = (stats.dropped.cap || 0) + 1; continue; }
+      seen.add(key); pins.push(pin); n++;
     }
-  } catch (e) { console.warn(`! ${src}: ${e.message}`); }
+  } catch (e) { console.warn(`! ${src}: ${e.message}`); stats.failed.push(src); }
+  stats.bySource[src] = n;
+  if (!n && !stats.failed.includes(src)) stats.failed.push(src);
 }
 
 // Keep older pins too so the wall grows over time; newest first.
-for (const p of old) { if (!feeds.includes(p.board)) continue; const k = p.img.split('/').pop() || p.id; if (!seen.has(k) && !noisy(p)) { seen.add(k); pins.push(p); } }
+const catOf = Object.fromEntries(lines.map(l => [l.src, l.cat]));
+for (const p of old) { if (!feeds.includes(p.board)) continue; p.cat = catOf[p.board]; const k = p.img.split('/').pop() || p.id; if (!seen.has(k) && !noisy(p)) { seen.add(k); pins.push(p); } }
 pins.sort((a, b) => b.date.localeCompare(a.date));
 const final = pins.slice(0, f.maxPins);
 stats.kept = final.length;
 
 await writeFile(outFile, JSON.stringify({ updated: new Date().toISOString(), sources: feeds, stats, pins: final }, null, 1));
-console.log(JSON.stringify(stats));
+console.log(JSON.stringify(stats, null, 1));

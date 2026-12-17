@@ -1,27 +1,45 @@
-# One Pinterest source per line. Public boards and profiles only.
-#   user/board   -> https://www.pinterest.com/user/board.rss
-#   user         -> https://www.pinterest.com/user/feed.rss (a profile's recent pins)
-# Curated publishers = high signal. Feeds that fail are skipped and logged.
+# One source per line:  user/board | Topic    (or just "user | Topic" for a whole profile)
+# Each feed is capped at 30 pins so no single topic floods the wall.
+# Feeds that return nothing are listed under "failed" in the Actions log.
+
+# Architecture, by type
+dezeen/brutalist-architecture   | Brutalism
+dezeen/japanese-houses          | Japanese houses
+dezeen/cabins                   | Cabins
+dezeen/staircases               | Staircases
+dezeen/concrete-houses          | Concrete houses
+dezeen/libraries                | Libraries
+dezeen/treehouses               | Treehouses
+dwellmagazine/prefab            | Prefab homes
+# Objects & interiors
+dezeen/chairs                   | Chairs
+dezeen/lighting                 | Lighting design
+designmilk/workspaces           | Desk setups
+archdigest                      | Interiors
+kinfolk                         | Slow living
+# Art & graphics
+metmuseum                       | Museum art
+rijksmuseum                     | Old masters
+thisiscolossal                  | Art & craft
+itsnicethat                     | Graphic design
+behance                         | Illustration
+# Photography
+magnumphotos                    | Documentary photo
+unsplash                        | Photography
 # Nature & science
-natgeo
-nasa
-smithsonianmag
-# Architecture & design
-dwellmagazine
-archdigest
-designmilk
-dezeen
-# Art & photography
-metmuseum
-behance
-magnumphotos
-unsplash
+nasa                            | Space
+skyandtelescope                 | Astronomy
+natgeo                          | Wildlife
+audubonsociety                  | Birds
+bbcearth                        | Nature
+bonsaiempire                    | Bonsai
+atlasobscura                    | Curious places
+smithsonianmag                  | History
 # Travel
-lonelyplanet
-cntraveler
-# Fashion & style
-voguemagazine
-highsnobiety
-# Tech, cars & objects
-wired
-topgear
+lonelyplanet                    | Travel
+# Style & machines
+voguemagazine                   | Fashion
+highsnobiety                    | Streetwear
+hodinkee                        | Watches
+topgear                         | Cars
+wired                           | Tech
