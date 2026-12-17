@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:12:16.245Z",
+ "updated": "2026-12-17T17:26:30.116Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 824,
+  "kept": 825,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/90212798782905329/",
+   "link": "https://www.pinterest.com/pin/90212798782905329/",
+   "title": "Photos made at the Crespi Cup event in 2025 - stunning trees, and located near Milan.",
+   "text": "Photos made at the Crespi Cup event in 2025 - stunning trees, and located near Milan.",
+   "img": "https://i.pinimg.com/736x/76/5b/ff/765bffe5b2c84148b5b66a411a3f4f87.jpg",
+   "out": "",
+   "date": "2026-12-17T17:25:01.000Z",
+   "board": "bonsaiempire",
+   "cat": "Bonsai"
+  },
   {
    "id": "https://www.pinterest.com/pin/256283035041019674/",
    "link": "https://www.pinterest.com/pin/256283035041019674/",
