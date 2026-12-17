@@ -23,11 +23,11 @@ How to use (the hourly job follows this):
 - [x] #9 week-10-rotational-motion/31-4-worked-example-atwood-machine/
 - [x] #10 week-12-rotations-and-translation-rolling/36-2-worked-example-wheel-rolling-without-slipping-down-inclined-plane-torque-method/
 - [x] #13 week-1-kinematics/1-7-worked-example-derivatives-in-kinematics/
+- [x] #16 week-1-kinematics/2-3-worked-example-acceleration-from-position/
 
 ## 8.01 Classical Mechanics (8.01SC Fall 2016)
 Base for short paths: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/
 ### Worked examples [official: answer is in the linked transcript PDF]
-- [ ] week-1-kinematics/2-3-worked-example-acceleration-from-position/
 - [ ] week-2-newtons-laws/ps-2-2-worked-example-pushing-stacked-blocks/
 - [ ] week-2-newtons-laws/ps-2-3-window-washer-problem/
 - [ ] week-2-newtons-laws/5-2-worked-example-gravity-superposition/

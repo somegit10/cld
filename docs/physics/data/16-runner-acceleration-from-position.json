@@ -1,0 +1,495 @@
+{
+ "slug": "16-runner-acceleration-from-position",
+ "number": 16,
+ "title": "A sprinter's start: from position to acceleration",
+ "topic": "1D kinematics (derivatives)",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "2.3 Worked Example: Acceleration from Position",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/2-3-worked-example-acceleration-from-position/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A runner leaves the origin at t = 0 and moves along the x-axis with position x(t) = bt², where b is a positive constant. What units does b have? Find the runner's velocity and acceleration as functions of time, and sketch x, v and a against time.",
+ "givens": [
+  {
+   "sym": "b",
+   "meaning": "constant in x = bt²",
+   "value": "1.5 m/s² (our example)"
+  },
+  {
+   "sym": "t",
+   "meaning": "time window we look at",
+   "value": "0 to 3 s (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "runner's mass, only for the force",
+   "value": "70 kg (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Set up the track: the start line is x = 0",
+   "say": "A sprinter runs along a straight track, which we call the [[x-axis]]. Zero is at the [[start line|given]] and [[positive|law]] is the direction of running. The problem says the position is [[x(t) = bt²|given]], with b a positive constant. We will get the runner's velocity and acceleration from this one formula.",
+   "math": "\\given{x(t) = b\\,t^2}, \\qquad \\given{x(0) = 0}, \\qquad b > 0",
+   "whatIf": [
+    {
+     "change": "If we pointed the axis backwards",
+     "effect": "the formula would become x = −bt², the velocity −2bt and the acceleration −2b = −3 m/s². The runner does exactly the same thing; only the signs of the labels change."
+    },
+    {
+     "change": "If we put x = 0 two metres behind the start line",
+     "effect": "positions would become x = 2 + bt² (at 3 s: 15.5 m instead of 13.5 m), but the velocity and acceleration would not change at all."
+    }
+   ],
+   "measure": [
+    "Freeze a side-on video frame at a chosen moment, note where the runner's foot is against marks on the track, and measure that spot from the start line with a tape.",
+    "Cones every 5 m along the track, filmed from the side: the frame number at which the runner passes each cone gives the time at which x = 5 m, 10 m, 15 m.",
+    "A laser distance meter behind the runner (as used in sprint research): it times reflected light pulses and converts the time into distance."
+   ],
+   "note": "x = bt² is a model of the first few seconds of a sprint start; step 8 shows where it stops being realistic.",
+   "whys": [
+    {
+     "claim": "Why does the runner start at x = 0?",
+     "because": [
+      "Because the formula gives x(0) = b × 0² = 0, which matches the problem placing the runner at the origin at t = 0.",
+      "The two match because whoever set the problem put the zero of the x-axis exactly at the runner's starting line.",
+      "They were free to put it there because a position is only a distance measured from a reference point that someone chooses.",
+      "A reference point has to be chosen because the track has no zero mark supplied by nature; painted lines are ones we add.",
+      "Any choice is allowed because moving the zero shifts every position by the same amount, which leaves every distance run, and so every speed, unchanged."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why is x = bt² only a model of a real runner, not an exact description?",
+     "because": [
+      "Because it makes the speed grow at the same rate forever (we will find v = 2bt), while a real sprinter's speed levels off after several seconds.",
+      "The speed levels off because the net forward force on the runner shrinks towards zero as the speed rises, and by Newton's second law the velocity stops changing when the net force is zero.",
+      "The net forward force shrinks because, as the speed rises, each push from the track gets weaker and briefer, while the backward pulls (the braking as each foot lands, and air drag, which grows roughly as the speed squared) do not shrink.",
+      "Each push gets briefer because the foot stays put on the track while the body sweeps over it, through a roughly fixed distance; the faster the body moves, the sooner it has passed (sprint studies measure contacts of only about a tenth of a second at top speed).",
+      "A briefer, faster contact gives a weaker push because muscles need time to build up force, and they pull less hard the faster they have to shorten; both are measured properties of muscle, not something derived from deeper physics."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 252
+  },
+  {
+   "title": "What units does b have?",
+   "say": "b·t² must be a [[distance|law]], in metres. t² is in s², so b must be in [[m/s²|unknown]]. With our example [[b = 1.5 m/s²|given]], after 3 s the runner is at x = 1.5 × 3² = [[13.5 m]].",
+   "math": "[b] = \\frac{[x]}{[t^2]} = \\unknown{\\text{m/s}^2}, \\qquad x(3\\,\\text{s}) = 1.5\\times3^2 = 13.5\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If we measured time in minutes",
+     "effect": "b would be 5400 m/min² and t = 0.05 min, giving the same 13.5 m. The number changes; the motion does not."
+    },
+    {
+     "change": "If b were 3 m/s²",
+     "effect": "every position doubles: 27 m at 3 s."
+    },
+    {
+     "change": "If someone wrote b in m/s",
+     "effect": "b·t² would come out in m·s, which is not a length: the units warn you the formula is wrong before any numbers are checked."
+    }
+   ],
+   "measure": [
+    "Video the start and read x at several times; plot x against t²: it is a straight line whose slope is b.",
+    "Timing gates at 5 m and 10 m, with the clock started by the start signal: each gives a time t for a known distance d, and b = d ÷ t² (both values should agree if the model fits).",
+    "A stopwatch started with the gun and stopped as the runner passes a cone a known distance away: b = distance ÷ time²."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why must b be measured in m/s²?",
+     "because": [
+      "Because b × (a time squared, in s²) must come out in metres; so (units of b) × s² = m, and dividing by s² gives m/s².",
+      "It must come out in metres because the equation sets b·t² equal to x, and x is a position, measured in metres.",
+      "Both sides must have the same units because an equation says two quantities are equal, and quantities of different kinds (a length and a time, say) can never be equal.",
+      "They can never be equal because a unit is part of what a quantity is: '3 m' means 3 times the metre, and no number of metres is a number of seconds.",
+      "No number of metres is a number of seconds because the number attached to a quantity depends on the unit: switching from metres to centimetres turns 3 m into 300 cm but leaves 3 s as 3 s, so an 'equality' between a length and a time would hold in one choice of units and fail in another, and could not describe anything real."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the runner 13.5 m along at t = 3 s, not 4.5 m?",
+     "because": [
+      "Because the formula multiplies b by t², not by t: 1.5 × 3² = 1.5 × 9 = 13.5 m. (b × t = 4.5 would have units m/s² × s = m/s, a speed, not a position.)",
+      "Squaring, rather than multiplying by t, describes a runner who covers more ground in each second than in the second before: here 1.5, 4.5 and 7.5 m in seconds 1, 2 and 3, adding to 13.5 m.",
+      "Each second covers more than the last because the distance in the n-th second is b·n² − b·(n − 1)² = b(2n − 1), which grows by 2b from one second to the next.",
+      "That difference is b(2n − 1) because (n − 1)² = n² − 2n + 1, so subtracting it from n² leaves 2n − 1.",
+      "(n − 1)² = n² − 2n + 1 because multiplying (n − 1) by (n − 1) means multiplying each part of one bracket by each part of the other (the distributive law): n·n − n·1 − 1·n + 1·1."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 262
+  },
+  {
+   "title": "Velocity: shrink the time interval",
+   "say": "Velocity is how fast x changes. First take the [[average velocity|law]] from t to t + Δt: (b(t + Δt)² − bt²) ÷ Δt = [[b(2t + Δt)]]. At t = 2 s: Δt = 1 s gives 7.5 m/s, 0.1 s gives 6.15 m/s, 0.01 s gives 6.015 m/s. As Δt shrinks, the leftover bΔt vanishes and the average settles on [[2bt|unknown]].",
+   "math": "\\frac{x(t+\\Delta t)-x(t)}{\\Delta t} = b\\,(2t+\\Delta t)\\;\\xrightarrow{\\;\\Delta t\\to 0\\;}\\;\\unknown{2bt}",
+   "whatIf": [
+    {
+     "change": "If we stopped at Δt = 1 s",
+     "effect": "we would report 7.5 m/s at t = 2 s instead of 6 m/s: 25% too high, because the runner speeds up during that second."
+    },
+    {
+     "change": "If we centred the interval on t (from t − ½ s to t + ½ s)",
+     "effect": "the average is exactly 6 m/s for any interval length: for a parabola the speeding up before and after t cancels."
+    },
+    {
+     "change": "If b were twice as big",
+     "effect": "every average doubles, so the limit at t = 2 s would be 12 m/s."
+    }
+   ],
+   "measure": [
+    "Two photogates a short distance apart: each starts or stops a timer when the runner breaks its light beam, and average speed = gap ÷ time between the two triggers.",
+    "Slow-motion video (240 frames per second): distance moved between frames ÷ (1/240 s).",
+    "The laser distance meter's record of distance against time: take differences over shorter and shorter time spans."
+   ],
+   "note": "A measured 'speed' is always an average over some short time; it equals the instantaneous velocity only when that time is short enough that the speed barely changes.",
+   "whys": [
+    {
+     "claim": "Why does the average velocity from t to t + Δt come out as b(2t + Δt)?",
+     "because": [
+      "Because average velocity = change in position ÷ time taken, the change in position is b(2tΔt + Δt²), and dividing each term by Δt gives b(2t + Δt).",
+      "The change in position is b(2tΔt + Δt²) because b(t + Δt)² = b(t² + 2tΔt + Δt²), and subtracting the starting position bt² removes the bt² term.",
+      "(t + Δt)² = t² + 2tΔt + Δt² because multiplying (t + Δt) by (t + Δt) means multiplying each part of one bracket by each part of the other and adding: t·t + t·Δt + Δt·t + Δt·Δt.",
+      "Each part multiplies each part because of the distributive law: a × (c + d) = a × c + a × d.",
+      "The distributive law holds because a rows of (c + d) dots are the same dots as a rows of c dots placed next to a rows of d dots."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the velocity at the instant t the value 2bt that these averages approach?",
+     "because": [
+      "Because the averages b(2t + Δt) differ from 2bt only by b × Δt, and that gap can be made as small as we like: at t = 2 s, Δt = 0.1 s gives 6.15 m/s, 0.01 s gives 6.015 m/s, 0.001 s gives 6.0015 m/s.",
+      "The gap can be made as small as we like because it is proportional to Δt: shrink Δt ten times and the gap shrinks ten times, with no floor below which it cannot go.",
+      "Getting as close as we like is enough, even though no average ever equals 2bt exactly, because the velocity at an instant is defined as the value the averages approach as Δt shrinks (the limit, written dx/dt), not as any one average.",
+      "It is defined by this approach, rather than by simply setting Δt = 0, because at Δt = 0 the runner moves 0 m in 0 s, and change in position ÷ time would be 0 ÷ 0.",
+      "0 ÷ 0 has no value because every number times 0 gives 0, so no single number is singled out as the answer."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 268
+  },
+  {
+   "title": "Velocity: v(t) = 2bt",
+   "say": "So the velocity is [[v(t) = 2bt|unknown]]. It starts at [[0]] (the runner leaves the blocks from rest) and grows in proportion to time. At 3 s it is 2 × 1.5 × 3 = [[9 m/s]] (about 32.4 km/h).",
+   "math": "\\unknown{v(t) = \\frac{dx}{dt} = 2bt}, \\qquad v(3\\,\\text{s}) = 9\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "At t = 1.5 s",
+     "effect": "v = 4.5 m/s: half the time, half the speed, because v is proportional to t."
+    },
+    {
+     "change": "If b were 3 m/s²",
+     "effect": "the speed at 3 s would be 18 m/s instead of 9 m/s."
+    },
+    {
+     "change": "If we forgot the 2 and wrote v = bt",
+     "effect": "we would say 4.5 m/s at 3 s, but then the average speed would be 2.25 m/s and the runner would cover only 6.75 m, not the 13.5 m the formula gives."
+    }
+   ],
+   "measure": [
+    "A radar gun aimed along the track: it reads the Doppler shift of the reflected microwaves, which is proportional to the runner's speed along the beam.",
+    "Differentiate the laser distance record: distance change ÷ time change over short spans.",
+    "A GPS watch reports speed from position changes, but it is too coarse for the first few seconds; use it only as a rough check."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why does differentiating bt² give 2bt, with a factor 2?",
+     "because": [
+      "Because the rate of change of t² at time t is 2t, and multiplying by the fixed number b multiplies that rate by b too.",
+      "The rate of change of t² is 2t because when t grows by a tiny Δt, t² grows by 2t·Δt plus a far smaller Δt², and dividing by Δt leaves 2t once Δt shrinks to zero.",
+      "t² grows by about 2t·Δt because a t-by-t square, widened by Δt, gains two strips of area t × Δt (plus a tiny Δt-by-Δt corner).",
+      "There are two strips, not one, because the square grows along its width and its height at the same time.",
+      "Both grow at once because the area of a square is side × side, and both factors are the same t that is increasing."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the runner at rest at t = 0, even though it then speeds away?",
+     "because": [
+      "Because v(0) = 2b × 0 = 0, while the acceleration at that same instant is 2b = 3 m/s², not zero.",
+      "Zero velocity together with a non-zero acceleration is no contradiction because velocity says how fast the position is changing at that instant, while acceleration says how fast the velocity is changing: the velocity is passing through zero on its way up (just after the start it is 2b·Δt).",
+      "The velocity is exactly zero at t = 0 because in a short time Δt after the start the runner moves only bΔt², so the average velocity bΔt² ÷ Δt = bΔt shrinks to zero with Δt (on the x–t graph: the flat bottom of the parabola).",
+      "bΔt² is so small because squaring a small number makes it much smaller still: 0.1² = 0.01, and 0.01² = 0.0001.",
+      "Squaring shrinks numbers below 1 because multiplying by a number less than 1 keeps only a fraction of what you had."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 231
+  },
+  {
+   "title": "Acceleration: differentiate again",
+   "say": "Acceleration is how fast v changes. v = 2bt rises by the same [[2b|unknown]] every second, so [[a = 2b = 3 m/s²|unknown]], the same at every moment. Note it is [[2b, not b|warn]]. A steady acceleration needs a steady net forward force, supplied by the track: 210 N for a 70 kg runner.",
+   "math": "\\unknown{a(t) = \\frac{dv}{dt} = 2b} = 3\\ \\text{m/s}^2, \\qquad \\law{F_\\text{net} = ma} = 210\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If b were 3 m/s²",
+     "effect": "a would be 6 m/s², and the net force for the same runner 420 N."
+    },
+    {
+     "change": "If the position were x = bt³ instead",
+     "effect": "the acceleration would be 6bt, no longer constant: 9 m/s² at 1 s and 18 m/s² at 2 s."
+    },
+    {
+     "change": "If the runner were 90 kg",
+     "effect": "the same 3 m/s² would need 270 N of net force instead of 210 N."
+    }
+   ],
+   "measure": [
+    "The slope of the radar speed-against-time record: change in speed ÷ change in time.",
+    "A phone accelerometer strapped to the lower back with one axis pointing forward and level: that axis reads the forward acceleration (an accelerometer reads the non-gravity force per kilogram, and gravity has no forward part when the axis is level). Each stride makes it spiky, so average over a few strides; and if the phone tips by 10°, gravity leaks in as about 1.7 m/s², so keep it level.",
+    "Force plates in the starting blocks or under the track read the horizontal force from the feet; dividing by the runner's mass gives the acceleration while the foot is down (ignoring the small air drag)."
+   ],
+   "note": "The track's push actually comes in pulses, one per foot contact; '210 N' is the average over strides. Air drag, small at these speeds, is ignored.",
+   "whys": [
+    {
+     "claim": "Why is the acceleration 2b = 3 m/s², and not b?",
+     "because": [
+      "Because acceleration is how much the velocity changes per second, and v = 2bt changes by 2b = 3 m/s every second.",
+      "It changes by exactly 2b each second because v(t + 1 s) − v(t) = 2b(t + 1) − 2bt = 2b, whatever t is.",
+      "The t's cancel because v is a straight-line function of t: equal steps in t always give equal steps in v.",
+      "It is a straight line because it is a fixed number (2b) times t, and t itself grows steadily.",
+      "The fixed number is 2b rather than b because of the 2 that came from the rate of change of t² (step 4); guessing a = b is a common slip."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why must the track push the runner forward with about 210 N on average?",
+     "because": [
+      "Because Newton's second law says net force = mass × acceleration, so a fixed 3 m/s² needs a fixed net forward force: 70 kg × 3 m/s² = 210 N (our example runner).",
+      "The track has to supply it because the only horizontal forces on the runner are the track's push on the feet (forward) and air drag (backward); so the track's average forward push is the net force plus the drag, which is small at these speeds.",
+      "The track pushes forward at all because of Newton's third law: the foot pushes backward on the track, so the track pushes the foot equally hard forward.",
+      "The foot can push backward along the track without skidding because of static friction (grip): while the sole does not slide, the track supplies whatever force along its surface is needed, up to a limit.",
+      "Grip exists because, where shoe and track touch, their atoms push and pull on each other electrically."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    }
+   ],
+   "secs": 249
+  },
+  {
+   "title": "Check by going backwards",
+   "say": "Start from rest at x = 0 with constant a = 2b. The speed grows as v = 2bt, and the distance is the [[area under the v–t line|law]]: a triangle, ½ × t × 2bt = [[bt²]]. We get back exactly the position we started from. Over the first 3 s the average speed is 13.5 m ÷ 3 s = [[4.5 m/s]], half the final 9 m/s.",
+   "math": "x(t) = \\int_0^t 2b\\,t'\\,dt' = \\hl{b\\,t^2}, \\qquad \\bar v = \\frac{x(3\\,\\text{s})}{3\\,\\text{s}} = 4.5\\ \\text{m/s} = \\tfrac12 v(3\\,\\text{s})",
+   "whatIf": [
+    {
+     "change": "If the runner had a flying start at 2 m/s",
+     "effect": "the area gains a 2 m/s × 3 s rectangle: x(3 s) = 19.5 m instead of 13.5 m, so x = bt² would no longer fit."
+    },
+    {
+     "change": "If the acceleration were halved",
+     "effect": "the triangle's height halves, so the distance after 3 s halves to 6.75 m."
+    },
+    {
+     "change": "If we forgot that the runner starts at x = 0",
+     "effect": "adding the area to a wrong starting point shifts every position by the same mistake; checking t = 0 (must give 0) catches it."
+    }
+   ],
+   "measure": [
+    "Compare video positions at each second with the area under the radar speed record.",
+    "A timing gate at a cone a known distance away, with the clock started by the start signal: average speed = distance ÷ time; compare it with half the radar speed as the runner passes the cone.",
+    "A tape measure to where the runner is at the end of the stretch, against the computed area."
+   ],
+   "note": "The build checks this numerically too: stepping a = 2b forward from rest in many tiny steps lands on bt² and 2bt.",
+   "whys": [
+    {
+     "claim": "Why does starting from rest with acceleration 2b give back x = bt²?",
+     "because": [
+      "Because the distance from rest is the area under the v–t graph, and with v = 2bt that area is a triangle with base t and height 2bt: ½ × t × 2bt = bt².",
+      "Distance equals the area under the v–t graph because in each tiny time dt the runner moves v × dt, which is the area of a thin strip of height v and width dt.",
+      "The strips' areas add up to the total area, and their distances add up to the total distance, so the two totals are equal.",
+      "Making the strips thinner removes the error from v changing during a strip, because over a shorter time v changes less.",
+      "In the limit of infinitely thin strips the sum is exact; adding up tiny changes (integrating) undoes taking rates of change (differentiating)."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the average speed over the first 3 s (4.5 m/s) exactly half the final speed (9 m/s)?",
+     "because": [
+      "Because average speed = distance ÷ time = 13.5 m ÷ 3 s = 4.5 m/s, which is ½ × 9 m/s.",
+      "It is half because the speed rises in a straight line from 0 to 9 m/s, and the average of a straight-line rise is the midpoint of its start and end values.",
+      "The midpoint is the average because each moment a certain time before the halfway time, 1.5 s (speed below 4.5 m/s by some amount), pairs with the moment the same time after it, with speed above 4.5 m/s by the same amount.",
+      "Those pairs balance exactly because a straight line rises by equal amounts in equal times.",
+      "The speed graph is a straight line here because the acceleration, the rate at which the speed changes, is constant; with a changing acceleration the graph would curve and the average would not be the midpoint."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    }
+   ],
+   "secs": 251
+  },
+  {
+   "title": "Draw the three graphs",
+   "say": "[[x–t|unknown]]: an upward parabola, flat at t = 0 and steeper each second (13.5 m at 3 s). [[v–t|unknown]]: a straight line from 0 with slope 2b, reaching 9 m/s. [[a–t|unknown]]: a flat line at 3 m/s². Each graph's [[slope|law]] is the next graph's height; each graph's [[area|law]] is the previous graph's change.",
+   "math": "x = bt^2 \\;\\xrightarrow{\\;d/dt\\;}\\; v = 2bt \\;\\xrightarrow{\\;d/dt\\;}\\; a = 2b",
+   "whatIf": [
+    {
+     "change": "If b were 3 m/s²",
+     "effect": "all three graphs are stretched vertically by 2: the parabola is steeper, the line rises twice as fast, the flat line sits twice as high."
+    },
+    {
+     "change": "If b were negative",
+     "effect": "the parabola would open downward, v would be negative and growing in size, and a would be a flat line below zero: a runner speeding up in the −x direction."
+    },
+    {
+     "change": "Reading the x–t graph at t = 3 s",
+     "effect": "its slope there (the tangent line's rise ÷ run) is 9 m/s, exactly the height of the v–t graph at 3 s."
+    }
+   ],
+   "measure": [
+    "An ultrasonic motion sensor (as used in school labs) behind the start line: it reads the echo time of sound pulses and converts it to distance; its software then differentiates that record to plot v and a. Its range is only about 6 m, so it covers just the first 2 s here.",
+    "A phone app such as phyphox, using the phone's accelerometer ('acceleration without g', phone strapped with one axis pointing forward): plots the forward acceleration against time.",
+    "Spreadsheet: enter video positions against time, then plot them, their differences ÷ Δt, and the differences of those."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why does the x–t curve get steeper and steeper?",
+     "because": [
+      "Because the steepness of the x–t curve at a moment is (rise in x) ÷ (run in t) over a tiny stretch around it, which is exactly the runner's velocity then, and the velocity keeps growing.",
+      "The velocity keeps growing because the acceleration is positive: 3 m/s is added to it every second (0, 3, 6, 9 m/s at 0, 1, 2, 3 s).",
+      "The acceleration is positive because a = 2b and the problem says b is positive.",
+      "a = 2b because acceleration is the rate of change of velocity, and v = 2bt rises by 2b(t + 1) − 2bt = 2b in every second, whatever t is.",
+      "v = 2bt because the rate of change of bt² is 2bt: in a tiny Δt, bt² grows by about 2bt·Δt (step 4)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the a–t graph a flat line at 2b = 3 m/s², while the v–t graph is a sloping line from 0?",
+     "because": [
+      "Because the a–t graph plots, at each moment, the slope of the v–t graph, and v = 2bt is a straight line starting at v(0) = 0 whose slope is 2b everywhere.",
+      "The a–t graph plots the slope of the v–t graph because acceleration is the rate of change of velocity, and on a v–t graph that rate is (rise in v) ÷ (run in t).",
+      "The slope of v = 2bt is 2b everywhere because moving 1 s later always adds 2b(t + 1) − 2bt = 2b to v: the t's cancel.",
+      "The t's cancel because v is a fixed number (2b) times t, so each extra second adds the same 2b × 1 s whatever t already is.",
+      "v is a fixed number times t because the rate of change of bt² is 2bt: the rate of change of t² is 2t, and the constant b just scales it (step 4)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 260
+  },
+  {
+   "title": "Where the model breaks",
+   "say": "Taken literally, x = bt² reaches 100 m at t = √(100 ÷ b) = [[8.16 s|warn]], faster than the 9.58 s world record, at a speed of 24.5 m/s. The fastest sprinters top out a little above 12 m/s. So the model is a description of the [[first few seconds|law]] only: here it reaches 10 m/s at 3.33 s, after 16.7 m.",
+   "math": "t_{100} = \\sqrt{\\frac{100\\ \\text{m}}{b}} = 8.16\\ \\text{s}, \\qquad v(t_{100}) = 24.5\\ \\text{m/s}\\ (\\text{unrealistic})",
+   "whatIf": [
+    {
+     "change": "If b were 1.0 m/s²",
+     "effect": "the model's 100 m time would be 10 s: slower, but the speed at the line would still be 20 m/s, far above any human."
+    },
+    {
+     "change": "If b were halved",
+     "effect": "the 100 m time grows by √2, from 8.16 s to 11.5 s, not by 2."
+    },
+    {
+     "change": "If we only used the model up to 10 m/s",
+     "effect": "it covers 16.7 m in 3.33 s; after that a better model holds the speed roughly constant."
+    }
+   ],
+   "measure": [
+    "Fully automatic race timing: the clock starts with the gun's signal and stops when a finish-line camera sees the torso cross.",
+    "Split times every 10 m from laser or video studies of races: they show speed rising quickly, then levelling off.",
+    "A radar gun record over a whole 100 m: the speed curve flattens after a few seconds, unlike the straight line v = 2bt."
+   ],
+   "note": "Real sprinters accelerate hardest out of the blocks and less with every stride; a constant acceleration is a simple average description of the start.",
+   "whys": [
+    {
+     "claim": "Why does the model predict a 100 m time of 8.16 s, faster than the 9.58 s world record?",
+     "because": [
+      "Because setting bt² = 100 m gives t = √(100 m ÷ b) = 8.16 s, while the men's world record, run by Usain Bolt in 2009, is 9.58 s.",
+      "The model is too fast because it lets the speed keep growing: by 8.16 s it says v = 2bt = 24.5 m/s.",
+      "No human runs that fast: the highest speeds measured in elite 100 m races are a little over 12 m/s (about 44 km/h, Bolt's peak in 2009), about half the model's 24.5 m/s.",
+      "Human top speed is limited because, at high speed, each foot is on the ground for only about a tenth of a second, too short for the legs to push much harder than is needed to replace what each landing and air drag take away (sprint studies).",
+      "Why the limit is about 12 m/s rather than 8 or 20 depends on muscle and tendon properties that we measure rather than derive from physics."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why does halving b make the 100 m time √2 times longer, not 2 times?",
+     "because": [
+      "Because the time is t = √(100 m ÷ b): halving b doubles 100 m ÷ b, and the square root turns that ×2 into ×√2 (8.16 s → 11.5 s).",
+      "The square root appears because distance grows as t²: covering the same 100 m with half the b needs t² twice as big, and since (√2 × t)² = 2 × t², that means t only √2 times bigger.",
+      "Distance grows as t² because distance = average speed × time, and the average speed itself grows in proportion to t.",
+      "The average speed grows in proportion to t because it is half the speed reached (step 6), and the speed reached, 2bt, is proportional to t.",
+      "The speed reached is proportional to t because the acceleration is constant, adding the same 2b to the velocity in every second."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    }
+   ],
+   "secs": 248
+  }
+ ],
+ "answer": "[b]=\\text{m/s}^2,\\quad v(t)=2bt,\\quad a(t)=2b\\ \\text{(constant)}",
+ "official": "MIT's video gets the same results: b is in metres per second squared, v = 2bt and a = 2b, constant in time, with x a parabola, v a straight line and a a flat line. Our numbers, the limit table, the force and the model's limits are our own additions, each checked in the build by a separate route."
+}
