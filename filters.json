@@ -3,5 +3,5 @@
   "blockDomains": ["amazon.", "amzn.", "aliexpress.", "temu.", "shein.", "etsy.com/listing", "bit.ly", "linktr.ee"],
   "requireWords": [],
   "minDescriptionChars": 0,
-  "maxPins": 600
+  "maxPins": 1200
 }

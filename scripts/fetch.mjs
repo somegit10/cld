@@ -22,6 +22,8 @@ const strip = html => html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 // Ask for the larger rendition instead of the 236px thumbnail.
 const bigger = src => src.replace(/i\.pinimg\.com\/\d+x(\d+)?\//, 'i.pinimg.com/736x/');
 
+const safeDate = s => { const d = new Date(s); return isNaN(d) ? new Date().toISOString() : d.toISOString(); };
+
 function urlFor(src) {
   if (/^https?:/.test(src)) return src;
   const [user, board] = src.replace(/^\/|\/$/g, '').split('/');
@@ -62,7 +64,7 @@ for (const { src, cat } of lines) {
         text: strip(desc).slice(0, 280),
         img: img ? bigger(img) : '',
         out: /pinterest\.com\/pin\//.test(out) ? '' : out,
-        date: new Date(tag(item, 'pubDate') || Date.now()).toISOString(),
+        date: safeDate(tag(item, 'pubDate')),
         board: src,
         cat
       };

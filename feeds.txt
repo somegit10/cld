@@ -3,7 +3,8 @@
 # Feeds that return nothing are listed under "failed" in the Actions log.
 
 # Architecture, by type
-dezeen/brutalist-architecture   | Brutalism
+dezeen/brutalism                | Brutalism
+dezeen/brutalist-buildings      | Brutalism
 dezeen/japanese-houses          | Japanese houses
 dezeen/cabins                   | Cabins
 dezeen/staircases               | Staircases
@@ -14,13 +15,14 @@ dwellmagazine/prefab            | Prefab homes
 # Objects & interiors
 dezeen/chairs                   | Chairs
 dezeen/lighting                 | Lighting design
-designmilk/workspaces           | Desk setups
+dezeen/workspaces               | Desk setups
+dezeen/kitchens                 | Kitchens
+dezeen/swimming-pools           | Pools
 archdigest                      | Interiors
 kinfolk                         | Slow living
 # Art & graphics
 metmuseum                       | Museum art
 rijksmuseum                     | Old masters
-thisiscolossal                  | Art & craft
 itsnicethat                     | Graphic design
 behance                         | Illustration
 # Photography
@@ -31,7 +33,6 @@ nasa                            | Space
 skyandtelescope                 | Astronomy
 natgeo                          | Wildlife
 audubonsociety                  | Birds
-bbcearth                        | Nature
 bonsaiempire                    | Bonsai
 atlasobscura                    | Curious places
 smithsonianmag                  | History
