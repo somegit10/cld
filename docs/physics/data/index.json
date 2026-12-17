@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:32:15.299738+00:00",
+ "updated": "2026-12-17T06:19:55.542693+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -88,6 +88,14 @@
    "topic": "Coulomb's law vs gravity",
    "course": "8.02",
    "steps": 7
+  },
+  {
+   "slug": "12-mass-on-a-spring",
+   "number": 12,
+   "title": "A mass bouncing on a spring",
+   "topic": "Simple harmonic motion",
+   "course": "8.03",
+   "steps": 8
   }
  ]
 }
