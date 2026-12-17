@@ -3,6 +3,8 @@
  "number": 2,
  "title": "Shooting the apple",
  "topic": "2D projectile motion",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "PS.1.2 Shooting the Apple",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-2-shooting-the-apple/",

@@ -3,6 +3,8 @@
  "number": 8,
  "title": "An elastic collision on a line",
  "topic": "Collisions",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "27.1 Worked Example: Elastic 1D Collision",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-1-worked-example-elastic-1d-collision/",

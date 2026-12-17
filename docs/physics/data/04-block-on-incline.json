@@ -3,6 +3,8 @@
  "number": 4,
  "title": "Block on a ramp with friction",
  "topic": "Newton's laws with friction",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "PS.2.1 Worked Example: Sliding Block",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-1-worked-example-sliding-block/",

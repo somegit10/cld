@@ -3,6 +3,8 @@
  "number": 6,
  "title": "The bouncing ball",
  "topic": "Momentum and impulse",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "15.3 Worked Example: Bouncing Ball",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/15-3-worked-example-bouncing-ball/",

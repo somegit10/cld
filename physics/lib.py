@@ -50,21 +50,40 @@ def step(title, say, math="", what_if=(), measure=(), note="", secs=None):
     }
 
 
-def exercise(slug, number, title, topic, source_title, source_url, problem, givens, steps, answer, official):
+COURSES = {
+    "8.01": {"name": "8.01 Classical Mechanics",
+             "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0."},
+    "8.02": {"name": "8.02 Electricity and Magnetism",
+             "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0."},
+    "8.03": {"name": "8.03 Vibrations and Waves",
+             "credit": "MIT OpenCourseWare, 8.03SC Vibrations and Waves (Fall 2016) / RES.8-005 Vibrations and Waves Problem Solving (Fall 2012), CC BY-NC-SA 4.0."},
+}
+VERIFIED = {
+    "official": "Matches MIT's official solution.",
+    "independent": "MIT published no solution for this problem; two independent derivations agree.",
+}
+
+
+def exercise(slug, number, title, topic, source_title, source_url, problem, givens, steps, answer, official,
+             course="8.01", verified="official"):
     """Write one exercise file.
 
     problem  : the task restated in our own words
     givens   : list of (symbol, meaning, example value with unit)
     answer   : final result, KaTeX
     official : how our result compares with the MIT OCW worked solution
+    course   : "8.01", "8.02" or "8.03"
+    verified : "official" (MIT solution exists and matches) or "independent" (no MIT solution; two derivations agree)
     """
     data = {
         "slug": slug,
         "number": number,
         "title": title,
         "topic": topic,
+        "course": course,
+        "verified": VERIFIED[verified],
         "source": {"title": source_title, "url": source_url,
-                   "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."},
+                   "credit": COURSES[course]["credit"] + " Problem restated; explanations are original."},
         "problem": problem,
         "givens": [{"sym": s, "meaning": m, "value": v} for s, m, v in givens],
         "steps": steps,

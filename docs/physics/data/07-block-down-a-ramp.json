@@ -3,6 +3,8 @@
  "number": 7,
  "title": "The block sliding down a ramp",
  "topic": "Work and kinetic energy",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "21.6 Worked Example: Block Going Down a Ramp",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/21-6-worked-example-block-going-down-a-ramp/",

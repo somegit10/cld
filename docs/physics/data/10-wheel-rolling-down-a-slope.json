@@ -3,6 +3,8 @@
  "number": 10,
  "title": "A wheel rolling down a slope",
  "topic": "Rolling motion",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "36.2 Worked Example: Wheel Rolling Without Slipping Down Inclined Plane (Torque Method)",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-2-worked-example-wheel-rolling-without-slipping-down-inclined-plane-torque-method/",

@@ -3,6 +3,8 @@
  "number": 9,
  "title": "Atwood machine with a heavy pulley",
  "topic": "Rotation and torque",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "31.4 Worked Example: Atwood Machine",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-4-worked-example-atwood-machine/",

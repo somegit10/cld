@@ -12,7 +12,7 @@ for f in sorted((root / "src").glob("ex*.py")):
 items = []
 for p in sorted(out.glob("[0-9]*.json")):
     d = json.loads(p.read_text())
-    items.append({"slug": d["slug"], "number": d["number"], "title": d["title"], "topic": d["topic"], "steps": len(d["steps"])})
+    items.append({"slug": d["slug"], "number": d["number"], "title": d["title"], "topic": d["topic"], "course": d.get("course", "8.01"), "steps": len(d["steps"])})
 items.sort(key=lambda e: e["number"])
 nums = [e["number"] for e in items]
 assert nums == list(range(1, len(nums) + 1)), f"exercise numbers must be 1..n without gaps: {nums}"

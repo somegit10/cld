@@ -3,6 +3,8 @@
  "number": 5,
  "title": "The banked icy turn",
  "topic": "Circular motion",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
  "source": {
   "title": "11.2 Worked Example: Car on a Banked Turn",
   "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/11-2-worked-example-car-on-a-banked-turn/",
