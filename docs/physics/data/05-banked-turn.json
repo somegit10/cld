@@ -58,7 +58,90 @@
     "Measure the chord length C across the curve and the bulge height h in the middle: r = C²/(8h) + h/2."
    ],
    "note": "We treat the car as a point and the speed as steady, as MIT does.",
-   "secs": 114
+   "whys": [
+    {
+     "claim": "Why is a car going round a curve at steady speed accelerating at all?",
+     "because": [
+      "Acceleration is the rate of change of velocity, and velocity is an arrow: it has a size (the speed) and a direction.",
+      "On a circle the car always moves along the tangent, the line that just touches the circle where the car is.",
+      "As the car goes round, its position on the circle changes, so the tangent there points a different way.",
+      "So the velocity arrow keeps turning, even though its length stays 11.46 m/s.",
+      "An arrow that turns is a changing arrow: the velocity a moment later minus the velocity now is not zero.",
+      "A velocity that changes, in size or in direction, is by definition an acceleration."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why does that acceleration point at the centre, not outward?",
+     "because": [
+      "The speed is not changing, so the acceleration has no part along the direction of motion.",
+      "A part along the motion would speed the car up; a part against it would slow the car down.",
+      "So the acceleration is at right angles to the velocity.",
+      "The car stays in a horizontal plane, so the acceleration has no part sticking out of that plane either.",
+      "In that plane, the direction at right angles to the tangent is along the radius.",
+      "The velocity arrow turns toward the inside of the curve, so its change points inward, toward the centre."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the size of that acceleration v²/r?",
+     "because": [
+      "In a short time, say 0.01 s, the car travels an arc of length v × time = 0.115 m.",
+      "That arc turns it through an angle (in radians) of arc ÷ radius = 0.00229.",
+      "The velocity stays along the tangent, so the velocity arrow turns through that same angle.",
+      "When an arrow of length v turns through a small angle, its tip moves about v × angle, and that is the change in velocity.",
+      "So the change in velocity is v × (v × time ÷ r) = (v²/r) × time.",
+      "Dividing by the time gives the rate of change: v²/r = 11.46² ÷ 50 = 2.626 m/s².",
+      "The 'about' becomes exact as the time shrinks to zero: that limit is what a derivative is."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the acceleration horizontal, and not along the tilted road?",
+     "because": [
+      "The problem says the car stays at the same height on the bank.",
+      "So its height never changes, which means its vertical velocity is zero at every moment.",
+      "A vertical velocity that is always zero never changes, so the vertical acceleration is zero too.",
+      "The circle the car traces therefore lies in a horizontal plane, with its centre at the car's height.",
+      "The acceleration points from the car to that centre, which is a horizontal line.",
+      "The tilted road surface only supports the car; it is not the plane the car moves in."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why is there no outward 'centrifugal' force in our analysis, even though passengers on a turning car feel pushed outward?",
+     "because": [
+      "Because we analyse from the ground, and seen from the ground every force on the car must be exerted by something: in our model only the Earth and the road act on it, and neither pulls it outward.",
+      "What a passenger feels as 'outward' is their own body tending to keep going in a straight line while the car turns inward under them.",
+      "A body tends to keep going straight because, with no net force on it, it keeps moving in a straight line at constant speed.",
+      "So to turn with the car the passenger needs an inward push from the car. On a flat road that comes sideways, from the seat's grip or the door, and being pushed inward by the door feels like being thrown outward against it.",
+      "On this bank at exactly the design speed, the tilted seat supplies the inward push by pressing at right angles to itself, so the passenger feels pressed into the seat (about 3.5% harder than when parked on flat ground), not slid toward the door.",
+      "(Someone who analyses from the car's own turning frame adds an outward 'centrifugal' term as bookkeeping, because that frame is not inertial; it has no physical source, and we do not use that frame here.)"
+     ],
+     "root": {
+      "key": "newton1",
+      "kind": "law",
+      "text": "Newton's first law, an object with no net force keeps its velocity, is an experimental law. Within classical mechanics nothing derives it; it defines which reference frames we may use (inertial frames). It holds to very high precision at everyday speeds."
+     }
+    }
+   ],
+   "secs": 431
   },
   {
    "title": "List every force: only two",
@@ -84,7 +167,88 @@
     "Use a 1 m spirit level held level, and measure the gap down to the road at its far end: tan φ = gap ÷ 1 m."
    ],
    "note": "Why is N tilted by exactly φ from vertical? The road is tilted φ from horizontal, and N is at 90° to the road, so it is tilted φ from vertical.",
-   "secs": 100
+   "whys": [
+    {
+     "claim": "Why are gravity and the normal force the only two forces?",
+     "because": [
+      "A force on the car comes either from something touching it or from a pull acting at a distance.",
+      "The only thing touching the car is the road (we ignore the air: at this speed its drag is expected to be well under 1% of the car's weight).",
+      "A road can push in two ways: across its surface (the normal force) and along it (friction).",
+      "On the ice we assume the along-the-surface part is zero, so the road gives one force, N.",
+      "The only pull at a distance that matters is Earth's gravity; the car carries no significant overall electric charge, so electric pulls on it are negligible.",
+      "Ignoring the air and setting the friction to exactly zero are choices we make to keep the problem exact."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does gravity pull on the car with mg = 11760 N?",
+     "because": [
+      "If the road vanished, gravity would be the only force and the car would fall with acceleration g = 9.8 m/s².",
+      "Newton's second law says force = mass × acceleration, so that pull must be m × g.",
+      "With m = 1200 kg: 1200 × 9.8 = 11760 N.",
+      "The pull is the same whether the car falls or sits on a road, because gravity depends on mass and place, not on what else touches the car.",
+      "It is proportional to mass because every object, heavy or light, falls with the same g.",
+      "That every mass falls with the same g is a measured fact."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does the normal force point at right angles to the road surface?",
+     "because": [
+      "'Normal' means perpendicular: N is the part of the road's push that stops the car sinking into the surface.",
+      "When the car presses on the road, the road's surface atoms are pushed very slightly closer together.",
+      "Squashed atoms push back, and the squashing here is across the surface, so the push-back is across it, at right angles.",
+      "Any push along the surface would be a separate part, which we call friction.",
+      "On frictionless ice that along-the-surface part is zero, so the whole push is perpendicular.",
+      "Atoms resist being squashed because of electric repulsion between their electrons and the Pauli exclusion principle."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is N tilted by exactly φ = 15° from vertical?",
+     "because": [
+      "The road surface is tilted φ = 15° from horizontal.",
+      "N is at 90° to the road surface.",
+      "The vertical is at 90° to the horizontal.",
+      "Turning a line by some angle turns the line at right angles to it by the same angle.",
+      "So the road's perpendicular is turned 15° from the horizontal's perpendicular, which is the vertical.",
+      "Rotating two lines together keeps the angle between them unchanged: a fact of geometry."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why may we treat the icy road as giving no friction at all?",
+     "because": [
+      "Because on ice the friction is small compared with the normal force, and the problem replaces 'small' with exactly zero.",
+      "It is small because ice's surface is slippery, so the grip between tyre and road, which on dry asphalt is strong, is weak.",
+      "Small is not zero: commonly quoted values for car tyres on ice are roughly 0.05 to 0.2 of the normal force, lowest for wet ice near 0 °C (dry asphalt is nearer 0.7 or more).",
+      "Exactly why ice is so slippery is still being researched; a thin, water-like layer at the surface is thought to play a large part.",
+      "Setting friction to exactly zero is a choice: it leaves only one speed that works, which makes the problem sharp and exactly solvable. With real ice friction there would be a small range of workable speeds instead."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 375
   },
   {
    "title": "Choose axes that match the acceleration",
@@ -106,7 +270,57 @@
     "Mark the centre of the curve on a map and draw a line to the car: that is the radial direction."
    ],
    "note": "",
-   "secs": 109
+   "whys": [
+    {
+     "claim": "Why are we free to choose any pair of axes?",
+     "because": [
+      "Forces and accelerations are arrows; they exist before we draw any axes.",
+      "Newton's second law, net force = m × acceleration, is a statement about those arrows.",
+      "If two arrows are equal, their parts along any direction are equal too.",
+      "So splitting both sides along any two perpendicular directions gives two true equations.",
+      "Different axes just give different, equivalent pairs of equations with the same solution.",
+      "Axes are labels we choose, not features of the road."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does the vertical equation have exactly zero on the acceleration side?",
+     "because": [
+      "From step 1, the acceleration is horizontal, pointing at the centre.",
+      "The part of an arrow along a direction is its length × cos(angle between them).",
+      "A horizontal arrow is at 90° to the vertical.",
+      "cos 90° = 0, so the acceleration's vertical part is zero.",
+      "So the vertical equation reads (forces up) − (forces down) = m × 0.",
+      "That leaves only one unknown, N, in it, which is why this axis choice is convenient."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do tilted axes put a piece of the acceleration on both axes?",
+     "because": [
+      "The acceleration is horizontal, 2.626 m/s², toward the centre.",
+      "Axes along and across the slope are turned 15° from horizontal and vertical.",
+      "So the acceleration makes an angle of 15° with the along-slope axis and 75° with the across-slope axis.",
+      "Its parts are 2.626 × cos 15° = 2.54 m/s² and 2.626 × sin 15° = 0.68 m/s².",
+      "Neither is zero, because for any angle strictly between 0° and 90° both sin and cos are non-zero.",
+      "So both tilted-axis equations contain v²/r, and the unknowns are tangled together in both."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 235
   },
   {
    "title": "Split the normal force into its two parts",
@@ -132,7 +346,56 @@
     "Lean a ruler at φ from vertical and measure how far its top sits sideways and how far up from its bottom end: as fractions of the ruler length these are sin φ and cos φ."
    ],
    "note": "",
-   "secs": 114
+   "whys": [
+    {
+     "claim": "Why is the vertical part of N equal to N cos φ?",
+     "because": [
+      "Draw N as the long side (hypotenuse) of a right triangle whose other two sides are vertical and horizontal.",
+      "The angle between N and the vertical side is φ = 15° (step 2).",
+      "In a right triangle, cos of an angle is defined as (side next to the angle) ÷ (long side).",
+      "The side next to φ is the vertical one.",
+      "So vertical side = long side × cos φ = N cos φ.",
+      "Here cos 15° = 0.9659, so the upward part is 96.6% of N."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the horizontal part N sin φ, and why does it point toward the centre?",
+     "because": [
+      "In the same triangle, sin φ is defined as (side opposite the angle) ÷ (long side).",
+      "The side opposite φ is the horizontal one, so it equals N sin φ.",
+      "sin 15° = 0.2588, so the sideways part is 25.9% of N.",
+      "The road is banked with its outer edge higher than its inner edge.",
+      "A line perpendicular to such a surface leans toward the low side, the inner edge.",
+      "The inner edge is on the centre's side, so N's sideways part points toward the centre."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why don't 96.6% and 25.9% add up to 100%?",
+     "because": [
+      "Simple adding works only for arrows pointing the same way.",
+      "These two parts point at right angles to each other.",
+      "Arrows at right angles combine by Pythagoras: (N cos φ)² + (N sin φ)² = N², so it is the squares (cos²φ + sin²φ = 1), not the percentages, that add up to the whole.",
+      "Adding the lengths would overcount, because going along one part and then the other is a detour around two sides of a triangle, and the direct arrow (the long side) is shorter than that detour.",
+      "Pythagoras' theorem is proved from the geometry of flat space, for example by fitting four copies of the triangle into a square and counting area two ways."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 262
   },
   {
    "title": "Vertical: up and down must balance",
@@ -158,7 +421,57 @@
     "Suspension-height sensors: the springs compress more when N is larger (spring force = stiffness × compression)."
    ],
    "note": "This uses the vertical acceleration being zero, which is true only while the car stays at the same height on the bank.",
-   "secs": 84
+   "whys": [
+    {
+     "claim": "Why must the vertical forces cancel?",
+     "because": [
+      "The car stays at the same height, so its vertical acceleration is zero (step 1).",
+      "Newton's second law along the vertical: (net vertical force) = m × (vertical acceleration).",
+      "m × 0 = 0, so the net vertical force is zero.",
+      "The forces with vertical parts are N cos φ (up) and the whole of mg (down), since gravity points straight down.",
+      "So N cos φ − mg = 0, which means N cos φ = mg."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is N = mg / cos φ here, bigger than mg, and not mg cos φ as for a block on a ramp?",
+     "because": [
+      "Only the vertical part of N, N cos φ, holds the car up.",
+      "cos φ is less than 1 for any tilt, so that part is smaller than N itself.",
+      "For the smaller part to equal mg, N must be bigger than mg: N = mg / cos φ.",
+      "For a block resting or sliding on a ramp, the acceleration has no part across the ramp, and that gives N = mg cos φ.",
+      "Here the acceleration is horizontal, and it has a part across the road, a sin φ = 0.68 m/s², pointing out of the road surface.",
+      "So the road must push harder than mg cos φ by m a sin φ = 815.6 N: 11359 + 815.6 = 12175 N.",
+      "Both ways of writing it come from the same Newton's second law, applied to an acceleration that is not zero across the road."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is N 3.5% more than the car's weight?",
+     "because": [
+      "Dividing N = mg / cos φ by mg gives N / mg = 1 / cos φ.",
+      "1 / cos 15° = 1 / 0.9659 = 1.035.",
+      "So N is 3.5% bigger than mg.",
+      "The extra appears because only the upward part of a leaning push holds the car up.",
+      "The more the push leans, the smaller its upward share, so the bigger the whole push must be.",
+      "A leaning push's upward share is its size × cos(lean), because the upward share is the side next to the lean angle in the right triangle (step 4); cos is less than 1 for any lean, and smaller for a bigger lean."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 254
   },
   {
    "title": "Radial: the inward push supplies the turning",
@@ -184,7 +497,57 @@
     "Compute it from the measured speed: m v²/r with a speed from GPS and r from a map."
    ],
    "note": "",
-   "secs": 107
+   "whys": [
+    {
+     "claim": "Why has gravity no part along the radial (horizontal) axis?",
+     "because": [
+      "Our radial axis is horizontal.",
+      "Horizontal means at right angles to vertical.",
+      "Vertical is defined as the direction a plumb line hangs.",
+      "A hanging plumb bob is held only by its string and by gravity, so at rest the string must line up with gravity to cancel it.",
+      "So 'vertical' is, by our definition, exactly the direction of gravity.",
+      "An arrow along the vertical has zero part along any horizontal direction."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why must the inward force equal m v²/r?",
+     "because": [
+      "Newton's second law along the radial axis: net radial force = m × radial acceleration.",
+      "The radial acceleration is v²/r toward the centre (step 1).",
+      "The only force with a radial part is N sin φ (gravity has none).",
+      "So N sin φ = m v²/r.",
+      "There is no extra outward 'centrifugal' term, because from the ground nothing pushes the car outward.",
+      "The net inward force does not speed the car up; it turns the direction of its velocity."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is the inward push fixed at 3151 N rather than adjustable?",
+     "because": [
+      "N was already fixed by the vertical balance: N = mg / cos φ.",
+      "So its inward part is N sin φ = mg sin φ / cos φ = mg tan φ.",
+      "Numbers: 11760 × 0.2679 = 3151 N.",
+      "A bigger or smaller N would make the car rise or sink, breaking the vertical balance.",
+      "A frictionless road can only push at right angles to itself, so it has no other way to add inward force.",
+      "That 'no friction' condition is the assumption that fixes everything."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 229
   },
   {
    "title": "Divide the two equations: the mass disappears",
@@ -210,7 +573,70 @@
     "Use a radar gun aimed along the car's direction of travel (from a point ahead of it on the curve's tangent). Not from the centre: there the car moves across the line of sight and the radar would read about 0."
    ],
    "note": "This single speed works only on perfectly frictionless ice. With grip, a band of speeds around it is safe.",
-   "secs": 101
+   "whys": [
+    {
+     "claim": "Why are we allowed to divide one equation by the other?",
+     "because": [
+      "Both equations are true: in each, the left side equals the right side.",
+      "If a = b and c = d, and c is not zero, then a ÷ c = b ÷ d.",
+      "Here c = N cos φ and d = mg are not zero: the car has weight and the road holds it up.",
+      "Dividing equal quantities by equal non-zero quantities keeps them equal.",
+      "So the ratio of left sides equals the ratio of right sides."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the mass cancel?",
+     "because": [
+      "m appears once on the right of each equation: m v²/r and m g.",
+      "In the ratio (m v²/r) ÷ (m g), the m on top and bottom divide to 1.",
+      "Physically: a heavier car needs more inward force, in proportion to its mass (F = ma).",
+      "But it also gets more inward force, because its weight is bigger, so N and N sin φ are bigger in proportion to its mass.",
+      "Both grow in step with the mass, so their ratio does not change.",
+      "That weight is proportional to mass, with the same g for all objects, is a measured fact (the equivalence principle)."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why is sin φ ÷ cos φ equal to tan φ?",
+     "because": [
+      "In a right triangle, sin φ = opposite ÷ long side and cos φ = adjacent ÷ long side.",
+      "Dividing: (opposite ÷ long side) ÷ (adjacent ÷ long side).",
+      "The long side appears in both and cancels.",
+      "That leaves opposite ÷ adjacent.",
+      "tan φ is defined as opposite ÷ adjacent; tan 15° = 0.2679."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the speed 11.46 m/s, about 41.3 km/h?",
+     "because": [
+      "From tan φ = v²/(r g), multiply both sides by r g: v² = r g tan φ.",
+      "v² = 50 × 9.8 × 0.2679 = 131.3 m²/s².",
+      "The square root is 11.46 m/s; we keep the positive root because a speed is a size.",
+      "1 m/s = 3.6 km/h, because 1 km = 1000 m and 1 h = 3600 s, and 3600 ÷ 1000 = 3.6.",
+      "So 11.46 m/s × 3.6 = 41.3 km/h."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 260
   },
   {
    "title": "Too fast or too slow: which way does it slide?",
@@ -236,7 +662,56 @@
     "Compare the speedometer reading with √(r g tan φ) computed from map and inclinometer."
    ],
    "note": "The simulation treats the car as a sliding point on a frictionless cone-shaped surface; a real car would also have tyre and steering effects.",
-   "secs": 88
+   "whys": [
+    {
+     "claim": "Why does a car going too fast (15 m/s) drift up the bank?",
+     "because": [
+      "To follow this circle at 15 m/s it would need m v²/r = 5400 N of inward force.",
+      "Held at its height, the road supplies only 3151 N inward.",
+      "With less inward force than the circle needs, the path bends less sharply than the circle.",
+      "A path that bends less than the circle runs outside it, to a larger radius.",
+      "On this bank a larger radius is higher up the slope, because the outer edge is higher.",
+      "No outward force is involved: the car is simply not pulled inward hard enough, and the rate a path bends is set by the inward force ÷ mass."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does a car going too slowly (8 m/s) drift down the bank?",
+     "because": [
+      "At 8 m/s the circle needs only 1536 N inward.",
+      "If the car stayed at this height, N would still have to be mg / cos φ, with an inward part of 3151 N.",
+      "That is more inward force than the circle needs.",
+      "So the path bends more sharply than the circle and curves inside it, to a smaller radius.",
+      "A smaller radius on this bank is lower down the slope.",
+      "Same story along the slope: gravity pulls down-slope with 3044 N, but the circle needs only 1484 N down-slope; the rest speeds the car down the bank."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does a parked car (v = 0) slide straight down?",
+     "because": [
+      "At v = 0 there is no circle to follow, so no inward force is needed.",
+      "Along the slope, only gravity has a part: mg sin φ = 3044 N down the slope.",
+      "N is at right angles to the road, so it has no part along the slope to cancel that.",
+      "On frictionless ice, nothing else can push up the slope.",
+      "An unbalanced force gives an acceleration in its direction: down the slope."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 231
   },
   {
    "title": "Check with tilted axes: same answer",
@@ -258,7 +733,88 @@
     "Sanity limit: at φ = 0 both methods give v = 0 and N = mg."
    ],
    "note": "Choice of axes never changes the physics; it only changes how much algebra you do.",
-   "secs": 103
+   "whys": [
+    {
+     "claim": "Why does 'down the slope' point toward the centre (and down)?",
+     "because": [
+      "Going down the slope means going from the higher outer edge toward the lower inner edge.",
+      "The outer edge is higher because the curve is banked that way (that is what makes N lean toward the centre, as it must for the car to turn).",
+      "The inner edge is nearer the centre.",
+      "So the down-slope direction has a horizontal part toward the centre and a vertical part downward.",
+      "That is a statement about the geometry of a tilted plane."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does only gravity have a part along the slope, equal to mg sin φ = 3044 N?",
+     "because": [
+      "N is at right angles to the road, and there is no friction (step 2).",
+      "An arrow at 90° to the road has zero part along it, since cos 90° = 0.",
+      "Gravity points straight down; the down-slope direction is 15° below horizontal, so it makes 75° with straight down.",
+      "Gravity's part along it is mg cos 75° = mg sin 15°.",
+      "cos(90° − φ) = sin φ because the two sharp angles of a right triangle add to 90°, so the side next to one is opposite the other.",
+      "Numbers: 11760 × 0.2588 = 3044 N."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the acceleration's part along the slope (v²/r) cos φ, and not zero?",
+     "because": [
+      "The acceleration is horizontal, toward the centre, of size v²/r.",
+      "The down-slope direction tilts 15° below horizontal, also toward the centre.",
+      "So the angle between the acceleration and the down-slope axis is φ.",
+      "Part along an axis = size × cos(angle), giving (v²/r) cos φ.",
+      "It is not zero (2.54 m/s²) because the car is turning; setting it to zero would describe a car with no acceleration.",
+      "With zero there, the equation would read mg sin φ = 0, which is true only for a flat road: the classic tilted-axis mistake."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the across-the-road equation give N = mg cos φ + m (v²/r) sin φ?",
+     "because": [
+      "Across the road, the forces are N (out of the surface) and gravity's part mg cos φ (into the surface).",
+      "The horizontal acceleration has a part across the road, (v²/r) sin φ = 0.68 m/s², pointing out of the surface.",
+      "Newton's second law across the road: N − mg cos φ = m (v²/r) sin φ.",
+      "So N = 11359 + 815.6 = 12175 N.",
+      "That matches mg / cos φ from step 5, as it must.",
+      "Using N = mg cos φ here would quietly assume zero acceleration across the road, which is false for a turning car."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why must both axis choices give identical answers?",
+     "because": [
+      "Each axis choice measures the same two arrows (net force and m × acceleration) along different directions.",
+      "If two arrows are equal, their parts along every direction are equal.",
+      "Two perpendicular directions are enough to pin down an arrow in a plane.",
+      "So any pair of perpendicular axes leads to equations with the same solution.",
+      "Here both give 11.46 m/s and 12170 N.",
+      "Rotating the axes only relabels directions, and labels cannot change what the car does."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 335
   }
  ],
  "answer": "v = \\sqrt{r\\,g\\tan\\varphi} = 11.46\\ \\text{m/s}\\ (\\approx 41.3\\ \\text{km/h}), \\quad N = \\frac{mg}{\\cos\\varphi}",

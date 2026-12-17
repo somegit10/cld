@@ -46,11 +46,11 @@
    "whatIf": [
     {
      "change": "If we used 'up is positive' for both blocks",
-     "effect": "we would have a₁ = −a₂ and an extra minus sign in every equation. The final answer would read a₂ = -1.78 m/s² (the minus just means 'downward'). Same physics, more chances to slip up."
+     "effect": "we would have a₁ = −a₂ and an extra minus sign in every equation. The final answer would read a₂ = −1.78 m/s² (the minus just means 'downward'). Same physics, more chances to slip up."
     },
     {
      "change": "If the masses were the other way round (m₁ = 3 kg, m₂ = 2 kg)",
-     "effect": "the formula would give a = -1.78 m/s². The minus sign tells us our guess was backwards: block 2 actually rises. A wrong guess costs nothing; the sign corrects it."
+     "effect": "the formula would give a = −1.78 m/s². The minus sign tells us our guess was backwards: block 2 actually rises. A wrong guess costs nothing; the sign corrects it."
     }
    ],
    "measure": [
@@ -59,7 +59,69 @@
     "A rotary motion sensor on the pulley axle reports the string's travel directly."
    ],
    "note": "Assumptions: the string is massless, does not stretch, and does not slip on the pulley; the axle has no friction; the pulley is a uniform disk of mass 1 kg (our example), so I = ½MR².",
-   "secs": 102
+   "whys": [
+    {
+     "claim": "Why must block 1 rise exactly as far as block 2 sinks?",
+     "because": [
+      "Because the two hanging parts of the string must always add up to the same length, so whatever one part gains the other loses.",
+      "They add up to a fixed length because the total string length is fixed and the part wrapped on the pulley does not change.",
+      "The wrapped part does not change because the axle stays in place and, with both sides hanging straight down, the string always touches the same half of the rim.",
+      "The total length is fixed because we take the string not to stretch.",
+      "Real strings stretch a little under load; 'does not stretch' is an idealisation that is very good for a stiff cord."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does 'same distance' mean 'same acceleration'?",
+     "because": [
+      "Because the two blocks have moved the same distance at every instant, not just at the end, so their velocities, and then their accelerations, are equal at every instant.",
+      "Equal distances at all times give equal velocities because velocity is the rate of change of that distance.",
+      "Equal velocities at all times give equal accelerations because acceleration is the rate of change of velocity.",
+      "Two quantities that are equal at every instant change at equal rates.",
+      "So one letter, a, describes both accelerations."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why may we use 'down' as positive for one block and 'up' for the other?",
+     "because": [
+      "Because each block has its own equation, each equation only needs one consistent choice inside it, and the choice itself is ours.",
+      "The choice is ours because a positive direction is a label; nature does not supply one.",
+      "Choosing down for block 2 and up for block 1 makes both displacements positive together.",
+      "Then the string's constraint reads a₁ = a₂ instead of a₁ = −a₂.",
+      "The only rule is to keep using the same choice for every force on that block afterwards."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does a wrong guess about which block sinks cost nothing?",
+     "because": [
+      "Because if the real motion is opposite to our guess, the same equations simply give a negative a, which means 'the other way'.",
+      "They give it because all our equations are linear in a (a appears only to the first power), and a linear equation has exactly one solution, whatever its sign.",
+      "The equations do not depend on the guess because none of our forces depends on which way things move: the axle is taken as frictionless and the air is neglected. (A friction force, which flips with the motion, would break this.)",
+      "A negative a means the acceleration points opposite to the positive direction we chose.",
+      "Check: with the masses swapped the formula gives a = −1.78 m/s², the same size, reversed."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 304
   },
   {
    "title": "Newton's second law for the sinking block",
@@ -81,7 +143,69 @@
     "Time block 2's fall over 1 m with a stopwatch: a = 2 × 1 m ÷ t². Expect about 1.06 s."
    ],
    "note": "",
-   "secs": 79
+   "whys": [
+    {
+     "claim": "Why are gravity and the string the only forces on block 2?",
+     "because": [
+      "Because a force needs either contact or a field reaching across space, and the only contact is the string (plus air) while the only field that matters is gravity.",
+      "The only thing touching block 2 is the string (and the air around it).",
+      "The only field strong enough to matter is Earth's gravity: the block has no net charge and no magnets act on it.",
+      "Air drag and buoyancy also act, but at these speeds they are far smaller than the block's weight.",
+      "So we leave the air out; that is a simplification we chose, and it would fail for a feather or at high speeds."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does gravity pull block 2 with 29.4 N?",
+     "because": [
+      "Because gravity's pull is m₂g = 3 kg × 9.8 m/s² = 29.4 N.",
+      "It is m × g because, dropped with nothing else acting, the block would speed up by g each second, and by Newton's second law the force giving mass m that acceleration is m × g.",
+      "This works for every mass because heavier objects are pulled harder in exact proportion to their mass.",
+      "So all objects near Earth fall with the same g.",
+      "g = 9.8 m/s² is a measured value; it varies slightly over Earth's surface."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why is the equation m₂g − T₂ = m₂a?",
+     "because": [
+      "Because Newton's second law says net force = mass × acceleration, and for block 2 the net force (down positive) is m₂g − T₂ while its acceleration is the shared a.",
+      "The net force is all the forces added, each with its sign along our chosen axis.",
+      "Gravity points down, so it counts +m₂g; the string pulls up, so it counts −T₂, because we chose down as positive for block 2.",
+      "The acceleration is the shared a because the block moves with the string (step 1).",
+      "Forces add as arrows because each produces its own acceleration and the accelerations add."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why must T₂ be less than 29.4 N?",
+     "because": [
+      "Because block 2 speeds up downward, so m₂g − T₂ = m₂a must be positive, which needs T₂ < m₂g.",
+      "m₂a is positive because a > 0 in block 2's down-positive equation when it speeds up downward.",
+      "If the string pulled exactly as hard as gravity, the net force would be zero.",
+      "Zero net force means zero acceleration, so the block could not speed up.",
+      "That is Newton's second law: acceleration = net force ÷ mass."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 266
   },
   {
    "title": "Newton's second law for the rising block",
@@ -103,7 +227,54 @@
     "Film block 1 against a ruler and fit position vs time to y = ½at² (starting from rest): the t² coefficient is a/2."
    ],
    "note": "",
-   "secs": 98
+   "whys": [
+    {
+     "claim": "Why is the equation T₁ − m₁g = m₁a?",
+     "because": [
+      "Because Newton's second law says net force = mass × acceleration, and for block 1 (up positive) the net force is T₁ − m₁g while its acceleration is the same a.",
+      "The string pulls up, so +T₁; gravity pulls down, so −m₁g, because we chose up as positive for block 1.",
+      "Gravity on block 1 is 2 kg × 9.8 m/s² = 19.6 N.",
+      "Block 1's upward acceleration is the same a as block 2's downward one because the string does not stretch (step 1).",
+      "Forces add as arrows because each produces its own acceleration and the accelerations add."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why must T₁ be more than 19.6 N?",
+     "because": [
+      "Because block 1 speeds up upward, so T₁ − m₁g = m₁a is positive, which needs T₁ > m₁g.",
+      "m₁a is positive because a > 0 in block 1's up-positive equation.",
+      "A string pulling exactly m₁g would give zero net force.",
+      "Zero net force would only hold block 1 still or keep it moving steadily; speeding up needs a net force pointing up.",
+      "That is Newton's second law: acceleration = net force ÷ mass."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why may the two sides of the string pull with different tensions?",
+     "because": [
+      "Because the pulley must be spun up, which needs unequal pulls, and the pulley's grip on the string is what lets the tension change across it.",
+      "It needs unequal pulls because speeding up a spin needs a net torque (τ = Iα, with I > 0 since the pulley's mass sits away from its axle), and the only torques come from the two string pulls; equal pulls give zero net torque.",
+      "The tension can change across the pulley because, along the rim, the pulley's grip (static friction) pushes along the string.",
+      "Without such a push, tension could not change along the string: for a massless piece of string the forces must add to zero, or a finite force would give it infinite acceleration.",
+      "All of this is Newton's second law, applied to the pulley and to each bit of string."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 254
   },
   {
    "title": "Torque on the pulley: what makes it spin faster",
@@ -129,7 +300,84 @@
     "Read the torque from the strings: force sensors in both sides (step 7) give the net torque (T₂ − T₁)R; divide by α from a rotary sensor to get I."
    ],
    "note": "",
-   "secs": 153
+   "whys": [
+    {
+     "claim": "Why does each string pull make a torque T × R?",
+     "because": [
+      "Because torque is force × lever arm, and the lever arm of each string pull is exactly R.",
+      "The lever arm is the perpendicular distance from the axle to the line of the force.",
+      "Each side of the string leaves the rim along a tangent, and a tangent to a circle is perpendicular to the radius at that point.",
+      "So the perpendicular distance from the axle to the string's line is exactly the radius, R = 0.1 m. T₂ turns the pulley toward block 2 (+) and T₁ the other way (−), so the net torque is (T₂ − T₁)R.",
+      "Torque is defined this way so that rotation obeys τ = Iα."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why does gravity on the pulley make no torque?",
+     "because": [
+      "Because the total pull of gravity acts as if at the pulley's centre of mass, which is on the axle, so its lever arm is zero.",
+      "It acts as if at the centre of mass because in uniform gravity each piece's pull is proportional to its mass, and the torques of those pulls add up to the torque of the total weight placed at the centre of mass.",
+      "For a uniform disk, the centre of mass is at the geometric centre, by symmetry.",
+      "The axle passes through that centre.",
+      "A force whose line passes through the axle has zero lever arm, and force × 0 = 0."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why does the axle's push make no torque?",
+     "because": [
+      "Because a frictionless axle can push only straight through the centre, and a force through the centre has zero lever arm.",
+      "It can push only through the centre because without friction a surface can only push perpendicular to itself, and perpendicular to a round axle means along a radius.",
+      "A force through the centre has zero lever arm, so zero torque.",
+      "A real axle has a little friction, which acts along the axle surface and does make a small torque.",
+      "We leave it out; that choice makes the measured a slightly smaller than the prediction."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why is I = ½MR² = 0.005 kg·m² for a uniform disk?",
+     "because": [
+      "Because adding up mass × distance² over thin rings gives (2M/R²) × (sum of r³·dr from 0 to R) = (2M/R²)(R⁴/4) = ½MR².",
+      "Each thin ring at radius r, width dr, has mass (2M/R²) r·dr and all of it sits at distance r, so it adds (2M/R²) r³·dr.",
+      "Its mass is that, because its area is 2πr·dr and the mass per area is M/(πR²).",
+      "We add mass × distance² because that is the definition of the moment of inertia.",
+      "The sum of r³·dr from 0 to R is R⁴/4 by integration. Numbers: ½ × 1 × 0.01 = 0.005 kg·m² (the build checks this by summing 100000 rings)."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is net torque = I × α?",
+     "because": [
+      "Because adding up, over every piece of the pulley, the torque that piece needs, dm·r²·α, gives (sum of dm·r²) × α = Iα.",
+      "Each piece needs torque r × (force along its path) = r × dm·rα = dm·r²·α.",
+      "The force along its path is dm × rα by Newton's second law, because the piece's speed along its circle grows by rα each second.",
+      "Its speed along the circle is rω because an arc of angle θ at radius r has length rθ.",
+      "Only outside torques survive the sum: forces between pieces come in equal and opposite pairs along the line joining them, so their torques cancel, and force parts pointing toward the axle have no lever arm."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 420
   },
   {
    "title": "Link the spin to the blocks: the string does not slip",
@@ -151,7 +399,54 @@
     "Make a chalk mark across string and rim: if the marks stay lined up, there is no slip."
    ],
    "note": "",
-   "secs": 92
+   "whys": [
+    {
+     "claim": "Why does the rim move exactly as far as the string?",
+     "because": [
+      "Because where the string touches the rim the two do not slide over each other, so the touching points move together.",
+      "So each bit of string travels the same distance as the rim point it is touching.",
+      "The string's travel is the blocks' travel, so rim travel = block travel.",
+      "They do not slide because the string is pressed into the groove and static friction grips it.",
+      "'Does not slip' is an assumption: it holds only when that grip is strong enough."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why is the rim's travel R × θ, and so a = Rα?",
+     "because": [
+      "Because an arc of angle θ (in radians) on a circle of radius R has length Rθ, and taking rates of change twice turns Rθ into Rω and then Rα.",
+      "Arc = Rθ because an angle in radians is defined as arc length ÷ radius.",
+      "This holds at every moment as the pulley turns.",
+      "Taking the rate of change of both sides (R does not change) gives speed v = Rω; again, a = Rα.",
+      "Equal quantities at every instant have equal rates of change."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why do four equations let us find all four unknowns?",
+     "because": [
+      "Because each independent equation lets us remove one unknown, so four of them reduce the problem to one linear equation in one unknown.",
+      "We have four unknowns: a, α, T₁ and T₂.",
+      "Each equation lets us express one unknown in terms of the others, and substituting it removes that unknown from the rest.",
+      "After three such steps one linear equation with one unknown is left, and it has exactly one solution.",
+      "Then we work backwards to get the other three."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 220
   },
   {
    "title": "Solve the four equations for a",
@@ -177,7 +472,69 @@
     "Ultrasonic motion sensor under block 2: the slope of its velocity graph is a."
    ],
    "note": "The 'I/R²' term acts like extra mass the falling block has to drag along: here 0.5 kg.",
-   "secs": 96
+   "whys": [
+    {
+     "claim": "Why do the tensions cancel when we add the equations?",
+     "because": [
+      "Because T₂ appears once with + and once with −, and so does T₁, in the sum (T₂ − T₁) + (m₂g − T₂) + (T₁ − m₁g).",
+      "Those three left sides come from the pulley equation, rewritten with α = a/R as T₂ − T₁ = (I/R²)a, and the two block equations.",
+      "So adding them leaves (m₂ − m₁)g = (I/R² + m₂ + m₁)a.",
+      "The signs are opposite because each tension pulls one way on its block and the other way (as a torque) on the pulley.",
+      "Adding true equations side by side gives a true equation, so nothing was lost."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does (m₂ − m₁)g = (m₁ + m₂ + I/R²)a make physical sense?",
+     "because": [
+      "Because it is Newton's second law for the whole system: net driving force = (total effective mass) × a.",
+      "The left side is gravity's net pull: 29.4 N on block 2 minus 19.6 N on block 1 = 9.8 N; block 1's weight counts against the motion because block 1 is being lifted.",
+      "The right side lists what must be accelerated: both blocks (m₁ + m₂), and the pulley, which acts like an extra mass I/R².",
+      "The pulley acts like a mass I/R² = 0.5 kg because, to give the string acceleration a, it needs a tension difference T₂ − T₁ = Iα/R = (I/R²)a: exactly what an extra mass I/R² riding with the string would need.",
+      "That is less than the pulley's 1 kg because much of its mass is nearer the axle than the rim and moves slower than the string (for a uniform disk, I/R² = ½M)."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is a = 1.782 m/s²?",
+     "because": [
+      "Because a = driving force ÷ effective mass = 9.8 ÷ 5.5 = 1.782 m/s².",
+      "Driving force: (m₂ − m₁)g = 1 × 9.8 = 9.8 N.",
+      "Effective mass: m₁ + m₂ + I/R² = 2 + 3 + 0.5 = 5.5 kg.",
+      "Multiplying top and bottom by R² gives MIT's form (m₂ − m₁)gR²/(I + (m₁ + m₂)R²); same number.",
+      "Units: newtons ÷ kilograms = (kg·m/s²) ÷ kg = m/s², an acceleration, as it should be."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why can a never reach g, however heavy block 2 is?",
+     "because": [
+      "Because a = g × (m₂ − m₁)/(m₁ + m₂ + I/R²), and that fraction is always less than 1.",
+      "It is less than 1 because the top, m₂ − m₁, is less than m₂, while the bottom is more than m₂.",
+      "The top is less than m₂ and the bottom more than m₂ because m₁ > 0 (and I/R² ≥ 0).",
+      "A smaller number divided by a bigger one is less than 1.",
+      "Physically, the string always holds block 2 back a little."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 303
   },
   {
    "title": "Find the two tensions and see why they differ",
@@ -203,7 +560,69 @@
     "Compare string stretch on each side (for a slightly elastic cord): more stretch means more tension."
    ],
    "note": "",
-   "secs": 88
+   "whys": [
+    {
+     "claim": "Why is T₂ = 24.05 N?",
+     "because": [
+      "Because block 2's equation rearranges to T₂ = m₂(g − a) = 3 × 8.018 = 24.05 N.",
+      "m₂g − T₂ = m₂a gives T₂ = m₂g − m₂a = m₂(g − a), by doing the same to both sides.",
+      "g − a = 9.8 − 1.782 = 8.018 m/s².",
+      "That is less than its weight, 29.4 N, as step 2 said it must be.",
+      "The equation we rearranged is Newton's second law for block 2."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is T₁ = 23.16 N?",
+     "because": [
+      "Because block 1's equation rearranges to T₁ = m₁(g + a) = 2 × 11.58 = 23.16 N.",
+      "T₁ − m₁g = m₁a gives T₁ = m₁g + m₁a = m₁(g + a), by doing the same to both sides.",
+      "g + a = 9.8 + 1.782 = 11.58 m/s².",
+      "That is more than its weight, 19.6 N, as step 3 said it must be.",
+      "The equation we rearranged is Newton's second law for block 1."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why must T₂ − T₁ be exactly 0.891 N?",
+     "because": [
+      "Because the pulley needs a net torque Iα = 0.0891 N·m to spin up, and the only torques are the two string pulls, each with lever arm R: (T₂ − T₁) × 0.1 m = 0.0891 N·m.",
+      "It spins up at α = a/R = 17.82 rad/s² (no slip, step 5).",
+      "That needs a torque because I = 0.005 kg·m² is not zero, and torque = Iα.",
+      "Dividing by R: T₂ − T₁ = 0.891 N.",
+      "The block equations, solved separately, give the same difference: a check that all four equations agree."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the ceiling hold up less (57.02 N) than the total weight (58.8 N)?",
+     "because": [
+      "Because the whole hanging system gains downward momentum at (m₂ − m₁)a = 1.78 kg·m/s each second, so the net outside force on it must point down by that much: weight − support = 1.78 N.",
+      "Net outside force = rate of change of the system's total momentum, by Newton's second law for the whole system.",
+      "Block 2 gains downward momentum at m₂a per second; block 1 gains upward momentum at m₁a per second; the difference is the net.",
+      "The pulley adds nothing: a body spinning about a fixed centre has zero total momentum, because opposite sides move in opposite directions.",
+      "Inside forces (string tensions) cancel in the total because they come in equal and opposite pairs."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 268
   },
   {
    "title": "Independent check with energy",
@@ -229,7 +648,69 @@
     "Rotary motion sensor: read ω after the fall and check v = ωR."
    ],
    "note": "Independent check in the build: a time-stepping simulation where the string is two stiff springs and no-slip is not assumed gives the same distances and tensions to within 0.2%. Real axles have some friction, which would make the measured a a little smaller.",
-   "secs": 85
+   "whys": [
+    {
+     "claim": "Why does the system gain exactly (m₂ − m₁)gd = 9.8 J of motion energy?",
+     "because": [
+      "Because gravity's net work is m₂gd − m₁gd = 9.8 J, and in our model nothing else adds or removes energy, so all of it must appear as kinetic energy.",
+      "Gravity's work is +m₂gd = 29.4 J on block 2 (pulled down, moves down) and −m₁gd = −19.6 J on block 1 (pulled down, moves up).",
+      "Nothing else removes energy because of our assumptions: the string is massless (holds no kinetic energy), does not stretch (stores no spring energy) and does not slip on the rim (no sliding friction to make heat), so it only passes work from one part to another.",
+      "The axle does not move and is assumed frictionless, so it does no work, and air drag is neglected; a real axle would turn a little energy into heat.",
+      "With no other way in or out, energy conservation says the net work by gravity equals the total kinetic energy gained."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why is the spinning pulley's energy ½Iω²?",
+     "because": [
+      "Because adding up the kinetic energy ½·dm·(rω)² of every piece gives ½ × (sum of dm·r²) × ω² = ½Iω².",
+      "Each piece, mass dm at distance r, moves at speed rω, so its kinetic energy is ½·dm·r²·ω².",
+      "Every piece has the same ω, so ω² can be taken outside the sum.",
+      "The sum of dm·r² is exactly what we defined as I in step 4.",
+      "Each piece's energy is ½mv² by the definition of kinetic energy."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why must v² = 2ad if the force method is right?",
+     "because": [
+      "Because the acceleration is constant, and starting from rest at constant a, d = v²/(2a).",
+      "a is constant because all the forces are constant (weights, and tensions fixed by the equations).",
+      "d = v²/(2a) because v = at and d = ½at²; putting t = v/a into the second gives d = ½a(v/a)².",
+      "d = ½at² because the speed grows steadily from 0 to at, averaging ½at, over time t.",
+      "With our a: 2 × 1.782 × 1 = 3.564 m²/s², the same as the energy method."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does the agreement between the two methods give real confidence?",
+     "because": [
+      "Because the energy method never uses T₁, T₂ or the torque equation, so a slip in solving those four equations would not be repeated there.",
+      "Yet both methods come from the same law, so if both are done correctly they must agree.",
+      "They come from the same law because the work-energy idea is itself Newton's second law added up along the path.",
+      "So disagreement would point to a slip, and agreement means this test found none.",
+      "It cannot catch a wrong assumption shared by both (for example, ignoring axle friction)."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 289
   }
  ],
  "answer": "a = \\frac{(m_2-m_1)\\,g\\,R^2}{I + (m_1+m_2)R^2} = 1.782\\ \\text{m/s}^2",

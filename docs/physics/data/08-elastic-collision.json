@@ -41,11 +41,11 @@
    "whatIf": [
     {
      "change": "If we chose the other direction as positive",
-     "effect": "v₁ᵢ would be written as -6 m/s, and the answers would come out as 2 m/s and -4 m/s. Same motion, every sign flipped."
+     "effect": "v₁ᵢ would be written as −6 m/s, and the answers would come out as 2 m/s and −4 m/s. Same motion, every sign flipped."
     },
     {
      "change": "If the target were already rolling forward at 1 m/s",
-     "effect": "the final velocities would change to -0.667 m/s and 4.33 m/s (momentum and energy still balance). In this exercise it starts at rest, which makes the algebra shorter."
+     "effect": "the final velocities would change to −0.667 m/s and 4.33 m/s (momentum and energy still balance). In this exercise it starts at rest, which makes the algebra shorter."
     }
    ],
    "measure": [
@@ -54,7 +54,54 @@
     "Use a motion sensor (ultrasonic rangefinder) at one end of the track: it reports position and signed velocity."
    ],
    "note": "Assumptions: the motion stays on one line, the track gives no friction, and nothing outside the two particles pushes along the line.",
-   "secs": 93
+   "whys": [
+    {
+     "claim": "Why may we call particle 1's direction of motion 'positive'?",
+     "because": [
+      "Because a velocity on a line is a signed number whose sign only means something after we say which way counts as plus, and we are free to say it.",
+      "We are free because the track itself has no built-in 'plus' end; nature does not label directions.",
+      "So either end may be called positive, as long as we use the same choice for every quantity.",
+      "Picking particle 1's direction makes the one known velocity positive (+6 m/s), which keeps the first equations free of minus signs.",
+      "Any choice gives the same physical predictions, because the labels are ours and the motion is not."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why will a minus sign on a final velocity mean 'moving backwards'?",
+     "because": [
+      "Because a negative velocity means the position is decreasing, i.e. the particle is moving toward the negative end, back the way particle 1 came from.",
+      "Negative velocity means decreasing position because velocity is the rate at which position changes: if the position gets smaller each second, that rate is negative.",
+      "Smaller positions lie toward the negative end because positions are measured along the positive direction we chose, growing that way.",
+      "That positive direction is the way particle 1 was moving, so 'negative' means opposite to particle 1's original motion.",
+      "So the sign of v₁f, which the algebra will hand us, tells us the direction without any extra guessing."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why can we treat the track as frictionless and the motion as one straight line?",
+     "because": [
+      "Because on an air track friction is tiny and a head-on hit pushes only along the track, so the only horizontal forces are the particles' pushes on each other.",
+      "Friction is tiny because a thin cushion of air holds each glider off the rail, so there is almost no solid contact to rub.",
+      "The push points along the track because the hit is head-on: the contact push acts along the line joining the centres, which lies along the track.",
+      "A push along the track can only change motion along the track, so nothing moves off the line.",
+      "Real tracks still have a little air drag and the hit is never perfectly centred, so this is an idealisation."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 259
   },
   {
    "title": "Rule 1: total momentum cannot change",
@@ -63,7 +110,7 @@
    "whatIf": [
     {
      "change": "If m₂ were 3 kg instead of 2 kg",
-     "effect": "the equation would read 6 = 1·v₁f + 3·v₂f, and the final answer would become v₁f = -3 m/s, v₂f = 3 m/s."
+     "effect": "the equation would read 6 = 1·v₁f + 3·v₂f, and the final answer would become v₁f = −3 m/s, v₂f = 3 m/s."
     },
     {
      "change": "If there were friction on the track",
@@ -71,7 +118,7 @@
     },
     {
      "change": "If we had one equation only",
-     "effect": "it has two unknowns, so infinitely many pairs (v₁f, v₂f) fit it, e.g. (0, 3), (-2, 4), (6, 0). We need a second rule to pick the right pair."
+     "effect": "it has two unknowns, so infinitely many pairs (v₁f, v₂f) fit it, e.g. (0, 3), (−2, 4), (6, 0). We need a second rule to pick the right pair."
     }
    ],
    "measure": [
@@ -80,7 +127,84 @@
     "Put a force sensor bumper on one glider and add up force × time during contact: that impulse equals the momentum change."
    ],
    "note": "",
-   "secs": 112
+   "whys": [
+    {
+     "claim": "Why are the two pushes during the hit equal in size and opposite in direction?",
+     "because": [
+      "Because they are the two sides of one interaction, each bumper pushing on the other, and Newton's third law says such paired forces are equal in size and opposite in direction.",
+      "The pairing holds at every instant of the contact, even while the push grows and shrinks, because the law pairs the forces instant by instant, not just on average.",
+      "If it failed, the pair of gliders, with nothing outside pushing along the track, could speed itself up: something no experiment has ever shown.",
+      "For contact forces the pairing is very precise because both forces act at the same place at the same moment.",
+      "At the deepest level this pairing goes with momentum conservation (next chains), which comes from a symmetry of space."
+     ],
+     "root": {
+      "key": "newton3",
+      "kind": "law",
+      "text": "Newton's third law, forces come in equal and opposite pairs, is an experimental law for contact and gravitational forces. At the deepest level it is a consequence of momentum conservation, which in turn comes from the fact that the laws of physics are the same everywhere in space. It can fail for magnetic forces between moving charges; there only total momentum, including the momentum carried by the fields, is conserved."
+     }
+    },
+    {
+     "claim": "Why does the momentum one particle gains equal the momentum the other loses?",
+     "because": [
+      "Because each particle's momentum change is the push on it × the time it acts, and the two pushes are equal and opposite at every instant and last exactly as long.",
+      "Momentum change = push × time because Newton's second law says force = rate of change of momentum, so in each tiny time slice Δp = F × dt.",
+      "They last exactly as long because each push exists only while the bodies touch: one contact, one interaction.",
+      "So in every tiny slice the two changes are equal and opposite, and adding all the slices, the totals are too.",
+      "Equal and opposite changes add to zero, so the sum m₁v₁ + m₂v₂ does not change."
+     ],
+     "root": {
+      "key": "newton3",
+      "kind": "law",
+      "text": "Newton's third law, forces come in equal and opposite pairs, is an experimental law for contact and gravitational forces. At the deepest level it is a consequence of momentum conservation, which in turn comes from the fact that the laws of physics are the same everywhere in space. It can fail for magnetic forces between moving charges; there only total momentum, including the momentum carried by the fields, is conserved."
+     }
+    },
+    {
+     "claim": "Why does no outside force spoil this along the track?",
+     "because": [
+      "Because only forces from outside the pair can change the pair's total momentum (the inside pair cancel, previous chain), and none act along the track.",
+      "The outside forces are gravity (straight down) and the track's push (straight up).",
+      "Vertical forces have no part along the horizontal track, so they cannot change horizontal momentum.",
+      "We assumed no friction, so nothing outside pushes along the track.",
+      "With zero net outside force along the track, the total momentum along the track stays fixed: momentum conservation for an isolated system."
+     ],
+     "root": {
+      "key": "momentum-conservation",
+      "kind": "symmetry",
+      "text": "Momentum is conserved because the laws of physics are the same at every place (Noether's theorem). That the laws are the same everywhere is an observed fact, not something physics derives."
+     }
+    },
+    {
+     "claim": "Why is the total momentum before the hit exactly 6 kg·m/s?",
+     "because": [
+      "Because it is the sum of each body's mass × velocity: 6 + 0 = 6 kg·m/s.",
+      "Particle 1: 1 kg × 6 m/s = 6 kg·m/s.",
+      "Particle 2 is at rest, so its velocity is 0 and 2 kg × 0 = 0.",
+      "The total is a plain sum of signed numbers because on a line all the momentum arrows lie along the same axis.",
+      "Momentum is defined as mass × velocity, for each body separately."
+     ],
+     "root": {
+      "key": "def-momentum",
+      "kind": "definition",
+      "text": "Momentum is defined as mass × velocity. It is chosen because it is a quantity that stays constant in isolated systems (as are energy and angular momentum)."
+     }
+    },
+    {
+     "claim": "Why can't the momentum equation alone give the answer?",
+     "because": [
+      "Because it is one equation containing two unknowns, v₁f and v₂f.",
+      "For any value of v₁f you choose, you can solve it for a matching v₂f.",
+      "So there is a whole line of pairs (v₁f, v₂f) that satisfy it, infinitely many.",
+      "To pin down two unknowns you need two independent pieces of information.",
+      "Each independent piece cuts the possibilities down; two of them leave only a few points."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 352
   },
   {
    "title": "Rule 2: 'elastic' means no kinetic energy is lost",
@@ -102,7 +226,69 @@
     "Listen and touch: a loud clack or a warm bumper means some energy escaped as sound or heat, so the collision is not perfectly elastic."
    ],
    "note": "Real collisions are never perfectly elastic. Magnetic or spring bumpers on an air track come close; measure the kinetic energy before and after to see how close your own setup gets.",
-   "secs": 96
+   "whys": [
+    {
+     "claim": "Why can we say the kinetic energy is the same after as before?",
+     "because": [
+      "Because the problem states the collision is 'elastic', and 'elastic' means, by definition, total kinetic energy after = total kinetic energy before.",
+      "Physically that can happen because during the hit kinetic energy is stored briefly as squeeze (elastic) energy in the bumpers and handed back as they spring back to shape.",
+      "Total energy is always conserved, so the only question is whether any of it ends up as heat, sound or vibration instead of coming back as motion.",
+      "Real materials always keep a little that way (internal friction), so real collisions always lose some kinetic energy.",
+      "So 'perfectly elastic' is an idealisation, very close for steel balls or magnetic bumpers, never exact."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why is kinetic energy ½mv², not m × v?",
+     "because": [
+      "Because kinetic energy is defined as the work needed to bring a mass from rest up to speed v, and that work comes out as ½mv².",
+      "With a steady force F the acceleration is a = F/m and the distance needed to reach v is v²/(2a), so the work is F × v²/(2a) = ma × v²/(2a) = ½mv².",
+      "The distance is v²/(2a) because the speed rises steadily from 0 to v, averaging v/2, over a time v/a: (v/2) × (v/a).",
+      "The same ½mv² comes out for any pattern of force, because over each small push the work is m·v·dv, and those add up to ½mv².",
+      "½mv² is kept as the definition precisely because it makes the work-energy theorem exact."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why is the kinetic energy before the hit 18 J?",
+     "because": [
+      "Because particle 1 has ½ × 1 kg × (6 m/s)² = 18 J and particle 2 has none, and the two are simply added.",
+      "Particle 2 has none because it is at rest: ½ × m₂ × 0² = 0.",
+      "The amounts are simply added because energy has no direction.",
+      "Because speed is squared, the sign of the velocity never matters for kinetic energy.",
+      "Each amount is ½mv² by the definition of kinetic energy."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why, in a real collision, does the 'lost' kinetic energy not simply vanish?",
+     "because": [
+      "Because total energy, counting every form, is always conserved: kinetic energy the gliders lose goes into dents, sound and warmth.",
+      "Dents hold energy as deformed material, which mostly ends up warming it.",
+      "Sound is air molecules moving back and forth, so it is still motion energy, just spread out.",
+      "Warmth is the atoms of the bumpers jiggling faster: motion energy again, but disordered.",
+      "Disordered energy cannot easily be gathered back into the gliders' motion, so for them it is 'lost', though it still exists."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 294
   },
   {
    "title": "Two equations, two unknowns: solve one for v₂f",
@@ -119,25 +305,72 @@
     }
    ],
    "measure": [
-    "Test the line with data: run several collisions, plot measured v₂f against measured v₁f; the points fall on a straight line with slope −m₁/m₂ = -0.5.",
+    "Test the line with data: run several collisions, plot measured v₂f against measured v₁f; the points fall on a straight line with slope −m₁/m₂ = −0.5.",
     "From video, measure the distance each glider covers in the same 0.5 s after the hit: the distances obey the same line (scaled by 0.5 s).",
     "Change the mass ratio with clip-on weights and check that the slope changes as predicted."
    ],
    "note": "",
-   "secs": 90
+   "whys": [
+    {
+     "claim": "Why is v₂f = (m₁/m₂)(v₁ᵢ − v₁f)?",
+     "because": [
+      "Because it is the momentum equation rearranged to leave v₂f alone on one side.",
+      "Start from m₁v₁ᵢ + m₂v₂ᵢ = m₁v₁f + m₂v₂f; with v₂ᵢ = 0 the m₂v₂ᵢ term drops out.",
+      "Subtract m₁v₁f from both sides and pull out m₁: m₁(v₁ᵢ − v₁f) = m₂v₂f.",
+      "Divide both sides by m₂ (allowed, because m₂ is not zero).",
+      "Doing the same operation to both sides keeps an equation true, so the result is exact."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do we solve the momentum equation and not the energy equation?",
+     "because": [
+      "Because the momentum equation is linear (the unknowns appear only to the first power), so solving it gives one clean answer with no branches.",
+      "Solving a linear equation needs only adding, subtracting, multiplying and dividing.",
+      "Each of those has exactly one answer, so no branches appear.",
+      "The energy equation has v₂f², and undoing a square needs a square root, which has two signs (+ and −) that we would have to carry through every later line.",
+      "Both routes reach the same final answer, but the linear route has fewer places to slip."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does every 1 m/s that particle 1 loses give particle 2 exactly 0.5 m/s?",
+     "because": [
+      "Because particle 2 must gain exactly the momentum particle 1 loses, and a given momentum changes the speed of the 2 kg particle only 0.5 times as much as that of the 1 kg one.",
+      "If particle 1 slows by 1 m/s it loses 1 kg × 1 m/s = 1 kg·m/s; particle 2 gains that, so its speed rises by 1 ÷ 2 = 0.5 m/s.",
+      "Speed change = momentum change ÷ mass because momentum is mass × velocity.",
+      "One gains what the other loses because the total momentum must stay the same (step 2).",
+      "The total stays the same because the pushes are equal and opposite and nothing outside pushes along the track."
+     ],
+     "root": {
+      "key": "momentum-conservation",
+      "kind": "symmetry",
+      "text": "Momentum is conserved because the laws of physics are the same at every place (Noether's theorem). That the laws are the same everywhere is an observed fact, not something physics derives."
+     }
+    }
+   ],
+   "secs": 233
   },
   {
    "title": "Substitute: a quadratic equation appears",
-   "say": "Put that expression for v₂f into the energy equation. Because v₂f gets squared, v₁f now appears both squared and alone, so we get a [[quadratic|law]] (an equation of the form Av² + Bv + C = 0). Collecting terms with our numbers: [[3 v₁f² -12 v₁f -36 = 0]]. A quadratic has [[two solutions|warn]], and we will have to decide which one is physics.",
-   "math": "(m_1+m_2)\\,v_{1f}^2 - 2m_1 v_{1i}\\,v_{1f} + (m_1-m_2)\\,v_{1i}^2 = 0 \\;\\Rightarrow\\; 3\\,v_{1f}^2 -12\\,v_{1f} -36 = 0",
+   "say": "Put that expression for v₂f into the energy equation. Because v₂f gets squared, v₁f now appears both squared and alone, so we get a [[quadratic|law]] (an equation of the form Av² + Bv + C = 0). Collecting terms with our numbers: [[3 v₁f² −12 v₁f −36 = 0]]. A quadratic has [[two solutions|warn]], and we will have to decide which one is physics.",
+   "math": "(m_1+m_2)\\,v_{1f}^2 - 2m_1 v_{1i}\\,v_{1f} + (m_1-m_2)\\,v_{1i}^2 = 0 \\;\\Rightarrow\\; 3\\,v_{1f}^2 −12\\,v_{1f} −36 = 0",
    "whatIf": [
     {
      "change": "If the masses were equal",
-     "effect": "the last term (m₁ − m₂)v₁ᵢ² would vanish, leaving 2 v₁f² -12 v₁f = 0, whose roots are 6 and 0: particle 1 either misses or stops dead."
+     "effect": "the last term (m₁ − m₂)v₁ᵢ² would vanish, leaving 2 v₁f² −12 v₁f = 0, whose roots are 6 and 0: particle 1 either misses or stops dead."
     },
     {
      "change": "If we wrote v₁ᵢ² − v₁f² instead of squaring the whole bracket (v₁ᵢ − v₁f)²",
-     "effect": "the cross term −2v₁ᵢv₁f would be missing and the roots would become ±6 m/s. The wrong root v₁f = -6 m/s gives v₂f = 6 m/s: momentum still checks (6 kg·m/s, because v₂f came from the momentum line), but the kinetic energy would be 54 J instead of 18 J. Always plug back into the [[energy|warn]] equation too."
+     "effect": "the cross term −2v₁ᵢv₁f would be missing and the roots would become ±6 m/s. The wrong root v₁f = −6 m/s gives v₂f = 6 m/s: momentum still checks (6 kg·m/s, because v₂f came from the momentum line), but the kinetic energy would be 54 J instead of 18 J. Always plug back into the [[energy|warn]] equation too."
     }
    ],
    "measure": [
@@ -146,12 +379,74 @@
     "Measure v₁f with a photogate and check it makes the quadratic's left side close to zero."
    ],
    "note": "",
-   "secs": 111
+   "whys": [
+    {
+     "claim": "Why does putting v₂f into the energy equation make a v₁f² term and a cross term?",
+     "because": [
+      "Because the energy equation contains v₂f², and v₂f is proportional to (v₁ᵢ − v₁f), so we must square that bracket.",
+      "Squaring means multiplying the bracket by itself, every term by every term.",
+      "That gives v₁ᵢ² − v₁ᵢv₁f − v₁fv₁ᵢ + v₁f² = v₁ᵢ² − 2v₁ᵢv₁f + v₁f².",
+      "So v₁f now appears squared and also on its own (the cross term −2v₁ᵢv₁f).",
+      "An equation whose highest power of the unknown is 2 is called a quadratic."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why are the numbers 3, −12 and −36?",
+     "because": [
+      "Because they are what is left after clearing fractions and collecting terms by power of v₁f.",
+      "Multiply the energy equation by 2 to remove every ½, then by m₂/m₁ so that no fractions are left.",
+      "Collect the v₁f² terms: m₂ + m₁ = 2 + 1 = 3.",
+      "Collect the v₁f terms: −2m₁v₁ᵢ = −2 × 1 × 6 = −12.",
+      "Collect the terms without v₁f: (m₁ − m₂)v₁ᵢ² = (−1) × 36 = −36; moving everything to one side leaves Av² + Bv + C = 0."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does a quadratic have (up to) two solutions?",
+     "because": [
+      "Because a quadratic Av² + Bv + C can be written as A(v − r₁)(v − r₂), where r₁ and r₂ are its roots, and such a product is zero only at v = r₁ or v = r₂.",
+      "A product of numbers is zero only if at least one of the numbers is zero.",
+      "So either v − r₁ = 0 or v − r₂ = 0, giving v = r₁ or v = r₂.",
+      "There are only two brackets, so there cannot be a third solution.",
+      "Here B² − 4AC = 576 is positive, which is the condition for two different real roots."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is (v₁ᵢ − v₁f)² not the same as v₁ᵢ² − v₁f²?",
+     "because": [
+      "Because multiplying out (v₁ᵢ − v₁f) × (v₁ᵢ − v₁f) gives four products, two of which are −v₁ᵢv₁f.",
+      "Those combine into the cross term −2v₁ᵢv₁f, which v₁ᵢ² − v₁f² does not have.",
+      "(v₁ᵢ − v₁f)² means (v₁ᵢ − v₁f) × (v₁ᵢ − v₁f), the bracket times itself.",
+      "A quick number test with our values: (6 − 2)² = 16, but 6² − 2² = 32.",
+      "Dropping the cross term changes the roots to ±6 m/s and breaks energy conservation (54 J instead of 18 J)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 292
   },
   {
    "title": "Two roots: throw away the one where nothing happened",
-   "say": "The quadratic formula gives [[v₁f = 6 m/s|warn]] or [[v₁f = -2 m/s|unknown]]. The first root says particle 1 keeps its original speed, so v₂f = 0: that is the situation where the particles [[never touched]]. It satisfies both conservation laws trivially, because 'no collision' conserves everything. But particle 1 cannot pass through particle 2, so it is [[rejected|warn]]. The real answer is v₁f = -2 m/s: the [[minus sign means particle 1 bounces backwards]].",
-   "math": "v_{1f} = \\frac{12\\pm\\sqrt{576}}{6} \\;\\Rightarrow\\; \\cancel{6}\\ \\text{or}\\ \\unknown{-2\\ \\text{m/s}}",
+   "say": "The quadratic formula gives [[v₁f = 6 m/s|warn]] or [[v₁f = −2 m/s|unknown]]. The first root says particle 1 keeps its original speed, so v₂f = 0: that is the situation where the particles [[never touched]]. It satisfies both conservation laws trivially, because 'no collision' conserves everything. But particle 1 cannot pass through particle 2, so it is [[rejected|warn]]. The real answer is v₁f = −2 m/s: the [[minus sign means particle 1 bounces backwards]].",
+   "math": "v_{1f} = \\frac{12\\pm\\sqrt{576}}{6} \\;\\Rightarrow\\; \\cancel{6}\\ \\text{or}\\ \\unknown{−2\\ \\text{m/s}}",
    "whatIf": [
     {
      "change": "If we had kept the first root",
@@ -164,15 +459,77 @@
    ],
    "measure": [
     "Watch the video: if particle 1 reverses, the measured v₁f is negative, which confirms the sign.",
-    "A motion sensor's velocity graph shows v₁ jumping from +6 to -2 m/s at the moment of impact.",
+    "A motion sensor's velocity graph shows v₁ jumping from +6 to −2 m/s at the moment of impact.",
     "Mark where particle 1 is 1 s after the hit: about 2 m behind the collision point."
    ],
    "note": "",
-   "secs": 97
+   "whys": [
+    {
+     "claim": "Why does the quadratic formula give 6 and −2?",
+     "because": [
+      "Because v = (−B ± √(B² − 4AC)) ÷ 2A with our A, B, C gives (12 ± 24) ÷ 6 = 6 or −2.",
+      "The formula comes from rewriting Av² + Bv + C = 0 as a perfect square ('completing the square').",
+      "B² − 4AC = (−12)² − 4 × 3 × (−36) = 144 + 432 = 576, and √576 = 24.",
+      "The ± gives two answers because both a number and its negative square to the same value.",
+      "Check: the roots add to −B/A = 4 and multiply to C/A = −12, as any quadratic's roots must."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does v₁f = v₁ᵢ satisfy both conservation laws?",
+     "because": [
+      "Because with v₁f = v₁ᵢ the momentum line gives v₂f = (m₁/m₂)(v₁ᵢ − v₁ᵢ) = 0, so both particles end with exactly the velocities they started with.",
+      "Unchanged velocities give unchanged totals: momentum and kinetic energy are computed from the velocities alone.",
+      "The two equations only compare totals before and after; they do not know whether a hit happened.",
+      "So 'nothing happened' always passes both tests.",
+      "It is the no-collision solution, not a maths error."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do we throw away v₁f = v₁ᵢ?",
+     "because": [
+      "Because that root describes particle 1 passing straight through particle 2, which solid bodies cannot do.",
+      "Passing through, because if particle 1 kept +6 m/s while particle 2 stayed at 0, the gap between them would keep shrinking past zero.",
+      "Past zero, particle 1 would be on the far side of particle 2, the two having shared the same space for a while.",
+      "Solid bodies cannot share space: as their surfaces get very close, a strong repulsive push appears, and that push is the collision that changes their velocities.",
+      "The conservation laws do not contain this fact, so we must add it by hand; the push comes from the electrons of the two surfaces repelling each other."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why does v₁f = −2 m/s mean particle 1 bounces back?",
+     "because": [
+      "Because a negative velocity means moving in the negative direction, and we chose particle 1's original direction as positive (step 1).",
+      "A negative velocity means moving the negative way because velocity is the rate of change of position, and that rate is negative when the position is decreasing.",
+      "Decreasing position means moving toward the negative end, back where particle 1 came from.",
+      "The size, 2 m/s, is its speed: it covers 2 m every second.",
+      "So particle 1 reverses direction, as the heavier target pushes it back."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    }
+   ],
+   "secs": 286
   },
   {
    "title": "Get v₂f and check everything",
-   "say": "Put v₁f = -2 back into the momentum line: v₂f = (6 − (-2)) ÷ 2 = [[4 m/s|unknown]]. Now check against the original rules. Momentum: 1×(-2) + 2×4 = [[6 kg·m/s]] ✓. Energy: ½×1×(-2)² + ½×2×4² = [[18 J]] ✓. A third test: the particles [[separate at the same speed they approached|law]], 4 − (-2) = 6 m/s.",
+   "say": "Put v₁f = −2 back into the momentum line: v₂f = (6 − (−2)) ÷ 2 = [[4 m/s|unknown]]. Now check against the original rules. Momentum: 1×(−2) + 2×4 = [[6 kg·m/s]] ✓. Energy: ½×1×(−2)² + ½×2×4² = [[18 J]] ✓. A third test: the particles [[separate at the same speed they approached|law]], 4 − (−2) = 6 m/s.",
    "math": "\\unknown{v_{2f}} = 4\\ \\text{m/s}, \\quad v_{2f}-v_{1f} = 6 = v_{1i}-v_{2i}",
    "whatIf": [
     {
@@ -190,7 +547,54 @@
     "Measure the gap between the particles 1 s after impact: expect 6 m, the same as the gap they closed in the last second before impact."
    ],
    "note": "Independent check in the build: a computer simulation of two gliders with a stiff spring bumper (no algebra used) gives the same two final speeds to within 0.1%.",
-   "secs": 81
+   "whys": [
+    {
+     "claim": "Why is v₂f = 4 m/s?",
+     "because": [
+      "Because the momentum line from step 4, v₂f = (m₁/m₂)(v₁ᵢ − v₁f), gives 0.5 × (6 − (−2)) = 4 m/s.",
+      "v₁ᵢ − v₁f = 6 − (−2) = 6 + 2 = 8, because subtracting a negative number adds its size.",
+      "Multiplying by m₁/m₂ = 0.5: 8 × 0.5 = 4.",
+      "The bracket is in m/s and the mass ratio has no unit, so the answer is in m/s.",
+      "Each step does the same thing to both sides of a true equation, so it stays true."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is checking both conservation laws a real test and not a formality?",
+     "because": [
+      "Because each check recomputes a total from the final numbers alone, so an algebra slip, which would change v₁f, v₂f or both, would show up.",
+      "The two equations together are satisfied only by the two roots we found; any other pair fails at least one of them.",
+      "Momentum alone cannot catch every slip: in the slip example of step 5, the wrong answer still passed momentum, because v₂f was built from the momentum line.",
+      "So we need both checks; passing both leaves only the real answer or the no-collision one we already rejected.",
+      "That two equations pin down at most two solution pairs is the algebra of steps 5 and 6."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do the particles separate at the same speed they approached?",
+     "because": [
+      "Because dividing the energy equation by the momentum equation leaves v₁ᵢ + v₁f = v₂f + v₂ᵢ, which rearranges to v₂f − v₁f = v₁ᵢ − v₂ᵢ.",
+      "Momentum can be written m₁(v₁ᵢ − v₁f) = m₂(v₂f − v₂ᵢ), and energy (times 2) as m₁(v₁ᵢ² − v₁f²) = m₂(v₂f² − v₂ᵢ²).",
+      "A difference of squares factors, x² − y² = (x − y)(x + y), so the energy line is the momentum line's two sides multiplied by (v₁ᵢ + v₁f) and (v₂f + v₂ᵢ) respectively.",
+      "The division is allowed because v₁ᵢ − v₁f (and so also v₂f − v₂ᵢ) is not zero when a collision happens.",
+      "So once both rules hold, equal approach and separation speeds follow by pure algebra."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 239
   },
   {
    "title": "The general pattern, and how the masses change the outcome",
@@ -203,7 +607,7 @@
     },
     {
      "change": "Very heavy target (m₂ = 100 m₁)",
-     "effect": "v₁f = -5.88 m/s, v₂f = 0.119 m/s: particle 1 bounces back at almost its full speed, like a ball off a wall."
+     "effect": "v₁f = −5.88 m/s, v₂f = 0.119 m/s: particle 1 bounces back at almost its full speed, like a ball off a wall."
     },
     {
      "change": "Very light target (m₂ = 0.01 m₁)",
@@ -216,9 +620,71 @@
     "Bounce a tennis ball off a wall and time its approach and rebound over the same distance (heavy-target case, minus some energy loss)."
    ],
    "note": "These formulas hold only for elastic, head-on (1D) collisions with particle 2 initially at rest.",
-   "secs": 98
+   "whys": [
+    {
+     "claim": "Why is v₁f = (m₁ − m₂)/(m₁ + m₂) × v₁ᵢ in general?",
+     "because": [
+      "Because it is the second root of the letter version of the step-5 quadratic, (m₁ + m₂)v₁f² − 2m₁v₁ᵢv₁f + (m₁ − m₂)v₁ᵢ² = 0, whose first root is always v₁ᵢ.",
+      "The second root is (C/A) ÷ v₁ᵢ, because the product of a quadratic's two roots is C/A.",
+      "The product is C/A because multiplying out A(v − r₁)(v − r₂) gives the constant term A·r₁r₂, which must equal C.",
+      "(C/A) ÷ v₁ᵢ = (m₁ − m₂)v₁ᵢ²/(m₁ + m₂) ÷ v₁ᵢ = (m₁ − m₂)/(m₁ + m₂) × v₁ᵢ.",
+      "With m₂ = 2m₁ it is (1 − 2)/(1 + 2) = −⅓ of v₁ᵢ, i.e. −2 m/s, matching our numbers."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does particle 1 bounce back exactly when the target is heavier?",
+     "because": [
+      "Because the sign of v₁f is the sign of (m₁ − m₂), which is negative exactly when m₂ > m₁.",
+      "The sign is that of (m₁ − m₂) because in v₁f = (m₁ − m₂)/(m₁ + m₂) × v₁ᵢ the bottom m₁ + m₂ is always positive.",
+      "v₁ᵢ is positive by our choice of direction, so it does not change the sign either.",
+      "Negative means particle 1 moves backwards (step 6).",
+      "If m₂ = m₁ it is zero: particle 1 stops dead; if m₂ < m₁, positive: it keeps going forward, slower."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does a very light target fly off at almost twice v₁ᵢ, but never more?",
+     "because": [
+      "Because v₂f = 2m₁/(m₁ + m₂) × v₁ᵢ, and that fraction approaches 2 as m₂ shrinks but stays below 2 while m₂ > 0.",
+      "It approaches 2 because when m₂ is tiny, m₁ + m₂ is almost m₁, so 2m₁/(m₁ + m₂) is almost 2m₁/m₁ = 2.",
+      "It stays below 2 because the bottom, m₁ + m₂, is bigger than m₁ whenever m₂ > 0.",
+      "With m₂ = 0.01 m₁ it is 2 ÷ 1.01, giving 11.9 m/s from 6 m/s.",
+      "Dividing by a bigger number gives a smaller result: a rule of arithmetic."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do these formulas hold only for elastic, head-on collisions?",
+     "because": [
+      "Because they were derived from two rules, momentum conservation along one line and no kinetic energy lost, and each is false outside that case.",
+      "If some kinetic energy is lost, the energy equation is false and so are the formulas.",
+      "If the hit is off-centre, the particles get sideways velocities too.",
+      "Then each direction needs its own momentum equation, and there are more unknowns (four) than equations (three).",
+      "Extra information, such as the angle one particle leaves at, is then needed to solve it."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 293
   }
  ],
- "answer": "v_{1f} = -\\tfrac13 v_{1i} = -2\\ \\text{m/s},\\quad v_{2f} = \\tfrac23 v_{1i} = 4\\ \\text{m/s}",
- "official": "MIT's solution finds v₁f = −⅓v₁ᵢ and v₂f = ⅔v₁ᵢ and discards the root v₁f = v₁ᵢ as the no-collision case; with our 6 m/s these are exactly our -2 m/s and 4 m/s, also confirmed by a spring-bumper simulation in the build."
+ "answer": "v_{1f} = -\\tfrac13 v_{1i} = −2\\ \\text{m/s},\\quad v_{2f} = \\tfrac23 v_{1i} = 4\\ \\text{m/s}",
+ "official": "MIT's solution finds v₁f = −⅓v₁ᵢ and v₂f = ⅔v₁ᵢ and discards the root v₁f = v₁ᵢ as the no-collision case; with our 6 m/s these are exactly our −2 m/s and 4 m/s, also confirmed by a spring-bumper simulation in the build."
 }

@@ -36,11 +36,11 @@
    "whatIf": [
     {
      "change": "If we pointed the axis backwards",
-     "effect": "every velocity and position flips sign: the start speed becomes -20 m/s and positions become negative. The car does exactly the same thing; only the labels change."
+     "effect": "every velocity and position flips sign: the start speed becomes −20 m/s and positions become negative. The car does exactly the same thing; only the labels change."
     },
     {
      "change": "If we put x = 0 where braking starts",
-     "effect": "the car would start at x = -40 m instead of 0. All positions shift by 40 m; all speeds stay the same."
+     "effect": "the car would start at x = −40 m instead of 0. All positions shift by 40 m; all speeds stay the same."
     }
    ],
    "measure": [
@@ -49,7 +49,39 @@
     "Use a laser rangefinder pointed along the road."
    ],
    "note": "",
-   "secs": 69
+   "whys": [
+    {
+     "claim": "Why does every number depend on where we put x = 0 and which way is positive?",
+     "because": [
+      "A position is a distance measured from a chosen starting point, in a chosen direction.",
+      "The road has no built-in zero mark and no built-in 'forward': those are things we add.",
+      "So 'x = 40 m' only means something once we have said '40 m from where, and which way'.",
+      "Velocity and acceleration are built from changes of position, so their signs follow the same choice of positive direction.",
+      "(Positions depend on both choices; velocities and accelerations depend only on the direction choice, because moving the zero point shifts every position by the same amount and so leaves every change of position untouched.)"
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does the car do exactly the same thing, whichever way we point the axis?",
+     "because": [
+      "Pointing the axis the other way only changes how we write the motion down, so the motion we predict, drawn on the actual road, comes out the same.",
+      "It comes out the same because every equation we use stays true after the flip: F = ma, for example, has the sign of both sides flipped together.",
+      "Both sides flip together because flipping the axis flips the sign of every component (force, velocity, acceleration, position) at once.",
+      "Every component flips because a component just says how much of an arrow lies along +x; reverse +x and each 'how much' changes sign while the arrows themselves stay put.",
+      "The arrows stay put because forces and motions are real pushes and movements on the road; they exist before we draw any axis, and an axis is only a label we add."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 193
   },
   {
    "title": "Phase 1: no acceleration means the speed does not change",
@@ -71,7 +103,39 @@
     "Time how long the car takes between two marks a known distance apart: speed = distance ÷ time."
    ],
    "note": "",
-   "secs": 64
+   "whys": [
+    {
+     "claim": "Why does zero acceleration mean the velocity never changes?",
+     "because": [
+      "Acceleration is how much the velocity changes in each second.",
+      "If it changes by 0 every second, then after n seconds the total change is n × 0 = 0.",
+      "The same holds for every fraction of a second, however small.",
+      "Adding up zero changes over any stretch of time gives zero (the integral of 0 is 0).",
+      "So at every moment of phase 1 the velocity equals its starting value, 20 m/s."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why is the acceleration zero in phase 1 in the first place?",
+     "because": [
+      "The problem states that the car keeps the constant speed v₀ until t₁, in a straight line, and a velocity that never changes means zero acceleration.",
+      "Physically, a real car can keep a constant velocity only while the forces on it add up to zero.",
+      "That is Newton's second law: acceleration = net force ÷ mass, so zero acceleration goes with zero net force, and a non-zero net force would change the velocity.",
+      "The net force is zero because the road's forward push on the driven tyres (which the engine makes possible) exactly balances air drag and rolling resistance.",
+      "The driver keeps it balanced by holding the throttle steady; pressing harder would let the forward push win, and the car would speed up."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 163
   },
   {
    "title": "Phase 1: position grows by the same amount every second",
@@ -93,7 +157,39 @@
     "Find the area under a speed-time graph: a rectangle v₀ tall and t₁ wide."
    ],
    "note": "",
-   "secs": 58
+   "whys": [
+    {
+     "claim": "Why is the position v₀ × t?",
+     "because": [
+      "At a constant speed, every second adds the same distance: 20 m.",
+      "After t seconds there are t equal pieces of v₀ metres, so v₀·t metres in total.",
+      "We add that to the starting position, which is 0 because we put the origin there.",
+      "On a speed-time graph, v₀·t is the area of a rectangle v₀ tall and t wide.",
+      "Area under a speed-time graph equals distance because distance is the sum of (speed × tiny time) over all the tiny times."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the car exactly 40 m along when braking starts?",
+     "because": [
+      "Braking starts at t₁ = 2 s (our example value).",
+      "Until then the speed is 20 m/s, from step 2.",
+      "20 m each second for 2 seconds is 20 × 2 = 40 m.",
+      "The car started at x = 0 because that is where we put the origin in step 1.",
+      "So it is 40 m past the origin: x(t₁) = 0 + 40 = 40 m."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    }
+   ],
+   "secs": 134
   },
   {
    "title": "Phase 2: the brakes squeeze harder and harder",
@@ -115,7 +211,55 @@
     "Hang a small pendulum from the mirror: the angle it tilts tells you the acceleration (a = g·tan angle)."
    ],
    "note": "Units: c must be m/s³ so that c × (seconds) gives m/s².",
-   "secs": 74
+   "whys": [
+    {
+     "claim": "Why does the deceleration start at zero and then grow?",
+     "because": [
+      "The formula multiplies c by (t − t₁), the time since braking began.",
+      "At the first instant of braking that time is 0, so the product is 0.",
+      "Each extra second adds c = 4 m/s² more deceleration, because the formula is a straight line in time.",
+      "Physically this could be a driver pressing the pedal steadily harder, so the brake pads squeeze the discs harder (the problem itself just gives the formula).",
+      "Harder squeezing gives more friction between pads and discs, and so, as long as the tyres keep their grip on the road, a bigger backward push of the road on the tyres, which is what slows the car.",
+      "Pad friction grows with the squeeze because friction is roughly proportional to how hard the surfaces are pressed together."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    },
+    {
+     "claim": "Why does a minus sign mean the car slows down?",
+     "because": [
+      "In step 1 we chose the direction of travel as positive.",
+      "So the car's velocity, +20 m/s, points forward.",
+      "A negative acceleration points backward, against that velocity.",
+      "Adding a backward change to a forward velocity makes the forward velocity smaller.",
+      "A forward velocity getting smaller is exactly what 'slowing down' means."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why must c be measured in m/s³?",
+     "because": [
+      "Because c × (a time, in s) must come out as an acceleration, in m/s²; so (units of c) × s = m/s², and dividing by s gives m/s³.",
+      "It must come out as an acceleration because the left side of a = −c(t − t₁) is an acceleration, and both sides of an equation must have the same units.",
+      "Both sides must have the same units because an equation says two quantities are equal, and quantities of different kinds (a length and a time, say) can never be equal.",
+      "They can never be equal because a unit is part of what a quantity is: '3 m' means 3 times the metre, and no number of metres is a number of seconds.",
+      "A test shows it: switch the clock to minutes. A true physical equation must stay true; if the two sides had different units they would change by different factors, and the equality would break."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 240
   },
   {
    "title": "Phase 2 velocity: add up all the small changes",
@@ -137,7 +281,54 @@
     "Frame-by-frame video: distance moved between frames ÷ time between frames."
    ],
    "note": "Check: at t = t₁ the formula gives v₀, matching the end of phase 1. No jump in speed, as it must be.",
-   "secs": 69
+   "whys": [
+    {
+     "claim": "Why is the change in velocity equal to the area under the acceleration graph?",
+     "because": [
+      "Over a tiny time dt, the velocity changes by a × dt, because acceleration is change of velocity per second.",
+      "a × dt is the area of a thin strip of the graph: height a, width dt.",
+      "The total change in velocity is the sum of all those tiny changes.",
+      "The sum of all the thin strips is the total area under the graph.",
+      "Making the strips thinner and thinner makes this exact; that limit is what an integral is."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is that area ½ · c · (t − t₁)²?",
+     "because": [
+      "Because the area is a right triangle with base (t − t₁) and height c(t − t₁), and a triangle's area is ½ × base × height: ½ × (t − t₁) × c(t − t₁) = ½c(t − t₁)².",
+      "It is a triangle because after t₁ the acceleration graph is a straight line starting at 0, and a straight line from zero encloses a triangle with the time axis.",
+      "Its height is c(t − t₁) because that is the size of the acceleration at time t, from the formula a = −c(t − t₁).",
+      "A triangle's area is half of base × height because two copies of it fit together into a base-by-height rectangle.",
+      "A rectangle's area is base × height because it can be cut into base × height unit squares (for whole-number sides; finer and finer squares extend this to any lengths)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do we start from 20 m/s?",
+     "because": [
+      "The area only gives the change in velocity, not the velocity itself.",
+      "To get the velocity we add the change to the value at the start of the stretch.",
+      "At t₁ the car had 20 m/s, from phase 1.",
+      "Velocity cannot jump in an instant, because a jump would need an infinitely large acceleration.",
+      "An infinite acceleration would need an infinite force, since F = ma, and no real brake supplies that."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 219
   },
   {
    "title": "Phase 2 position: add up all the small distances",
@@ -159,7 +350,39 @@
     "Area under the speed-time graph from 0 to t."
    ],
    "note": "Check by going backwards: the rate of change of v₀t − (c/6)(t−t₁)³ is v₀ − (c/2)(t−t₁)², which is the velocity we found.",
-   "secs": 57
+   "whys": [
+    {
+     "claim": "Why is the slowing-down part a cube, (t − t₁)³?",
+     "because": [
+      "Position is the running total of velocity × tiny time.",
+      "The velocity's shortfall below v₀ is (c/2)(t − t₁)², which grows like a square.",
+      "Adding up something that grows like a square gives a total that grows like a cube.",
+      "Concretely: the rate of change of (t − t₁)³ ÷ 3 is (t − t₁)², so adding up (t − t₁)² gives (t − t₁)³ ÷ 3.",
+      "Multiplying by c/2 gives (c/2) × (t − t₁)³ ÷ 3 = (c/6)(t − t₁)³."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why do the two v₀ pieces combine into v₀ · t?",
+     "because": [
+      "Before braking the car covered v₀t₁ (step 3).",
+      "Without any shortfall it would cover v₀(t − t₁) more after braking starts.",
+      "v₀t₁ + v₀(t − t₁) = v₀t₁ + v₀t − v₀t₁.",
+      "The v₀t₁ terms cancel, leaving v₀t.",
+      "That is the distance the car would have covered at constant speed the whole time; braking only subtracts the shortfall."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 130
   },
   {
    "title": "When does the car stop, and where?",
@@ -185,7 +408,54 @@
     "Data logger reading wheel rotation."
    ],
    "note": "The original MIT problem stops at x(t) and v(t); the stopping point is our extra step to make the numbers concrete.",
-   "secs": 86
+   "whys": [
+    {
+     "claim": "Why does 'stopped' mean v = 0?",
+     "because": [
+      "Stopped means the car's position is not changing.",
+      "Position not changing means its rate of change is zero.",
+      "The rate of change of position is, by definition, the velocity.",
+      "So the car is stopped at the instant its velocity is zero.",
+      "Here v reaches zero only once after braking starts (at t − t₁ = √(2v₀/c)), and afterwards the brakes hold the car, so that instant is where it stops for good."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why does doubling v₀ multiply the braking distance by 2√2 ≈ 2.83?",
+     "because": [
+      "Braking time is √(2v₀/c), so doubling v₀ multiplies it by √2.",
+      "Braking distance = average speed while braking × braking time.",
+      "For this braking pattern the average speed while braking is always ⅔ of v₀ (here 13.33 m/s).",
+      "It is always ⅔ because doubling v₀ stretches the speed curve's shape without changing it.",
+      "So average speed doubles (×2) and time grows ×√2, giving distance × 2√2."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why can't we use the formula after the car stops?",
+     "because": [
+      "The formula assumes a backward push that keeps growing, a = −c(t − t₁), but the real backward push exists only while the car is moving forward.",
+      "That is because the push comes from friction (pads on discs, tyres on road), and friction opposes motion or attempted motion; it is not an engine that can drive the car backward.",
+      "Once the car is at rest, the friction is static: it pushes only as hard as needed to prevent sliding, up to a maximum.",
+      "On a flat road with nothing else pushing horizontally, no push at all is needed to keep the car still, so the static friction is zero.",
+      "With zero net force the car stays at rest (a = 0), whereas the formula would wrongly predict an ever-growing backward acceleration."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    }
+   ],
+   "secs": 221
   }
  ],
  "answer": "v(t)=v_0-\\tfrac{c}{2}(t-t_1)^2,\\quad x(t)=v_0t-\\tfrac{c}{6}(t-t_1)^3 \\quad (t>t_1)",

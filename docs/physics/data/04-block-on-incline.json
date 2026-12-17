@@ -54,7 +54,55 @@
     "Protractor held against the ramp and a plumb line."
    ],
    "note": "Assumptions: the block is rigid and slides without tipping, the ramp is fixed, and friction is the simple μ_k·N model. We look only at moments when the block is NOT touching the spring.",
-   "secs": 79
+   "whys": [
+    {
+     "claim": "Why is the y-acceleration exactly zero?",
+     "because": [
+      "Acceleration is zero whenever velocity never changes, and velocity is zero whenever position never changes.",
+      "The block's y, its distance out from the surface, never changes: it is always 0.",
+      "That is because the block neither sinks into the ramp nor lifts off it.",
+      "It does not lift off because nothing pulls it away from the surface: gravity's perpendicular part presses it in.",
+      "It does not sink in because we treat the ramp as rigid; a real ramp flexes a tiny amount, which we neglect."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why may we tilt the axes at all?",
+     "because": [
+      "Axes are directions we choose for writing arrows as numbers; nature does not come with axes.",
+      "Newton's second law relates arrows (force and acceleration), so it holds whatever directions we use to describe them.",
+      "Any two perpendicular directions in the plane let us write every arrow as two parts.",
+      "Tilting them only changes which parts we compute, not the arrows themselves.",
+      "We pick the tilted pair because then the acceleration has only one non-zero part (along x), so one equation does the work of two.",
+      "Choosing axes is a definition, not a physical act: it labels directions but adds no force and removes none, so it cannot change what the block does."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does pointing x up the slope flip every sign?",
+     "because": [
+      "A component is positive when its arrow points along +x.",
+      "If +x is reversed, every arrow that pointed along the old +x now points along the new −x.",
+      "So every x-component (of force, velocity and acceleration) changes sign.",
+      "F = ma still holds, because both sides flip sign together.",
+      "So sliding down is written −3.203 m/s² instead of +3.203 m/s²: the same arrow with a different label."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 210
   },
   {
    "title": "List every force on the block",
@@ -80,7 +128,54 @@
     "A force sensor under the ramp at the block's position reads the normal force."
    ],
    "note": "",
-   "secs": 97
+   "whys": [
+    {
+     "claim": "Why exactly these three forces?",
+     "because": [
+      "Because a force on the block needs a source: gravity, which acts from a distance, or something touching the block; and while it slides the only thing touching it is the ramp (the spring is not touching it yet, and our model leaves out air).",
+      "The ramp's single push can be split into a part perpendicular to the surface (which we name the normal force) and a part along it (which we name friction), so the ramp counts as two forces.",
+      "Apart from gravity, a force needs something touching because the block and ramp are (we assume) uncharged and non-magnetic, and then the electric forces between their atoms are strong only when the atoms almost touch.",
+      "Those forces are short-ranged because each atom is electrically neutral overall: from far away its positive nucleus and negative electrons nearly cancel, and only when atoms come very close do their charges stop cancelling.",
+      "Nuclear forces, the only other kind, act only across distances about the size of a nucleus, far too short to matter here."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is there no 'force of motion' pushing the block along?",
+     "because": [
+      "Every real force has a source that pushes or pulls.",
+      "Nothing touching the block pushes it down the slope; only gravity's along-part does that, and gravity is already counted.",
+      "A block that is already moving does not need a force to keep moving.",
+      "Forces change velocity; they are not needed to keep it.",
+      "That is Newton's first law: with zero net force, velocity stays the same."
+     ],
+     "root": {
+      "key": "newton1",
+      "kind": "law",
+      "text": "Newton's first law, an object with no net force keeps its velocity, is an experimental law. Within classical mechanics nothing derives it; it defines which reference frames we may use (inertial frames). It holds to very high precision at everyday speeds."
+     }
+    },
+    {
+     "claim": "Why does the block weigh 19.6 N?",
+     "because": [
+      "Weight = mass × g = 2 kg × 9.8 m/s² = 19.6 N.",
+      "Weight is the force that makes a freely falling object accelerate at g.",
+      "By F = ma, a force that gives mass m the acceleration g must be m × g.",
+      "Every object near Earth falls with the same g, so weight is proportional to mass with the same factor for all.",
+      "That g is the same for every mass is a measured fact."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 251
   },
   {
    "title": "Split gravity into 'along' and 'into' the slope",
@@ -106,7 +201,54 @@
     "Compute from measured m and θ."
    ],
    "note": "",
-   "secs": 94
+   "whys": [
+    {
+     "claim": "Why is the angle between 'straight down' and 'into the surface' also θ?",
+     "because": [
+      "The surface is tilted θ from horizontal.",
+      "'Into the surface' is perpendicular to the surface, and 'straight down' is perpendicular to horizontal.",
+      "So the angle between the two perpendiculars equals the angle between the surface and the horizontal: θ.",
+      "That is because turning a line by θ turns its perpendicular by the same θ: the right angle between them turns with it.",
+      "The right angle turns with it because a rotation moves the whole picture rigidly, without stretching or bending, so it keeps every angle in the picture unchanged."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why mg sin θ along the slope (9.8 N) and mg cos θ into it (16.97 N)?",
+     "because": [
+      "The weight arrow is the long side of a right triangle whose short sides are its 'into' part and its 'along' part.",
+      "The angle θ sits between the weight and the 'into' side (previous chain).",
+      "So 'into' is the side next to θ, mg cos θ, and 'along' is the side opposite θ, mg sin θ.",
+      "Next-to ÷ long side is cos and opposite ÷ long side is sin, by the definitions of cos and sin.",
+      "Those ratios depend only on the angle, not on the size of the triangle, because triangles with the same angles are scaled copies of each other."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why may the two parts replace the weight?",
+     "because": [
+      "Placed tip to tail, the two parts make exactly the weight arrow.",
+      "Forces combine by tip-to-tail arrow addition: two forces together act like their arrow sum.",
+      "So two forces equal to the parts do exactly what the weight does.",
+      "That forces add like arrows is checked by pulling one knot with three spring scales at angles: it stays still exactly when the three arrows, tip to tail, close into a triangle.",
+      "No theory forces this on us; it is an experimental fact built into Newton's mechanics."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 237
   },
   {
    "title": "No motion into the surface: find N",
@@ -132,7 +274,54 @@
     "Compute mg cos θ from measured mass and angle."
    ],
    "note": "",
-   "secs": 76
+   "whys": [
+    {
+     "claim": "Why is N = mg cos θ = 16.97 N?",
+     "because": [
+      "Because the y-forces add to zero, and they are just N (out of the surface, +) and gravity's into-part (−mg cos θ): N − mg cos θ = 0.",
+      "Friction is not among them because it acts along the surface, so it has no y-part.",
+      "The y-forces must add to zero because the y-acceleration is zero (step 1).",
+      "Zero acceleration needs zero net force because F = ma with a = 0 gives F = 0.",
+      "That holds for each axis separately because F = ma is an equation between arrows, so their y-parts must be equal too: F_y = m·a_y = 0."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the ramp push back with exactly that much, no more and no less?",
+     "because": [
+      "The ramp's surface squeezes very slightly where the block presses on it.",
+      "Squeezed material pushes back, and pushes harder the more it is squeezed.",
+      "If the push were smaller the block would sink further and squeeze more; if larger, the block would rise and squeeze less.",
+      "So the squeeze settles where the push back exactly balances the block's press into the surface: mg cos θ here.",
+      "Squeezed material pushes back because the electrons of neighbouring atoms repel each other and resist being crowded together."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is N smaller than the weight, 19.6 N?",
+     "because": [
+      "N = mg cos θ and cos 30° = 0.866, less than 1.",
+      "Physically, only gravity's into-part presses the block on the ramp; the along-part pulls it down the slope instead.",
+      "N = mg only when the ramp is flat (θ = 0) and nothing else pushes up or down on the block.",
+      "cos θ is less than 1 for any tilt between 0° and 90°, because in a right triangle the side next to the angle is shorter than the long side.",
+      "The long side is the longest because, by Pythagoras, its square is the sum of the other two squares."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 223
   },
   {
    "title": "Friction: size μ_k·N, direction against the sliding",
@@ -158,7 +347,69 @@
     "Measure the downhill acceleration (step 6) and solve for μ_k."
    ],
    "note": "Kinetic friction applies only while sliding. A block at rest feels static friction instead, which can be anything up to μ_s·N.",
-   "secs": 84
+   "whys": [
+    {
+     "claim": "Why is the friction force μ_k·N = 3.395 N?",
+     "because": [
+      "Because μ_k is defined as the measured ratio friction ÷ N for this pair of sliding materials (here 0.2), so f = 0.2 × 16.97 = 3.395 N.",
+      "Using one fixed ratio works because measurements on dry sliding surfaces find friction roughly proportional to how hard they are pressed together, N.",
+      "This proportionality is only rough: μ_k changes with speed, temperature, wear and dirt, so it must be measured for each pair of materials.",
+      "A widely used explanation (the Bowden–Tabor picture) is that surfaces really touch only at tiny bumps, and the true contact area grows roughly in proportion to the pressing force, as the bumps squash.",
+      "In that picture friction is roughly proportional to the true contact area, because the touching bumps cling and have to be sheared or ploughed apart; this is a model of the mechanism, not a complete theory of friction."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    },
+    {
+     "claim": "Why does kinetic friction point against the velocity?",
+     "because": [
+      "Kinetic friction resists the slipping of one surface over the other.",
+      "The ramp is fixed, so the block's slipping direction is simply its velocity direction.",
+      "Resisting the slip means pushing the block the opposite way.",
+      "In the common picture, it resists slipping because the touching bumps of the two surfaces cling to each other and have to be dragged past each other, so they hold back whichever way the surface is dragged.",
+      "They cling, and resist being dragged, through electric forces between the atoms of the two surfaces."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why does friction switch sign between the two trips?",
+     "because": [
+      "Friction always points opposite to the velocity.",
+      "Down the slope the velocity is +x, so friction is −x.",
+      "Up the slope the velocity is −x, so friction is +x.",
+      "Its size, μ_k N, is the same both ways, because N does not depend on the direction of sliding and the simple model takes μ_k to be the same too.",
+      "Only the sign of the x-component changes, because x stays pointing down-slope while the friction arrow turns around."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does μ_k·N apply only while the block slides?",
+     "because": [
+      "μ_k·N describes surfaces that are already slipping past each other.",
+      "A block at rest feels static friction instead, which can be any size from 0 up to a maximum, μ_s·N.",
+      "Static friction is only as big as needed to stop slipping; in a common picture, the touching bumps deform slightly and push back just enough.",
+      "Only when the needed force would exceed μ_s·N do the contacts give way and sliding begins.",
+      "Once sliding, the friction is the kinetic value, which is usually equal to or somewhat smaller than the static maximum (measured, pair by pair)."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    }
+   ],
+   "secs": 284
   },
   {
    "title": "Sliding down: Newton's second law along x",
@@ -171,7 +422,7 @@
     },
     {
      "change": "If μ_k were 0.7 (bigger than tan 30° = 0.577)",
-     "effect": "a = -1.04 m/s²: negative, so a block already sliding down would slow down and stop. A block at rest wouldn't start at all if static friction is at least as large."
+     "effect": "a = −1.04 m/s²: negative, so a block already sliding down would slow down and stop. A block at rest wouldn't start at all if static friction is at least as large."
     },
     {
      "change": "If the ramp were 45°",
@@ -184,7 +435,70 @@
     "Measure speed after 1 m with a light gate: expect √(2a·1 m) = 2.53 m/s."
    ],
    "note": "Energy check (done in the build): after sliding 1 m from rest, the work of gravity minus friction gives the same 2.53 m/s.",
-   "secs": 81
+   "whys": [
+    {
+     "claim": "Why does N not appear in the x-equation?",
+     "because": [
+      "N points straight out of the surface, along y.",
+      "N points straight out because we defined the 'normal force' as the perpendicular part of the ramp's push; the part along the surface we call friction.",
+      "An arrow along y has zero part along x, because x and y are perpendicular.",
+      "The part of an arrow along a direction at 90° to it is its length × cos 90°.",
+      "cos 90° = 0: cos of an angle is the horizontal coordinate of the point at that angle on a circle of radius 1, and at 90° that point is straight up, at horizontal coordinate 0."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the mass cancel?",
+     "because": [
+      "Gravity's along-part, mg sin θ, contains m.",
+      "Friction, μ_k N = μ_k mg cos θ, contains m because N does.",
+      "The right side, m·a, contains m.",
+      "So every term has a factor m, and dividing the whole equation by m removes it.",
+      "Gravity's force contains the same m as m·a because weight is proportional to the mass that resists acceleration, with the same factor g for every object.",
+      "That equality of the two kinds of mass is measured, not derived."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why is a = +3.203 m/s² a speeding-up?",
+     "because": [
+      "sin 30° = 0.5 is bigger than μ_k cos 30° = 0.1732, so a is positive.",
+      "That means gravity's pull along the slope beats friction's hold: sin θ > μ_k cos θ, i.e. tan θ > μ_k.",
+      "Positive a points down the slope, the same way as the velocity.",
+      "An acceleration along the velocity adds to it each second, so the speed grows.",
+      "That follows from acceleration being defined as the change of velocity per second, with its direction."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why is a exactly zero at tan θ = μ_k (11.31°)?",
+     "because": [
+      "Because a = g(sin θ − μ_k cos θ) is zero exactly when sin θ = μ_k cos θ, and dividing by cos θ turns that into tan θ = μ_k; for μ_k = 0.2, θ = arctan 0.2 = 11.31°.",
+      "sin θ = μ_k cos θ is the angle where gravity's along-pull exactly balances kinetic friction, so a block already sliding keeps a constant speed.",
+      "sin θ ÷ cos θ is tan θ because (opposite ÷ long side) ÷ (adjacent ÷ long side) = opposite ÷ adjacent, which is the definition of tan.",
+      "Dividing both sides by cos θ keeps the equation true because equal numbers divided by the same non-zero number stay equal.",
+      "cos θ is not zero for any tilt below 90°, because the side next to the angle only shrinks to zero length when the angle reaches 90°."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 280
   },
   {
    "title": "Sliding up: same forces, friction flipped",
@@ -210,7 +524,69 @@
     "Accelerometer on the block: compare the readings on the way down and on the way up."
    ],
    "note": "'Up' and 'down' trips differ only in friction's sign. Because friction opposes the motion on both trips, it removes energy both ways: e.g. a block that slid 1 m from rest and left the spring with the same speed it arrived with would climb back only 0.485 m. (A real spring and the friction while touching it can only make that less.)",
-   "secs": 89
+   "whys": [
+    {
+     "claim": "Why do friction and gravity now add?",
+     "because": [
+      "On the way up, friction points down the slope, because it opposes the upward velocity.",
+      "Gravity's along-part also points down the slope; it does not depend on which way the block moves.",
+      "So both x-forces are positive and add: mg sin θ + μ_k mg cos θ.",
+      "Two forces along the same line simply add because forces combine as arrows, tip to tail.",
+      "That forces combine as arrows is an experimental fact (for example, three spring scales pulling on one knot)."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why does a positive acceleration mean slowing down here?",
+     "because": [
+      "The velocity points −x (up the slope) and the acceleration +x (down the slope).",
+      "An acceleration opposite to the velocity takes away from it each second: leaving the spring at 2 m/s up the slope, after 0.1 s the velocity is −2 + 6.597 × 0.1 = −1.34 m/s.",
+      "Speed is the size of the velocity, so the speed falls, until the velocity reaches zero (after that the formula for sliding up no longer applies).",
+      "The sign of an acceleration tells its direction, not whether the object speeds up: speeding up happens when acceleration and velocity point the same way, slowing down when they point opposite ways.",
+      "That is because acceleration is defined as the change of velocity per second, including its direction."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why does it slow down faster going up than it sped up going down?",
+     "because": [
+      "a_up = g(sin θ + μ_k cos θ) = 6.597 m/s² and a_down = g(sin θ − μ_k cos θ) = 3.203 m/s².",
+      "They differ only in friction's sign.",
+      "Going down, friction works against gravity; going up, it works with gravity.",
+      "So going up the two forces add and the net force is bigger; going down they partly cancel.",
+      "A bigger net force on the same mass gives a bigger acceleration, because a = F/m."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the block climb back less far than it slid down?",
+     "because": [
+      "Because on the way up it passes each height with less speed than it had there on the way down, so it runs out of speed lower: sliding 1 m from rest and leaving the (ideal) spring with the speed it arrived with, it climbs only 0.485 m back.",
+      "It has less speed because friction removed kinetic energy on the way down and keeps removing it on the way up, while gravity's work over a return to the same height adds up to zero.",
+      "Gravity's work adds up to zero because it depends only on the change of height (weight × drop): what it gives going down a height, it takes back coming up the same height.",
+      "Friction removes kinetic energy because it always points against the motion, and a force against the motion does negative work: force × distance, counted as a loss.",
+      "Negative work means lost kinetic energy because of the work-energy theorem: the total work done on an object equals its change of ½mv². (The lost energy is not destroyed; it becomes heat in the block and the ramp.)"
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    }
+   ],
+   "secs": 317
   },
   {
    "title": "Compare the two answers and test the edges",
@@ -219,7 +595,7 @@
    "whatIf": [
     {
      "change": "Flat floor (θ = 0°)",
-     "effect": "a_down = -1.96 m/s² and a_up = +1.96 m/s²: friction alone slows the block whichever way it moves, as it should."
+     "effect": "a_down = −1.96 m/s² and a_up = +1.96 m/s²: friction alone slows the block whichever way it moves, as it should."
     },
     {
      "change": "Vertical (θ = 90°)",
@@ -236,7 +612,54 @@
     "Repeat the downhill run at several angles and plot a/cos θ against tan θ: a straight line with slope g that crosses zero at tan θ = μ_k. (Plotting a against sin θ alone would curve, because of the μ_k cos θ term.)"
    ],
    "note": "",
-   "secs": 88
+   "whys": [
+    {
+     "claim": "Why is the average of the two answers g sin θ = 4.9 m/s²?",
+     "because": [
+      "Because adding a_up and a_down, the +μ_k g cos θ and −μ_k g cos θ cancel, leaving 2g sin θ; half of that is gravity's part alone.",
+      "They cancel because friction has the same size on both trips and only flips direction.",
+      "The size is the same because N = mg cos θ is the same both ways, and μ_k is taken to be the same whatever the direction and speed.",
+      "N is the same both ways because the balance across the surface (step 4) involves only gravity's into-part and N, not the direction of sliding.",
+      "μ_k being independent of direction and speed is part of the simple friction model, true only roughly."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    },
+    {
+     "claim": "Why does the flat-floor test catch a sign error?",
+     "because": [
+      "On a flat floor gravity has no along-part, so only friction acts: a_down = −1.96 m/s² (block moving +x) and a_up = +1.96 m/s² (block moving −x).",
+      "In both cases the acceleration is opposite to the velocity, so the block slows, as it must.",
+      "It must slow because on a fixed, flat floor nothing supplies energy to speed it up: the floor does not move and gravity does no work sideways.",
+      "A friction sign error would make the block speed up in one direction, creating kinetic energy from nothing.",
+      "Energy cannot come from nothing, because it is conserved."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why does a vertical wall give a = g both ways?",
+     "because": [
+      "At θ = 90°, cos θ = 0, so N = mg cos θ = 0.",
+      "With N = 0, friction μ_k N = 0: a wall that is not pressed on does not rub.",
+      "So the only force is gravity, mg, straight down, which is now along the 'slope'.",
+      "a = mg/m = g, on both trips.",
+      "g = 9.8 m/s² is the free-fall acceleration that every object has near Earth's surface."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 232
   }
  ],
  "answer": "a_\\downarrow = g(\\sin\\theta-\\mu_k\\cos\\theta) = 3.203\\ \\text{m/s}^2,\\quad a_\\uparrow = g(\\sin\\theta+\\mu_k\\cos\\theta) = 6.597\\ \\text{m/s}^2",

@@ -26,9 +26,17 @@ Reference exercise: `physics/src/ex01_braking_car.py`. Match its depth, tone and
    potential *difference* between its probes; an oscilloscope shows voltage vs time, so frequency comes from the period).
 6. **Every step** has 2–3 `what_if` items (a specific change → its specific, computed consequence *for that step*) and
    2–3 `measure` items (concrete, real ways to measure or obtain that step's quantity). Nothing vague.
-7. **Never confidently wrong:** state assumptions and ranges of validity in the step's `note`.
-8. Example numbers that are ours (not MIT's) are labelled "(our example)" in the givens.
-9. Highlight markup: text `[[x]]`, `[[x|given]]`, `[[x|unknown]]`, `[[x|law]]`, `[[x|warn]]`; KaTeX `\hl{}`, `\given{}`, `\unknown{}`, `\law{}`. Math must be valid KaTeX.
+7. **Why-chains (5 whys) on every step.** For EVERY specific claim a step makes (each number, sign choice, equation,
+   cancellation, direction, assumption) add a `why()` chain: the claim as a "Why …?" question, then at least 5 "because"
+   lines (6–8 when it can honestly go deeper), each explaining why the PREVIOUS line is true, ending at a bedrock key from
+   `ROOTS` in lib.py (definition, mathematics, law of nature, symmetry, measured fact, our model, or open question).
+   At least 2 chains per step; `step()` and `why()` refuse fewer. Never invent depth: if unsure, stop at the honest root
+   (`model`, `measurement`, `frontier`). Do not edit ROOTS wording; if a new root is truly needed, add one with careful,
+   hedged wording and have the reviewer check it. Reviewers check that every because-line is true and really explains
+   the line before it. Mechanism: see `W` / `step_w` in ex01.
+8. **Never confidently wrong:** state assumptions and ranges of validity in the step's `note`.
+9. Example numbers that are ours (not MIT's) are labelled "(our example)" in the givens.
+10. Highlight markup: text `[[x]]`, `[[x|given]]`, `[[x|unknown]]`, `[[x|law]]`, `[[x|warn]]`; KaTeX `\hl{}`, `\given{}`, `\unknown{}`, `\law{}`. Math must be valid KaTeX.
 
 ## Adding an exercise (the hourly job does exactly this)
 1. Follow the rotation rules at the top of `physics/QUEUE.md` to pick the course and item. Fetch the problem and, if tagged `[official]`, MIT's solution.

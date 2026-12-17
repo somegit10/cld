@@ -55,7 +55,7 @@
     },
     {
      "change": "If downhill were negative",
-     "effect": "we would find a = -2.23 m/s², and the uphill friction would now count as +3.35 N instead of −3.35 N in the force sum. Same motion, flipped signs."
+     "effect": "we would find a = −2.23 m/s², and the uphill friction would now count as +3.35 N instead of −3.35 N in the force sum. Same motion, flipped signs."
     }
    ],
    "measure": [
@@ -64,7 +64,54 @@
     "Use a protractor with a plumb line (string with a weight) against the slope."
    ],
    "note": "Assumptions: the wheel is a solid uniform disk (3 kg, radius 0.3 m, our example), it rolls without slipping, and we ignore air drag and rolling resistance.",
-   "secs": 79
+   "whys": [
+    {
+     "claim": "Why point the x-axis along the slope?",
+     "because": [
+      "Because the wheel's centre can only move parallel to the slope, so with x along the slope its acceleration has only an x part, and the other part is exactly zero.",
+      "The centre can only move parallel to the slope because it always stays a distance R above the flat slope surface.",
+      "With horizontal and vertical axes the acceleration would have two non-zero parts, tied together by the slope angle: more equations.",
+      "We may pick whichever axes we like because axes are labels we choose.",
+      "So we choose the ones that make the fewest equations; the physics comes out the same."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why can't tilting the axes change how the wheel actually moves?",
+     "because": [
+      "Because the axes are only a way of describing the forces and the acceleration, which exist before we draw any axes.",
+      "Turning the axes only changes how each arrow is split into parts, not the arrow itself.",
+      "F = ma says two arrows are equal; if they are equal, their parts along any set of axes are equal, because both are split by the same rule.",
+      "So tilted axes predict the same motion as horizontal and vertical ones; only the bookkeeping differs.",
+      "Choosing axes is a labelling choice, like choosing where zero is."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why call the 'rolling downhill' spin positive?",
+     "because": [
+      "Because then positive spin goes with positive (downhill) motion, and the no-slip link later reads a = +Rα, with no minus sign to forget.",
+      "Spin needs a sign too, and which way counts as + is our choice.",
+      "Pairing it with the downhill direction makes the two signs move together when the wheel rolls.",
+      "Any choice works if used consistently.",
+      "This one simply removes a minus sign we could forget."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 210
   },
   {
    "title": "Name every force and split gravity into two pieces",
@@ -86,7 +133,69 @@
     "Hold the wheel still with a spring scale tied to its axle, pulling parallel to the slope: it reads mg sin φ. (The wheel can turn freely on its axle, so friction has to be zero here, or it would start spinning.)"
    ],
    "note": "",
-   "secs": 104
+   "whys": [
+    {
+     "claim": "Why is the downhill part of gravity mg sin φ = 10.1 N, and the pressing part mg cos φ?",
+     "because": [
+      "Because gravity makes angle φ with the slope's perpendicular, so in the right triangle of gravity and its two parts, the part along the perpendicular (next to φ) is mg cos φ and the part along the slope (opposite φ) is mg sin φ.",
+      "Gravity makes angle φ with the perpendicular because tilting the slope by φ from horizontal also tilts its perpendicular by φ from vertical.",
+      "'Next to φ' gives cos and 'opposite φ' gives sin because cos and sin are defined as (side next to the angle) ÷ (longest side) and (side opposite) ÷ (longest side).",
+      "Numbers: 29.4 × sin 20° = 10.1 N, and 29.4 × cos 20° = 27.6 N.",
+      "Check the limits: flat ground (φ = 0) gives no downhill part, a vertical wall (φ = 90°) gives all of it."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the normal force equal mg cos φ = 27.6 N?",
+     "because": [
+      "Because perpendicular to the slope the forces must cancel, and only N (outward) and mg cos φ (inward) act in that direction.",
+      "They must cancel because the wheel's acceleration perpendicular to the slope is zero.",
+      "It is zero because the wheel neither sinks into the flat slope nor lifts off it.",
+      "Friction lies along the slope, so it has no perpendicular part.",
+      "Zero acceleration needs zero net force, by Newton's second law."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the slope push with two separate forces, N and f?",
+     "because": [
+      "Because the slope's single contact force is split into a part perpendicular to the surface (N) and a part along it (f), since each part obeys a different rule.",
+      "The perpendicular part is whatever stops the wheel sinking in; the along part is whatever stops the contact point sliding, up to a limit (step 7).",
+      "The perpendicular part comes from the surface atoms resisting being squeezed closer.",
+      "The along part comes from the surfaces' atoms bonding and their tiny bumps catching on each other (the details are still studied).",
+      "Both are electrical forces between atoms, together with the rule that electrons cannot be squeezed into the same state."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why does gravity pull the wheel with mg = 29.4 N?",
+     "because": [
+      "Because gravity's pull is m × g = 3 kg × 9.8 m/s² = 29.4 N.",
+      "It is m × g because, falling freely near Earth, the wheel would speed up by g each second, and by Newton's second law the force giving mass m that acceleration is mg.",
+      "This works for every mass because heavier objects are pulled harder in exact proportion to their mass.",
+      "So everything near Earth falls with the same g.",
+      "g = 9.8 m/s² is a measured value."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 310
   },
   {
    "title": "Newton's second law along the slope",
@@ -104,11 +213,58 @@
    ],
    "measure": [
     "Video the wheel against a tape measure and fit distance = ½at² to find a.",
-    "Phone on a non-rotating frame hung from the axle (like a cart's chassis), in a 'linear acceleration' (gravity-removed) mode, reads a. A raw accelerometer cannot feel gravity: along the slope it reads a − g sin φ = -1.12 m/s², so add g sin φ back.",
+    "Phone on a non-rotating frame hung from the axle (like a cart's chassis), in a 'linear acceleration' (gravity-removed) mode, reads a. A raw accelerometer cannot feel gravity: along the slope it reads a − g sin φ = −1.12 m/s², so add g sin φ back.",
     "Time it over a measured length with two photogates."
    ],
    "note": "",
-   "secs": 93
+   "whys": [
+    {
+     "claim": "Why is the net force along the slope mg sin φ − f?",
+     "because": [
+      "Because Newton's second law adds all forces along the chosen axis, each with its sign: +mg sin φ for gravity's downhill part, −f for friction (guessed uphill), and nothing from N.",
+      "Gravity's along-slope part points downhill, the positive direction, so it counts +mg sin φ.",
+      "Friction is guessed to point uphill, so it counts −f.",
+      "N is perpendicular to the slope, so it adds nothing along it.",
+      "That sum equals mass × acceleration of the centre, ma."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is it safe to guess friction's direction?",
+     "because": [
+      "Because if the guess is wrong, f simply comes out negative, meaning 'opposite to the guessed direction'.",
+      "It comes out with the right sign because we write friction as an unknown signed number, and all the equations are linear in f.",
+      "A linear equation has exactly one solution, and it comes with its own sign.",
+      "This works for static friction because its value is not fixed by a rule that depends on direction; it is whatever the equations need (up to μₛN).",
+      "Negative would mean downhill."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does doubling the mass leave the acceleration unchanged?",
+     "because": [
+      "Because every force on the wheel doubles while the mass to be accelerated also doubles, and twice the force on twice the mass gives the same acceleration.",
+      "The downhill pull mg sin φ doubles because it is proportional to m.",
+      "The friction needed, (I/R²)a, doubles too, because for the same shape I = ½mR² doubles.",
+      "Same acceleration from twice the force on twice the mass because a = F/m.",
+      "Underneath, gravity pulls on mass in exact proportion to the mass that resists acceleration, a measured fact."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 220
   },
   {
    "title": "Torque about the centre: only friction can spin the wheel",
@@ -134,7 +290,70 @@
     "Hang the wheel from a point on its rim and time its small swings: the period depends on I."
    ],
    "note": "Choosing the centre as pivot is what makes this step simple: two of the three forces drop out.",
-   "secs": 112
+   "whys": [
+    {
+     "claim": "Why do gravity and the normal force make no torque about the centre?",
+     "because": [
+      "Because both forces' lines pass through the centre, so their lever arms about it are zero.",
+      "Gravity's line passes through the centre because its total acts as if at the centre of mass, which for a uniform disk is the centre, by symmetry.",
+      "N's line passes through the centre because N acts at the contact point perpendicular to the slope, which is along the radius to the centre.",
+      "Torque about the centre is force × the perpendicular distance from the centre to the force's line.",
+      "So a lever arm of zero means zero torque."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why does uphill friction at the bottom spin the wheel the 'rolling downhill' way?",
+     "because": [
+      "Because a backward (uphill) push at the bottom of a wheel turns it so that its bottom moves back and its top moves forward, which is exactly how a wheel rolling downhill turns.",
+      "Picture the slope going down to the right: friction at the bottom points left, uphill.",
+      "A leftward push at the bottom edge moves the bottom left and, the wheel being rigid, the top right: that is clockwise.",
+      "A wheel rolling down to the right turns clockwise, so this is the 'rolling downhill' way.",
+      "This had to be so: the wheel starts at rest and must spin up that way, which needs a torque in that sense, and friction is the only force with any torque about the centre."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is I = ½mR² = 0.135 kg·m² for a uniform disk?",
+     "because": [
+      "Because adding up mass × distance² over thin rings gives (2m/R²) × (sum of r³·dr from 0 to R) = (2m/R²)(R⁴/4) = ½mR².",
+      "A thin ring at radius r, width dr, has mass (2m/R²) r·dr (its area 2πr·dr times the mass per area m/(πR²)), and all of it is at distance r, so it adds (2m/R²) r³·dr.",
+      "We add mass × distance² because that is the definition of I.",
+      "The sum of r³·dr from 0 to R is R⁴/4, by integration.",
+      "Numbers: ½ × 3 × 0.3² = 0.135 kg·m²."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is fR = Iα, even though the centre itself is accelerating?",
+     "because": [
+      "Because τ = Iα still holds about the centre of mass when that centre accelerates, and about the centre the only torque is friction's, f × R.",
+      "Friction's torque is f × R because friction acts along the surface, tangent to the wheel at the contact point, and a tangent is perpendicular to the radius, so the lever arm is R.",
+      "τ = Iα survives the centre's acceleration because, measured from the accelerating centre, each piece of the wheel behaves as if an extra force, −(its mass) × (the centre's acceleration), acted on it.",
+      "Those extra forces are proportional to each piece's mass and all point the same way, just like a uniform gravity field, so their total torque about the centre of mass is zero, for the same reason gravity's is.",
+      "This cancellation works about the centre of mass (or a fixed point), not about an arbitrary accelerating point; the centre of a uniform disk is its centre of mass, so we may use it.",
+      "τ = Iα itself is Newton's second law applied to every piece and added up."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 356
   },
   {
    "title": "Rolling without slipping links spin and motion",
@@ -156,7 +375,55 @@
     "Compare the speed from a photogate with ω × R from a spoke counter."
    ],
    "note": "",
-   "secs": 83
+   "whys": [
+    {
+     "claim": "Why is the contact point momentarily at rest?",
+     "because": [
+      "Because 'rolling without slipping' means the touching rim point does not slide over the ground, and the ground is still, so the touching point must be still too.",
+      "That is possible while the wheel moves because the bottom point's velocity is the centre's v (downhill) plus its spin velocity ωR (uphill at the bottom), so v − ωR, which is zero when v = ωR.",
+      "The spin carries the bottom point uphill because turning the 'rolling downhill' way moves the bottom backward.",
+      "The spin speed of a rim point is ωR because an arc of angle θ on radius R has length Rθ.",
+      "It is at rest only for an instant; the next instant a neighbouring rim point is the one touching.",
+      "Real tyres flatten slightly at the contact, so 'one point at rest' is an idealisation of a small patch."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does v = Rω give a = Rα?",
+     "because": [
+      "Because v = Rω holds at every instant, and two quantities equal at every instant change at the same rate.",
+      "The rate of change of Rω is R times the rate of change of ω, because R is fixed for a rigid wheel.",
+      "The rate of change of v is a; the rate of change of ω is α.",
+      "So a = Rα.",
+      "Equal functions have equal derivatives: a fact of calculus."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does one full turn carry the wheel forward by one circumference?",
+     "because": [
+      "Because without slipping the rim is laid down along the ground like a tape measure being unrolled, so one turn lays down one rim length.",
+      "It is laid down like that because every bit of the rim touches the ground once per turn, each next to the last, with no sliding.",
+      "The rim's length is the circumference 2πR = 1.88 m.",
+      "So one turn moves the contact point, and the centre above it, forward by that length.",
+      "Over 4.39 m that is 2.33 turns."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 231
   },
   {
    "title": "Solve for the acceleration and the friction",
@@ -182,7 +449,69 @@
     "Force plate under the slope surface: reads the friction force (along) as well as N (perpendicular)."
    ],
    "note": "The answer for a only holds while friction can supply f (next step).",
-   "secs": 87
+   "whys": [
+    {
+     "claim": "Why does f = (I/R²)a?",
+     "because": [
+      "Because the torque equation fR = Iα, with α = a/R from no-slip, becomes fR = I·a/R, and dividing by R gives f = Ia/R².",
+      "The torque equation is fR = Iα (step 4).",
+      "No slip says α = a/R (step 5).",
+      "Substituting and dividing both sides by R keeps the equation true.",
+      "So the friction needed grows with how hard the wheel is to spin (I) and how fast it speeds up (a)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is a = ⅔ g sin φ = 2.235 m/s² for a disk?",
+     "because": [
+      "Because putting f = (I/R²)a into mg sin φ − f = ma gives mg sin φ = (m + I/R²)a, and for a disk I/R² = ½m, so mg sin φ = (3/2)m·a and a = ⅔ g sin φ.",
+      "For a disk, I/R² = ½mR²/R² = ½m.",
+      "Dividing both sides by (3/2)m gives a = ⅔ g sin φ.",
+      "⅔ × 9.8 × sin 20° = ⅔ × 3.352 = 2.235 m/s².",
+      "m and R both cancelled, so every uniform disk does this on this slope."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the rolling wheel speed up more slowly than a frictionless slider?",
+     "because": [
+      "Because for each metre down the slope both get the same energy from gravity per kilogram, but the rolling wheel must put part of it into spinning, leaving less for moving, so its speed at every point is lower.",
+      "It must put energy into spinning because its spin is tied to its speed (ω = v/R), so as it speeds up its spin speeds up too, and spin carries kinetic energy ½Iω².",
+      "Lower speed at every point means a smaller acceleration, because with constant acceleration v² = 2aL.",
+      "The slider puts all of it into moving because with no friction nothing twists it, so it never spins.",
+      "No energy is lost in either case (static friction does no work, step 8); it is only shared between moving and spinning."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why does f = 3.352 N come out positive, confirming that it points uphill?",
+     "because": [
+      "Because f = (I/R²)a is a product of positive numbers: I > 0, R² > 0 and a = 2.235 m/s² > 0 (downhill).",
+      "I is positive because it is a sum of (mass × distance²); masses are positive and squares are never negative.",
+      "R² is positive because it is a square of a non-zero length.",
+      "A product of positive numbers is positive, so f points the way we guessed, uphill.",
+      "I being a sum of mass × distance² is its definition."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    }
+   ],
+   "secs": 278
   },
   {
    "title": "Is there enough friction to roll without slipping?",
@@ -208,7 +537,54 @@
     "Look for skid marks or a dot on the rim that smears: signs that rolling without slipping failed."
    ],
    "note": "",
-   "secs": 104
+   "whys": [
+    {
+     "claim": "Why can static friction push at most μₛN?",
+     "because": [
+      "Because experiments find that the grip between dry surfaces breaks loose at a force roughly proportional to how hard they are pressed together, N; the factor is called μₛ.",
+      "Below that limit static friction adjusts itself to whatever is needed to stop sliding.",
+      "There is a limit because the grip between surfaces (bonds and interlocking bumps at the contact points) can only hold so much before they break loose.",
+      "The factor μₛ depends on the two materials and must be measured.",
+      "This proportional rule is an approximate model for dry surfaces, not a fundamental law."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    },
+    {
+     "claim": "Why must μₛ be at least tan φ ÷ 3 = 0.121?",
+     "because": [
+      "Because friction can supply at most μₛN, rolling needs f = ⅓ mg sin φ, and so μₛ ≥ f/N = (⅓ mg sin φ)/(mg cos φ) = ⅓ tan φ.",
+      "Rolling needs f = (I/R²)a = ½m × ⅔ g sin φ = ⅓ mg sin φ = 3.352 N (step 6).",
+      "The normal force is N = mg cos φ = 27.63 N (step 2).",
+      "In f/N the m and g cancel, and sin φ ÷ cos φ = tan φ.",
+      "⅓ × tan 20° = 0.121."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why would the wheel skid if μₛ were too small?",
+     "because": [
+      "Because then friction could not reach the value f that rolling needs, and with less friction the centre speeds up faster than Rα while the spin speeds up slower, so v outgrows Rω and the contact point slides.",
+      "Less friction means less torque, so the spin speeds up more slowly than a/R.",
+      "Less friction also means less backward force, so the centre speeds up faster than ⅔ g sin φ.",
+      "Then v − ωR is no longer zero, which means the contact point moves over the ground: it slides.",
+      "Sliding surfaces feel kinetic friction μₖN instead, a different, also empirical, rule."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    }
+   ],
+   "secs": 247
   },
   {
    "title": "Speed at the bottom: two ways that must agree",
@@ -234,7 +610,69 @@
     "Count spoke flashes with a phone's slow-motion video to get ω, then v = ωR."
    ],
    "note": "Independent check in the build: a time-stepping simulation where friction is a stiff resistance to any slipping (no-slip not assumed) gives the same speed, spin and friction to within 0.1%.",
-   "secs": 78
+   "whys": [
+    {
+     "claim": "Why is the slope length h ÷ sin φ = 4.386 m?",
+     "because": [
+      "Because sin φ = h/L in the right triangle formed by the slope, the height and the floor, so L = h ÷ sin φ.",
+      "sin φ = h/L because the slope is the longest side (hypotenuse), h is the side opposite φ, and sin φ is defined as opposite ÷ hypotenuse.",
+      "Rearranging (multiply both sides by L, divide by sin φ) gives L = h ÷ sin φ.",
+      "1.5 ÷ sin 20° = 1.5 ÷ 0.342 = 4.386 m.",
+      "Doing the same to both sides keeps an equation true."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does static friction do no work here?",
+     "because": [
+      "Because the point where friction acts is at rest at each instant, so while the force acts that point moves no distance, and the work a force does on a body is force × distance moved by the point it acts on.",
+      "That point is at rest because the wheel rolls without slipping (step 5); the next instant a new rim point touches, and it too is at rest.",
+      "It is the point of application that counts because a force hands energy to a body through the material it pushes on, at a rate force × that material's velocity.",
+      "Adding up zero over every instant gives zero, so in this model friction turns no energy into heat.",
+      "It still matters: it takes energy out of the moving (its work on the centre's motion is −f × L) and puts the same amount into spinning (its torque's work is +f × R × angle = +f × L)."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why does the height energy mgh = 44.1 J become ½mv² + ½Iω²?",
+     "because": [
+      "Because gravity does work mgh = 3 × 9.8 × 1.5 = 44.1 J as the wheel drops h, and no other force adds or removes energy, so it all becomes kinetic energy, which for a rolling wheel is ½mv² + ½Iω².",
+      "No other force adds or removes energy because the normal force is perpendicular to the motion, static friction does no work (previous chain), and we ignore air drag and rolling resistance.",
+      "A rolling wheel's kinetic energy splits into ½mv² for its centre moving and ½Iω² for spinning about the centre, because, measured from the centre of mass, the cross terms between the two motions add up to zero.",
+      "They add to zero because, relative to the centre of mass, the pieces' total momentum is zero (that is what being the centre of mass means); for a spinning disk, mass on opposite sides moves in opposite directions.",
+      "With nothing lost, energy conservation says the work by gravity equals the kinetic energy gained."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why does a disk keep twice as much energy in moving (29.4 J) as in spinning (14.7 J)?",
+     "because": [
+      "Because for a rolling disk the spinning energy is ¼mv², half of the moving energy ½mv².",
+      "½Iω² = ½ × ½mR² × v²/R² = ¼mv², using I = ½mR² and ω = v/R.",
+      "ω = v/R because the disk rolls without slipping (step 5).",
+      "I = ½mR² for a uniform disk (step 4).",
+      "So the 44.1 J splits 2 : 1, i.e. ⅔ moving and ⅓ spinning."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 318
   },
   {
    "title": "The race: hoop vs disk vs ball",
@@ -260,7 +698,54 @@
     "Measure each object's I by a swing test and predict the order before racing."
    ],
    "note": "",
-   "secs": 84
+   "whys": [
+    {
+     "claim": "Why does every shape obey a = g sin φ ÷ (1 + I/(mR²))?",
+     "because": [
+      "Because a = mg sin φ ÷ (m + I/R²) from step 6 holds for any wheel rolling without slipping, and dividing top and bottom by m gives g sin φ ÷ (1 + I/(mR²)).",
+      "Step 6 never used the disk's shape until the last line, so the formula holds for any wheel rolling without slipping.",
+      "Dividing top and bottom by the same number does not change a fraction.",
+      "The number k = I/(mR²) has no units: it only describes how the mass is spread out.",
+      "So a = g sin φ ÷ (1 + k), with k = 0.4 (ball), 0.5 (disk), 1 (hoop)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do mass and size not matter, only shape?",
+     "because": [
+      "Because a depends only on g, φ and k = I/(mR²), and k stays the same whatever the mass or size of a given shape.",
+      "k stays the same because I grows exactly as m does when the mass changes, and exactly as R² does when the size changes.",
+      "I grows like m because making the object heavier (same shape) multiplies every piece's mass by the same factor.",
+      "I grows like R² because making it bigger (same shape) multiplies every distance by the same factor, so every distance² by its square.",
+      "Both follow from I being the sum of (mass of each piece × its distance²)."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why does the ball win and the hoop lose?",
+     "because": [
+      "Because the smaller k is, the bigger the speed at every height, v² = 2gh ÷ (1 + k), and the ball has the smallest k, the hoop the largest.",
+      "v² = 2gh ÷ (1 + k) because the total kinetic energy, ½mv² + ½Iω² = ½mv²(1 + k) (using ω = v/R and I = kmR²), must equal the height energy lost, mgh.",
+      "The ball has the smallest k because much of its mass is near the centre (k = 0.4), while a hoop has all its mass at the rim (k = 1); a disk is between (k = 0.5).",
+      "Faster at every height means a shorter time: ball 1.91 s, disk 1.98 s, hoop 2.29 s.",
+      "The kinetic energy equals the height energy lost because nothing removes energy (step 8)."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 254
   }
  ],
  "answer": "a = \\frac{m g\\sin\\varphi}{m + I/R^2} = 2.235\\ \\text{m/s}^2,\\ f = 3.352\\ \\text{N},\\ v = 4.427\\ \\text{m/s}",

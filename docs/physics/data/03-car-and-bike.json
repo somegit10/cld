@@ -49,7 +49,56 @@
     "Measuring wheel rolled along the road from the stop line."
    ],
    "note": "Car = object 1, cyclist = object 2. Both are treated as points moving in one line.",
-   "secs": 82
+   "whys": [
+    {
+     "claim": "Why is one x-axis enough?",
+     "because": [
+      "Both vehicles stay on the same straight road and move along it.",
+      "A place on a straight line is fixed by one number: how far along it is from a chosen zero.",
+      "So each vehicle's position at any moment is just one number, x.",
+      "Their sideways positions (which lane) never change, so they add nothing to the problem.",
+      "'Beside each other' then simply means 'the same x'.",
+      "How many numbers a position needs is set by how many directions the motion can go in; the zero and the positive direction are labels we choose."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why can't moving the origin, or restarting the clock, change b₂?",
+     "because": [
+      "b₂ is how fast the cyclist's speed drops each second.",
+      "Speed is change of position per second, so it uses only differences of positions and differences of times.",
+      "Moving the origin adds the same number to every position, and that number cancels in every difference.",
+      "Starting the clock earlier adds the same number to every clock reading, which also cancels in every time difference.",
+      "So every speed and every change of speed, b₂ included, is unchanged.",
+      "Where zero sits, on the road or on the clock, is a label we choose, not part of the physics."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why may we treat the car and the cyclist as points?",
+     "because": [
+      "We only need where each one is along the road, not its shape.",
+      "Driving straight, the body of a car or a bike moves forward as one piece: every part of the frame moves forward by the same amount (spinning wheels and pedals aside).",
+      "When the whole body moves forward together, tracking one point (say the front) tells us where all of it is.",
+      "Their lengths would only change 'beside' by a fixed offset, such as front bumper versus front wheel.",
+      "Ignoring that fixed offset is a simplifying choice the problem makes."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 223
   },
   {
    "title": "Cyclist: speed drops by b₂ every second",
@@ -71,7 +120,70 @@
     "Time how long braking lasts and divide the starting speed by it."
    ],
    "note": "",
-   "secs": 73
+   "whys": [
+    {
+     "claim": "Why is the cyclist's speed v₀ − b₂t?",
+     "because": [
+      "Each second the speed drops by the same amount, b₂.",
+      "After t seconds it has dropped t times that, b₂t.",
+      "This holds for fractions of a second too, because a steady change is spread evenly over time.",
+      "So the speed is the starting v₀ minus b₂t.",
+      "'Deceleration b₂' means exactly this: an acceleration of −b₂, a steady change of velocity of −b₂ every second, and acceleration is defined as change of velocity per second."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why does braking need a minus sign?",
+     "because": [
+      "We chose the direction of travel as positive, so the cyclist's velocity, +3 m/s, is positive.",
+      "Braking makes that velocity smaller.",
+      "Making a positive number smaller needs a negative change.",
+      "Acceleration is the change of velocity per second, so it is negative: −b₂.",
+      "The sign of an acceleration is the sign of the velocity change, because acceleration is defined as that change per second, direction included; it is not 'positive for speeding up' in general."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why does the bike stop at t₂ = v₀ / b₂?",
+     "because": [
+      "Because the bike must lose all of its speed v₀, and it loses b₂ every second, so it needs v₀ ÷ b₂ seconds: 3 ÷ 1.5 = 2 s.",
+      "v₀ ÷ b₂ is the right count because it is the number of b₂-sized pieces in v₀; the same follows from v₀ − b₂t₂ = 0 by dividing by b₂ (not zero, since the cyclist does brake).",
+      "It loses the same b₂ every second because the deceleration is constant (given), and acceleration is defined as change of velocity per second.",
+      "Losing all its speed is what stopping means, because a stopped bike is one whose position no longer changes.",
+      "Position not changing means zero velocity because velocity is, by definition, the rate at which position changes."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why doesn't the bike roll backwards after t₂, as the formula would say?",
+     "because": [
+      "The formula assumes a backward push that never switches off.",
+      "The real backward push comes from friction (pads on the wheel, tyre on the road).",
+      "Friction only resists slipping that is happening or about to happen.",
+      "Once the bike is at rest on a flat road, nothing is trying to move it, so friction has nothing to resist and drops to zero.",
+      "Friction pushing only as hard as needed, up to a maximum, is part of the standard friction model.",
+      "With no horizontal force the bike's velocity stays zero, so we only use the formula up to t₂."
+     ],
+     "root": {
+      "key": "friction-model",
+      "kind": "model",
+      "text": "\"Friction = μ × normal force\" is an empirical model (Amontons–Coulomb), not a fundamental law. It holds roughly for dry surfaces over a wide range of loads; μ has to be measured for each pair of materials and changes with temperature, speed and wear."
+     }
+    }
+   ],
+   "secs": 259
   },
   {
    "title": "Cyclist: how far it goes before stopping",
@@ -93,7 +205,54 @@
     "GPS track from a phone on the bike (rough at these short distances)."
    ],
    "note": "",
-   "secs": 61
+   "whys": [
+    {
+     "claim": "Why is distance the area under the speed-time graph?",
+     "because": [
+      "In a tiny time dt the bike moves (speed × dt), since speed is distance per unit time.",
+      "That is a thin strip of the graph: height = speed, width = dt.",
+      "The total distance is the sum of all those tiny moves.",
+      "So it is the sum of all the strips: the area under the graph.",
+      "Making the strips thinner and thinner makes the sum exact; that limit is what an integral is."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the stopping distance ½·v₀·t₂ = v₀²/(2b₂)?",
+     "because": [
+      "Because the distance is the area under the speed graph, which while braking is a right triangle of height v₀ and base t₂: area ½·v₀·t₂ = ½·v₀·(v₀/b₂) = v₀²/(2b₂) = 3² ÷ (2·1.5) = 3 m.",
+      "It is a triangle because the speed graph is a straight line from v₀ down to 0 at t₂, and with the time axis such a line encloses a right triangle.",
+      "The line is straight because the speed drops by the same b₂ every second.",
+      "Its area is ½ × height × base because two copies of the triangle make a v₀-by-t₂ rectangle.",
+      "Area under the speed graph equals distance because each thin strip, speed × tiny time, is the distance moved in that tiny time, and the strips add up to the whole."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does doubling v₀ make the stopping distance four times longer (3 m → 12 m)?",
+     "because": [
+      "The distance is v₀²/(2b₂): v₀ appears squared.",
+      "It is squared because two things double together: braking lasts twice as long (t₂ = v₀/b₂), and the average speed while braking, v₀/2, is twice as big.",
+      "Distance = average speed × time, so 2 × 2 = 4 times as far.",
+      "The average speed is exactly v₀/2 because the speed falls in a straight line, and the average of a straight line over an interval is the midpoint of its two ends.",
+      "The midpoint is the average because a straight line is symmetric about its middle: each moment above the midpoint value is matched by one equally far below it."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 218
   },
   {
    "title": "Car, phase 1: speeding up from rest",
@@ -115,7 +274,54 @@
     "Video of the car passing road marks: distance vs time should fit a parabola."
    ],
    "note": "",
-   "secs": 60
+   "whys": [
+    {
+     "claim": "Why is the car's speed b₁t (so 2 m/s at t₁ = 1 s)?",
+     "because": [
+      "Because it starts at 0 and gains b₁ every second, so after t seconds it has gained b₁·t: v₁ = 0 + b₁t.",
+      "It starts at 0 because it is waiting at the red light.",
+      "It gains b₁ = 2 m/s every second because its acceleration is the constant b₁ (given).",
+      "A constant acceleration means equal gains in equal times, including fractions of a second, so t seconds give t × b₁.",
+      "Gaining b₁ every second is what acceleration b₁ means, because acceleration is defined as change of velocity per second."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why is the car's distance ½b₁t² (so 1 m at t₁)?",
+     "because": [
+      "Because distance is the area under the speed-time graph, and from rest that graph is a triangle with base t and height b₁t, area ½·t·b₁t = ½b₁t².",
+      "It is a triangle because the speed rises in a straight line from 0 (previous chain).",
+      "A triangle's area is ½ × base × height because two copies of it make a rectangle.",
+      "Area equals distance because each thin strip, speed × tiny time, is the distance moved in that tiny time.",
+      "The strips add up to the whole distance, and making them thinner and thinner makes the sum exact: that limit is what an integral is."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does twice the time give four times the distance (1 m in 1 s, 4 m in 2 s, if it kept speeding up)?",
+     "because": [
+      "Because x = ½b₁t² has t squared, and doubling a number quadruples its square.",
+      "It is squared because both the triangle's base (t) and its height (b₁t) grow in proportion to t.",
+      "The height grows in proportion to t because the car gains the same b₁ of speed every second.",
+      "Doubling both the base and the height of a triangle multiplies its area by 2 × 2 = 4.",
+      "That is because an area is a product of two lengths: scaling each by 2 scales the product by 4."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 212
   },
   {
    "title": "Car, phase 2: cruising at constant speed",
@@ -137,7 +343,54 @@
     "Odometer difference between two times."
    ],
    "note": "We assume the meeting happens in this phase (t₂ ≥ t₁). We must check this at the end.",
-   "secs": 61
+   "whys": [
+    {
+     "claim": "Why does the car keep exactly 2 m/s after t₁?",
+     "because": [
+      "After t₁ its acceleration is zero (given in the problem).",
+      "Zero acceleration means the velocity changes by zero each second, so it keeps whatever it had.",
+      "At t₁ it had b₁t₁ = 2 m/s, the end of phase 1.",
+      "Phase 2 starts from that same value because speed cannot jump: a jump would need an infinitely large acceleration.",
+      "An infinite acceleration would need an infinite force, since F = ma, and no engine or brake provides that."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is x₁ = ½b₁t₁² + b₁t₁(t − t₁) = b₁t₁t − ½b₁t₁²?",
+     "because": [
+      "Position now = where it was at t₁ + distance covered since t₁.",
+      "At t₁ it was at ½b₁t₁² = 1 m (step 4).",
+      "Since t₁ it has moved at the steady speed b₁t₁ for (t − t₁) seconds, covering b₁t₁(t − t₁).",
+      "Expanding: b₁t₁t − b₁t₁² + ½b₁t₁² = b₁t₁t − ½b₁t₁².",
+      "Steady speed × time = distance because velocity is defined as distance per unit time."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why must we check t₂ ≥ t₁ at the end?",
+     "because": [
+      "The cruising formula is only true after t₁.",
+      "Before t₁ the car is still speeding up and its position is ½b₁t², a different formula.",
+      "We will use the cruising formula at the meeting time t₂, so we are quietly assuming t₂ ≥ t₁.",
+      "An answer built on an assumption is only correct if the assumption turns out to be true.",
+      "So once we have t₂ we must check it; if t₂ < t₁ we must redo the problem with the phase-1 formula (step 8)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 180
   },
   {
    "title": "The meeting condition: same place when the bike stops",
@@ -159,7 +412,55 @@
     "Overhead drone video giving both positions at once."
    ],
    "note": "",
-   "secs": 86
+   "whys": [
+    {
+     "claim": "Why does 'stops beside the car' give x₁(t₂) = x₂(t₂)?",
+     "because": [
+      "'Beside' means at the same position along the road, at the same moment.",
+      "The moment is the instant the bike stops, t₂.",
+      "At that instant the car is at x₁(t₂) and the bike is at x₂(t₂).",
+      "Without the 'same moment' part, almost any b₂ would do, because the car eventually passes every point on the road.",
+      "'Same position' is written as 'same x' because x is how we chose to label places on the road."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does the algebra give b₂ = (2b₁t₁v₀ − v₀²)/(b₁t₁²)?",
+     "because": [
+      "Because it is the meeting equation, b₁t₁·(v₀/b₂) − ½b₁t₁² = v₀²/(2b₂), rearranged to put b₂ alone on one side.",
+      "Multiplying every term by 2b₂ (not zero) gives 2b₁t₁v₀ − b₁t₁²·b₂ = v₀², where b₂ appears only once; moving that term and dividing by b₁t₁² (not zero) gives the formula.",
+      "Each of these moves keeps the equation true, because doing the same operation to two equal numbers gives two equal numbers.",
+      "That is because an equation says its two sides are one and the same number, and one number put through one operation gives one result.",
+      "We may divide only by non-zero numbers because division by zero has no answer: no number times 0 gives a non-zero result."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does a longer t₁ (1.2 s) force the cyclist to brake harder?",
+     "because": [
+      "A steadily braking bike always stops at v₀t₂/2: average speed v₀/2 times braking time t₂.",
+      "So the meeting time t₂ is when the car's position catches up with the growing line v₀t/2.",
+      "With t₁ = 1.2 s the car is in the same place up to 1 s and further ahead at every moment after, because it keeps speeding up for longer.",
+      "Being at least as far ahead at every moment, it reaches that line sooner, so t₂ is smaller.",
+      "A smaller t₂ = v₀/b₂ with the same v₀ needs a bigger b₂ (the formula gives 1.875 m/s², stopping at 1.6 s).",
+      "That is because braking time and braking strength are inversely related for a fixed starting speed: losing the same v₀ in less time needs a bigger loss per second."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 248
   },
   {
    "title": "Put in the numbers",
@@ -185,7 +486,54 @@
     "Compute b₂ from a measured stopping distance: v₀²/(2·distance)."
    ],
    "note": "",
-   "secs": 91
+   "whys": [
+    {
+     "claim": "Why is b₂ = 1.5 m/s²?",
+     "because": [
+      "Because the formula from step 6 gives it: top 2·2·1·3 − 3² = 12 − 9 = 3, bottom 2·1² = 2, and 3 ÷ 2 = 1.5.",
+      "The formula gives the right value because it is the only braking rate that makes the bike's stopping point equal the car's position at the stopping moment.",
+      "Physically: brake more gently than 1.5 m/s² and the car has already passed by the time the bike stops; brake harder and the bike stops before the car arrives. Only 1.5 m/s² makes them level.",
+      "There is only one such rate because, after multiplying through by 2b₂, the equation has the form (b₁t₁²) × b₂ = (a fixed number), with b₂ appearing just once.",
+      "An equation of that form has exactly one solution, because dividing both sides by the non-zero multiplier b₁t₁² gives b₂ outright, and division by a non-zero number has a single answer."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do the bike's and the car's positions both come out 3 m?",
+     "because": [
+      "Because b₂ was found by demanding exactly this: the meeting condition x₁(t₂) = x₂(t₂) (step 6).",
+      "Solving an equation for b₂ means finding the value that makes its two sides equal, so putting that value back must make them equal.",
+      "It must, because every step we used (multiplying by non-zero numbers, moving terms) can be undone, so the steps run backward as well as forward.",
+      "Each side is computed from one vehicle's motion alone: bike v₀²/(2b₂) = 3 m; car 1 + 2·(2 − 1) = 3 m.",
+      "So the agreement is a check, not a coincidence: a slip in the algebra or arithmetic would almost certainly make the two numbers differ."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why didn't they meet earlier by accident?",
+     "because": [
+      "At t = 0 both are at x = 0, but the bike moves at 3 m/s and the car at 0, so the bike pulls ahead.",
+      "The bike stays faster until t = v₀/(b₁ + b₂) = 0.857 s, when the speeds are equal and the gap is largest, 1.29 m.",
+      "After that the car is faster, so the gap only shrinks, and it first reaches zero at t₂.",
+      "The gap grows or shrinks according to which vehicle is faster because its rate of change is the difference of their speeds.",
+      "That is because each position's rate of change is that vehicle's velocity, and the rate of change of a difference is the difference of the rates."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    }
+   ],
+   "secs": 276
   },
   {
    "title": "When does an answer exist?",
@@ -211,7 +559,56 @@
     "Use a radar gun to set v₀ precisely before each run."
    ],
    "note": "MIT's solution assumes the meeting happens after t₁; the validity range and the slow-cyclist case are our additions, each checked by simulation in the build.",
-   "secs": 100
+   "whys": [
+    {
+     "claim": "Why must v₀ be less than 2b₁t₁ = 4 m/s?",
+     "because": [
+      "b₂ must be positive, because the cyclist brakes (b₂ ≤ 0 would mean never stopping, or speeding up).",
+      "The bottom of the fraction, b₁t₁², is positive.",
+      "A fraction with a positive bottom is positive only if its top is positive: v₀(2b₁t₁ − v₀) > 0.",
+      "That is because dividing by a positive number never changes a sign, so the fraction has the sign of its top.",
+      "v₀ is positive, so we need 2b₁t₁ − v₀ > 0, that is v₀ < 2b₁t₁."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does t₂ ≥ t₁ need v₀ ≥ b₁t₁ = 2 m/s?",
+     "because": [
+      "t₂ = v₀/b₂, so t₂ ≥ t₁ means v₀ ≥ b₂t₁ (b₂ is positive).",
+      "Putting in b₂: v₀ ≥ t₁(2b₁t₁v₀ − v₀²)/(b₁t₁²) = (2b₁t₁v₀ − v₀²)/(b₁t₁).",
+      "Multiplying by b₁t₁ (positive): b₁t₁v₀ ≥ 2b₁t₁v₀ − v₀², so v₀² ≥ b₁t₁v₀.",
+      "Dividing by v₀ (positive): v₀ ≥ b₁t₁ = 2 m/s, and our 3 m/s passes.",
+      "Multiplying or dividing an inequality by a positive number keeps it pointing the same way.",
+      "That is because it stretches (or shrinks) both sides by the same factor, so the bigger side stays bigger."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does a slow cyclist (v₀ = 1 m/s) give b₂ = b₁ = 2 m/s² (meeting at 0.25 m after 0.5 s)?",
+     "because": [
+      "If v₀ < b₁t₁ the meeting comes before t₁, while the car is still speeding up, so the car is at ½b₁t².",
+      "The meeting condition becomes ½b₁t₂² = v₀²/(2b₂) with t₂ = v₀/b₂.",
+      "That is ½b₁v₀²/b₂² = v₀²/(2b₂).",
+      "Multiplying both sides by 2b₂²/v₀² (positive) gives b₁ = b₂.",
+      "Picture: with b₂ = b₁ the bike's speed graph (falling from v₀ to 0) and the car's (rising from 0 to v₀) are mirror-image triangles over the same time, so they cover equal distances.",
+      "Mirror-image triangles cover equal distances because the area under a straight speed line depends only on its two end speeds and the time (average of the ends × time), and both lines have ends 0 and v₀ over the same t₂."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 254
   }
  ],
  "answer": "b_2 = \\frac{2b_1t_1v_0 - v_0^2}{b_1t_1^2} = 1.5\\ \\text{m/s}^2,\\quad t_2=2\\ \\text{s},\\quad x=3\\ \\text{m}",

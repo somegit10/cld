@@ -59,12 +59,59 @@
     "Mark the drop height with tape on a wall."
    ],
    "note": "",
-   "secs": 79
+   "whys": [
+    {
+     "claim": "Why split the motion into fall, contact and rise?",
+     "because": [
+      "Because the simple free-fall rules (like v² = 2gh) hold only while the acceleration stays constant, and it is constant during the fall and the rise but not during the contact.",
+      "Those rules are derived by assuming one fixed acceleration at every instant, so they give wrong answers whenever the acceleration changes.",
+      "During the fall and the rise the only force we keep is gravity (air is neglected), and gravity on the ball is constant, so the acceleration is a constant g = 9.8 m/s² downward.",
+      "During contact the table adds a push that is huge and changes from instant to instant, so the net force, and with it the acceleration, keeps changing.",
+      "The acceleration follows the forces because, at each instant, acceleration = net force ÷ mass."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why must we pick a positive direction, and why may it be 'up'?",
+     "because": [
+      "Because a velocity is an arrow, and on a vertical line it can point up or down.",
+      "To write it as a single number we need a sign that says which way.",
+      "Here this really matters: the ball's velocity reverses during the bounce, so its sign really does flip.",
+      "If we lost track of signs, we would subtract speeds that should add, and get the wrong momentum change.",
+      "Which direction gets '+' is not set by nature; any choice works if we keep it to the end, so 'up' is allowed."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why does choosing down as positive give the same size of force?",
+     "because": [
+      "Because flipping the positive direction flips the sign of every velocity, momentum and force component at once, which leaves every equation true, so it describes the same force, 90.12 N pointing up, just written as −90.12 N.",
+      "Every term in the equations we use, such as (N − mg) × T = m·v_after − m·v_before, contains exactly one such signed component, so all the terms change sign together.",
+      "Multiplying every term of a true equation by −1 gives another true equation, so the solution keeps its size and only its sign label flips.",
+      "Formulas that use only sizes, like v² = 2gh with the size g, do not change at all.",
+      "This had to happen: the ball cannot know which way we drew our arrow, because the positive direction is a label we attach, not something in nature."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 257
   },
   {
    "title": "Speed just before hitting: from the drop height",
    "say": "During the fall only gravity acts, so the ball gains speed steadily. The free-fall rule [[v² = 2 g h|law]] (from energy: mgh of height becomes ½mv² of motion) gives speed √(2 × 9.8 × 1) = 4.427 m/s. It is moving [[down|warn]], so with up positive: [[v_before = −4.427 m/s|unknown]].",
-   "math": "\\unknown{v_\\text{before}} = -\\sqrt{2 g \\given{h_i}} = -4.427\\ \\text{m/s}",
+   "math": "\\unknown{v_\\text{before}} = -\\sqrt{2 g \\given{h_i}} = −4.427\\ \\text{m/s}",
    "whatIf": [
     {
      "change": "If dropped from 2 m (double)",
@@ -85,7 +132,55 @@
     "Two light gates a few centimetres apart just above the table: gap ÷ time between them."
    ],
    "note": "Assumes air resistance is negligible over a 1 m drop. Released from rest, as MIT states.",
-   "secs": 89
+   "whys": [
+    {
+     "claim": "Why is v² = 2gh for the fall?",
+     "because": [
+      "Because the kinetic energy gained, ½mv², equals the work gravity does, mgh; cancelling m and doubling gives v² = 2gh. (The ball starts at rest, so all of its kinetic energy is gained during the fall.)",
+      "Gravity's work is mgh because work is force × distance moved along the force, and gravity's constant pull mg points along the downward motion for the whole drop h.",
+      "Work done equals kinetic energy gained by the work-energy theorem, which we can use because gravity is the only force we keep (air neglected).",
+      "That theorem is Newton's second law added up along the path: over each small stretch dx, F·dx = m·a·dx = m·v·dv, which is the small change in ½mv².",
+      "a·dx = v·dv because a = dv/dt and dx = v·dt, so a·dx = (dv/dt)·v·dt = v·dv.",
+      "Work and kinetic energy are defined as F·dx and ½mv² exactly so that this identity holds."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why is v_before = −4.427 m/s, with a minus sign?",
+     "because": [
+      "Because its size is √(2ghᵢ) = 4.427 m/s, its direction is down, and with up positive a downward velocity carries a minus sign.",
+      "The size: 2 × 9.8 × 1 = 19.6 m²/s², whose square root is 4.427 m/s.",
+      "The formula gives only a size because v² is the same for +v and −v: squaring erases the sign, so the direction must come from the picture.",
+      "The picture: just before impact the ball is falling, i.e. moving down.",
+      "Down is negative because in step 1 we chose up as positive, a labelling choice we keep to the end."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why can we ignore air resistance during the fall?",
+     "because": [
+      "Because with drag included the impact speed would be only about 1% below √(2gh) = 4.427 m/s: 4.38 m/s instead (an estimate with typical tennis-ball values, computed in the build).",
+      "The speed is barely reduced because drag stays small compared with the weight all the way down: about 4.1% of the weight at the bottom, and less earlier, when the ball is slower.",
+      "Drag is that small because, for a ball like this, drag ≈ ½ρC_dAv²; with air density 1.2 kg/m³, C_d ≈ 0.55 and a 6.7 cm diameter it is about 0.023 N at 4.43 m/s, against a weight of 0.559 N.",
+      "Put another way: drag would equal the weight only at about 22 m/s (the terminal speed), and since drag grows as speed², at 4.43 m/s it is (4.43 ÷ 22)² of the weight.",
+      "The ½ρC_dAv² rule and the value of C_d are themselves approximate fits to experiments, so leaving drag out is a modelling choice, justified here only by this estimate."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 289
   },
   {
    "title": "Speed just after leaving: work backwards from the bounce height",
@@ -111,7 +206,54 @@
     "Bounce ratio: v_after ÷ |v_before| = √(h_f/h_i) = 0.775. Sports rules test balls this way by drop-and-rebound height."
    ],
    "note": "",
-   "secs": 81
+   "whys": [
+    {
+     "claim": "Why does the same rule, run backwards, give the speed after the bounce?",
+     "because": [
+      "Because after leaving the table only gravity acts again, and on the way up it removes exactly mg·h_f of kinetic energy, leaving none at the top; so ½m·v_after² = mg·h_f, i.e. v_after = √(2g·h_f).",
+      "It removes mg·h_f because the ball rises h_f = 0.6 m while gravity points down, so gravity's work is negative, −mg·h_f, and negative work takes kinetic energy away (work-energy theorem).",
+      "None is left at the top because the highest point is where the velocity passes from up to down, so it is zero there, and so is the kinetic energy (the motion is purely vertical).",
+      "The velocity must pass through zero because it changes smoothly under the finite pull of gravity: it cannot jump from up to down without passing 0.",
+      "The work-energy theorem used here is Newton's second law added up along the path, with work and kinetic energy defined to make that true."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why is v_after = +3.429 m/s?",
+     "because": [
+      "Because its size is √(2g·h_f) = 3.429 m/s and it points up, which we called positive.",
+      "The size: 2 × 9.8 × 0.6 = 11.76 m²/s², whose square root is 3.429 m/s.",
+      "The direction is up because just after the bounce the ball moves away from the table; the formula cannot tell us this, since squaring erases signs.",
+      "Up gets '+' because of the step-1 choice.",
+      "The sign is a label we chose; only the size is fixed by the physics."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why is the ball slower after the bounce, and where did the 223 mJ go?",
+     "because": [
+      "Because part of the kinetic energy it arrived with did not come back as motion: 558.6 mJ before, 335.2 mJ after, a difference of 223 mJ, which equals mg(hᵢ − h_f), the height not regained.",
+      "It did not come back because the squash is not perfectly springy: the rubber and the air inside the ball do not return all the energy stored in squashing them.",
+      "Rubber has internal friction: its long molecules rub and slip past each other as it bends, turning part of the deformation energy into random molecular motion (heat); some energy also leaves as sound and as vibrations of ball and table.",
+      "The energy must have gone somewhere, because energy is never destroyed, only changed in form.",
+      "Most of it ends up as heat (the vibrations also die out as heat), but the exact split depends on the ball and table and is hard to measure, so we do not claim one."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 271
   },
   {
    "title": "Change in momentum: a minus minus becomes a plus",
@@ -137,11 +279,58 @@
     "Two light gates just above the table time the ball going down and coming back up; each speed × mass gives a momentum, then subtract."
    ],
    "note": "",
-   "secs": 96
+   "whys": [
+    {
+     "claim": "Why track momentum (m × v) rather than speed or energy?",
+     "because": [
+      "Because what we know about the contact is its duration T, and a change of momentum is tied directly to force × time, while a change of kinetic energy is tied to force × distance (the squash depth, which we do not know).",
+      "Momentum change equals force × time because Newton's second law can be written as: net force = rate of change of momentum, so over a time T, (average net force) × T = Δp.",
+      "Energy could not replace it here anyway: the bounce loses energy (step 3) by an amount that depends on unknown details of the squash.",
+      "Newton's second law takes the form 'net force = rate of change of m × v' because, for a ball whose mass does not change, the rate of change of mv is m × (rate of change of v) = ma.",
+      "Momentum is defined as m × v precisely so that this law, and momentum conservation, take a simple form."
+     ],
+     "root": {
+      "key": "def-momentum",
+      "kind": "definition",
+      "text": "Momentum is defined as mass × velocity. It is chosen because it is a quantity that stays constant in isolated systems (as are energy and angular momentum)."
+     }
+    },
+    {
+     "claim": "Why is the change 'after minus before'?",
+     "because": [
+      "Because 'change' means how much a quantity went up by: its final value minus its initial value.",
+      "If you had 3 and end with 5, the change is 5 − 3 = +2, the amount you had to add.",
+      "The same rule holds for signed quantities like velocity: they are just numbers that can be negative.",
+      "So Δp = m·v_after − m·v_before.",
+      "Doing it the other way round would give the change from after back to before, which has the opposite sign."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does subtracting the negative v_before add the two speeds?",
+     "because": [
+      "Because v_before is negative (−4.427 m/s), and subtracting a negative number adds its size: a − (−b) = a + b.",
+      "Subtracting a negative adds because a − c asks 'how much must be added to c to reach a?', and to get from −b up to a you must climb b to reach 0 and then a more.",
+      "Physically, the table must first remove the ball's downward momentum: 0.057 × 4.427 = 0.2523 kg·m/s of upward change.",
+      "Then it must create upward momentum: 0.057 × 3.429 = 0.1955 kg·m/s more.",
+      "Both changes point up, so they add: 0.4478 kg·m/s upward."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 265
   },
   {
    "title": "Which forces act during the squash",
-   "say": "While touching, two forces act: the [[table's push N|unknown]] up and [[gravity mg|given]] down, mg = 0.057 × 9.8 = 0.559 N. N is [[not constant|warn]]: it starts at zero, peaks when the ball is most squashed, and falls back to zero as it leaves. So the net upward force at each instant is N(t) − mg.",
+   "say": "While touching, two forces act: the [[table's push N|unknown]] up and [[gravity mg|given]] down, mg = 0.057 × 9.8 = 0.559 N. N is [[not constant|warn]]: it starts at zero, peaks around when the ball is most squashed, and falls back to zero as it leaves. So the net upward force at each instant is N(t) − mg.",
    "math": "F_\\text{net}(t) = \\unknown{N(t)} - \\given{m g}, \\qquad m g = 0.559\\ \\text{N}",
    "whatIf": [
     {
@@ -159,7 +348,54 @@
     "A piezo disc taped under the table gives a voltage spike whose shape follows N(t)."
    ],
    "note": "We treat the ball as moving straight up and down, with no spin and no sideways motion.",
-   "secs": 68
+   "whys": [
+    {
+     "claim": "Why do only the table's push and gravity act during contact?",
+     "because": [
+      "Because gravity acts on the ball all the time, the only thing touching it is the table (and the air), and the other possible forces are negligible or absent.",
+      "The table could also push sideways (friction), but the ball moves straight down with no spin, so there is no sideways sliding for friction to resist.",
+      "The air's forces (drag, buoyancy) are a few percent of the ball's weight at most, tiny next to a table push of about 161 times the weight.",
+      "So we keep two forces and drop the rest.",
+      "Dropping the small forces and the sideways motion is a modelling choice."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does N start at zero, rise to a peak and fall back to zero?",
+     "because": [
+      "Because the table pushes only as much as ball and table are squashed against each other, and the squash grows from zero at first touch to a maximum and back to zero at lift-off.",
+      "The push depends on the squash because a squashed ball acts roughly like a spring: the more it is deformed, the harder it pushes back.",
+      "The squash grows while the ball's centre is still moving down, is largest when the centre stops, and shrinks as the ball re-expands; so the push is largest around that moment (not exactly at it, because rubber's internal friction also makes the push depend on how fast it is being squashed).",
+      "The ball pushes back when squashed because the compressed air inside presses harder on the wall and the bent rubber wall resists; rubber springs back mainly because its long, jiggling molecules are pulled out of their most likely tangled shapes.",
+      "At the bottom, both effects come from molecules colliding and repelling at close range as they jiggle: electrical repulsion between atoms."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is the net upward force N(t) − mg?",
+     "because": [
+      "Because forces on the same object add as arrows, N points up (+N) and gravity points down (−mg).",
+      "Along one line, adding arrows means adding signed numbers: N + (−mg) = N − mg.",
+      "N counts as + and gravity as − because we chose up as positive in step 1.",
+      "Forces add as arrows because each force produces its own acceleration, and the accelerations add.",
+      "That is how Newton's second law works with several forces, checked by experiment."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 245
   },
   {
    "title": "Impulse: force × time equals change in momentum",
@@ -181,7 +417,69 @@
     "Force plate: the width of the spike on its trace is T."
    ],
    "note": "T = 5 ms is our example; real tennis-ball contacts on hard surfaces are a few milliseconds.",
-   "secs": 84
+   "whys": [
+    {
+     "claim": "Why does the area under the net-force graph equal Δp?",
+     "because": [
+      "Because each thin strip of area under the graph, (net force) × dt, equals the momentum change in that tiny time dt, and the whole area is the sum of the strips, just as the total Δp is the sum of the tiny changes.",
+      "A strip equals the tiny momentum change because Newton's second law says net force = rate of change of momentum (for a ball whose mass does not change), so in a time dt the momentum changes by (net force) × dt.",
+      "A strip's area is (net force) × dt because it is a thin rectangle of height F and width dt.",
+      "Adding the strips gives the area exactly, not approximately, in the limit of ever thinner strips: that limit is the integral.",
+      "So this 'impulse law' is nothing new: it is Newton's second law added up over time."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why define the average force as the height of a rectangle with the same area?",
+     "because": [
+      "Because only the area under N(t) affects the bounce, not its shape, so a single number, the height of a same-area rectangle of width T, carries everything we need.",
+      "Only the area matters because Δp equals the area under the net-force graph (previous chain).",
+      "We need such a shortcut because the real N(t) is a curved hump whose exact shape we do not know.",
+      "That height is unique, area ÷ T, and it is exactly the usual meaning of a time-average: N_ave = (1/T) × (area under N(t)).",
+      "Check: any hump with that area gives the same bounce; the build runs a half-sine hump peaking at 141.6 N and gets exactly v_after."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the net-force area (N_ave − mg) × T?",
+     "because": [
+      "Because the area under N(t) − mg is the area under N(t) minus the area under mg, which is N_ave × T − mg × T.",
+      "The area under a difference of two graphs is the difference of their areas, because each thin strip of the difference is the difference of the two strips.",
+      "The area under N(t) is N_ave × T by the definition of N_ave (previous chain).",
+      "mg = 0.559 N is constant, so the area under it is a plain rectangle, mg × T.",
+      "That integrals of a difference subtract is a rule of calculus."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is T = 5 ms, and why must it be measured?",
+     "because": [
+      "Because MIT's problem gives T only as a symbol; 5 ms is our example, chosen to be like real tennis balls on hard surfaces, which stay in contact for a few milliseconds.",
+      "Real contact times are set mainly by the ball's mass and stiffness (and a little by the impact speed), because a squashed ball acts roughly like a spring and the contact lasts about half of one spring oscillation.",
+      "Half an oscillation, because the ball goes from zero squash, through maximum squash, and back to zero squash: half of a full back-and-forth cycle.",
+      "For an ideal spring that half-cycle lasts π√(m/k): a stiffer spring (bigger k) turns the ball round sooner, a heavier ball later. Our 5 ms corresponds to k ≈ 23 kN/m.",
+      "A real ball is only roughly a spring (its stiffness grows with squash, and rubber loses energy), and its stiffness depends on the rubber and the air pressure inside, so T cannot be predicted exactly from simple data and must be measured."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 342
   },
   {
    "title": "Solve for the average push",
@@ -207,7 +505,54 @@
     "Rough cross-check: press the ball slowly onto a scale until it flattens as much as in a high-speed video of the bounce; the reading is of the same order as the peak force (the ball acts roughly like a spring)."
    ],
    "note": "This is an average. The peak force during the hump is larger.",
-   "secs": 70
+   "whys": [
+    {
+     "claim": "Why do we add mg, rather than subtract it, to get N_ave?",
+     "because": [
+      "Because the table must do two jobs at once: supply the momentum change, Δp / T on average, and also hold the ball up against gravity, mg; the two add.",
+      "It has to cancel gravity because gravity keeps pulling down during the contact, and only the net force, N − mg, changes the ball's momentum.",
+      "The net force is N − mg because forces on one object add as arrows; with up positive that is N + (−mg).",
+      "In symbols: (N_ave − mg) × T = Δp; dividing by T and adding mg to both sides gives N_ave = Δp / T + mg.",
+      "Net force × time = Δp is Newton's second law added up over the contact."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is the push about 161 times the ball's weight?",
+     "because": [
+      "Because N_ave ÷ mg = (Δp/T) ÷ mg + 1 = 160 + 1 = 161.",
+      "The big part, (Δp/T) ÷ mg, is large because the table makes the momentum change that gravity alone would need 0.802 s to make, in just 0.005 s: 160 times faster.",
+      "Faster means proportionally more force, because force × time = Δp: for a fixed Δp, the force is inversely proportional to the time.",
+      "The extra '+ 1' is the one weight the table must also supply just to cancel gravity (previous chain).",
+      "Force × time = Δp is Newton's second law added up over time."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is the peak force bigger than the average?",
+     "because": [
+      "Because the force is below its average near the start and end of the contact, and a quantity that is below its average for part of the time must be above it at some other time.",
+      "It must be above somewhere because the average is the level where the areas balance: N_ave × T equals the total area, so the parts of N(t) − N_ave must add to zero.",
+      "The 'below' parts add negative area, so some 'above' parts with positive area are needed to bring the sum back to zero.",
+      "The force is below average near the ends because it is zero at the instants of first touch and lift-off (nothing is squashed then), while the average is positive.",
+      "How much bigger depends on the shape: for a half-sine hump the peak is π/2 times the average, 141.6 N."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 249
   },
   {
    "title": "How much does gravity matter here?",
@@ -233,7 +578,39 @@
     "Estimate T from the squash depth d and impact speed: roughly T ≈ πd/v for a spring-like ball."
    ],
    "note": "",
-   "secs": 76
+   "whys": [
+    {
+     "claim": "Why does ignoring gravity make the answer 0.62% too low?",
+     "because": [
+      "Because ignoring gravity leaves out exactly mg = 0.559 N, and that is 0.62% of the correct answer, 90.12 N.",
+      "Exactly mg is missing because the correct push is Δp/T + mg = 90.12 N, while ignoring gravity gives just Δp/T = 89.56 N.",
+      "The correct push contains + mg because the table must also cancel gravity during the contact (step 7).",
+      "'Percent too low' means (missing amount) ÷ (correct value): 0.559 ÷ 90.12 = 0.62%.",
+      "So the error is exactly gravity's share of the total push, whatever the numbers."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does gravity matter more when the contact lasts longer?",
+     "because": [
+      "Because gravity's share is mg ÷ (Δp/T + mg), and only Δp/T depends on T: it shrinks as T grows, so the share grows. At T = 0.5 s, Δp/T is 0.896 N and mg is 0.559 N, so gravity is 38% of the push.",
+      "Δp/T shrinks because it is the force needed to make the same momentum change in time T; spreading the same Δp over more time needs less force (force × time = Δp).",
+      "mg does not shrink because the ball's weight does not depend on how long it touches the table, or on what it touches.",
+      "Weight depends only on the ball's mass and on g, the acceleration gravity gives every object near Earth's surface.",
+      "g = 9.8 m/s² is a measured property of Earth's gravity near its surface."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 186
   },
   {
    "title": "Independent check: the whole trip from rest to rest",
@@ -255,7 +632,54 @@
     "Same force plate data, checked against the flight times."
    ],
    "note": "This works because gravity is the only other force over the whole trip (air resistance neglected).",
-   "secs": 63
+   "whys": [
+    {
+     "claim": "Why is the total momentum change over the whole trip zero?",
+     "because": [
+      "Because the total change equals final momentum minus initial momentum, and both are zero.",
+      "The start is zero because the ball is released from rest.",
+      "The end is zero because at the top of the bounce the ball is momentarily at rest: its velocity changes smoothly from up to down, so it passes through zero there.",
+      "Total change = final − initial no matter what happens in between, because when all the small changes are added, each in-between value is added once and subtracted once, so only the start and the end survive.",
+      "That cancellation is pure arithmetic (a 'telescoping' sum)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why must the table's impulse balance gravity's over the whole trip?",
+     "because": [
+      "Because the total impulse of all forces over the trip equals the total momentum change, which is zero, so the upward and downward impulses must cancel.",
+      "Total impulse = total Δp because over each tiny time, (net force) × dt = change in momentum (step 6), and these add up over the whole trip.",
+      "Gravity's impulse is mg × (total time), downward, because gravity acts throughout: fall (0.4518 s) + contact (0.005 s) + rise (0.3499 s).",
+      "The table's impulse is N_ave × T, upward, because it acts only during contact; so N_ave × T = mg × (t_fall + T + t_rise).",
+      "No other impulses appear because we neglect air resistance, the same modelling choice as before."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the fall take √(2hᵢ/g) = 0.4518 s, and the rise 0.3499 s?",
+     "because": [
+      "Because, starting from rest with constant acceleration g, a body covers ½gt² in time t; setting ½gt² = hᵢ gives t = √(2hᵢ/g) = 0.4518 s, and with h_f, 0.3499 s.",
+      "The distance is ½gt² because the speed grows steadily from 0 to gt, so its average over that time is ½gt, and distance = average speed × time.",
+      "The rise uses the same formula because it is the fall run in reverse: slowing from v to 0 under constant g takes as long, and covers as much height, as speeding from 0 to v.",
+      "The speed grows steadily (v = gt) because the acceleration is constant: the same g every second.",
+      "It is constant because near Earth's surface gravity gives every object the same acceleration g (and we neglect air)."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 239
   }
  ],
  "answer": "N_\\text{ave} = \\frac{m\\left(\\sqrt{2gh_f}+\\sqrt{2gh_i}\\right)}{T} + mg = 90.12\\ \\text{N}",
