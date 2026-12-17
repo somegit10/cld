@@ -1,0 +1,530 @@
+{
+ "slug": "22-gravity-balance-point",
+ "number": 22,
+ "title": "Where do two planets' pulls cancel?",
+ "topic": "Newton's law of gravitation and superposition",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "5.2 Worked Example: Gravity Superposition",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/5-2-worked-example-gravity-superposition/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "Two round planets of masses m₁ and m₂ (not equal) have their centres a distance d apart, and are held in place. Measuring from the centre of planet 1, at what distance x along the line joining them would a small body of mass m feel no net gravitational pull, so that it could float there?",
+ "givens": [
+  {
+   "sym": "m₁",
+   "meaning": "mass of planet 1",
+   "value": "5.972 × 10²⁴ kg (Earth; our example)"
+  },
+  {
+   "sym": "m₂",
+   "meaning": "mass of planet 2",
+   "value": "7.342 × 10²² kg (Moon; our example)"
+  },
+  {
+   "sym": "d",
+   "meaning": "distance between the centres",
+   "value": "384400 km (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "mass of the floating body",
+   "value": "1000 kg (our example; it cancels)"
+  },
+  {
+   "sym": "G",
+   "meaning": "gravitational constant",
+   "value": "6.674 × 10⁻¹¹ N·m²/kg² (measured)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put both planets and the floating body on one line",
+   "say": "Planet 1 (mass [[m₁|given]]) and planet 2 (mass [[m₂|given]]) have centres a distance [[d|given]] apart. We put the [[origin at planet 1's centre|law]] and point [[î from planet 1 toward planet 2|law]]. The floating body (mass m) sits at [[x|unknown]] on that line, because off the line the two pulls can never cancel. In our example planet 1 is Earth, planet 2 the Moon, d = 384400 km.",
+   "math": "\\text{planet 1 at } 0,\\quad \\text{planet 2 at } \\given{d},\\quad \\text{body at } \\unknown{x}\\ \\text{with}\\ 0<x<d",
+   "whatIf": [
+    {
+     "change": "If we put the origin at the Moon instead (î still pointing from Earth to Moon)",
+     "effect": "the body's coordinate would change from 346000 km to −38400 km, but its place in space would be exactly the same."
+    },
+    {
+     "change": "If the body sat 1000 km off the line, level with our answer",
+     "effect": "the pulls would no longer cancel: a sideways pull of about 0.0963 N would point back toward the line (plus a much smaller 0.00335 N along the line, toward Earth)."
+    }
+   ],
+   "measure": [
+    "Lunar laser ranging: fire a laser pulse at the reflectors left on the Moon and time the echo; distance = speed of light × round-trip time ÷ 2 (then add the known offsets from the telescope and the reflector to the two centres).",
+    "Radar ranging works the same way with radio pulses instead of light.",
+    "Parallax: two observatories far apart see the Moon against slightly different background stars, and the angle difference plus their separation gives the distance."
+   ],
+   "note": "Assumes both planets are round with mass arranged in spherical layers (Earth is flattened by about 0.3%, a negligible effect this far out) and that no other body pulls (the Sun is ignored here; see step 8).",
+   "whys": [
+    {
+     "claim": "Why can the balance point only lie on the line through the two centres?",
+     "because": [
+      "Anywhere off that line, the total pull has a part pointing sideways, back toward the line, so it cannot be zero.",
+      "It has that sideways part because each planet's pull has a sideways part toward the line, and the two sideways parts point the same way, so they add instead of cancelling.",
+      "Each pull has a sideways part toward the line because each pull points straight at its planet's centre, both centres lie on the line, and our point does not.",
+      "Each pull points straight at the planet's centre because gravity between two bodies is a pull along the line joining them (for round planets, the line to the centre).",
+      "Newton's law of gravitation states exactly this: the force is attractive and acts along the line joining the two masses, and every test of the law (falling bodies, orbits, torsion balances) agrees."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why may we treat each planet as a single point at its centre?",
+     "because": [
+      "Outside a round planet whose density depends only on depth, its pull is exactly the same as if all its mass sat at its centre.",
+      "That is because such a planet can be cut into thin, nested spherical shells, and each shell, seen from outside, pulls exactly like a point mass at the centre.",
+      "Each shell does so because the pulls of all its pieces, each pointing a slightly different way and with a different strength, add up (an integral over the shell) to exactly G·m·M_shell/r² toward the centre: Newton's shell theorem.",
+      "That sum comes out so neatly because the pull of each piece falls off as 1/r²; for almost any other force law (a force growing in proportion to distance is the one other simple exception) the shell would not act like a point.",
+      "The 1/r² fall-off is part of Newton's law of gravitation, tested from laboratory distances out to planetary orbits."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    }
+   ],
+   "secs": 253
+  },
+  {
+   "title": "Planet 1's pull on the body",
+   "say": "Newton's law of gravitation: the pull is [[G·m·m₁ ÷ (distance)²|law]], and the distance to planet 1's centre is x. It points [[toward planet 1|warn]], which is the −î direction. For our 1000 kg spacecraft at the answer we will find, this pull is [[3.33 N]].",
+   "math": "\\vec F_1 = -\\law{\\frac{G\\,m\\,m_1}{x^2}}\\,\\hat\\imath",
+   "whatIf": [
+    {
+     "change": "If the body were at half the balance-point distance from Earth",
+     "effect": "Earth's pull would be 4 times bigger: 13.3 N instead of 3.33 N, because halving the distance quarters the distance squared."
+    },
+    {
+     "change": "If we forgot the minus sign",
+     "effect": "both pulls would point toward +î, and they could never add to zero anywhere: a sign error, not new physics."
+    }
+   ],
+   "measure": [
+    "Track a satellite orbiting Earth by radio: the Doppler shift of its signal gives its speed along the line of sight, and fitting its orbit gives G·m₁ (about 4 × 10¹⁴ m³/s²), hence Earth's pull per kilogram at any distance.",
+    "An accelerometer on board would read (almost) zero, because in free fall it senses only non-gravitational forces such as thruster pushes or sunlight pressure; so gravity in space is measured from the trajectory, not from an onboard accelerometer.",
+    "On Earth's surface, a bathroom scale reads almost exactly Earth's pull on you (Earth's spin lowers the reading by at most about 0.3%, at the equator), because the scale must push up nearly as hard as gravity pulls down to keep you still."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why is planet 1's pull on the body G·m·m₁/x² in size?",
+     "because": [
+      "Newton's law gives the pull between two round bodies as G × (one mass) × (other mass) ÷ (distance between centres)²; here the masses are m and m₁, and the distance is x because x is measured from planet 1's centre.",
+      "The pull is proportional to each mass because every kilogram of one body pulls on every kilogram of the other, so doubling either mass doubles the number of kilogram-pairs, and so doubles the pull.",
+      "Doubling the pairs doubles the pull because the pulls of all those pairs simply add: each piece of mass pulls on another piece without being affected by the pieces around it.",
+      "Each piece is unaffected by its neighbours because, in Newton's law, the pull between two pieces depends only on their own two masses and their separation; nothing else appears in it.",
+      "Measurements bear this out: for example, the Sun's and the Moon's tide-raising effects on Earth's oceans simply add, giving bigger (spring) tides when they line up and smaller (neap) tides when they are at right angles."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why does planet 1's pull point in the −î direction?",
+     "because": [
+      "Because the pull points from the body toward planet 1's centre, and planet 1 (at x = 0) lies at smaller x than the body, which is the −î side, since in step 1 we chose î to point toward increasing x.",
+      "It points toward planet 1, not away from it, because gravity attracts: it pulls bodies together and never pushes them apart.",
+      "Gravity attracts here because both masses are positive, and in Newton's law two positive masses attract.",
+      "Both masses are positive because every mass ever measured is positive; even antimatter falls down, not up (in 2023 the ALPHA-g experiment at CERN released antihydrogen atoms and saw them fall).",
+      "Newton's law takes this from experiment rather than explaining it: it is written so that masses, all found to be positive, always attract."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    }
+   ],
+   "secs": 254
+  },
+  {
+   "title": "Planet 2's pull on the body",
+   "say": "The distance to planet 2's centre is [[d − x|given]], and that pull points [[toward planet 2|warn]], the +î direction. Between the planets the two pulls point [[opposite ways]], which is what makes cancelling possible.",
+   "math": "\\vec F_2 = +\\law{\\frac{G\\,m\\,m_2}{(d-x)^2}}\\,\\hat\\imath",
+   "whatIf": [
+    {
+     "change": "If we used (x − d)² instead of (d − x)²",
+     "effect": "nothing changes here, because the square is the same; but in step 6 we take square roots, and there the positive choice d − x is what we need."
+    },
+    {
+     "change": "If the body were beyond the Moon (x > d)",
+     "effect": "the Moon's pull would point toward −î, the same way as Earth's, so the pulls would add and never cancel."
+    }
+   ],
+   "measure": [
+    "Lunar orbiters (from the 1966–67 Lunar Orbiters to Apollo and later craft): an orbit's period T and semi-major axis a give G·m₂ ≈ 4π²a³/T² (Kepler's third law), and hence the Moon's pull at any distance. GRAIL's twin craft (2012) then mapped the Moon's gravity in fine detail by measuring the changing distance between them.",
+    "Earth's monthly wobble: Earth and Moon circle their common centre about 4670 km from Earth's centre; measuring that wobble (for example from tracking of spacecraft and the apparent positions of nearby asteroids) gives the mass ratio m₁/m₂.",
+    "Ocean tides show the Moon's pull only indirectly: they come from the DIFFERENCE between its pull at each place on Earth and its pull on Earth's centre, not from the pull itself."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why is the distance from the body to planet 2 equal to d − x?",
+     "because": [
+      "Because the distance between two points on a line is the larger coordinate minus the smaller, and here planet 2's coordinate d is the larger one, since the body lies between the planets (x < d).",
+      "Larger minus smaller gives the distance because a coordinate is the distance from the origin counted along +î, so the farther point's coordinate is the nearer point's coordinate plus the gap between them.",
+      "Planet 2 is the farther point along +î because we put the origin at planet 1's centre and pointed î toward planet 2, which puts planet 2 at +d and the body somewhere between 0 and d.",
+      "We were free to set things up that way because where zero is and which way is positive are not fixed by nature; they are labels we choose.",
+      "Any other choice (say î pointing the other way) would change the formula's look but not the physical distance between the body and planet 2, which is the same number of kilometres."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why do the two pulls point in opposite directions between the planets?",
+     "because": [
+      "Because each pull points toward its own planet's centre, and from a point between them the two planets lie on opposite sides (planet 1 at smaller x, planet 2 at larger x).",
+      "Each pull points at its own planet's centre because gravity is attractive (step 2) and, for a round planet, the pulls of all its pieces combine into one pull aimed at its centre (the shell theorem, step 1).",
+      "They combine that way because each piece pulls along the straight line between itself and the body, and the round planet is the same on every side of the line to its centre, so the sideways parts cancel in pairs.",
+      "Each piece pulls along the line joining the two because, for two small masses on their own, that line is the only direction singled out; a pull in any other direction would have to pick a preferred direction in space.",
+      "Space has no preferred direction: the laws of physics are observed to be the same whichever way an experiment points."
+     ],
+     "root": {
+      "key": "space-symmetry",
+      "kind": "symmetry",
+      "text": "The laws of physics are the same at every place and in every direction. This is an observed fact, not something physics derives; through Noether's theorem it is also the reason momentum and angular momentum are conserved."
+     }
+    }
+   ],
+   "secs": 273
+  },
+  {
+   "title": "Add the pulls and set the total to zero",
+   "say": "Gravity obeys [[superposition|law]]: the total pull is the vector sum of each planet's pull. The body floats where the [[total is zero|unknown]], because zero force means zero acceleration (Newton's second law).",
+   "math": "\\vec F_1+\\vec F_2 = \\left(-\\frac{G m m_1}{x^2}+\\frac{G m m_2}{(d-x)^2}\\right)\\hat\\imath = \\hl{0}",
+   "whatIf": [
+    {
+     "change": "If only Earth were there",
+     "effect": "the total pull at 346000 km would be 3.33 N toward Earth, and the spacecraft would start falling toward Earth at 0.00333 m/s²."
+    },
+    {
+     "change": "If the total were not zero but a tiny 0.001 N toward the Moon",
+     "effect": "the 1000 kg body would speed up toward the Moon by 1 × 10⁻⁶ m/s every second: starting from rest it would drift about 3.7 km in a day, so it would not float."
+    }
+   ],
+   "measure": [
+    "Spacecraft navigation tests the sum directly: trajectories computed by adding Earth's, the Moon's and the Sun's pulls are fitted to radio Doppler and ranging data from lunar missions, and they match.",
+    "In the lab, a torsion balance (Cavendish's instrument) can carry a small mass between two large lead spheres of unequal mass; the twist shows which pull wins, and moving the spheres finds the position where the twist vanishes.",
+    "On a computer: add the two pulls, with directions, at many points along the line and find where the total changes sign (the build does exactly this by bisection)."
+   ],
+   "note": "Our model holds the two planets fixed, as MIT's problem does. Real planets also move (step 8).",
+   "whys": [
+    {
+     "claim": "Why is the total pull just the vector sum F₁ + F₂?",
+     "because": [
+      "Because the body feels both pulls at once, and how it moves depends on the sum of all the forces on it.",
+      "Each pull goes into that sum unchanged, because planet 1's pull on the body does not depend on planet 2 being there, and vice versa.",
+      "It does not depend on the other planet because Newton's law for the pull between two bodies contains only their two masses and their distance; no third body appears in it. (This is the same adding rule that let us build a planet's pull from its pieces in step 1.)",
+      "Newton's law has no third body in it because observation shows that adding a third body does not change the pull between the other two.",
+      "The sharpest test is the solar system: orbits computed by adding the Sun's pull to the planets' small pulls on each other match so well that in 1846 Le Verrier (and, independently, Adams) used a leftover mismatch in Uranus's motion to predict an unseen planet, and Galle found Neptune within about 1° of Le Verrier's position."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why does zero total force mean the body can float there?",
+     "because": [
+      "Floating means staying in the same place with nothing holding it.",
+      "A body stays in the same place if its velocity stays zero, because velocity is the rate of change of position.",
+      "Its velocity stays zero (once placed at rest) if its acceleration is zero, because acceleration is the rate of change of velocity.",
+      "Its acceleration is zero when the total force on it is zero, because acceleration = total force ÷ mass.",
+      "That relation is Newton's second law, the experimental law linking force to change of motion."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 229
+  },
+  {
+   "title": "Cancel what both sides share",
+   "say": "Move one pull to the other side. [[G|given]] and [[m|given]] appear on both sides, so they cancel. The answer therefore does [[not depend on the floating body's mass|law]]: a pebble and a 1000 kg spacecraft balance at the same place.",
+   "math": "\\frac{G\\,m\\,m_1}{x^2}=\\frac{G\\,m\\,m_2}{(d-x)^2} \\;\\Rightarrow\\; \\hl{\\frac{m_1}{x^2}=\\frac{m_2}{(d-x)^2}}",
+   "whatIf": [
+    {
+     "change": "If the spacecraft were 2000 kg",
+     "effect": "each pull would double to 6.66 N, but they would still be equal at the same place, 346000 km from Earth."
+    },
+    {
+     "change": "If G were twice as big",
+     "effect": "both pulls would double, and the balance point would stay at 346000 km: only the ratio m₁/m₂ and the distance d matter."
+    }
+   ],
+   "measure": [
+    "G: a torsion balance (Cavendish experiment) measures the tiny twist produced by lead spheres; modern versions give G ≈ 6.674 × 10⁻¹¹ N·m²/kg².",
+    "G·m₁ for Earth: from any satellite's orbit size and period (Kepler's third law), known far more precisely than G or m₁ separately.",
+    "That m drops out is itself tested: drop towers, torsion balances and the MICROSCOPE satellite find that bodies of different mass and material fall with the same acceleration."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why does the balance point not depend on the mass m of the floating body?",
+     "because": [
+      "Both pulls are proportional to m, so doubling m doubles both pulls, and two pulls that were equal stay equal.",
+      "Both are proportional to m because, in Newton's law, the pull on a body contains its own mass as a factor.",
+      "Its own mass is a factor because the body is made of many pieces, each pulled independently, and the pulls on the pieces add: twice the mass means twice as many pieces pulled.",
+      "The pieces are pulled independently because gravity on one kilogram is not changed by the kilograms next to it (superposition, step 4).",
+      "Experiments bear this out: torsion balances (Eötvös around 1900, the Eöt-Wash group today) and the MICROSCOPE satellite find that bodies of very different size and make-up are pulled with the same strength per kilogram, to better than 1 part in 10¹³."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why is G the same number in both pulls?",
+     "because": [
+      "Because G is a universal constant: Newton's law uses one single value of G for every pair of masses.",
+      "One value can serve every pair because the pull per kilogram does not depend on what the bodies are made of; only their masses and separation matter.",
+      "We know that because bodies of different materials, tested side by side in torsion balances and in orbit, fall with the same acceleration to better than 1 part in 10¹³.",
+      "They fall alike because a body's 'gravitational mass' (how hard gravity pulls it) is exactly proportional to its inertial mass (how hard it is to accelerate): the equivalence principle.",
+      "No deeper reason for that equality is known; general relativity is built on it rather than explaining it."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why may we divide both sides by G·m?",
+     "because": [
+      "Because G·m is the same factor on both sides and it is not zero (G ≈ 6.674 × 10⁻¹¹ N·m²/kg², and m > 0), and dividing both sides of an equation by the same non-zero number keeps it true.",
+      "Dividing keeps it true because dividing by c means multiplying by 1/c, and multiplying two equal numbers by the same number gives equal results.",
+      "Equal inputs give equal results because multiplication gives exactly one answer for each pair of numbers.",
+      "Dividing needs c ≠ 0 because 1/c is the number that times c gives 1, and no number times 0 gives 1.",
+      "These are the rules of arithmetic of the real numbers, proved from their axioms."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 265
+  },
+  {
+   "title": "Take square roots and solve for x",
+   "say": "Between the planets x and d − x are positive, so we can take [[positive square roots|law]]: √m₁·(d − x) = √m₂·x. Collect the x terms and divide. The balance point is [[closer to the lighter planet|warn]], by the square root of the mass ratio.",
+   "math": "\\sqrt{m_1}\\,(d-x)=\\sqrt{m_2}\\,x \\;\\Rightarrow\\; \\unknown{x = \\frac{\\sqrt{m_1}}{\\sqrt{m_1}+\\sqrt{m_2}}\\,d}",
+   "whatIf": [
+    {
+     "change": "If both planets had the same mass",
+     "effect": "x = d/2: the balance point is exactly half-way, as symmetry demands."
+    },
+    {
+     "change": "If planet 2 had a quarter of planet 1's mass",
+     "effect": "√ of the mass ratio is 2, so x = ⅔d: 256000 km for our d."
+    },
+    {
+     "change": "If the Moon were 4 times heavier",
+     "effect": "x would move from 346000 km to 315000 km: toward Earth, because a heavier Moon pulls harder."
+    }
+   ],
+   "measure": [
+    "Plug the answer back in: with our numbers, G·m₁/x² and G·m₂/(d − x)² both come out 0.00333 m/s² (the build checks this to 12 digits).",
+    "Mass ratio m₁/m₂ ≈ 81.3 from Earth's monthly wobble or from comparing G·m for satellites of each body.",
+    "Distance d from lunar laser ranging (step 1)."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why may we take square roots without a ± sign?",
+     "because": [
+      "Because m₁/x² = m₂/(d − x)² says (√m₁/x)² = (√m₂/(d − x))², and between the planets both √m₁/x and √m₂/(d − x) are positive (positive masses, positive distances x and d − x), so they must be equal; no minus option survives.",
+      "They must be equal because two positive numbers with equal squares are equal.",
+      "That is because if one were bigger, its square would be bigger too: for 0 < a < b we have a·a < a·b < b·b.",
+      "Those inequalities hold because multiplying both sides of an inequality by the same positive number keeps its direction (a < b times a gives a·a < a·b; times b gives a·b < b·b).",
+      "That rule holds because the product of two positive numbers is positive, so b·c − a·c = (b − a)·c > 0 whenever b > a and c > 0; this is an axiom-level fact about real numbers."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the balance point much closer to the lighter planet?",
+     "because": [
+      "Because the lighter planet's pull, weaker at equal distances, has to be made as strong as the heavier planet's pull.",
+      "The only way to make it as strong is to be nearer the lighter planet, because a planet's pull grows as you approach it and shrinks as you move away.",
+      "A pull grows as you approach because it goes as 1/distance²: with Earth 81.3 times heavier than the Moon, the point must be 9.02 times nearer the Moon, since 9.02² ≈ 81.3.",
+      "One way to picture 1/distance²: in Newton's theory a planet's gravitational field spreads out over spheres around it, and a sphere's area grows as distance², so the field through each square metre falls as 1/distance² (Gauss's law for gravity).",
+      "Gauss's law for gravity is just Newton's law rewritten; why gravity behaves this way is taken from experiment, which confirms 1/distance² from the laboratory to planetary orbits."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    }
+   ],
+   "secs": 225
+  },
+  {
+   "title": "MIT's route: a quadratic with one answer too many",
+   "say": "MIT multiplies out instead and gets a quadratic, (m₁ − m₂)x² − 2dm₁x + m₁d² = 0, with two roots. The [[minus-sign root|unknown]] is ours. The plus-sign root lands [[47900 km beyond the Moon|warn]]: the pulls are equal in size there, but both point toward Earth, so they do not cancel.",
+   "math": "x=\\frac{d\\left(m_1\\pm\\sqrt{m_1m_2}\\right)}{m_1-m_2}\\;\\Rightarrow\\;\\text{take } \\hl{-}:\\; \\frac{d\\left(m_1-\\sqrt{m_1m_2}\\right)}{m_1-m_2}=\\frac{\\sqrt{m_1}\\,d}{\\sqrt{m_1}+\\sqrt{m_2}}",
+   "whatIf": [
+    {
+     "change": "If you kept the plus-sign root",
+     "effect": "you would put the spacecraft 432000 km from Earth, where the total pull is 4.26 N toward Earth, not zero."
+    },
+    {
+     "change": "If m₁ = m₂",
+     "effect": "MIT's formula becomes 0 ÷ 0 and cannot be used (the quadratic collapses to a straight-line equation); our form gives d/2 directly, so writing the answer with square roots avoids that trap."
+    }
+   ],
+   "measure": [
+    "Plug each root back into F₁ + F₂ with directions included: only the true answer gives zero.",
+    "Sketch both pulls along the line, with arrows, and see that they point opposite ways only between the planets.",
+    "Solve numerically: start between the planets and halve the interval repeatedly toward where the total pull changes sign (the build does this and agrees to 9 digits)."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why does MIT's quadratic give two answers when there is only one balance point?",
+     "because": [
+      "Because the quadratic only demands that the two pulls have equal SIZES, not that they point opposite ways, and equal sizes happen at two places: once between the planets, and once beyond the lighter planet.",
+      "It only demands equal sizes because it was made by squaring, and squaring throws away the sign: (−a)² = a².",
+      "(−a)² = a² because (−a)·(−a) = a·a: the product of two negatives is positive.",
+      "That follows from the distributive law: (−a)(−a) + (−a)·a = (−a)(−a + a) = 0, and (−a)·a = −a², so (−a)(−a) must be +a².",
+      "The distributive law is an axiom of the real numbers; it is also why, after squaring, every candidate root must be checked against the original equation."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why do the pulls not cancel at the second (plus-sign) point?",
+     "because": [
+      "Because there the two pulls point the same way (both toward −î, toward Earth), and two pulls in the same direction add instead of cancelling.",
+      "They point the same way because each pull points toward its own planet, and at that point, 47900 km beyond planet 2, both planets lie on the same side of the body (at smaller x).",
+      "Each pull points toward its own planet because gravity attracts and acts along the line joining the two bodies.",
+      "It attracts because both masses are positive, and in Newton's law positive masses attract.",
+      "Newton's law is written that way to match every observation of gravity so far; no repulsive gravity between masses has ever been seen."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why is our formula the same as MIT's minus-sign answer?",
+     "because": [
+      "Because MIT's top, m₁ − √(m₁m₂), and bottom, m₁ − m₂, share the factor (√m₁ − √m₂), which is non-zero when m₁ ≠ m₂; cancelling it leaves d√m₁ ÷ (√m₁ + √m₂), our formula.",
+      "They share that factor because the top equals √m₁·(√m₁ − √m₂) and the bottom equals (√m₁ − √m₂)(√m₁ + √m₂).",
+      "Those factorings hold because √m₁·√m₁ = m₁ and √m₁·√m₂ = √(m₁m₂), and because multiplying out the bottom gives m₁ + √m₁√m₂ − √m₂√m₁ − m₂, where the middle terms cancel.",
+      "√a·√b = √(ab) because (√a·√b)² = (√a·√a)(√b·√b) = a·b, and √a·√b is positive, so it is the positive square root of ab.",
+      "Regrouping the factors that way is allowed because multiplication can be done in any order (the commutative and associative laws of arithmetic)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 265
+  },
+  {
+   "title": "Earth–Moon numbers and what they mean",
+   "say": "With Earth and the Moon, x = [[346000 km|unknown]] from Earth's centre, 90% of the way, only 38400 km from the Moon. Each pull on a 1000 kg spacecraft is just [[3.33 N]]. The point is [[unstable|warn]] along the line: nudge the body and the nearer planet wins.",
+   "math": "x=\\frac{d}{1+\\sqrt{m_2/m_1}}=\\frac{384400\\ \\text{km}}{1+0.1109} \\;\\Rightarrow\\; \\unknown{x \\approx 346000\\ \\text{km}}",
+   "whatIf": [
+    {
+     "change": "If the spacecraft were nudged 1000 km toward the Moon",
+     "effect": "the total pull would become 0.2 N toward the Moon, pulling it further away from the balance point (nudged 1000 km toward Earth instead: 0.186 N toward Earth)."
+    },
+    {
+     "change": "If the Earth–Moon distance doubled",
+     "effect": "the balance point would double too, to 692000 km: x is proportional to d."
+    },
+    {
+     "change": "If we allowed for the Earth and Moon circling each other",
+     "effect": "the place where a body keeps step with them (the L1 point) is about 326000 km from Earth, 19600 km nearer Earth than our static answer."
+    }
+   ],
+   "measure": [
+    "NASA's two ARTEMIS probes (2010–2011) orbited near the Earth–Moon L1 and L2 points; radio Doppler and ranging tracked them, and they needed regular small engine burns to stay, because these points are unstable.",
+    "Check the 1/r² numbers: Earth's pull gives 9.8 m/s² at the surface and about 0.0027 m/s² at the Moon's distance; both follow from the same G·m₁.",
+    "Compare with the Moon's own surface gravity, about 1.6 m/s² (G·m₂ ÷ R²), known from tracking lunar orbiters and confirmed by the gravimeter Apollo 17's astronauts carried across the surface."
+   ],
+   "note": "The Sun pulls on everything here with roughly 0.006 m/s², but it pulls Earth, Moon and spacecraft almost equally; only the small difference (at most about 0.00003 m/s²) matters, and it would move this point by at most about 140 km. Newtonian gravity is accurate to far better than that at these distances.",
+   "whys": [
+    {
+     "claim": "Why is each pull only about 3.33 N at the balance point?",
+     "because": [
+      "Because at 346000 km from Earth's centre, Earth's gravity gives only 0.00333 m/s² of acceleration, and the pull is the spacecraft's mass times that: 1000 kg × 0.00333 m/s².",
+      "The acceleration is that small because the point is about 54.3 Earth radii from Earth's centre and the pull weakens as 1/distance²: 54.3² ≈ 2950 times weaker than the 9.8 m/s² at the surface.",
+      "We know the pull weakens as 1/distance² partly from Newton's own test on this very scale: the Moon's acceleration around its orbit (from its distance and its 27.3-day period) is about 1/3600 of g, and the Moon is about 60 Earth radii away (60² ≈ 3600).",
+      "That match told Newton that the force making apples fall and the force holding the Moon in orbit are the same force, weakening as 1/distance²; the same law applied to the Sun then reproduced Kepler's laws of the planets.",
+      "Modern measurements confirm the 1/distance² law from tens of micrometres in the laboratory to planetary orbits."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why would a body nudged off the balance point along the line drift away instead of coming back?",
+     "because": [
+      "Because after a nudge toward the Moon the Moon's pull exceeds Earth's, so the net pull points further toward the Moon (and after a nudge toward Earth, Earth's pull wins): the net pull always points away from the point, an unstable equilibrium, like a pencil balanced on its tip.",
+      "The Moon's pull wins after a nudge toward it because the nudge brings the Moon closer and Earth farther, so the Moon's pull grows while Earth's shrinks.",
+      "A pull grows when its planet gets closer because the pull goes as 1/distance².",
+      "We know it goes as 1/distance² from observation, starting with Newton's comparison of the Moon's orbit with falling bodies on Earth (the chain above).",
+      "Modern tests confirm the 1/distance² law from tens of micrometres in the laboratory to planetary orbits."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why does the real 'parking spot' near the Moon (the L1 point, about 326000 km from Earth) differ from our 346000 km?",
+     "because": [
+      "Because the real Earth and Moon are not held still: they circle their common centre of mass (inside Earth, 4670 km from its centre) about once every 27.3 days. A spacecraft that keeps its place relative to them must circle too, which needs a net pull toward that centre, on Earth's side, of about 0.0023 m/s² at L1; so Earth's pull must beat the Moon's, which happens only nearer Earth than the equal-pull point.",
+      "Circling needs a net pull toward the centre because, by Newton's second law, the net force points the same way as the acceleration, and moving in a circle is an acceleration toward the centre.",
+      "Moving in a circle is an acceleration toward the centre because the velocity keeps turning: each moment it changes by a small amount pointing at the centre, even though its size stays the same.",
+      "A velocity that only turns still counts as changing, because velocity has a direction as well as a size; a change in either is a change in velocity.",
+      "Acceleration is defined as the rate of change of that velocity, direction included."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    }
+   ],
+   "secs": 349
+  }
+ ],
+ "answer": "x=\\frac{d\\left(m_1-\\sqrt{m_1 m_2}\\right)}{m_1-m_2}=\\frac{\\sqrt{m_1}}{\\sqrt{m_1}+\\sqrt{m_2}}\\,d",
+ "official": "MIT's video sets the total pull to zero, solves the resulting quadratic and keeps the minus-sign root, x = d(m₁ − √(m₁m₂))/(m₁ − m₂), because it is the one between the planets. Our square-root form is algebraically identical; the build confirms both against a numerical root search and shows why the plus-sign root is not a balance point."
+}

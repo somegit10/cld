@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:25:18.934652+00:00",
+ "updated": "2026-12-17T16:43:15.272635+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -167,6 +167,14 @@
    "title": "How far does the branch sag under a bird?",
    "topic": "Simple harmonic motion: period to static sag",
    "course": "8.03",
+   "steps": 8
+  },
+  {
+   "slug": "22-gravity-balance-point",
+   "number": 22,
+   "title": "Where do two planets' pulls cancel?",
+   "topic": "Newton's law of gravitation and superposition",
+   "course": "8.01",
    "steps": 8
   }
  ]

@@ -25,12 +25,12 @@ How to use (the hourly job follows this):
 - [x] #13 week-1-kinematics/1-7-worked-example-derivatives-in-kinematics/
 - [x] #16 week-1-kinematics/2-3-worked-example-acceleration-from-position/
 - [x] #19 week-2-newtons-laws/ps-2-2-worked-example-pushing-stacked-blocks/
+- [x] #22 week-2-newtons-laws/5-2-worked-example-gravity-superposition/
 
 ## 8.01 Classical Mechanics (8.01SC Fall 2016)
 Base for short paths: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/
 ### Worked examples [official: answer is in the linked transcript PDF]
-- [ ] week-2-newtons-laws/ps-2-3-window-washer-problem/
-- [ ] week-2-newtons-laws/5-2-worked-example-gravity-superposition/
+- [ ] week-2-newtons-laws/ps-2-3-window-washer-problem/ | skipped: figure (rope/pulley geometry) not visible as text and MIT solution transcript PDF could not be fetched (run of 2026-12-17); retry when the transcript is reachable
 - [ ] week-3-circular-motion/10-3-worked-example-angular-position-from-angular-acceleration/
 - [ ] week-3-circular-motion/ps-3-1-worked-example-orbital-circular-motion/
 - [ ] week-4-drag-forces-constraints-and-continuous-systems/12-5-worked-example-2-blocks-and-2-pulleys/
