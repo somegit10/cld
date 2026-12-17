@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:28:48.227507+00:00",
+ "updated": "2026-12-17T11:24:01.021019+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -127,6 +127,14 @@
    "title": "A sprinter's start: from position to acceleration",
    "topic": "1D kinematics (derivatives)",
    "course": "8.01",
+   "steps": 8
+  },
+  {
+   "slug": "17-balancing-charge-on-a-line",
+   "number": 17,
+   "title": "Balancing a charge between two others",
+   "topic": "Coulomb's law, superposition and stability",
+   "course": "8.02",
    "steps": 8
   }
  ]
