@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:32:42.452806+00:00",
+ "updated": "2026-12-17T19:34:45.607777+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -192,6 +192,14 @@
    "topic": "Damped harmonic oscillator: heavy and light damping, Q",
    "course": "8.03",
    "steps": 8
+  },
+  {
+   "slug": "25-orbit-around-asteroid",
+   "number": 25,
+   "title": "A satellite circling an asteroid",
+   "topic": "Circular orbits: gravity, Kepler's third law, stationary orbits",
+   "course": "8.01",
+   "steps": 7
   }
  ]
 }
