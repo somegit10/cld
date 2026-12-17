@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Step by step: physics from MIT OCW, explained slowly</title>
+<meta name="description" content="Auto-playing, full-screen walkthroughs of MIT OpenCourseWare physics problems for absolute beginners: every step, what changes if you change it, and how to measure it.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--ink:#14161a;--dim:#5b6270;--line:#e3e1da;--acc:#e4002b;
+--hl:#ffe14d;--given:#cfe3ff;--given-ink:#0b4fb3;--unknown:#ffd6dc;--unknown-ink:#b0001f;--law:#d3f5dd;--law-ink:#0b7a35;--warn:#ffe2c2;--warn-ink:#9a4a00}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--given-ink)}
+h1,h2,.big{font-family:Archivo,"Atkinson Hyperlegible",sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.01em;line-height:1.05}
+</style>
+</head>
+<body>
+
+<style>
+#home{max-width:1240px;margin:auto;padding:40px 20px 60px}
+#home h1{font-size:clamp(36px,6vw,72px);margin:0 0 12px;border-top:10px solid var(--ink);padding-top:18px}
+#home h1 span{color:var(--acc)}
+#home p.lead{font-size:clamp(19px,2vw,24px);max-width:62ch;color:var(--dim);margin:0 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 30px;font-size:17px}
+.legend span{padding:2px 10px;border-radius:6px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.card{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:18px 20px;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink);outline:none}
+.card .n{grid-row:span 2;font:800 56px/1 Archivo,sans-serif;font-stretch:112%;color:var(--acc)}
+.card b{font-size:22px;line-height:1.2}
+.card small{color:var(--dim);font-size:16px}
+#updated{margin-top:26px;color:var(--dim);font-size:15px}
+</style>
+<section id="home">
+  <h1>Physics, one <span>reason</span> at a time</h1>
+  <p class="lead">Problems from MIT's Classical Mechanics course, worked out step by step for complete beginners. Each step plays by itself, full screen. After every step you'll see what would change if things were different, and other ways to measure the same thing.</p>
+  <div class="legend"><span style="background:var(--hl)">key idea</span><span style="background:var(--given);color:var(--given-ink)">what we know</span><span style="background:var(--unknown);color:var(--unknown-ink)">what we find</span><span style="background:var(--law);color:var(--law-ink)">rule we use</span><span style="background:var(--warn);color:var(--warn-ink)">watch out</span></div>
+  <div id="list"><p>Loading exercises…</p></div>
+  <p id="updated"></p>
+</section>
+
+<style>
+#stage{position:fixed;inset:0;background:var(--bg);display:none;grid-template-rows:auto auto 1fr;z-index:10}
+#stage.on{display:grid}
+#bar{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid var(--ink);flex-wrap:wrap}
+#bar .t{font-weight:700;font-size:17px;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 200px}
+#bar button,#bar select{height:44px;min-width:44px;border:2px solid var(--ink);background:#fff;border-radius:10px;padding:0 12px;font-size:17px}
+#bar button:focus-visible,#bar select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#play{background:var(--ink)!important;color:#fff;min-width:96px!important}
+#prog{height:8px;background:var(--line);position:relative}
+#prog i{position:absolute;inset:0 auto 0 0;background:var(--acc);width:0}
+#dots{display:flex;gap:4px;padding:0 16px;position:absolute;right:0;top:-18px}
+#view{overflow-y:auto;padding:clamp(18px,4vw,56px) clamp(16px,5vw,72px) 80px}
+#view .in{max-width:1300px;margin:auto}
+.kicker{font-size:18px;color:var(--dim);font-weight:700;margin:0 0 8px}
+#view h2{font-size:clamp(30px,4.6vw,58px);margin:0 0 24px}
+.say{font-size:clamp(24px,3.1vw,42px);line-height:1.35;max-width:38ch}
+.say .s{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s;display:inline}
+.say .s.on{opacity:1;transform:none}
+mark{background:none;color:inherit;padding:0 .12em;border-radius:.15em;background-image:linear-gradient(var(--c,var(--hl)),var(--c,var(--hl)));background-repeat:no-repeat;background-size:0% 100%;transition:background-size .9s ease-out}
+.s.on mark{background-size:100% 100%}
+mark.given{--c:var(--given);color:var(--given-ink)} mark.unknown{--c:var(--unknown);color:var(--unknown-ink)}
+mark.law{--c:var(--law);color:var(--law-ink)} mark.warn{--c:var(--warn);color:var(--warn-ink)}
+.math{font-size:clamp(22px,2.9vw,40px);margin:28px 0 6px;padding:18px 22px;border-left:8px solid var(--ink);background:#fff;overflow-x:auto;opacity:0;transform:scale(.97);transition:opacity .7s,transform .7s}
+.math.on{opacity:1;transform:none}
+.math .h-main{background:var(--hl);border-radius:4px;padding:0 3px}
+.math .h-given{background:var(--given);color:var(--given-ink);border-radius:4px;padding:0 3px}
+.math .h-unknown{background:var(--unknown);color:var(--unknown-ink);border-radius:4px;padding:0 3px}
+.math .h-law{background:var(--law);color:var(--law-ink);border-radius:4px;padding:0 3px}
+.note{font-size:clamp(17px,1.6vw,21px);color:var(--dim);margin:10px 0 0;opacity:0;transition:opacity .6s}
+.note.on{opacity:1}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:30px}
+.cols h3{font:800 clamp(20px,2vw,26px)/1.1 Archivo,sans-serif;font-stretch:112%;margin:0 0 12px;display:flex;gap:10px;align-items:center}
+.cols h3 i{font-style:normal;background:var(--ink);color:#fff;border-radius:8px;padding:2px 9px;font-size:.8em}
+.wi,.me{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:14px 18px;margin-bottom:12px;font-size:clamp(18px,1.75vw,23px);line-height:1.4;opacity:0;transform:translateX(-24px);transition:opacity .6s,transform .6s}
+.wi.on,.me.on{opacity:1;transform:none}
+.wi b{display:block;color:var(--acc);margin-bottom:2px}
+.me{border-style:dashed}
+.me::before{content:"↳ ";font-weight:700}
+.givens{display:grid;gap:10px;margin:22px 0;font-size:clamp(20px,2.2vw,30px)}
+.givens div{display:grid;grid-template-columns:4ch 1fr auto;gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}
+.givens b{color:var(--given-ink)}
+.src{font-size:16px;color:var(--dim);margin-top:24px}
+.nav2{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.nav2 button{height:52px;padding:0 22px;border-radius:12px;border:2px solid var(--ink);background:#fff;font-size:19px;font-weight:700}
+.nav2 button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+</style>
+<section id="stage" aria-live="polite">
+  <div id="bar">
+    <button id="home-b" title="All exercises (Esc)">☰</button>
+    <span class="t" id="ttl"></span>
+    <button id="prev" title="Previous step (←)">◀</button>
+    <button id="play" title="Play/pause (Space)">❚❚ Pause</button>
+    <button id="next" title="Next step (→)">▶</button>
+    <select id="spd" aria-label="Speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    <button id="fs" title="Full screen (F)">⛶</button>
+  </div>
+  <div id="prog"><i></i></div>
+  <div id="view"><div class="in" id="inner"></div></div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MACROS = {"\\hl":"\\htmlClass{h-main}{#1}","\\given":"\\htmlClass{h-given}{#1}","\\unknown":"\\htmlClass{h-unknown}{#1}","\\law":"\\htmlClass{h-law}{#1}"};
+const tex = s => { try { return katex.renderToString(s, {displayMode:true, throwOnError:false, macros:{...MACROS}, trust: c => c.command === '\\htmlClass'}); } catch { return esc(s); } };
+// [[text]] or [[text|kind]] -> <mark>
+const marks = s => esc(s).replace(/\[\[(.+?)(?:\|(given|unknown|law|warn))?\]\]/g, (_, t, k) => `<mark class="${k||''}">${t}</mark>`);
+const sentences = s => s.match(/[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g) || [s];
+const words = s => s.replace(/\[\[|\]\]|\|(given|unknown|law|warn)/g,'').split(/\s+/).filter(Boolean).length;
+
+let ex = null, idx = 0, steps = [], tl = [], clock = 0, total = 0, playing = true, speed = 1, last = 0, raf = 0;
+const READ = 2.6; // words per second at 1x, beginner pace
+
+function buildScreens(d) {
+  const s = [{ kind:'intro' }];
+  d.steps.forEach((st, i) => s.push({ kind:'step', st, i }));
+  s.push({ kind:'end' });
+  return s;
+}
+
+// Render one screen and build its reveal timeline: [{el, t}]
+function render() {
+  const sc = steps[idx], inner = $('inner'); tl = []; clock = 0;
+  $('view').scrollTop = 0;
+  let t = 0.4;
+  const add = (el, dur) => { tl.push({ el, t }); t += dur; };
+  if (sc.kind === 'intro') {
+    inner.innerHTML = `<p class="kicker">Exercise ${ex.number} · ${esc(ex.topic)}</p><h2>${esc(ex.title)}</h2>
+      <div class="say" id="sy"></div>
+      <div class="givens">${ex.givens.map(g => `<div class="s"><b>${esc(g.sym)}</b><span>${esc(g.meaning)}</span><span>${esc(g.value)}</span></div>`).join('')}</div>
+      <p class="src">Based on <a href="${esc(ex.source.url)}" target="_blank" rel="noopener">${esc(ex.source.title)}</a>. ${esc(ex.source.credit)}</p>`;
+    fillSay($('sy'), ex.problem, add);
+    inner.querySelectorAll('.givens .s').forEach(el => { el.style.transition = 'opacity .6s'; el.style.opacity = 0; add(el, 1.6); });
+    t += 2;
+  } else if (sc.kind === 'step') {
+    const st = sc.st;
+    inner.innerHTML = `<p class="kicker">Step ${sc.i + 1} of ${ex.steps.length}</p><h2>${esc(st.title)}</h2>
+      <div class="say" id="sy"></div>
+      ${st.math ? `<div class="math" id="mt">${tex(st.math)}</div>` : ''}
+      ${st.note ? `<p class="note" id="nt">${marks(st.note)}</p>` : ''}
+      <div class="cols">
+        ${st.whatIf.length ? `<div><h3><i>?</i> What if it were different</h3>${st.whatIf.map(w => `<div class="wi"><b>${marks(w.change)}</b>${marks(w.effect)}</div>`).join('')}</div>` : ''}
+        ${st.measure.length ? `<div><h3><i>⌖</i> Ways to measure this</h3>${st.measure.map(m => `<div class="me">${marks(m)}</div>`).join('')}</div>` : ''}
+      </div>`;
+    fillSay($('sy'), st.say, add);
+    if (st.math) add($('mt'), 3.5);
+    if (st.note) add($('nt'), words(st.note) / READ + 1);
+    inner.querySelectorAll('.wi').forEach((el, i) => add(el, words(st.whatIf[i].change + ' ' + st.whatIf[i].effect) / READ + 1.2));
+    inner.querySelectorAll('.me').forEach((el, i) => add(el, words(st.measure[i]) / READ + 1));
+    t += 2.5;
+  } else {
+    const n = ex.number, nextEx = list.find(e => e.number === n + 1);
+    inner.innerHTML = `<p class="kicker">Exercise ${n} · result</p><h2>What we found</h2>
+      <div class="math" id="mt">${tex(ex.answer)}</div>
+      <p class="say" id="sy"></p>
+      <div class="nav2"><button id="again">↺ Watch again</button>${nextEx ? `<button class="go" id="nx">Next: ${esc(nextEx.title)} →</button>` : ''}<button id="hm">All exercises</button></div>`;
+    add($('mt'), 2);
+    fillSay($('sy'), 'Compared with MIT\u2019s worked solution: ' + ex.official, add);
+    $('again').onclick = () => go(0);
+    $('hm').onclick = home;
+    if (nextEx) $('nx').onclick = () => open(nextEx.slug);
+    t += 4;
+  }
+  total = t;
+  paint();
+}
+
+function fillSay(el, text, add) {
+  el.innerHTML = sentences(text).map(s => `<span class="s">${marks(s)}</span>`).join(' ');
+  el.querySelectorAll('.s').forEach((sp, i, all) => add(sp, words(sentences(text)[i]) / READ + 0.6));
+}
+
+function paint() {
+  for (const { el, t } of tl) el.classList.toggle('on', clock >= t), el.style.opacity !== '' && clock >= t && (el.style.opacity = 1);
+  $('prog').firstElementChild.style.width = Math.min(100, clock / total * 100) + '%';
+  // keep the newest revealed item in view
+  const shown = tl.filter(x => clock >= x.t).pop();
+  if (shown && shown.el !== paint.lastEl) { paint.lastEl = shown.el; const r = shown.el.getBoundingClientRect(); if (r.bottom > innerHeight - 40) shown.el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' }); }
+}
+
+function tick(now) {
+  const dt = last ? Math.min((now - last) / 1000, .2) : 0; last = now;
+  if (playing) {
+    clock += dt * speed;
+    if (clock >= total) { if (idx < steps.length - 1) { go(idx + 1); } else { setPlay(false); clock = total; } }
+    paint();
+  }
+  raf = requestAnimationFrame(tick);
+}
+
+function go(i) { idx = Math.max(0, Math.min(steps.length - 1, i)); render(); history.replaceState(null, '', '#' + ex.slug + (idx ? '-' + idx : '')); }
+function setPlay(v) { playing = v; $('play').textContent = v ? '❚❚ Pause' : '▶ Play'; }
+function skipOrNext() { go(idx + 1); }
+window.__revealAll = () => { setPlay(false); clock = total; paint(); };
+
+let list = [];
+// #<slug> or #<slug>-<screen> opens an exercise at that screen
+function route() {
+  const h = location.hash.slice(1), hit = list.find(e => h === e.slug || h.startsWith(e.slug + '-'));
+  if (!hit) return;
+  const at = +(h.slice(hit.slug.length + 1)) || 0;
+  if (ex && ex.slug === hit.slug && $('stage').classList.contains('on')) { if (at !== idx) { idx = at; render(); } return; }
+  open(hit.slug, at);
+}
+async function open(slug, at = 0) {
+  const r = await fetch(`data/${slug}.json`, { cache: 'no-store' });
+  ex = await r.json(); steps = buildScreens(ex);
+  $('ttl').textContent = `${ex.number}. ${ex.title}`;
+  $('stage').classList.add('on'); document.body.style.overflow = 'hidden';
+  setPlay(true); go(at);
+  if (!raf) raf = requestAnimationFrame(tick);
+}
+function home() { $('stage').classList.remove('on'); document.body.style.overflow = ''; setPlay(false); history.replaceState(null, '', location.pathname); }
+
+$('play').onclick = () => setPlay(!playing);
+$('prev').onclick = () => go(idx - 1);
+$('next').onclick = skipOrNext;
+$('home-b').onclick = home;
+$('spd').onchange = e => { speed = +e.target.value; try { localStorage.setItem('spd', speed); } catch {} };
+try { const s = localStorage.getItem('spd'); if (s) { speed = +s; $('spd').value = s; } } catch {}
+$('fs').onclick = () => { const d = document; (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen?.())?.catch?.(() => {}); };
+addEventListener('keydown', e => {
+  if (!$('stage').classList.contains('on')) return;
+  if (e.code === 'Space') { e.preventDefault(); setPlay(!playing); }
+  else if (e.key === 'ArrowRight') skipOrNext();
+  else if (e.key === 'ArrowLeft') go(idx - 1);
+  else if (e.key.toLowerCase() === 'f') $('fs').click();
+  else if (e.key === 'Escape' && !document.fullscreenElement) home();
+});
+
+fetch('data/index.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  list = d.exercises;
+  $('list').innerHTML = list.map(e => `<button class="card" data-s="${esc(e.slug)}"><span class="n">${e.number}</span><b>${esc(e.title)}</b><small>${esc(e.topic)} · ${e.steps} steps</small></button>`).join('');
+  $('list').onclick = e => { const b = e.target.closest('.card'); if (b) open(b.dataset.s); };
+  $('updated').textContent = `${list.length} exercises · last updated ${new Date(d.updated).toLocaleString()}`;
+  route();
+  addEventListener('hashchange', route);
+}).catch(() => { $('list').innerHTML = '<p>Could not load exercises.</p>'; });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+ "slug": "05-banked-turn",
+ "number": 5,
+ "title": "The banked icy turn",
+ "topic": "Circular motion",
+ "source": {
+  "title": "11.2 Worked Example: Car on a Banked Turn",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/11-2-worked-example-car-on-a-banked-turn/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A car of mass m drives round a curve of radius r whose road surface is tilted (banked) at angle φ. The road is covered in ice, so there is no friction at all. At what speed can the car round the curve without sliding up or down the bank?",
+ "givens": [
+  {
+   "sym": "r",
+   "meaning": "radius of the curve",
+   "value": "50 m (our example)"
+  },
+  {
+   "sym": "φ",
+   "meaning": "bank angle of the road",
+   "value": "15° (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "mass of the car",
+   "value": "1200 kg (our example; it cancels)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravitational acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Picture the motion: a horizontal circle",
+   "say": "The car goes round a curve of [[radius r = 50 m|given]], staying at the same height. So it moves on a [[flat, horizontal circle]]. Anything moving on a circle at steady speed is [[accelerating toward the centre|law]], with size v²/r, even though its speed never changes, because the [[direction]] of its velocity keeps turning. That centre is level with the car, so the acceleration is [[horizontal]], not along the tilted road.",
+   "math": "\\law{a_\\text{centre} = \\dfrac{v^2}{r}} \\quad \\text{(horizontal, pointing at the centre)}",
+   "whatIf": [
+    {
+     "change": "If the road were straight (r → ∞)",
+     "effect": "v²/r → 0: no sideways acceleration is needed, so no sideways force is needed either. Ice would not be a problem."
+    },
+    {
+     "change": "If the car went 22.9 m/s (double the speed we will find) on the same curve",
+     "effect": "the needed acceleration would be 4 times bigger: 10.5 m/s² instead of 2.63 m/s², because v is squared."
+    },
+    {
+     "change": "If r were halved to 25 m at the same speed",
+     "effect": "the needed acceleration would double to 5.25 m/s². Tight curves need more inward push."
+    }
+   ],
+   "measure": [
+    "Get r from a map: trace the curve and fit a circle; its radius is r.",
+    "On a FLAT road, a phone lying flat in the car reads v²/r on its sideways axis. (On this bank, a phone lying on the tilted floor would read about 0 sideways at the design speed: the road's push is straight 'up' through the seat.)",
+    "Measure the chord length C across the curve and the bulge height h in the middle: r = C²/(8h) + h/2."
+   ],
+   "note": "We treat the car as a point and the speed as steady, as MIT does.",
+   "secs": 114
+  },
+  {
+   "title": "List every force: only two",
+   "say": "Two things touch or pull the car. [[Gravity|given]] pulls straight down with mg = 1200 × 9.8 = [[11760 N]] (our 1200 kg car). The road pushes with the [[normal force N|unknown]], which always points [[perpendicular to the road surface]], so it is tilted toward the centre by the bank angle [[φ = 15°|given]]. The road is [[icy|warn]], so there is [[no friction]]: nothing pushes along the road surface.",
+   "math": "\\text{forces: } \\given{m g}\\ (\\text{down}),\\quad \\unknown{N}\\ (\\perp \\text{ road, tilted } \\given{\\varphi} \\text{ from vertical})",
+   "whatIf": [
+    {
+     "change": "If the road had friction",
+     "effect": "a third force along the road surface would appear, and the car could go round at a whole range of speeds, not just one. Ice removes that freedom."
+    },
+    {
+     "change": "If the road were flat (φ = 0)",
+     "effect": "N would point straight up. Then neither force has any horizontal part, so nothing could pull the car toward the centre: on flat ice it cannot turn at all."
+    },
+    {
+     "change": "If the bank were steeper, φ = 30°",
+     "effect": "N would lean 30° from vertical instead of 15°, giving a bigger horizontal share."
+    }
+   ],
+   "measure": [
+    "Weigh the car on a truck scale (a weighbridge) to get mg.",
+    "Measure φ with a phone's inclinometer app laid on the road surface.",
+    "Use a 1 m spirit level held level, and measure the gap down to the road at its far end: tan φ = gap ÷ 1 m."
+   ],
+   "note": "Why is N tilted by exactly φ from vertical? The road is tilted φ from horizontal, and N is at 90° to the road, so it is tilted φ from vertical.",
+   "secs": 100
+  },
+  {
+   "title": "Choose axes that match the acceleration",
+   "say": "We choose one axis [[horizontal, pointing at the centre (radial)|law]] and one [[vertical]]. The reason: the acceleration is entirely horizontal, so along the radial axis it is v²/r and along the vertical axis it is [[exactly zero]]. Many beginners tilt their axes along the slope, as for a block on a ramp. That is [[not wrong|warn]], but then the acceleration has parts along both tilted axes and the algebra gets messier.",
+   "math": "\\hat{r}: \\text{ horizontal, toward centre}, \\quad \\hat{z}: \\text{ up}, \\qquad a_r = \\tfrac{v^2}{r},\\ a_z = 0",
+   "whatIf": [
+    {
+     "change": "If we used axes along and perpendicular to the slope",
+     "effect": "the acceleration 2.63 m/s² would split into 2.54 m/s² along the slope and 0.68 m/s² perpendicular to the slope. Both equations would carry v²/r. The last step shows it still works."
+    },
+    {
+     "change": "If we pointed the radial axis outward instead of inward",
+     "effect": "every radial quantity would flip sign: the acceleration would be −v²/r and N's horizontal part −N sin φ. The final speed would be exactly the same."
+    }
+   ],
+   "measure": [
+    "Hang a plumb line (a weight on a string) from a post beside the road: it shows true vertical. (One hanging inside the car while it turns at the design speed would hang perpendicular to the road, tilted by φ, so it can't be used for this.)",
+    "The centre direction is perpendicular to the road's edge line, seen from above on a map.",
+    "Mark the centre of the curve on a map and draw a line to the car: that is the radial direction."
+   ],
+   "note": "",
+   "secs": 109
+  },
+  {
+   "title": "Split the normal force into its two parts",
+   "say": "N leans 15° from vertical toward the centre. Draw a right triangle with N as the long side: the side next to the 15° angle is vertical and equals [[N cos φ]]; the side opposite the angle is horizontal and equals [[N sin φ]]. Numbers: cos 15° = 0.9659 and sin 15° = 0.2588, so the upward part is [[96.6%]] of N and the inward part is [[25.9%]] of N. These don't add to 100%: the parts are at right angles, so it is their squares that add up (0.9659² + 0.2588² = 1).",
+   "math": "N_z = \\unknown{N}\\cos\\given{\\varphi}, \\qquad N_r = \\unknown{N}\\sin\\given{\\varphi}",
+   "whatIf": [
+    {
+     "change": "If φ were 45°",
+     "effect": "sin and cos are equal (0.707), so N would push up and inward equally hard."
+    },
+    {
+     "change": "If φ were 0°",
+     "effect": "sin 0° = 0: the horizontal part vanishes. This is why a flat icy curve can't be taken at any speed."
+    },
+    {
+     "change": "If we mixed up sin and cos",
+     "effect": "we would claim 96.6% of N points inward on a gentle 15° bank. Sanity test: a nearly flat road should give almost no inward push, so the inward part must be the one with sin."
+    }
+   ],
+   "measure": [
+    "A protractor on a scale drawing of the force arrows.",
+    "A phone inclinometer gives φ; then sin φ and cos φ come from a calculator.",
+    "Lean a ruler at φ from vertical and measure how far its top sits sideways and how far up from its bottom end: as fractions of the ruler length these are sin φ and cos φ."
+   ],
+   "note": "",
+   "secs": 114
+  },
+  {
+   "title": "Vertical: up and down must balance",
+   "say": "The car does not rise or sink, so its vertical acceleration is [[zero|given]]. Newton's second law vertically: (N cos φ) up minus (mg) down = m × 0. So N cos φ = mg, giving [[N = mg / cos φ = 12170 N|unknown]]. That is [[3.5% more|warn]] than the car's weight: the road has to push harder than on a flat road, because only part of its push points up.",
+   "math": "\\unknown{N}\\cos\\varphi - m g = 0 \\;\\Rightarrow\\; \\hl{N = \\frac{m g}{\\cos\\varphi}} = 12170\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If φ were 30°",
+     "effect": "N = mg/cos 30° = 13580 N, which is 15.5% above the weight."
+    },
+    {
+     "change": "If the road were flat (φ = 0)",
+     "effect": "N = mg = 11760 N exactly, as when parked."
+    },
+    {
+     "change": "If the car were twice as heavy (2400 kg)",
+     "effect": "N would double to 24350 N. N is proportional to m."
+    }
+   ],
+   "measure": [
+    "Load cells (force sensors) under the tyres on a test track read N directly.",
+    "A passenger sitting on a bathroom scale would read about 3.5% more than at rest, since the seat pushes harder too.",
+    "Suspension-height sensors: the springs compress more when N is larger (spring force = stiffness × compression)."
+   ],
+   "note": "This uses the vertical acceleration being zero, which is true only while the car stays at the same height on the bank.",
+   "secs": 84
+  },
+  {
+   "title": "Radial: the inward push supplies the turning",
+   "say": "Along the radial axis the acceleration is v²/r toward the centre. The only force with a part in that direction is [[N sin φ|law]] (gravity is vertical, so it has no radial part). Newton's second law: N sin φ = m v²/r. With our N, the inward push is 12170 × 0.2588 = [[3151 N]]. That one number decides how fast the car can go.",
+   "math": "\\law{\\sum F_r = m a_r}: \\quad \\unknown{N}\\sin\\varphi = m\\,\\frac{\\unknown{v}^2}{r}",
+   "whatIf": [
+    {
+     "change": "If we forgot that N also has to hold the car up",
+     "effect": "we might think any speed works by choosing N. But step 5 already fixed N = mg/cos φ, so the inward push is fixed too."
+    },
+    {
+     "change": "If the car were twice as heavy",
+     "effect": "the inward push doubles to 6302 N, but m v²/r also doubles. The two sides grow together."
+    },
+    {
+     "change": "If the road were flat",
+     "effect": "sin 0 = 0, so the left side is 0, and the only solution is v = 0."
+    }
+   ],
+   "measure": [
+    "An accelerometer held with its axis truly horizontal (levelled, not tilted with the car) reads v²/r; times the mass that is the net inward force. A phone lying on the tilted floor would instead read about 0 sideways here.",
+    "On a test rig, a force sensor mounted parallel to the ground under the wheel reads the horizontal part of N.",
+    "Compute it from the measured speed: m v²/r with a speed from GPS and r from a map."
+   ],
+   "note": "",
+   "secs": 107
+  },
+  {
+   "title": "Divide the two equations: the mass disappears",
+   "say": "Dividing the radial equation by the vertical one cancels [[N]] (unknown) and [[m]] together: sin φ / cos φ = (v²/r) / g, so [[tan φ = v²/(r g)|law]]. Solving: v = √(r g tan φ) = √(50 × 9.8 × 0.2679) = [[11.46 m/s|unknown]], about [[41.3 km/h]].",
+   "math": "\\frac{N\\sin\\varphi}{N\\cos\\varphi} = \\frac{m v^2/r}{m g} \\;\\Rightarrow\\; \\hl{\\unknown{v} = \\sqrt{r\\,g\\tan\\varphi}} = 11.46\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If r were doubled to 100 m",
+     "effect": "v grows by √2 to 16.2 m/s (58.3 km/h), not double, because r sits inside a square root."
+    },
+    {
+     "change": "If φ were 30° or 45°",
+     "effect": "v = 16.82 m/s or 22.14 m/s. Steeper banks allow faster safe speeds. With φ = 5° it would be only 6.55 m/s."
+    },
+    {
+     "change": "If the mass changed to any value",
+     "effect": "v stays 11.46 m/s. A truck and a bicycle need the same speed on this icy bank. On the Moon (g = 1.62 m/s²) it would be 4.66 m/s."
+    }
+   ],
+   "measure": [
+    "Drive round on a test track at the speed where the car neither drifts up nor down, and read the speedometer.",
+    "Time one full lap of the circle: v = 2πr ÷ lap time.",
+    "Use a radar gun aimed along the car's direction of travel (from a point ahead of it on the curve's tangent). Not from the centre: there the car moves across the line of sight and the radar would read about 0."
+   ],
+   "note": "This single speed works only on perfectly frictionless ice. With grip, a band of speeds around it is safe.",
+   "secs": 101
+  },
+  {
+   "title": "Too fast or too slow: which way does it slide?",
+   "say": "At the special speed the tilted push gives exactly the inward force needed. At [[15 m/s|warn]] the turn needs m v²/r = 5400 N inward, but the push that also holds the car up gives only 3151 N: not enough, so the car [[slides up the bank|warn]] (outward). At [[8 m/s|warn]] only 1536 N is needed, so the extra pushes it [[down the bank|warn]] (inward).",
+   "math": "v > \\sqrt{r g\\tan\\varphi}:\\ \\text{up the bank}, \\qquad v < \\sqrt{r g\\tan\\varphi}:\\ \\text{down the bank}",
+   "whatIf": [
+    {
+     "change": "At 15 m/s, simulated on the frictionless bank for 4 s",
+     "effect": "the car drifts outward; within those 4 s it climbs as much as 2.8 m higher up the bank."
+    },
+    {
+     "change": "At 8 m/s, simulated the same way",
+     "effect": "it drifts inward; within those 4 s it sinks as much as 2.4 m lower down the bank."
+    },
+    {
+     "change": "If the car were parked (v = 0)",
+     "effect": "it would slide straight down the icy bank, like a block on a frictionless ramp."
+    }
+   ],
+   "measure": [
+    "Watch the tyre track on snow: a line drifting toward the outer edge means too fast.",
+    "Mark the car's height on the bank with stakes and film it.",
+    "Compare the speedometer reading with √(r g tan φ) computed from map and inclinometer."
+   ],
+   "note": "The simulation treats the car as a sliding point on a frictionless cone-shaped surface; a real car would also have tyre and steering effects.",
+   "secs": 88
+  },
+  {
+   "title": "Check with tilted axes: same answer",
+   "say": "Now redo it with axes along the slope and perpendicular to it. The outer edge is higher, so 'down the slope' points [[toward the centre and down]]. Along that direction only gravity has a part, mg sin φ (N is perpendicular to the road). The acceleration's part along it is (v²/r) cos φ. So mg sin φ = m (v²/r) cos φ, which again gives [[tan φ = v²/(r g)|law]] and v = [[11.46 m/s]]. Perpendicular to the road: N − mg cos φ = m (v²/r) sin φ, giving N = [[12170 N]]. [[Identical|given]].",
+   "math": "m g\\sin\\varphi = m\\frac{v^2}{r}\\cos\\varphi \\;\\Rightarrow\\; v=11.46\\ \\text{m/s}; \\quad N = mg\\cos\\varphi + m\\frac{v^2}{r}\\sin\\varphi = 12170\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If we used tilted axes but set the acceleration to zero along the slope",
+     "effect": "we'd conclude mg sin φ = 0, i.e. no bank at all. That's the classic mistake: the car does accelerate, toward the centre, which has a part along the slope."
+    },
+    {
+     "change": "If we used tilted axes and forgot the acceleration's part into the slope",
+     "effect": "we'd get N = mg cos φ = 11360 N instead of 12170 N, 6.7% too small."
+    }
+   ],
+   "measure": [
+    "Draw both axis sets on the same force diagram and compare the projections with a protractor.",
+    "Check numerically: the two methods must give the same v to every digit, as they do here.",
+    "Sanity limit: at φ = 0 both methods give v = 0 and N = mg."
+   ],
+   "note": "Choice of axes never changes the physics; it only changes how much algebra you do.",
+   "secs": 103
+  }
+ ],
+ "answer": "v = \\sqrt{r\\,g\\tan\\varphi} = 11.46\\ \\text{m/s}\\ (\\approx 41.3\\ \\text{km/h}), \\quad N = \\frac{mg}{\\cos\\varphi}",
+ "official": "MIT also uses horizontal-radial and vertical axes and reaches v = √(r g tan φ), with faster cars sliding up and slower ones sliding down; our 11.5 m/s is that formula with our example numbers, confirmed by tilted axes and by a numerical simulation."
+}

@@ -1,0 +1,217 @@
+{
+ "slug": "03-car-and-bike",
+ "number": 3,
+ "title": "Car and bike at the light",
+ "topic": "1D kinematics, two objects",
+ "source": {
+  "title": "PS.1.5 Worked Example: Pedestrian and Bike at Intersection",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-5-worked-example-pedestrian-and-bike-at-intersection/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "When a light turns green, a car starts from rest and speeds up with acceleration b₁ for a time t₁, then holds its speed. At that same moment a cyclist rolls past the light at speed v₀ in the same direction and brakes steadily, coming to a stop exactly beside the car. How hard did the cyclist brake (b₂)?",
+ "givens": [
+  {
+   "sym": "b₁",
+   "meaning": "car's acceleration",
+   "value": "2 m/s²"
+  },
+  {
+   "sym": "t₁",
+   "meaning": "how long the car accelerates",
+   "value": "1 s"
+  },
+  {
+   "sym": "v₀",
+   "meaning": "cyclist's speed at the light",
+   "value": "3 m/s"
+  }
+ ],
+ "steps": [
+  {
+   "title": "One road, one origin, one clock",
+   "say": "Both the car and the cyclist move along the same straight road, so one [[x-axis]] is enough. Put [[x = 0|given]] at the traffic light, call the direction they travel [[positive|law]], and start the clock [[t = 0|given]] when the light turns green. With this choice both start at x = 0, which makes the algebra short.",
+   "math": "x_1(0) = x_2(0) = \\given{0}, \\qquad \\text{positive} = \\text{direction of travel}",
+   "whatIf": [
+    {
+     "change": "If we put x = 0 at the place where they finally meet",
+     "effect": "both would start at x = −3 m; every position shifts by 3 m but the answer for b₂ stays 1.5 m/s²."
+    },
+    {
+     "change": "If we started the clock 1 s before the light turned green",
+     "effect": "every time would gain 1 s, the car would start moving at t = 1 s, and every formula would need (t − 1) in place of t. Same physics, messier algebra."
+    }
+   ],
+   "measure": [
+    "Chalk mark at the stop line as the zero.",
+    "Phone video with the light in view: the frame where it turns green is t = 0.",
+    "Measuring wheel rolled along the road from the stop line."
+   ],
+   "note": "Car = object 1, cyclist = object 2. Both are treated as points moving in one line.",
+   "secs": 82
+  },
+  {
+   "title": "Cyclist: speed drops by b₂ every second",
+   "say": "The cyclist passes the light at [[v₀ = 3 m/s|given]] and brakes with a steady deceleration [[b₂|unknown]]. 'Deceleration b₂' means the speed falls by b₂ each second, so v₂ = v₀ − b₂t. The bike stops when this hits zero: [[t₂ = v₀ / b₂|unknown]]. (With the answer we'll find, b₂ = 1.5 m/s², that is 3 ÷ 1.5 = 2 s.)",
+   "math": "v_2(t) = \\given{v_0} - \\unknown{b_2}\\,t, \\qquad v_2(t_2)=0 \\Rightarrow \\hl{t_2 = \\frac{v_0}{b_2}}",
+   "whatIf": [
+    {
+     "change": "If the cyclist braked twice as hard (b₂ = 3 m/s²)",
+     "effect": "it would stop after 1 s instead of 2 s."
+    },
+    {
+     "change": "If we wrote +b₂t by mistake",
+     "effect": "the formula would say the bike speeds up to 6 m/s after 2 s and never stops. Braking means the acceleration points against the motion: negative here."
+    }
+   ],
+   "measure": [
+    "Bike computer (wheel magnet sensor) logging speed every second; the slope of the speed graph is −b₂.",
+    "Phone accelerometer strapped to the handlebars.",
+    "Time how long braking lasts and divide the starting speed by it."
+   ],
+   "note": "",
+   "secs": 73
+  },
+  {
+   "title": "Cyclist: how far it goes before stopping",
+   "say": "Distance is the [[area under the speed-time graph]]. While braking the graph is a straight line falling from v₀ to 0 over time t₂: a [[triangle]] with area ½·v₀·t₂. Using t₂ = v₀/b₂ that becomes [[v₀² / (2b₂)]]. The general position is x₂ = v₀t − ½b₂t².",
+   "math": "x_2(t) = v_0 t - \\tfrac12 b_2 t^2, \\qquad \\hl{x_2(t_2) = \\frac{v_0^2}{2\\,b_2}}",
+   "whatIf": [
+    {
+     "change": "If v₀ were doubled to 6 m/s with the same b₂ = 1.5 m/s²",
+     "effect": "the stopping distance would grow four times, from 3 m to 12 m, because speed appears squared."
+    },
+    {
+     "change": "If b₂ were 3 m/s²",
+     "effect": "the stopping distance would halve to 1.5 m."
+    }
+   ],
+   "measure": [
+    "Tape-measure from the stop line to where the bike stands still.",
+    "Count bike wheel turns and multiply by the wheel's circumference.",
+    "GPS track from a phone on the bike (rough at these short distances)."
+   ],
+   "note": "",
+   "secs": 61
+  },
+  {
+   "title": "Car, phase 1: speeding up from rest",
+   "say": "The car starts [[at rest|given]] and speeds up with [[b₁ = 2 m/s²|given]] until [[t₁ = 1 s|given]]. Its speed is b₁t; its distance is the triangle area ½b₁t². At t₁ it is moving at b₁t₁ = [[2 m/s]] and has gone [[1 m]].",
+   "math": "v_1 = b_1 t, \\quad x_1 = \\tfrac12 b_1 t^2 \\quad (0\\le t\\le t_1) \\qquad x_1(t_1) = 1\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the car accelerated for 2 s instead of 1 s",
+     "effect": "it would reach 4 m/s and cover 4 m in that phase: twice the time, four times the distance."
+    },
+    {
+     "change": "If b₁ were 4 m/s²",
+     "effect": "at t₁ the car would be at 2 m and moving at 4 m/s: both doubled."
+    }
+   ],
+   "measure": [
+    "Phone accelerometer on the dashboard reads b₁ directly.",
+    "Speedometer reading at t₁ divided by t₁.",
+    "Video of the car passing road marks: distance vs time should fit a parabola."
+   ],
+   "note": "",
+   "secs": 60
+  },
+  {
+   "title": "Car, phase 2: cruising at constant speed",
+   "say": "After t₁ there is [[no acceleration|given]], so the car keeps the 2 m/s it had. Its position is where it was at t₁, plus that speed times the extra time (t − t₁). Expanding gives [[x₁ = b₁t₁t − ½b₁t₁²]].",
+   "math": "x_1(t) = \\tfrac12 b_1 t_1^2 + b_1 t_1\\,(t - t_1) = \\hl{b_1 t_1\\,t - \\tfrac12 b_1 t_1^2} \\quad (t \\ge t_1)",
+   "whatIf": [
+    {
+     "change": "If we forgot the ½b₁t₁² starting distance",
+     "effect": "we'd say the car is at 2 m at t = 2 s instead of 3 m: wrong by the 1 m covered in phase 1."
+    },
+    {
+     "change": "If we used phase-1's formula ½b₁t² after t₁",
+     "effect": "at t = 2 s we'd get 4 m instead of 3 m, because the car would wrongly keep speeding up."
+    }
+   ],
+   "measure": [
+    "Cruise control plus speedometer confirms the speed is constant.",
+    "Equal road-mark spacings passed in equal times on video.",
+    "Odometer difference between two times."
+   ],
+   "note": "We assume the meeting happens in this phase (t₂ ≥ t₁). We must check this at the end.",
+   "secs": 61
+  },
+  {
+   "title": "The meeting condition: same place when the bike stops",
+   "say": "The problem says the bike [[stops exactly where the car is at that moment]]. So at t = t₂: x₁(t₂) = x₂(t₂). Put in t₂ = v₀/b₂ and the stopping distance, multiply both sides by 2b₂ to clear fractions, and solve for b₂.",
+   "math": "b_1t_1\\frac{v_0}{b_2} - \\tfrac12 b_1t_1^2 = \\frac{v_0^2}{2b_2} \\;\\Rightarrow\\; \\unknown{b_2} = \\frac{2b_1t_1v_0 - v_0^2}{b_1 t_1^2}",
+   "whatIf": [
+    {
+     "change": "If the condition were only 'same place' without 'at that moment'",
+     "effect": "almost any b₂ would work, because the car eventually drives past wherever the bike stops. The time condition is what pins down a single answer."
+    },
+    {
+     "change": "If t₁ were 1.2 s (with v₀ = 3 m/s)",
+     "effect": "b₂ = (2·2·1.2·3 − 9) ÷ (2·1.44) = 1.875 m/s²: the cyclist must brake harder and stop sooner (t₂ = 1.6 s, at 2.4 m), because the car, accelerating longer, is going faster after t = 1 s and so reaches every point beyond 1 m sooner."
+    }
+   ],
+   "measure": [
+    "Photograph the moment the bike stops: is the car's front bumper level with the bike?",
+    "Two people with stopwatches, one stopping when the bike halts, one when the car passes that point; the times must match.",
+    "Overhead drone video giving both positions at once."
+   ],
+   "note": "",
+   "secs": 86
+  },
+  {
+   "title": "Put in the numbers",
+   "say": "b₂ = (2·2·1·3 − 3²) ÷ (2·1²) = (12 − 9) ÷ 2 = [[1.5 m/s²|unknown]]. The bike stops at t₂ = 3 ÷ 1.5 = [[2 s]], and both are at [[x = 3 m]]. Check: the bike travels 3²/(2·1.5) = 3 m; the car travels 1 m + 2·(2−1) = 3 m. ✓",
+   "math": "\\unknown{b_2} = 1.5\\ \\text{m/s}^2, \\quad t_2 = 2\\ \\text{s}, \\quad x = 3\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "Is our assumption t₂ ≥ t₁ true?",
+     "effect": "Yes: t₂ = 2 s ≥ t₁ = 1 s, so using the cruising formula was allowed."
+    },
+    {
+     "change": "Did they meet earlier by accident?",
+     "effect": "No. At t = 1 s the bike is still 1.25 m ahead; the gap only closes to zero at t₂. At that instant the car is doing 2 m/s and passes the stopped bike."
+    },
+    {
+     "change": "If the cyclist used b₂ = 3 m/s² instead",
+     "effect": "it would stop at 1.5 m at t = 1 s, while the car is only at 1 m: no meeting at the stop."
+    }
+   ],
+   "measure": [
+    "Repeat the test with a bike computer and a dashcam, and compare the measured deceleration with 1.5 m/s².",
+    "Mark the stop point and the car's position at the same video frame.",
+    "Compute b₂ from a measured stopping distance: v₀²/(2·distance)."
+   ],
+   "note": "",
+   "secs": 91
+  },
+  {
+   "title": "When does an answer exist?",
+   "say": "The top of the fraction, v₀(2b₁t₁ − v₀), must be [[positive|warn]], so we need v₀ < 2b₁t₁ = 4 m/s. Our assumption t₂ ≥ t₁ also needs v₀ ≥ b₁t₁ = 2 m/s. So the formula is valid for [[2 ≤ v₀ < 4 m/s|warn]]. For a slower cyclist the meeting happens while the car is still accelerating, and the answer changes to b₂ = b₁.",
+   "math": "b_1t_1 \\le v_0 < 2b_1t_1 \\;\\Longleftrightarrow\\; 2\\le v_0 < 4\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If v₀ = 3.5 m/s",
+     "effect": "b₂ = 0.875 m/s², the bike stops at t₂ = 4 s at x = 7 m; still valid (t₂ ≥ 1 s)."
+    },
+    {
+     "change": "If v₀ = 4 m/s",
+     "effect": "the top of the fraction becomes 2·2·1·4 − 16 = 0, so b₂ = 0: the cyclist would never stop. No physical answer. Any faster and b₂ comes out negative (speeding up), also impossible."
+    },
+    {
+     "change": "If v₀ = 1 m/s",
+     "effect": "the cruising formula would give t₂ < t₁, breaking our assumption. Redoing it with the car still accelerating gives b₂ = b₁ = 2 m/s², stopping at t₂ = 0.5 s at x = 0.25 m."
+    }
+   ],
+   "measure": [
+    "Run the scenario at several cyclist speeds and record whether a stop-and-meet is possible.",
+    "Plot v₀ against measured b₂ and compare with the curve v₀(2b₁t₁ − v₀)/(b₁t₁²).",
+    "Use a radar gun to set v₀ precisely before each run."
+   ],
+   "note": "MIT's solution assumes the meeting happens after t₁; the validity range and the slow-cyclist case are our additions, each checked by simulation in the build.",
+   "secs": 100
+  }
+ ],
+ "answer": "b_2 = \\frac{2b_1t_1v_0 - v_0^2}{b_1t_1^2} = 1.5\\ \\text{m/s}^2,\\quad t_2=2\\ \\text{s},\\quad x=3\\ \\text{m}",
+ "official": "This matches MIT's worked example exactly: with b₁ = 2 m/s², t₁ = 1 s and v₀ = 3 m/s both arrive at b₂ = 1.5 m/s². Our build also confirms it with a step-by-step simulation of both vehicles."
+}

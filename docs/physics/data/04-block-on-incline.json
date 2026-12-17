@@ -1,0 +1,242 @@
+{
+ "slug": "04-block-on-incline",
+ "number": 4,
+ "title": "Block on a ramp with friction",
+ "topic": "Newton's laws with friction",
+ "source": {
+  "title": "PS.2.1 Worked Example: Sliding Block",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-1-worked-example-sliding-block/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A block slides down a ramp tilted at angle θ, hits a spring at the bottom, stops, and is pushed back up the ramp. The friction coefficient between block and ramp is μ_k. Taking x along the ramp with positive pointing down the slope, find the block's x-acceleration on the way down and on the way up.",
+ "givens": [
+  {
+   "sym": "θ",
+   "meaning": "ramp angle",
+   "value": "30° (our example)"
+  },
+  {
+   "sym": "μ_k",
+   "meaning": "kinetic friction coefficient",
+   "value": "0.2 (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "block mass (cancels in the end)",
+   "value": "2 kg (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravitational acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Tilt the axes to match the slope",
+   "say": "The block can only move [[along the slope|law]], never into it or off it. So we tilt our axes: [[x along the slope, positive pointing DOWN the slope|given]], and y perpendicular to the surface, pointing away from it. Now all the motion is in x, and the y-acceleration is [[exactly zero]]. The slope angle is [[θ = 30°|given]].",
+   "math": "\\hat{x} = \\text{down the slope}, \\qquad \\hat{y} = \\perp \\text{ to the surface}, \\qquad a_y = 0",
+   "whatIf": [
+    {
+     "change": "If we used ordinary horizontal and vertical axes instead",
+     "effect": "the block's acceleration would have both a horizontal and a vertical part, and we'd need two equations to say 'it stays on the surface'. The answer is the same (our build checks it this way), just longer."
+    },
+    {
+     "change": "If we pointed x UP the slope",
+     "effect": "every x-acceleration would flip sign: sliding down would give −3.203 m/s² and sliding up −6.597 m/s². Same motion, different labels."
+    }
+   ],
+   "measure": [
+    "Phone inclinometer app laid on the ramp gives θ.",
+    "Measure the ramp's rise and its length along the surface: sin θ = rise ÷ length.",
+    "Protractor held against the ramp and a plumb line."
+   ],
+   "note": "Assumptions: the block is rigid and slides without tipping, the ramp is fixed, and friction is the simple μ_k·N model. We look only at moments when the block is NOT touching the spring.",
+   "secs": 79
+  },
+  {
+   "title": "List every force on the block",
+   "say": "Only three things touch or pull on the block while it slides: [[gravity|law]] (weight mg = 19.6 N for our 2 kg block, straight down), the [[normal force N|unknown]] (the ramp pushing straight out of its surface), and [[kinetic friction|law]] (along the surface, always against the sliding). The spring at the bottom only pushes while the block is touching it, so it is not in our equations here.",
+   "math": "\\vec F_\\text{net} = \\underbrace{m\\vec g}_{\\text{gravity}} + \\underbrace{\\vec N}_{\\text{normal}} + \\underbrace{\\vec f_k}_{\\text{friction}}",
+   "whatIf": [
+    {
+     "change": "If the block were touching the spring",
+     "effect": "a fourth force (spring push up the slope, growing as it squeezes) would appear and the accelerations below would not apply."
+    },
+    {
+     "change": "If we added a 'force of motion' pointing down the slope",
+     "effect": "we'd be inventing a force: nothing touches the block to provide it. A moving block keeps moving with no force needed; only the three real forces change its velocity."
+    },
+    {
+     "change": "If the block were twice as heavy (4 kg)",
+     "effect": "its weight would be 39.2 N; every force on it doubles (see step 6 for why that doesn't change the acceleration)."
+    }
+   ],
+   "measure": [
+    "Kitchen scale for the mass m, then weight = m × 9.8.",
+    "Spring scale hung from the block reads its weight in newtons directly.",
+    "A force sensor under the ramp at the block's position reads the normal force."
+   ],
+   "note": "",
+   "secs": 97
+  },
+  {
+   "title": "Split gravity into 'along' and 'into' the slope",
+   "say": "Gravity points straight down, but our axes are tilted by θ. The angle between straight-down and the 'into the surface' direction is also θ, so [[mg·cos θ|law]] pushes into the ramp and [[mg·sin θ|law]] pulls down the slope. For us: 19.6·sin 30° = [[9.8 N]] along, 19.6·cos 30° = [[16.97 N]] into.",
+   "math": "F_{g,x} = +mg\\sin\\theta = 9.8\\ \\text{N}, \\qquad F_{g,y} = -mg\\cos\\theta = -16.97\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the ramp were flat (θ = 0°)",
+     "effect": "sin 0 = 0, so none of the 19.6 N pulls along the surface; all of it pushes into the floor."
+    },
+    {
+     "change": "If the ramp were vertical (θ = 90°)",
+     "effect": "all 19.6 N pulls along the 'slope' and nothing pushes into it."
+    },
+    {
+     "change": "If we swapped sin and cos",
+     "effect": "at 30° we'd claim 16.97 N pulls down the slope instead of 9.8 N. Check with θ = 0: a flat floor must give zero pull along it, and only sin 0 = 0."
+    }
+   ],
+   "measure": [
+    "Put the block on wheels (so friction is negligible) and hold it still on the ramp with a spring scale pulled parallel to the slope: it reads mg sin θ.",
+    "Place a bathroom scale on the ramp and the block on it: it reads mg cos θ (as mass × 9.8).",
+    "Compute from measured m and θ."
+   ],
+   "note": "",
+   "secs": 94
+  },
+  {
+   "title": "No motion into the surface: find N",
+   "say": "The block neither sinks into the ramp nor flies off it, so its [[y-acceleration is zero|law]]. Newton's second law in y: N − mg cos θ = m·0. Therefore [[N = mg cos θ = 16.97 N|unknown]]. Note N is LESS than the weight 19.6 N, because part of gravity is busy pulling along the slope.",
+   "math": "\\sum F_y = \\unknown{N} - mg\\cos\\theta = m\\cdot 0 \\;\\Rightarrow\\; \\unknown{N} = mg\\cos\\theta = 16.97\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If θ were 60° instead of 30°",
+     "effect": "N would drop to 9.8 N: steeper ramps press less."
+    },
+    {
+     "change": "If you pressed down on the block with an extra 5 N, perpendicular to the ramp",
+     "effect": "N would become 21.97 N, and so friction would grow too (next step)."
+    },
+    {
+     "change": "If we assumed N = mg",
+     "effect": "we'd use 19.6 N instead of 16.97 N, overestimating friction by 15.5%. N equals mg only on a flat floor."
+    }
+   ],
+   "measure": [
+    "Pressure-sensitive film or a force plate built into the ramp.",
+    "Bathroom scale strapped to the ramp, with the block resting on it.",
+    "Compute mg cos θ from measured mass and angle."
+   ],
+   "note": "",
+   "secs": 76
+  },
+  {
+   "title": "Friction: size μ_k·N, direction against the sliding",
+   "say": "Kinetic friction has size [[f = μ_k·N|law]] = 0.2 × 16.97 = [[3.395 N]], with [[μ_k = 0.2|given]]. Its direction is the tricky part: it always points [[against the velocity|warn]]. Sliding down (+x) → friction points up the slope (−x). Sliding up (−x) → friction points down the slope (+x). So friction [[switches sign|warn]] between the two trips.",
+   "math": "\\text{down: } f_x = -\\mu_k mg\\cos\\theta, \\qquad \\text{up: } f_x = +\\mu_k mg\\cos\\theta",
+   "whatIf": [
+    {
+     "change": "If μ_k were 0 (ice)",
+     "effect": "friction vanishes and both trips have the same acceleration, g sin θ = 4.9 m/s²."
+    },
+    {
+     "change": "If μ_k were doubled to 0.4",
+     "effect": "friction would become 6.79 N."
+    },
+    {
+     "change": "If we kept friction pointing up the slope on the way up too",
+     "effect": "we'd get the downhill answer 3.2 m/s² for the uphill trip, and predict the block coasts 0.624 m up from 2 m/s instead of the correct 0.303 m."
+    }
+   ],
+   "measure": [
+    "Pull the block at constant speed on a flat surface with a spring scale: μ_k = scale reading ÷ weight.",
+    "Tilt the ramp until the block, once nudged, slides at constant speed: then μ_k = tan θ.",
+    "Measure the downhill acceleration (step 6) and solve for μ_k."
+   ],
+   "note": "Kinetic friction applies only while sliding. A block at rest feels static friction instead, which can be anything up to μ_s·N.",
+   "secs": 84
+  },
+  {
+   "title": "Sliding down: Newton's second law along x",
+   "say": "Add the x-forces: gravity's along-part (+mg sin θ) and friction (−μ_k mg cos θ). Set the sum equal to m·a. [[Every term has m|law]], so m cancels: a = g(sin θ − μ_k cos θ) = 9.8·(0.5 − 0.2·0.866) = [[3.203 m/s²|unknown]]. Positive: the block speeds up as it slides down.",
+   "math": "m\\,\\unknown{a_\\downarrow} = mg\\sin\\theta - \\mu_k mg\\cos\\theta \\;\\Rightarrow\\; \\hl{a_\\downarrow = g(\\sin\\theta - \\mu_k\\cos\\theta)} = 3.203\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If the block's mass were doubled to 4 kg",
+     "effect": "gravity and friction both double, so a stays 3.203 m/s²."
+    },
+    {
+     "change": "If μ_k were 0.7 (bigger than tan 30° = 0.577)",
+     "effect": "a = -1.04 m/s²: negative, so a block already sliding down would slow down and stop. A block at rest wouldn't start at all if static friction is at least as large."
+    },
+    {
+     "change": "If the ramp were 45°",
+     "effect": "a = 5.544 m/s². At 11.31° (where tan θ = μ_k) it would be exactly 0: constant speed."
+    }
+   ],
+   "measure": [
+    "Time the block over a measured length from rest: a = 2·length ÷ time².",
+    "Phone accelerometer taped to the block.",
+    "Measure speed after 1 m with a light gate: expect √(2a·1 m) = 2.53 m/s."
+   ],
+   "note": "Energy check (done in the build): after sliding 1 m from rest, the work of gravity minus friction gives the same 2.53 m/s.",
+   "secs": 81
+  },
+  {
+   "title": "Sliding up: same forces, friction flipped",
+   "say": "After bouncing off the spring the block moves [[up the slope|given]]. Gravity's along-part is unchanged (+mg sin θ), but friction now also points down the slope (+μ_k mg cos θ). They [[add|law]]: a = g(sin θ + μ_k cos θ) = [[6.597 m/s²|unknown]]. Positive means 'down the slope' while the velocity is 'up the slope', so the block is [[slowing down|warn]], and faster than it sped up on the way down.",
+   "math": "m\\,\\unknown{a_\\uparrow} = mg\\sin\\theta + \\mu_k mg\\cos\\theta \\;\\Rightarrow\\; \\hl{a_\\uparrow = g(\\sin\\theta + \\mu_k\\cos\\theta)} = 6.597\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If the block left the spring going up at 2 m/s",
+     "effect": "it would stop after 0.303 s, having climbed 0.303 m along the slope."
+    },
+    {
+     "change": "If μ_k were 0.7",
+     "effect": "a_up = 10.8 m/s²: it would stop in 0.184 s from 2 m/s."
+    },
+    {
+     "change": "If the ramp were vertical (θ = 90°)",
+     "effect": "N = 0, so friction disappears and both trips have a = g = 9.8 m/s²: plain free fall."
+    }
+   ],
+   "measure": [
+    "Video the block going up against a ruler, fit speed vs time; the slope is the acceleration.",
+    "Measure the launch speed and the climb distance d: a = v² ÷ (2d).",
+    "Accelerometer on the block: compare the readings on the way down and on the way up."
+   ],
+   "note": "'Up' and 'down' trips differ only in friction's sign. Because friction opposes the motion on both trips, it removes energy both ways: e.g. a block that slid 1 m from rest and left the spring with the same speed it arrived with would climb back only 0.485 m. (A real spring and the friction while touching it can only make that less.)",
+   "secs": 89
+  },
+  {
+   "title": "Compare the two answers and test the edges",
+   "say": "Down: [[3.203 m/s²]]. Up: [[6.597 m/s²]]. Their average is g sin θ = 4.9 m/s² (gravity alone), and half their difference is μ_k g cos θ = 1.697 m/s² (friction alone). Testing extreme cases is the best way to catch a sign error.",
+   "math": "\\frac{a_\\uparrow + a_\\downarrow}{2} = g\\sin\\theta, \\qquad \\frac{a_\\uparrow - a_\\downarrow}{2} = \\mu_k g\\cos\\theta",
+   "whatIf": [
+    {
+     "change": "Flat floor (θ = 0°)",
+     "effect": "a_down = -1.96 m/s² and a_up = +1.96 m/s²: friction alone slows the block whichever way it moves, as it should."
+    },
+    {
+     "change": "Vertical (θ = 90°)",
+     "effect": "both become 9.8 m/s² = g, since the wall doesn't press on the block."
+    },
+    {
+     "change": "x pointing up the slope",
+     "effect": "answers become −3.203 and −6.597 m/s². The block does the same thing; only the labels flip."
+    }
+   ],
+   "measure": [
+    "Measure both accelerations on the same ramp with one video and check that their average matches g sin θ.",
+    "Get μ_k from the half-difference: μ_k = (a_up − a_down) ÷ (2g cos θ).",
+    "Repeat the downhill run at several angles and plot a/cos θ against tan θ: a straight line with slope g that crosses zero at tan θ = μ_k. (Plotting a against sin θ alone would curve, because of the μ_k cos θ term.)"
+   ],
+   "note": "",
+   "secs": 88
+  }
+ ],
+ "answer": "a_\\downarrow = g(\\sin\\theta-\\mu_k\\cos\\theta) = 3.203\\ \\text{m/s}^2,\\quad a_\\uparrow = g(\\sin\\theta+\\mu_k\\cos\\theta) = 6.597\\ \\text{m/s}^2",
+ "official": "Our formulas agree with MIT's worked example: N = mg cos θ, and with x down the slope the acceleration is g(sin θ − μ_k cos θ) going down and g(sin θ + μ_k cos θ) going up. The numbers are our own example, checked in the build by an independent vector sum, an energy balance and a simulation."
+}

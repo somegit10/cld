@@ -1,0 +1,278 @@
+{
+ "slug": "07-block-down-a-ramp",
+ "number": 7,
+ "title": "The block sliding down a ramp",
+ "topic": "Work and kinetic energy",
+ "source": {
+  "title": "21.6 Worked Example: Block Going Down a Ramp",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/21-6-worked-example-block-going-down-a-ramp/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A block of mass m slides down a straight ramp tilted at angle θ, with kinetic friction coefficient μₖ between block and ramp. Using work and kinetic energy, relate its speed at one point to its speed further down. Then (our added question): if it is moving at vᵢ, how fast is it moving after sliding a further distance Δx?",
+ "givens": [
+  {
+   "sym": "m",
+   "meaning": "mass of the block",
+   "value": "2 kg (our example; it cancels)"
+  },
+  {
+   "sym": "θ",
+   "meaning": "ramp angle",
+   "value": "30° (our example)"
+  },
+  {
+   "sym": "μₖ",
+   "meaning": "kinetic friction coefficient",
+   "value": "0.25 (our example)"
+  },
+  {
+   "sym": "vᵢ",
+   "meaning": "starting speed",
+   "value": "1 m/s (our example)"
+  },
+  {
+   "sym": "Δx",
+   "meaning": "distance slid along the ramp",
+   "value": "3 m (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravitational acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put the axis along the ramp",
+   "say": "The block can only move [[along the ramp]], so we lay the [[x-axis along the slope|law]], pointing [[down the slope]] (the way it moves), and the other axis perpendicular to the ramp. With this choice the motion lives on one axis and the other axis has [[no motion at all]]. The ramp is tilted [[θ = 30°|given]] and the block slides [[Δx = 3 m|given]].",
+   "math": "\\hat{x}: \\text{down the slope}, \\quad \\hat{y}: \\perp \\text{ slope}, \\qquad \\given{\\Delta x = x_f - x_i} = 3\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If x pointed up the slope instead",
+     "effect": "Δx would be −3 m and gravity's along-slope force −9.8 N. Their product, the work, is still +29.4 J: the answer can't depend on our labels."
+    },
+    {
+     "change": "If we used horizontal and vertical axes",
+     "effect": "the block's motion would have parts on both axes and the normal and friction forces would each split into two parts. It works but doubles the algebra."
+    }
+   ],
+   "measure": [
+    "Tape measure laid along the ramp surface for Δx.",
+    "Phone inclinometer app on the ramp for θ.",
+    "Measure the ramp's rise H and length L: sin θ = H/L."
+   ],
+   "note": "",
+   "secs": 77
+  },
+  {
+   "title": "Split gravity into 'along' and 'into' the ramp",
+   "say": "Gravity pulls straight down with mg = 2 × 9.8 = [[19.6 N|given]]. The angle between 'straight down' and 'into the ramp' equals the ramp angle θ. So the part pulling [[down the slope is mg sin θ = 9.8 N|law]] and the part pressing [[into the ramp is mg cos θ = 16.97 N]]. Sanity test: a flat ramp (θ = 0) must give no pull along it, and sin 0 = 0. ✓",
+   "math": "F_{g,x} = m g\\sin\\theta = 9.8\\ \\text{N}, \\qquad F_{g,y} = -m g\\cos\\theta = -16.97\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If θ were 45°",
+     "effect": "the two parts are equal: 13.86 N each."
+    },
+    {
+     "change": "If θ were 90° (a vertical wall)",
+     "effect": "the along-slope part is the whole weight, 19.6 N: free fall. The into-ramp part is 0."
+    },
+    {
+     "change": "If we swapped sin and cos",
+     "effect": "we'd say 16.97 N pulls along a 30° ramp, which would mean a gentler ramp pulls harder as θ → 0. That fails the sanity test."
+    }
+   ],
+   "measure": [
+    "Put the block on a low-friction cart, hold it still with a spring scale parallel to the slope, and subtract the reading for the empty cart: the difference is mg sin θ.",
+    "Kitchen scale for m, then multiply by g and by sin θ from the inclinometer.",
+    "A bathroom scale fixed on the ramp, with the block resting still on it, reads mg cos θ (scales read the push perpendicular to their surface)."
+   ],
+   "note": "",
+   "secs": 102
+  },
+  {
+   "title": "Normal force and friction",
+   "say": "Nothing moves perpendicular to the ramp, so forces in that direction [[balance|law]]: N = mg cos θ = [[16.97 N]]. Sliding friction is [[μₖ × N|law]], pointing [[up the slope|warn]] (always against the sliding). So f = 0.25 × 16.97 = [[4.244 N]].",
+   "math": "N = m g\\cos\\theta = 16.97\\ \\text{N}, \\qquad f = \\given{\\mu_k} N = 4.244\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If μₖ were 0 (ice)",
+     "effect": "f = 0: nothing resists the slide."
+    },
+    {
+     "change": "If θ were 60°",
+     "effect": "N drops to 9.8 N, so friction drops to 2.45 N. A steeper ramp presses less, so friction weakens."
+    },
+    {
+     "change": "If friction were drawn pointing down the slope",
+     "effect": "it would add 4.244 N instead of subtracting it. The block is sliding down, so friction must point up."
+    }
+   ],
+   "measure": [
+    "μₖ: tilt the ramp until the block, once nudged, slides at steady speed; then μₖ = tan of that angle.",
+    "μₖ: drag the block across a flat table at steady speed with a spring scale; μₖ = scale reading ÷ weight.",
+    "N: a force sensor under the ramp surface, or a scale under the block as in the previous step."
+   ],
+   "note": "μₖ is treated as a constant, which is a good approximation for dry surfaces at modest speeds.",
+   "secs": 79
+  },
+  {
+   "title": "Work done by each force over the slide",
+   "say": "Work = (force part along the motion) × distance. [[Gravity|given]]: +9.8 N × 3 m = [[+29.4 J]] (it helps). [[Friction|warn]]: −4.244 N × 3 m = [[−12.73 J]] (it opposes, so negative). [[Normal force]]: 0, because it is perpendicular to the motion. Total: [[16.67 J|unknown]].",
+   "math": "W_\\text{tot} = (m g\\sin\\theta - \\mu_k m g\\cos\\theta)\\,\\Delta x = 29.4 - 12.73 = \\hl{16.67\\ \\text{J}}",
+   "whatIf": [
+    {
+     "change": "If the slide were 6 m",
+     "effect": "each work doubles: gravity +58.8 J, friction −25.46 J, total 33.34 J."
+    },
+    {
+     "change": "If friction's work were given a plus sign by mistake",
+     "effect": "the total would be 42.13 J, and the final speed would come out 6.57 m/s instead of 4.2 m/s, faster than even a frictionless ramp (5.51 m/s). Impossible."
+    },
+    {
+     "change": "If the normal force's work were included as N × Δx",
+     "effect": "we'd add 50.92 J that isn't there. N pushes sideways to the motion: it neither adds speed to the block nor takes any away."
+    }
+   ],
+   "measure": [
+    "Gravity's work = mg × vertical drop: the block drops Δx sin θ = 1.5 m, measurable with a ruler held vertically.",
+    "Friction's work: pull the block up the ramp at steady speed with a spring scale parallel to the slope; the reading minus mg sin θ is f, and −f × Δx is friction's work on the way down.",
+    "Total work: measure the kinetic energy at start and end (next steps) and subtract."
+   ],
+   "note": "",
+   "secs": 100
+  },
+  {
+   "title": "The work-energy theorem",
+   "say": "The [[work-energy theorem|law]] says the total work equals the change in kinetic energy, ½mv². At the start ½ × 2 × 1² = [[1 J|given]]. So at the end it must be 1 + 16.67 = [[17.67 J|unknown]]. This is MIT's general relation with our numbers.",
+   "math": "\\law{\\tfrac12 m v_f^2 - \\tfrac12 m v_i^2 = (m g\\sin\\theta - \\mu_k m g\\cos\\theta)(x_f-x_i)}",
+   "whatIf": [
+    {
+     "change": "If the mass were doubled",
+     "effect": "every term doubles: start 2 J, work 33.34 J, end 35.34 J. Dividing out m leaves the same speeds."
+    },
+    {
+     "change": "If the block started from rest (vᵢ = 0)",
+     "effect": "the end kinetic energy would be just the work, 16.67 J."
+    },
+    {
+     "change": "If we forgot the starting kinetic energy",
+     "effect": "we'd use 16.67 J instead of 17.67 J and get a final speed of 4.08 m/s, too low."
+    }
+   ],
+   "measure": [
+    "Light gates at the top and bottom of the measured stretch give speeds; then ½mv².",
+    "Video analysis (e.g. free apps that track an object frame by frame).",
+    "Let the block hit a calibrated spring at the bottom: ½kx² of compression equals its kinetic energy (if friction is absent on that last bit)."
+   ],
+   "note": "",
+   "secs": 80
+  },
+  {
+   "title": "Solve for the final speed",
+   "say": "From ½ m v_f² = 17.67 J: v_f² = 2 × 17.67 / 2 = 17.67 m²/s², so [[v_f = 4.204 m/s|unknown]]. The [[mass cancels|law]] because every term in the theorem carries one factor of m.",
+   "math": "\\hl{\\unknown{v_f} = \\sqrt{v_i^2 + 2g(\\sin\\theta - \\mu_k\\cos\\theta)\\,\\Delta x}} = 4.204\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If friction were removed",
+     "effect": "v_f = 5.514 m/s instead of 4.204 m/s."
+    },
+    {
+     "change": "If θ were 45° or 20°",
+     "effect": "v_f = 5.673 m/s or 2.701 m/s."
+    },
+    {
+     "change": "If the ramp were twice as long (6 m)",
+     "effect": "v_f = 5.86 m/s, not double: v² rises by the same amount (2aΔx) for every extra metre, and v is the square root of that."
+    }
+   ],
+   "measure": [
+    "Light gate at the end of the 3 m stretch.",
+    "Radar or Doppler sensor aimed up the ramp.",
+    "Video: distance between two late frames ÷ time between them."
+   ],
+   "note": "",
+   "secs": 60
+  },
+  {
+   "title": "Check with forces: same speed",
+   "say": "Independent route: net force along the slope is 9.8 − 4.244 = 5.556 N, so [[a = 2.778 m/s²|law]] (constant). The constant-acceleration rule [[v_f² = v_i² + 2aΔx]] gives 1 + 2 × 2.778 × 3 = 17.67 m²/s²: the [[same 4.204 m/s|given]]. The slide takes 1.15 s. A step-by-step computer simulation of F = ma agrees too.",
+   "math": "a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 2.778\\ \\text{m/s}^2, \\quad v_f^2 = v_i^2 + 2a\\Delta x = 17.67",
+   "whatIf": [
+    {
+     "change": "If μₖ were exactly tan θ = 0.577",
+     "effect": "a = 0: the block slides at a steady 1 m/s for as long as the ramp lasts."
+    },
+    {
+     "change": "If the mass were doubled",
+     "effect": "the net force doubles to 11.11 N but a stays 2.778 m/s²."
+    },
+    {
+     "change": "If we had used a = g sin θ (forgetting friction)",
+     "effect": "a = 4.9 m/s², 1.76 times too big."
+    }
+   ],
+   "measure": [
+    "Phone taped to the block in a 'linear acceleration' (gravity-removed) sensor mode reads a. A raw accelerometer cannot feel gravity, so along the slope it reads a − g sin θ = -2.12 m/s²; add g sin θ = 4.9 m/s² back to get a.",
+    "Time the slide over Δx from rest: a = 2Δx / t².",
+    "Video: plot speed against time; the slope of that straight line is a."
+   ],
+   "note": "",
+   "secs": 90
+  },
+  {
+   "title": "When friction wins: the block stops",
+   "say": "If [[μₖ > tan θ|warn]] (here tan 30° = 0.577), friction beats gravity's along-slope pull and the acceleration is negative. Take [[μₖ = 0.7|warn]]: a = −1.04 m/s². Work-energy: the 1 J of starting kinetic energy is used up at 2.08 J per metre, so it stops after [[0.48 m|unknown]].",
+   "math": "\\mu_k > \\tan\\theta \\;\\Rightarrow\\; d_\\text{stop} = \\frac{v_i^2}{2g(\\mu_k\\cos\\theta - \\sin\\theta)} = 0.48\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If it started at 2 m/s",
+     "effect": "it would slide 1.92 m: double speed, four times the distance."
+    },
+    {
+     "change": "If μₖ = 0.25 (our main case)",
+     "effect": "μₖ < tan θ, so the block never stops on its own: it keeps speeding up at 2.78 m/s²."
+    },
+    {
+     "change": "If the ramp angle were lowered to 14.0° with μₖ = 0.25",
+     "effect": "that is the angle whose tangent is μₖ: the block would slide at constant speed."
+    }
+   ],
+   "measure": [
+    "Mark where the block stops and tape-measure back to the start point.",
+    "Start speed from a light gate; stopping distance from a ruler; compare with the formula.",
+    "Find μₖ first by the steady-slide angle method, then predict the stop."
+   ],
+   "note": "After it stops, kinetic friction no longer applies. Whether it stays put depends on static friction: if μₛ ≥ tan θ it stays. We assume it does.",
+   "secs": 76
+  },
+  {
+   "title": "Where did the energy go?",
+   "say": "Gravity released mg × drop = 2 × 9.8 × 1.5 = [[29.4 J|given]]. Of that, 16.67 J became extra kinetic energy and [[12.73 J|warn]] (43.3%) became heat in the block and ramp through friction. The books balance exactly: 16.67 + 12.73 = 29.4 J.",
+   "math": "m g\\,\\Delta h = \\Delta K + f\\,\\Delta x: \\quad 29.4 = 16.67 + 12.73\\ \\text{J}",
+   "whatIf": [
+    {
+     "change": "If friction were zero",
+     "effect": "all 29.4 J would become kinetic energy."
+    },
+    {
+     "change": "If all the heat went into a 2 kg steel block (specific heat 450 J/(kg·K))",
+     "effect": "it would warm by only 0.014 °C: the energy is real but spread thin."
+    },
+    {
+     "change": "If μₖ = tan θ",
+     "effect": "heat would equal gravity's 29.4 J exactly, and the kinetic energy would not change."
+    }
+   ],
+   "measure": [
+    "Thermal camera on the sliding surfaces right after many repeated slides: it shows the warming; turning that into joules needs the materials' heat capacities, so it is a rough check.",
+    "Measure the drop height with a ruler for gravity's share.",
+    "Compare kinetic energies from light gates with mg × drop: the shortfall is the friction heat."
+   ],
+   "note": "Heat is shared between block and ramp in a way this model does not predict; only the total is known.",
+   "secs": 77
+  }
+ ],
+ "answer": "\\tfrac12 m v_f^2 - \\tfrac12 m v_i^2 = (mg\\sin\\theta - \\mu_k mg\\cos\\theta)\\Delta x \\;\\Rightarrow\\; v_f = 4.204\\ \\text{m/s}",
+ "official": "MIT derives the general relation ½mv_f² − ½mvᵢ² = (mg sin θ − μₖ mg cos θ)(x_f − xᵢ) from the work of gravity and friction, with the normal force doing no work; our 4.2 m/s is that relation with our example numbers, confirmed by Newton's second law and a time-stepping simulation."
+}

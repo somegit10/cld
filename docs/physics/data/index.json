@@ -1,0 +1,75 @@
+{
+ "updated": "2026-12-17T03:06:12.901419+00:00",
+ "exercises": [
+  {
+   "slug": "01-braking-car",
+   "number": 1,
+   "title": "The braking car",
+   "topic": "1D kinematics",
+   "steps": 7
+  },
+  {
+   "slug": "02-shooting-the-apple",
+   "number": 2,
+   "title": "Shooting the apple",
+   "topic": "2D projectile motion",
+   "steps": 9
+  },
+  {
+   "slug": "03-car-and-bike",
+   "number": 3,
+   "title": "Car and bike at the light",
+   "topic": "1D kinematics, two objects",
+   "steps": 8
+  },
+  {
+   "slug": "04-block-on-incline",
+   "number": 4,
+   "title": "Block on a ramp with friction",
+   "topic": "Newton's laws with friction",
+   "steps": 8
+  },
+  {
+   "slug": "05-banked-turn",
+   "number": 5,
+   "title": "The banked icy turn",
+   "topic": "Circular motion",
+   "steps": 9
+  },
+  {
+   "slug": "06-bouncing-ball",
+   "number": 6,
+   "title": "The bouncing ball",
+   "topic": "Momentum and impulse",
+   "steps": 9
+  },
+  {
+   "slug": "07-block-down-a-ramp",
+   "number": 7,
+   "title": "The block sliding down a ramp",
+   "topic": "Work and kinetic energy",
+   "steps": 9
+  },
+  {
+   "slug": "08-elastic-collision",
+   "number": 8,
+   "title": "An elastic collision on a line",
+   "topic": "Collisions",
+   "steps": 8
+  },
+  {
+   "slug": "09-atwood-machine-heavy-pulley",
+   "number": 9,
+   "title": "Atwood machine with a heavy pulley",
+   "topic": "Rotation and torque",
+   "steps": 8
+  },
+  {
+   "slug": "10-wheel-rolling-down-a-slope",
+   "number": 10,
+   "title": "A wheel rolling down a slope",
+   "topic": "Rolling motion",
+   "steps": 9
+  }
+ ]
+}

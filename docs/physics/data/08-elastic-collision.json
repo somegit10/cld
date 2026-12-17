@@ -1,0 +1,222 @@
+{
+ "slug": "08-elastic-collision",
+ "number": 8,
+ "title": "An elastic collision on a line",
+ "topic": "Collisions",
+ "source": {
+  "title": "27.1 Worked Example: Elastic 1D Collision",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-1-worked-example-elastic-1d-collision/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A particle slides along a frictionless straight track and hits a second particle, twice as heavy, that is sitting still. The bounce is perfectly elastic. Find how fast, and in which direction, each particle moves afterwards.",
+ "givens": [
+  {
+   "sym": "m₁",
+   "meaning": "mass of the moving particle",
+   "value": "1 kg (our example)"
+  },
+  {
+   "sym": "m₂",
+   "meaning": "mass of the target, twice m₁",
+   "value": "2 kg"
+  },
+  {
+   "sym": "v₁ᵢ",
+   "meaning": "speed of particle 1 before",
+   "value": "6 m/s (our example)"
+  },
+  {
+   "sym": "v₂ᵢ",
+   "meaning": "speed of particle 2 before",
+   "value": "0 m/s"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Draw the line and choose which way is positive",
+   "say": "Two particles sit on one straight, frictionless track. Particle 1 ([[m₁ = 1 kg|given]]) moves toward particle 2 ([[m₂ = 2 kg|given]]), which is [[at rest|given]]. We call particle 1's direction of motion [[positive|law]]. Every velocity from now on is a signed number: a [[minus sign|warn]] will mean 'moving backwards'. That is how we will find out whether particle 1 bounces back.",
+   "math": "\\text{positive} = \\text{direction of } \\given{v_{1i}} = +6\\ \\text{m/s}, \\qquad \\given{v_{2i}} = 0",
+   "whatIf": [
+    {
+     "change": "If we chose the other direction as positive",
+     "effect": "v₁ᵢ would be written as -6 m/s, and the answers would come out as 2 m/s and -4 m/s. Same motion, every sign flipped."
+    },
+    {
+     "change": "If the target were already rolling forward at 1 m/s",
+     "effect": "the final velocities would change to -0.667 m/s and 4.33 m/s (momentum and energy still balance). In this exercise it starts at rest, which makes the algebra shorter."
+    }
+   ],
+   "measure": [
+    "Put the two gliders on an air track (it removes almost all friction) and lay a metre stick beside it.",
+    "Film from above with a phone at 240 frames per second and track each glider frame by frame (free software such as Tracker does this).",
+    "Use a motion sensor (ultrasonic rangefinder) at one end of the track: it reports position and signed velocity."
+   ],
+   "note": "Assumptions: the motion stays on one line, the track gives no friction, and nothing outside the two particles pushes along the line.",
+   "secs": 93
+  },
+  {
+   "title": "Rule 1: total momentum cannot change",
+   "say": "During the hit, particle 1 pushes particle 2 forward and particle 2 pushes particle 1 backward. Those two pushes are [[equal and opposite|law]] (Newton's third law) and last the same time, so whatever momentum one gains the other loses. No outside force acts along the track, so the [[total momentum|law]] (mass × velocity, added up) is the same after as before: 1×6 + 2×0 = [[6 kg·m/s|given]].",
+   "math": "\\law{m_1 v_{1i} + m_2 v_{2i} = m_1 \\unknown{v_{1f}} + m_2 \\unknown{v_{2f}}} \\;\\Rightarrow\\; 6 = 1\\,v_{1f} + 2\\,v_{2f}",
+   "whatIf": [
+    {
+     "change": "If m₂ were 3 kg instead of 2 kg",
+     "effect": "the equation would read 6 = 1·v₁f + 3·v₂f, and the final answer would become v₁f = -3 m/s, v₂f = 3 m/s."
+    },
+    {
+     "change": "If there were friction on the track",
+     "effect": "momentum would leak away slowly before and after the hit. The rule still works across the very short moment of impact, because friction is far weaker than the impact force over that tiny time."
+    },
+    {
+     "change": "If we had one equation only",
+     "effect": "it has two unknowns, so infinitely many pairs (v₁f, v₂f) fit it, e.g. (0, 3), (-2, 4), (6, 0). We need a second rule to pick the right pair."
+    }
+   ],
+   "measure": [
+    "Weigh each glider on a kitchen scale to get m₁ and m₂.",
+    "Measure velocities before and after with two photogates (a light beam timer): a 10 cm card on the glider blocks the beam, speed = 0.10 m ÷ blocked time.",
+    "Put a force sensor bumper on one glider and add up force × time during contact: that impulse equals the momentum change."
+   ],
+   "note": "",
+   "secs": 112
+  },
+  {
+   "title": "Rule 2: 'elastic' means no kinetic energy is lost",
+   "say": "The problem says the collision is [[elastic|given]]. That word means the bodies spring back perfectly, like hard steel balls: none of the motion energy turns into heat, sound or dents. So the total [[kinetic energy ½mv²|law]] is the same after as before. Before: ½×1×6² = [[18 J|given]].",
+   "math": "\\law{\\tfrac12 m_1 v_{1i}^2 = \\tfrac12 m_1 \\unknown{v_{1f}}^2 + \\tfrac12 m_2 \\unknown{v_{2f}}^2} \\;\\Rightarrow\\; 18 = 0.5\\,v_{1f}^2 + 1\\,v_{2f}^2",
+   "whatIf": [
+    {
+     "change": "If the gliders had clay on their bumpers (they stick together)",
+     "effect": "Rule 2 would be false. Only momentum would hold: both move at 6 ÷ 3 = 2 m/s, keeping just 6 J of the 18 J. 12 J turns into heat and deformation."
+    },
+    {
+     "change": "If v₁ᵢ were doubled to 12 m/s",
+     "effect": "the starting kinetic energy would be 72 J, four times as much, because speed is squared. Momentum only doubles."
+    }
+   ],
+   "measure": [
+    "Compute ½mv² from the measured mass and photogate speeds before and after, and compare the totals.",
+    "To judge a bumper material before using it, drop a ball made of it onto a hard floor: rebound height ÷ drop height is the fraction of energy that bounce kept (1 would be perfectly elastic). This tests the material, not your glider collision itself.",
+    "Listen and touch: a loud clack or a warm bumper means some energy escaped as sound or heat, so the collision is not perfectly elastic."
+   ],
+   "note": "Real collisions are never perfectly elastic. Magnetic or spring bumpers on an air track come close; measure the kinetic energy before and after to see how close your own setup gets.",
+   "secs": 96
+  },
+  {
+   "title": "Two equations, two unknowns: solve one for v₂f",
+   "say": "The momentum equation is the simpler one (no squares), so we use it to express [[v₂f|unknown]] in terms of [[v₁f|unknown]]. Move m₁v₁f to the left and divide by m₂: v₂f = (m₁/m₂)(v₁ᵢ − v₁f). With our numbers that is [[v₂f = (6 − v₁f) ÷ 2]]. Now we can replace v₂f in the energy equation, leaving only one unknown.",
+   "math": "\\hl{v_{2f} = \\frac{m_1}{m_2}\\,(v_{1i} - v_{1f})} = \\frac{6 - v_{1f}}{2}",
+   "whatIf": [
+    {
+     "change": "If we solved the energy equation for v₂f instead",
+     "effect": "we would need a square root with a ± sign in front, and then have to drag that ± through the rest of the algebra. Starting from the straight-line equation avoids that."
+    },
+    {
+     "change": "If m₂ equalled m₁",
+     "effect": "the line would simply be v₂f = 6 − v₁f: whatever speed particle 1 loses, particle 2 gains exactly."
+    }
+   ],
+   "measure": [
+    "Test the line with data: run several collisions, plot measured v₂f against measured v₁f; the points fall on a straight line with slope −m₁/m₂ = -0.5.",
+    "From video, measure the distance each glider covers in the same 0.5 s after the hit: the distances obey the same line (scaled by 0.5 s).",
+    "Change the mass ratio with clip-on weights and check that the slope changes as predicted."
+   ],
+   "note": "",
+   "secs": 90
+  },
+  {
+   "title": "Substitute: a quadratic equation appears",
+   "say": "Put that expression for v₂f into the energy equation. Because v₂f gets squared, v₁f now appears both squared and alone, so we get a [[quadratic|law]] (an equation of the form Av² + Bv + C = 0). Collecting terms with our numbers: [[3 v₁f² -12 v₁f -36 = 0]]. A quadratic has [[two solutions|warn]], and we will have to decide which one is physics.",
+   "math": "(m_1+m_2)\\,v_{1f}^2 - 2m_1 v_{1i}\\,v_{1f} + (m_1-m_2)\\,v_{1i}^2 = 0 \\;\\Rightarrow\\; 3\\,v_{1f}^2 -12\\,v_{1f} -36 = 0",
+   "whatIf": [
+    {
+     "change": "If the masses were equal",
+     "effect": "the last term (m₁ − m₂)v₁ᵢ² would vanish, leaving 2 v₁f² -12 v₁f = 0, whose roots are 6 and 0: particle 1 either misses or stops dead."
+    },
+    {
+     "change": "If we wrote v₁ᵢ² − v₁f² instead of squaring the whole bracket (v₁ᵢ − v₁f)²",
+     "effect": "the cross term −2v₁ᵢv₁f would be missing and the roots would become ±6 m/s. The wrong root v₁f = -6 m/s gives v₂f = 6 m/s: momentum still checks (6 kg·m/s, because v₂f came from the momentum line), but the kinetic energy would be 54 J instead of 18 J. Always plug back into the [[energy|warn]] equation too."
+    }
+   ],
+   "measure": [
+    "Not a physical quantity on its own: check the algebra by plugging any trial v₁f into both the quadratic and the original two equations; they agree only at the roots.",
+    "Plot the left side as a function of v₁f in a spreadsheet: it crosses zero at the two roots.",
+    "Measure v₁f with a photogate and check it makes the quadratic's left side close to zero."
+   ],
+   "note": "",
+   "secs": 111
+  },
+  {
+   "title": "Two roots: throw away the one where nothing happened",
+   "say": "The quadratic formula gives [[v₁f = 6 m/s|warn]] or [[v₁f = -2 m/s|unknown]]. The first root says particle 1 keeps its original speed, so v₂f = 0: that is the situation where the particles [[never touched]]. It satisfies both conservation laws trivially, because 'no collision' conserves everything. But particle 1 cannot pass through particle 2, so it is [[rejected|warn]]. The real answer is v₁f = -2 m/s: the [[minus sign means particle 1 bounces backwards]].",
+   "math": "v_{1f} = \\frac{12\\pm\\sqrt{576}}{6} \\;\\Rightarrow\\; \\cancel{6}\\ \\text{or}\\ \\unknown{-2\\ \\text{m/s}}",
+   "whatIf": [
+    {
+     "change": "If we had kept the first root",
+     "effect": "particle 1 would still be moving forward at 6 m/s while particle 2 sits still directly in its path, so a moment later it would have to pass straight through particle 2. That is impossible for solid bodies."
+    },
+    {
+     "change": "If m₂ were smaller than m₁ (say 0.5 kg)",
+     "effect": "the real root would be positive (2 m/s): particle 1 keeps going forward but slower. A light target cannot turn a heavy projectile around."
+    }
+   ],
+   "measure": [
+    "Watch the video: if particle 1 reverses, the measured v₁f is negative, which confirms the sign.",
+    "A motion sensor's velocity graph shows v₁ jumping from +6 to -2 m/s at the moment of impact.",
+    "Mark where particle 1 is 1 s after the hit: about 2 m behind the collision point."
+   ],
+   "note": "",
+   "secs": 97
+  },
+  {
+   "title": "Get v₂f and check everything",
+   "say": "Put v₁f = -2 back into the momentum line: v₂f = (6 − (-2)) ÷ 2 = [[4 m/s|unknown]]. Now check against the original rules. Momentum: 1×(-2) + 2×4 = [[6 kg·m/s]] ✓. Energy: ½×1×(-2)² + ½×2×4² = [[18 J]] ✓. A third test: the particles [[separate at the same speed they approached|law]], 4 − (-2) = 6 m/s.",
+   "math": "\\unknown{v_{2f}} = 4\\ \\text{m/s}, \\quad v_{2f}-v_{1f} = 6 = v_{1i}-v_{2i}",
+   "whatIf": [
+    {
+     "change": "If the answer had been v₂f = 3 m/s instead",
+     "effect": "momentum would be 4 kg·m/s, not 6: the check catches the error immediately."
+    },
+    {
+     "change": "If the collision lost a little energy (say 10%)",
+     "effect": "the separation speed would be smaller than the approach speed. The ratio separation ÷ approach is called the coefficient of restitution; it is exactly 1 only for elastic collisions."
+    }
+   ],
+   "measure": [
+    "Photogate on particle 2 after the hit: expect 4 m/s.",
+    "Distance particle 2 travels in 0.5 s after the hit: expect 2 m.",
+    "Measure the gap between the particles 1 s after impact: expect 6 m, the same as the gap they closed in the last second before impact."
+   ],
+   "note": "Independent check in the build: a computer simulation of two gliders with a stiff spring bumper (no algebra used) gives the same two final speeds to within 0.1%.",
+   "secs": 81
+  },
+  {
+   "title": "The general pattern, and how the masses change the outcome",
+   "say": "Doing the same algebra with letters gives v₁f = (m₁ − m₂)/(m₁ + m₂)·v₁ᵢ and v₂f = 2m₁/(m₁ + m₂)·v₁ᵢ. With m₂ = 2m₁ these are [[−⅓ v₁ᵢ and ⅔ v₁ᵢ]], which is what we found. The [[mass ratio]] decides everything: the sign of (m₁ − m₂) decides whether particle 1 bounces back.",
+   "math": "\\unknown{v_{1f}} = \\frac{m_1-m_2}{m_1+m_2}\\,v_{1i},\\qquad \\unknown{v_{2f}} = \\frac{2m_1}{m_1+m_2}\\,v_{1i}",
+   "whatIf": [
+    {
+     "change": "Equal masses (m₂ = m₁)",
+     "effect": "v₁f = 0 m/s and v₂f = 6 m/s: particle 1 stops dead and hands over all its motion, like a cue ball hitting a still ball head-on."
+    },
+    {
+     "change": "Very heavy target (m₂ = 100 m₁)",
+     "effect": "v₁f = -5.88 m/s, v₂f = 0.119 m/s: particle 1 bounces back at almost its full speed, like a ball off a wall."
+    },
+    {
+     "change": "Very light target (m₂ = 0.01 m₁)",
+     "effect": "v₁f = 5.88 m/s, v₂f = 11.9 m/s: the heavy particle barely slows, and the light one flies off at almost twice its speed."
+    }
+   ],
+   "measure": [
+    "Repeat the air-track experiment with clip-on masses for m₂ = m₁, 2m₁, 4m₁ and plot v₁f ÷ v₁ᵢ against m₂ ÷ m₁.",
+    "Newton's cradle: equal steel balls show the equal-mass case (one ball in, one ball out).",
+    "Bounce a tennis ball off a wall and time its approach and rebound over the same distance (heavy-target case, minus some energy loss)."
+   ],
+   "note": "These formulas hold only for elastic, head-on (1D) collisions with particle 2 initially at rest.",
+   "secs": 98
+  }
+ ],
+ "answer": "v_{1f} = -\\tfrac13 v_{1i} = -2\\ \\text{m/s},\\quad v_{2f} = \\tfrac23 v_{1i} = 4\\ \\text{m/s}",
+ "official": "MIT's solution finds v₁f = −⅓v₁ᵢ and v₂f = ⅔v₁ᵢ and discards the root v₁f = v₁ᵢ as the no-collision case; with our 6 m/s these are exactly our -2 m/s and 4 m/s, also confirmed by a spring-bumper simulation in the build."
+}

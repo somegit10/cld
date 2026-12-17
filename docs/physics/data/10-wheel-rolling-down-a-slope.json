@@ -1,0 +1,266 @@
+{
+ "slug": "10-wheel-rolling-down-a-slope",
+ "number": 10,
+ "title": "A wheel rolling down a slope",
+ "topic": "Rolling motion",
+ "source": {
+  "title": "36.2 Worked Example: Wheel Rolling Without Slipping Down Inclined Plane (Torque Method)",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-2-worked-example-wheel-rolling-without-slipping-down-inclined-plane-torque-method/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A wheel with mass m, radius R and moment of inertia I about its centre rolls down a ramp tilted at angle φ, gripping the ramp so it never skids. Find its acceleration, the friction force the ramp supplies, and its speed after it has dropped a height h.",
+ "givens": [
+  {
+   "sym": "m",
+   "meaning": "wheel mass",
+   "value": "3 kg (our example)"
+  },
+  {
+   "sym": "R",
+   "meaning": "wheel radius",
+   "value": "0.3 m (our example)"
+  },
+  {
+   "sym": "I",
+   "meaning": "moment of inertia (uniform disk, ½mR²)",
+   "value": "0.135 kg·m² (our example)"
+  },
+  {
+   "sym": "φ",
+   "meaning": "slope angle",
+   "value": "20° (our example)"
+  },
+  {
+   "sym": "h",
+   "meaning": "height dropped",
+   "value": "1.5 m (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravity",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Tilt the axis to lie along the slope",
+   "say": "The wheel moves along the slope, so we point our [[x-axis down the slope|law]] and the other axis straight out of the surface. Then the motion has only one direction to worry about. We also call the wheel's spin [[positive|law]] when it turns the way a wheel rolling downhill turns. The slope is tilted [[φ = 20°|given]].",
+   "math": "x: \\text{down the slope},\\quad y: \\perp \\text{slope},\\quad \\given{\\varphi = 20^\\circ}",
+   "whatIf": [
+    {
+     "change": "If we used ordinary horizontal/vertical axes",
+     "effect": "the acceleration would have two components (sideways and down) and so would the normal force; we would need twice as many equations to get the same answer."
+    },
+    {
+     "change": "If downhill were negative",
+     "effect": "we would find a = -2.23 m/s², and the uphill friction would now count as +3.35 N instead of −3.35 N in the force sum. Same motion, flipped signs."
+    }
+   ],
+   "measure": [
+    "Use a phone's inclinometer app laid on the plank to read φ.",
+    "Measure the plank's rise and its length along the surface: sin φ = rise ÷ length.",
+    "Use a protractor with a plumb line (string with a weight) against the slope."
+   ],
+   "note": "Assumptions: the wheel is a solid uniform disk (3 kg, radius 0.3 m, our example), it rolls without slipping, and we ignore air drag and rolling resistance.",
+   "secs": 79
+  },
+  {
+   "title": "Name every force and split gravity into two pieces",
+   "say": "Three things touch or pull on the wheel: [[gravity mg = 29.4 N|given]] straight down, the [[normal force N|unknown]] from the slope (perpendicular to it), and [[static friction f|unknown]] at the contact point (along the slope). Gravity is tilted relative to our axes, so we split it: [[mg sin φ = 10.1 N|law]] pulls down the slope and mg cos φ = 27.6 N presses into it. Nothing moves perpendicular to the slope, so [[N = mg cos φ = 27.6 N]].",
+   "math": "F_\\parallel = m g\\sin\\varphi = 10.1\\ \\text{N},\\qquad \\unknown{N} = m g\\cos\\varphi = 27.6\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the slope were 10°",
+     "effect": "the downhill pull would drop to 5.11 N and the normal force rise to 29 N."
+    },
+    {
+     "change": "If we mixed up sin and cos",
+     "effect": "at φ = 0 (flat ground) we would get a downhill pull of the full weight, which is obviously wrong. Checking φ = 0 (flat) and φ = 90° (a wall) catches this every time."
+    }
+   ],
+   "measure": [
+    "Hang the wheel from a spring scale to get mg.",
+    "Put a bathroom scale on the slope under the wheel (scale surface parallel to the slope): it reads N = mg cos φ.",
+    "Hold the wheel still with a spring scale tied to its axle, pulling parallel to the slope: it reads mg sin φ. (The wheel can turn freely on its axle, so friction has to be zero here, or it would start spinning.)"
+   ],
+   "note": "",
+   "secs": 104
+  },
+  {
+   "title": "Newton's second law along the slope",
+   "say": "Along the slope, mg sin φ pulls downhill (+) and friction f acts at the contact point. We [[guess f points uphill|warn]] (−); if the guess is wrong the answer will come out negative. Net force = mass × acceleration: [[mg sin φ − f = ma|law]]. This one equation has two unknowns (a and f), so we need another rule.",
+   "math": "\\law{m g\\sin\\varphi - \\unknown{f} = m\\,\\unknown{a}} \\qquad 10.1 - f = 3\\,a",
+   "whatIf": [
+    {
+     "change": "If the slope were perfectly frictionless (f = 0)",
+     "effect": "a = g sin φ = 3.35 m/s²: the wheel slides down like a block, faster than rolling, but it never starts spinning, because nothing can twist it."
+    },
+    {
+     "change": "If the mass were doubled to 6 kg",
+     "effect": "both mg sin φ and the needed friction double (friction becomes 6.7 N), and a stays 2.23 m/s². Mass cancels."
+    }
+   ],
+   "measure": [
+    "Video the wheel against a tape measure and fit distance = ½at² to find a.",
+    "Phone on a non-rotating frame hung from the axle (like a cart's chassis), in a 'linear acceleration' (gravity-removed) mode, reads a. A raw accelerometer cannot feel gravity: along the slope it reads a − g sin φ = -1.12 m/s², so add g sin φ back.",
+    "Time it over a measured length with two photogates."
+   ],
+   "note": "",
+   "secs": 93
+  },
+  {
+   "title": "Torque about the centre: only friction can spin the wheel",
+   "say": "Now look at rotation about the wheel's centre. Gravity acts [[at the centre|warn]], so it has no lever arm and no torque. The normal force points straight through the centre: no torque. Only [[friction|law]], acting at the rim, a distance [[R = 0.3 m|given]] away, can twist the wheel. Uphill friction at the bottom turns the wheel the 'rolling downhill' way, so [[fR = I α|law]], with [[I = ½mR² = 0.135 kg·m²|given]] for a disk. That also confirms our guess: friction must point uphill to make the wheel spin up.",
+   "math": "\\law{\\unknown{f}\\,R = I\\,\\unknown{\\alpha}},\\qquad I = \\tfrac12 m R^2 = 0.135\\ \\text{kg}\\cdot\\text{m}^2",
+   "whatIf": [
+    {
+     "change": "If friction pointed downhill instead",
+     "effect": "it would spin the wheel backwards while gravity drags it forwards, so the contact point would skid. That contradicts 'rolling without slipping', which is why uphill is right."
+    },
+    {
+     "change": "If it were a hoop (I = mR² = 0.27 kg·m²)",
+     "effect": "it needs more torque for the same α, so friction rises to 5.03 N and a drops to 1.68 m/s²."
+    },
+    {
+     "change": "If it were a solid ball (I = ⅖mR² = 0.108 kg·m²)",
+     "effect": "less torque is needed: friction 2.87 N, a = 2.39 m/s²."
+    }
+   ],
+   "measure": [
+    "Weigh the wheel and measure its radius, then I = ½mR² if it really is a uniform solid disk.",
+    "Measure I directly: hang a mass from a string wrapped around the wheel on a fixed axle and time its fall.",
+    "Hang the wheel from a point on its rim and time its small swings: the period depends on I."
+   ],
+   "note": "Choosing the centre as pivot is what makes this step simple: two of the three forces drop out.",
+   "secs": 112
+  },
+  {
+   "title": "Rolling without slipping links spin and motion",
+   "say": "The contact point is momentarily [[at rest on the ground|law]]; that is what 'no slipping' means. For that, every turn must carry the wheel forward exactly one circumference. So distance = R × angle, speed = Rω, and [[a = Rα|law]]. This third equation ties the two unknowns together.",
+   "math": "\\law{\\unknown{a} = R\\,\\unknown{\\alpha}} \\;\\Rightarrow\\; \\alpha = \\frac{a}{R}",
+   "whatIf": [
+    {
+     "change": "If R were 0.6 m (same shape and mass)",
+     "effect": "the wheel turns half as fast for the same motion: α would be 3.72 rad/s² instead of 7.45 rad/s², while a stays 2.23 m/s²."
+    },
+    {
+     "change": "If the wheel spun on ice and skidded",
+     "effect": "a = Rα would be false. Then friction is kinetic, f = μₖN, and the spin and the motion have to be worked out separately."
+    }
+   ],
+   "measure": [
+    "Paint a dot on the rim and count turns over the slope length: expect 2.33 turns over 4.39 m.",
+    "Put a wet paint spot on the rim and roll the wheel along paper: the spots it prints should be one circumference (1.88 m) apart.",
+    "Compare the speed from a photogate with ω × R from a spoke counter."
+   ],
+   "note": "",
+   "secs": 83
+  },
+  {
+   "title": "Solve for the acceleration and the friction",
+   "say": "From the torque equation, f = Iα/R = (I/R²)a. Put that into Newton's law: mg sin φ = (m + I/R²)a. So [[a = mg sin φ / (m + I/R²) = 2.235 m/s²|unknown]]. For a disk I/R² = ½m, so a = ⅔ g sin φ. Then [[f = (I/R²)a = 3.352 N|unknown]], positive, so it really does point uphill.",
+   "math": "\\unknown{a} = \\frac{m g\\sin\\varphi}{m + I/R^2} = \\tfrac23 g\\sin\\varphi = 2.235\\ \\text{m/s}^2,\\quad \\unknown{f} = \\frac{I\\,m g\\sin\\varphi}{mR^2+I} = 3.352\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "Steeper slope, 40°",
+     "effect": "a = 4.2 m/s² (only 1.88 times more, because it goes with sin φ, not φ)."
+    },
+    {
+     "change": "Frictionless slope",
+     "effect": "a = g sin φ = 3.35 m/s²: the sliding wheel's acceleration is 50% larger than when rolling, because none of gravity's push goes into spin."
+    },
+    {
+     "change": "Same disk shape but any mass or radius",
+     "effect": "a is always 2.23 m/s² on this slope: m and R cancel, only the shape factor I/(mR²) = ½ matters."
+    }
+   ],
+   "measure": [
+    "Time the roll over the full 4.39 m: expect 1.98 s, then a = 2L ÷ t².",
+    "Ultrasonic motion sensor at the top of the slope: slope of its v-t graph.",
+    "Force plate under the slope surface: reads the friction force (along) as well as N (perpendicular)."
+   ],
+   "note": "The answer for a only holds while friction can supply f (next step).",
+   "secs": 87
+  },
+  {
+   "title": "Is there enough friction to roll without slipping?",
+   "say": "Static friction can push only up to [[μₛN|law]], where μₛ depends on the two surfaces. We need f = 3.352 N with N = 27.63 N, so μₛ must be at least [[0.121|unknown]] (for a disk, tan φ ÷ 3). Rubber on dry wood usually grips far better than that (μₛ of roughly 0.5 or more), so it is plenty, but measure it if in doubt. If μₛ were smaller, the wheel would [[skid|warn]] and our a = ⅔ g sin φ would be wrong.",
+   "math": "\\unknown{f} \\le \\mu_s N \\;\\Rightarrow\\; \\mu_s \\ge \\frac{f}{m g\\cos\\varphi} = \\frac{\\tan\\varphi}{3} = 0.121",
+   "whatIf": [
+    {
+     "change": "Steeper slope, 40°",
+     "effect": "the minimum μₛ grows to 0.28: steeper slopes need more grip, and above about 71.6° (tan φ = 3) even μₛ = 1 is not enough for a disk."
+    },
+    {
+     "change": "Icy surface with μₛ = 0.05",
+     "effect": "the disk can roll without slipping only on slopes gentler than 8.53°; on our 20° slope it would skid."
+    },
+    {
+     "change": "A hoop instead of a disk",
+     "effect": "needs μₛ ≥ tan φ ÷ 2 = 0.182, more grip than the disk's 0.121."
+    }
+   ],
+   "measure": [
+    "Tilt the plank with the wheel locked (taped) until it starts to slide: μₛ = tan(that angle).",
+    "Pull the locked wheel along a flat plank with a spring scale: μₛ = biggest reading before it moves ÷ weight.",
+    "Look for skid marks or a dot on the rim that smears: signs that rolling without slipping failed."
+   ],
+   "note": "",
+   "secs": 104
+  },
+  {
+   "title": "Speed at the bottom: two ways that must agree",
+   "say": "The wheel drops a height [[h = 1.5 m|given]], which is a slope length L = h ÷ sin φ = 4.386 m. Way 1 (forces): v² = 2aL gives v = [[4.427 m/s|unknown]]. Way 2 (energy): height energy mgh = 44.1 J becomes ½mv² + ½Iω². Static friction does [[no work|law]], because the contact point does not move. Solving gives the same v. The energy splits 29.4 J into moving and 14.7 J into spinning.",
+   "math": "m g h = \\tfrac12 m v^2 + \\tfrac12 I \\left(\\tfrac{v}{R}\\right)^2 \\;\\Rightarrow\\; \\unknown{v} = \\sqrt{\\frac{2 m g h}{m + I/R^2}} = 4.427\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "Frictionless slope",
+     "effect": "v = √(2gh) = 5.422 m/s, all energy into sliding, no spin."
+    },
+    {
+     "change": "Hoop instead of disk",
+     "effect": "v = 3.834 m/s: half its energy goes into spinning."
+    },
+    {
+     "change": "Double the drop to 3 m",
+     "effect": "v grows by √2 to 6.261 m/s."
+    }
+   ],
+   "measure": [
+    "Photogate at the bottom: card width ÷ blocked time.",
+    "Let the wheel roll off a table edge onto the floor and measure how far it lands: launch speed from projectile motion.",
+    "Count spoke flashes with a phone's slow-motion video to get ω, then v = ωR."
+   ],
+   "note": "Independent check in the build: a time-stepping simulation where friction is a stiff resistance to any slipping (no-slip not assumed) gives the same speed, spin and friction to within 0.1%.",
+   "secs": 78
+  },
+  {
+   "title": "The race: hoop vs disk vs ball",
+   "say": "Every shape has a = g sin φ ÷ (1 + I/(mR²)). The smaller I/(mR²), the less energy goes into spin and the faster it rolls. Over our 4.386 m slope: [[ball 1.91 s]], disk 1.98 s, hoop 2.29 s. A frictionless slider would take 1.62 s. [[Mass and size do not matter|law]], only shape.",
+   "math": "a = \\frac{g\\sin\\varphi}{1 + I/(mR^2)}:\\quad \\text{ball } 2.39,\\ \\text{disk } 2.23,\\ \\text{hoop } 1.68\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "A heavy steel disk vs a light plastic disk",
+     "effect": "they arrive at exactly the same time (ignoring air drag and rolling resistance)."
+    },
+    {
+     "change": "A hollow ball (I = ⅔mR²)",
+     "effect": "a = 2.01 m/s²: slower than the solid ball and the disk, faster than the hoop."
+    },
+    {
+     "change": "A can of soup (liquid inside)",
+     "effect": "a thin liquid barely spins with the can, so little energy goes into rotation; such a can often beats a solid disk (exact result depends on the liquid and the can)."
+    }
+   ],
+   "measure": [
+    "Release a ball, a disk and a ring together from the same line and film the finish.",
+    "Time each separately with the same two photogates.",
+    "Measure each object's I by a swing test and predict the order before racing."
+   ],
+   "note": "",
+   "secs": 84
+  }
+ ],
+ "answer": "a = \\frac{m g\\sin\\varphi}{m + I/R^2} = 2.235\\ \\text{m/s}^2,\\ f = 3.352\\ \\text{N},\\ v = 4.427\\ \\text{m/s}",
+ "official": "MIT's torque-method solution gives a = mg sin φ/(m + I/R²), f = I mg sin φ/(mR² + I) and v = √(2mgh/(m + I/R²)), and notes the energy method agrees; with our disk numbers these give 2.235 m/s², 3.352 N and 4.427 m/s, confirmed in the build by energy, by torques about the contact point, and by a no-slip-not-assumed simulation."
+}

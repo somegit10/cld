@@ -1,0 +1,191 @@
+{
+ "slug": "01-braking-car",
+ "number": 1,
+ "title": "The braking car",
+ "topic": "1D kinematics",
+ "source": {
+  "title": "PS.1.3 Worked Example: Braking Car",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps-1-3-worked-example-braking-car/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A car passes x = 0 at speed v₀. It keeps that speed until time t₁, then brakes with an acceleration that grows steadily, a = −c(t − t₁). Find its velocity and position in both phases.",
+ "givens": [
+  {
+   "sym": "v₀",
+   "meaning": "starting speed",
+   "value": "20 m/s (our example)"
+  },
+  {
+   "sym": "t₁",
+   "meaning": "time braking starts",
+   "value": "2 s"
+  },
+  {
+   "sym": "c",
+   "meaning": "how quickly braking strengthens",
+   "value": "4 m/s³"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Draw the road and pick a direction",
+   "say": "A car drives along a straight road. We call the road the [[x-axis]], put [[x = 0|given]] where the car is at the start, and call the direction it drives [[positive|law]]. Every number that follows depends on this choice, so we make it first and never change it.",
+   "math": "\\text{origin: } \\given{x(0)=0} \\qquad \\text{positive direction} = \\text{direction of travel}",
+   "whatIf": [
+    {
+     "change": "If we pointed the axis backwards",
+     "effect": "every velocity and position flips sign: the start speed becomes -20 m/s and positions become negative. The car does exactly the same thing; only the labels change."
+    },
+    {
+     "change": "If we put x = 0 where braking starts",
+     "effect": "the car would start at x = -40 m instead of 0. All positions shift by 40 m; all speeds stay the same."
+    }
+   ],
+   "measure": [
+    "Paint marks on the road every metre and film the car passing them.",
+    "Use a GPS logger and subtract its first reading.",
+    "Use a laser rangefinder pointed along the road."
+   ],
+   "note": "",
+   "secs": 69
+  },
+  {
+   "title": "Phase 1: no acceleration means the speed does not change",
+   "say": "From t = 0 to [[t₁ = 2 s|given]] the acceleration is [[zero|given]]. Acceleration is [[how fast the velocity changes]] each second. If it changes by 0 every second, after any number of seconds it has still changed by 0. So the velocity stays at [[v₀ = 20 m/s|given]].",
+   "math": "a = 0 \\;\\Rightarrow\\; \\hl{v(t) = v_0} = 20\\ \\text{m/s} \\quad (0\\le t\\le t_1)",
+   "whatIf": [
+    {
+     "change": "If phase 1 had a = +1 m/s² instead of 0",
+     "effect": "the velocity would grow by 1 m/s every second, reaching 22 m/s at t₁ instead of 20 m/s."
+    },
+    {
+     "change": "If v₀ were 40 m/s",
+     "effect": "the velocity in phase 1 would simply be 40 m/s the whole time. Zero acceleration keeps whatever speed you start with."
+    }
+   ],
+   "measure": [
+    "Read the speedometer.",
+    "Point a radar gun at the car.",
+    "Time how long the car takes between two marks a known distance apart: speed = distance ÷ time."
+   ],
+   "note": "",
+   "secs": 64
+  },
+  {
+   "title": "Phase 1: position grows by the same amount every second",
+   "say": "At a steady 20 m/s the car covers [[20 metres each second]]. After t seconds it has covered v₀ × t metres. When braking begins at t₁ = 2 s, it is at [[x = 40 m|unknown]].",
+   "math": "\\hl{x(t) = v_0\\,t} \\qquad x(t_1) = 20\\times2=\\unknown{40\\ \\text{m}}",
+   "whatIf": [
+    {
+     "change": "If t₁ were 3 s",
+     "effect": "the car would reach the braking point at 60 m: 20 m further, one extra second of driving."
+    },
+    {
+     "change": "If v₀ were doubled to 40 m/s",
+     "effect": "the braking point would be at 80 m: double the speed, double the distance in the same time."
+    }
+   ],
+   "measure": [
+    "Read the odometer at t = 0 and at t₁ and subtract.",
+    "Count road marks passed in a video.",
+    "Find the area under a speed-time graph: a rectangle v₀ tall and t₁ wide."
+   ],
+   "note": "",
+   "secs": 58
+  },
+  {
+   "title": "Phase 2: the brakes squeeze harder and harder",
+   "say": "After t₁ the acceleration is [[a = −c(t − t₁)|given]]. At the instant braking starts, t − t₁ = 0, so a = 0. One second later it is [[−4 m/s²]]; two seconds later [[−8 m/s²]]. The minus sign means it points [[backwards|warn]], against the motion, so it slows the car.",
+   "math": "a(t) = -\\given{c}\\,(t-t_1), \\qquad c=4\\ \\text{m/s}^3",
+   "whatIf": [
+    {
+     "change": "If c were 8 instead of 4",
+     "effect": "one second after braking starts the deceleration would be 8 m/s² instead of 4 m/s², so the car slows twice as hard at every moment."
+    },
+    {
+     "change": "If the minus sign were missing",
+     "effect": "the 'braking' would push the car forward and it would speed up. Always check that a points against the motion when something slows down."
+    }
+   ],
+   "measure": [
+    "Use a phone's accelerometer (it reports m/s² directly).",
+    "Read the speedometer every half second and divide each change in speed by 0.5 s.",
+    "Hang a small pendulum from the mirror: the angle it tilts tells you the acceleration (a = g·tan angle)."
+   ],
+   "note": "Units: c must be m/s³ so that c × (seconds) gives m/s².",
+   "secs": 74
+  },
+  {
+   "title": "Phase 2 velocity: add up all the small changes",
+   "say": "Velocity changes by (acceleration × time) in every tiny moment. Adding those changes from t₁ to t is the [[area under the acceleration graph]]. That area is a [[triangle]]: base (t − t₁), height c(t − t₁), so area ½·c·(t − t₁)². It is a loss, so we subtract it from the [[20 m/s we had at t₁|given]].",
+   "math": "\\hl{v(t) = v_0 - \\tfrac{c}{2}(t-t_1)^2}",
+   "whatIf": [
+    {
+     "change": "If we forgot to start from v₀",
+     "effect": "we would get v = −(c/2)(t−t₁)², a car that is already moving backwards the instant braking begins. Checking the formula at t = t₁ catches this: it must give v₀."
+    },
+    {
+     "change": "At t = 4 s with these numbers",
+     "effect": "v = 20 − 2×(2)² = 12 m/s. With c halved to 2 it would be 16 m/s."
+    }
+   ],
+   "measure": [
+    "Speedometer readings at several times, compared with the formula.",
+    "Doppler radar gun.",
+    "Frame-by-frame video: distance moved between frames ÷ time between frames."
+   ],
+   "note": "Check: at t = t₁ the formula gives v₀, matching the end of phase 1. No jump in speed, as it must be.",
+   "secs": 69
+  },
+  {
+   "title": "Phase 2 position: add up all the small distances",
+   "say": "Distance in a tiny moment is (velocity × time). Adding those from t₁ on, and starting from where the car already was, [[40 m|given]], gives the position. The v₀ terms combine into v₀·t, and the slowing part becomes a [[cube]].",
+   "math": "\\hl{x(t) = v_0\\,t - \\tfrac{c}{6}(t-t_1)^3}",
+   "whatIf": [
+    {
+     "change": "If we forgot the starting position",
+     "effect": "every position in phase 2 would be 40 m too small. Check: at t = t₁ the formula must give 40 m."
+    },
+    {
+     "change": "At t = 4 s",
+     "effect": "x = 20×4 − (4/6)×(2)³ = 74.67 m. Without braking it would be 80 m, so braking has cost 5.33 m so far."
+    }
+   ],
+   "measure": [
+    "Tape-measure from the start mark to where the car is.",
+    "GPS track.",
+    "Area under the speed-time graph from 0 to t."
+   ],
+   "note": "Check by going backwards: the rate of change of v₀t − (c/6)(t−t₁)³ is v₀ − (c/2)(t−t₁)², which is the velocity we found.",
+   "secs": 57
+  },
+  {
+   "title": "When does the car stop, and where?",
+   "say": "The car stops when [[v = 0|unknown]]. Setting v₀ = (c/2)(t − t₁)² gives t − t₁ = √(2v₀/c) = [[3.162 s]] of braking. Stop time: t = [[5.162 s|unknown]]. Putting that into x(t): it stops at [[82.16 m|unknown]], having braked over 42.16 m.",
+   "math": "t_\\text{stop}=t_1+\\sqrt{\\tfrac{2v_0}{c}} = 5.162\\ \\text{s}, \\quad x_\\text{stop}=82.16\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If v₀ were doubled to 40 m/s",
+     "effect": "braking would last √2 times longer (4.472 s), and the braking distance would grow by a factor of 2√2 ≈ 2.83, from 42.16 m to 119.3 m. Speed costs far more stopping distance than you might guess."
+    },
+    {
+     "change": "If c were 4 times bigger",
+     "effect": "braking time would halve to 1.581 s, and braking distance would halve to 21.08 m."
+    },
+    {
+     "change": "If we used the formula after the stop",
+     "effect": "it would say the car reverses. Real brakes don't push a car backwards: the formula only holds until the stop."
+    }
+   ],
+   "measure": [
+    "Tape-measure from a chalk mark at the braking point to the stopped car (skid marks only appear if the wheels lock, which this smoothly growing braking does not describe).",
+    "Video timestamp of the moment the wheels stop turning.",
+    "Data logger reading wheel rotation."
+   ],
+   "note": "The original MIT problem stops at x(t) and v(t); the stopping point is our extra step to make the numbers concrete.",
+   "secs": 86
+  }
+ ],
+ "answer": "v(t)=v_0-\\tfrac{c}{2}(t-t_1)^2,\\quad x(t)=v_0t-\\tfrac{c}{6}(t-t_1)^3 \\quad (t>t_1)",
+ "official": "MIT's video derives phase 1 as v = v₀, x = v₀t and sets up phase 2 from those starting values; our phase-2 formulas follow from integrating a = −c(t − t₁) and are checked against a numerical simulation in the build."
+}

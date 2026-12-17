@@ -1,0 +1,235 @@
+{
+ "slug": "09-atwood-machine-heavy-pulley",
+ "number": 9,
+ "title": "Atwood machine with a heavy pulley",
+ "topic": "Rotation and torque",
+ "source": {
+  "title": "31.4 Worked Example: Atwood Machine",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-4-worked-example-atwood-machine/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "Two blocks of different mass hang from the two ends of a light string draped over a pulley that hangs from the ceiling. The pulley has real mass, so it takes effort to make it spin, and the string grips it without slipping. Find how fast the blocks accelerate.",
+ "givens": [
+  {
+   "sym": "m₁",
+   "meaning": "lighter block",
+   "value": "2 kg (our example)"
+  },
+  {
+   "sym": "m₂",
+   "meaning": "heavier block",
+   "value": "3 kg (our example)"
+  },
+  {
+   "sym": "R",
+   "meaning": "pulley radius",
+   "value": "0.1 m (our example)"
+  },
+  {
+   "sym": "I",
+   "meaning": "pulley moment of inertia (uniform 1 kg disk, ½MR²)",
+   "value": "0.005 kg·m² (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravity",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Choose a direction for each block so that one 'a' fits both",
+   "say": "The heavier block [[m₂ = 3 kg|given]] will sink and the lighter [[m₁ = 2 kg|given]] will rise. The string does not stretch, so if block 2 goes down 1 cm, block 1 must go up 1 cm. To make that automatic we call [[down positive for block 2|law]] and [[up positive for block 1|law]]. Then both blocks have the [[same acceleration a|unknown]], one unknown instead of two.",
+   "math": "\\text{block 2: down} = +,\\quad \\text{block 1: up} = + \\;\\Rightarrow\\; \\unknown{a_1 = a_2 = a}",
+   "whatIf": [
+    {
+     "change": "If we used 'up is positive' for both blocks",
+     "effect": "we would have a₁ = −a₂ and an extra minus sign in every equation. The final answer would read a₂ = -1.78 m/s² (the minus just means 'downward'). Same physics, more chances to slip up."
+    },
+    {
+     "change": "If the masses were the other way round (m₁ = 3 kg, m₂ = 2 kg)",
+     "effect": "the formula would give a = -1.78 m/s². The minus sign tells us our guess was backwards: block 2 actually rises. A wrong guess costs nothing; the sign corrects it."
+    }
+   ],
+   "measure": [
+    "Hang the setup, put a ruler beside each block, and film it: both blocks move the same distance in the same time.",
+    "Tie a small flag to the string and mark its position on the pulley rim: rim and blocks all move the same distance.",
+    "A rotary motion sensor on the pulley axle reports the string's travel directly."
+   ],
+   "note": "Assumptions: the string is massless, does not stretch, and does not slip on the pulley; the axle has no friction; the pulley is a uniform disk of mass 1 kg (our example), so I = ½MR².",
+   "secs": 102
+  },
+  {
+   "title": "Newton's second law for the sinking block",
+   "say": "Two forces act on block 2: gravity [[m₂g = 29.4 N|given]] pulling down (our + direction) and the string tension [[T₂|unknown]] pulling up (−). Net force = mass × acceleration, so [[m₂g − T₂ = m₂a|law]]. Notice T₂ must be [[less than|warn]] 29.4 N, otherwise the block could not speed up downwards.",
+   "math": "\\law{m_2 g - \\unknown{T_2} = m_2\\,\\unknown{a}} \\qquad 29.4 - T_2 = 3\\,a",
+   "whatIf": [
+    {
+     "change": "If T₂ were exactly m₂g",
+     "effect": "the net force would be zero and block 2 would not accelerate at all: a = 0. That only happens if the masses balance."
+    },
+    {
+     "change": "If m₂ were 4 kg",
+     "effect": "gravity on it becomes 39.2 N, and the final acceleration rises to 3.02 m/s² (from 1.78 m/s²)."
+    }
+   ],
+   "measure": [
+    "Weigh block 2 on a kitchen scale and multiply by g = 9.8 m/s² to get m₂g.",
+    "Splice a small spring scale (or a wireless force sensor) into the string just above block 2 to read T₂ while it moves.",
+    "Time block 2's fall over 1 m with a stopwatch: a = 2 × 1 m ÷ t². Expect about 1.06 s."
+   ],
+   "note": "",
+   "secs": 79
+  },
+  {
+   "title": "Newton's second law for the rising block",
+   "say": "Block 1 feels tension [[T₁|unknown]] pulling up (+) and gravity [[m₁g = 19.6 N|given]] pulling down (−). So [[T₁ − m₁g = m₁a|law]]. Here T₁ must be [[more than|warn]] 19.6 N, because block 1 is speeding up upwards. We write a separate tension T₁ for this side on purpose: with a heavy pulley the two sides [[need not pull equally|warn]].",
+   "math": "\\law{\\unknown{T_1} - m_1 g = m_1\\,\\unknown{a}} \\qquad T_1 - 19.6 = 2\\,a",
+   "whatIf": [
+    {
+     "change": "If the system were held still (a = 0)",
+     "effect": "T₁ would be just 19.6 N and T₂ 29.4 N; the tensions differ by 9.8 N, and it is the hand (or friction) holding the pulley that balances that."
+    },
+    {
+     "change": "If we had assumed one tension T for both sides",
+     "effect": "the pulley equation would become (T − T)R = 0 = Iα, forcing α = 0 and so a = 0. But then block 2 needs T = 29.4 N and block 1 needs T = 19.6 N at the same time: a contradiction. A massive pulley could never start turning. That is why two tensions are needed."
+    }
+   ],
+   "measure": [
+    "A force sensor in the string above block 1 reads T₁ directly.",
+    "Weigh block 1 to get m₁g.",
+    "Film block 1 against a ruler and fit position vs time to y = ½at² (starting from rest): the t² coefficient is a/2."
+   ],
+   "note": "",
+   "secs": 98
+  },
+  {
+   "title": "Torque on the pulley: what makes it spin faster",
+   "say": "Each string side pulls on the rim at distance [[R = 0.1 m|given]] from the axle, so it makes a torque (force × lever arm). T₂ tries to turn the pulley toward block 2 (+), T₁ the other way (−). Gravity on the pulley and the push of the axle act [[at the centre|warn]], so their lever arm is zero and they make no torque. Net torque = moment of inertia × angular acceleration: [[(T₂ − T₁)R = I α|law]], with [[I = ½MR² = 0.005 kg·m²|given]].",
+   "math": "\\law{(\\unknown{T_2}-\\unknown{T_1})\\,R = I\\,\\unknown{\\alpha}}, \\qquad I = \\tfrac12 M R^2 = 0.005\\ \\text{kg}\\cdot\\text{m}^2",
+   "whatIf": [
+    {
+     "change": "If the pulley were a hoop of the same mass (I = MR² = 0.01 kg·m²)",
+     "effect": "it would resist spinning twice as much, and the acceleration would drop from 1.78 to 1.63 m/s²."
+    },
+    {
+     "change": "If the disk pulley were twice as wide (R = 0.2 m, same 1 kg mass)",
+     "effect": "I would be 4 times larger, but the needed α = a/R halves and the lever arm doubles: the tension difference (T₂ − T₁) = Iα/R is multiplied by 4 × ½ ÷ 2 = 1, so it does not change. So for a uniform disk the radius cancels and a stays 1.78 m/s²."
+    },
+    {
+     "change": "If the pulley were 10 times heavier (10 kg disk)",
+     "effect": "a would fall to 0.98 m/s²: a lot of the falling block's pull now goes into spinning the pulley."
+    }
+   ],
+   "measure": [
+    "Weigh the pulley and measure its radius with calipers, then use I = ½MR² (only valid if it really is a uniform solid disk).",
+    "Measure I directly: wrap a string round the pulley alone, hang a small known mass m (say 50 g), time its fall to get a, then I = m(g − a)R²/a. The string tension is m(g − a), not mg; using mg would overstate I by 10% here. Axle friction makes this a slight overestimate.",
+    "Read the torque from the strings: force sensors in both sides (step 7) give the net torque (T₂ − T₁)R; divide by α from a rotary sensor to get I."
+   ],
+   "note": "",
+   "secs": 153
+  },
+  {
+   "title": "Link the spin to the blocks: the string does not slip",
+   "say": "If the string does not slide on the rim, a point on the rim moves exactly as far as the string. Rim distance = R × angle, so rim speed = Rω and rim acceleration = Rα. That must equal the blocks' acceleration: [[a = Rα|law]]. This gives us our fourth equation, so now we have [[4 equations for 4 unknowns]] (a, α, T₁, T₂).",
+   "math": "\\law{\\unknown{a} = R\\,\\unknown{\\alpha}} \\;\\Rightarrow\\; \\alpha = \\frac{a}{R}",
+   "whatIf": [
+    {
+     "change": "If R were 0.2 m with the same a",
+     "effect": "α would halve: 17.8 rad/s² becomes 8.91 rad/s². A bigger wheel turns slower for the same string speed."
+    },
+    {
+     "change": "If the string slipped on the rim",
+     "effect": "a = Rα would be false; we would need the kinetic friction force between string and pulley instead. Real pulleys use grooves or rough surfaces to prevent this."
+    }
+   ],
+   "measure": [
+    "Put a piece of tape on the rim and count turns while block 2 falls 1 m: you should count 1 m ÷ (2π × 0.1 m) = 1.59 turns.",
+    "A photogate looking through the pulley's spokes counts how fast it spins; compare with the block's speed ÷ R.",
+    "Make a chalk mark across string and rim: if the marks stay lined up, there is no slip."
+   ],
+   "note": "",
+   "secs": 92
+  },
+  {
+   "title": "Solve the four equations for a",
+   "say": "Rewrite the pulley equation using α = a/R: T₂ − T₁ = (I/R²)a. Now [[add]] the three force equations (block 2, block 1, pulley): the tensions [[cancel|law]] because each appears once with + and once with −. What remains: (m₂ − m₁)g = (m₁ + m₂ + I/R²)a. So a = [[1.782 m/s²|unknown]].",
+   "math": "\\unknown{a} = \\frac{(m_2-m_1)\\,g\\,R^2}{I + (m_1+m_2)R^2} = \\frac{1\\times9.8\\times0.01}{0.005 + 5\\times0.01} = 1.782\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If the pulley had no mass (I = 0)",
+     "effect": "a = (m₂ − m₁)g/(m₁ + m₂) = 1.96 m/s². The real pulley slows things by 9.09%."
+    },
+    {
+     "change": "If the masses were equal",
+     "effect": "the top line (m₂ − m₁) is zero, so a = 0: nothing moves, whatever the pulley is like."
+    },
+    {
+     "change": "If m₂ were enormous compared with m₁ and the pulley",
+     "effect": "a would get closer and closer to g = 9.8 m/s² but never reach it."
+    }
+   ],
+   "measure": [
+    "Time block 2 dropping 1 m from rest: a = 2 × 1 m ÷ t². Expect t = 1.06 s (it would be 1.01 s with a massless pulley).",
+    "Phone accelerometer taped to block 2: its vertical reading drops from g = 9.8 m/s² at rest to g − a = 8.02 m/s² while falling; the drop is a.",
+    "Ultrasonic motion sensor under block 2: the slope of its velocity graph is a."
+   ],
+   "note": "The 'I/R²' term acts like extra mass the falling block has to drag along: here 0.5 kg.",
+   "secs": 96
+  },
+  {
+   "title": "Find the two tensions and see why they differ",
+   "say": "Put a back into the block equations: [[T₂ = m₂(g − a) = 24.05 N|unknown]] and [[T₁ = m₁(g + a) = 23.16 N|unknown]]. The difference, 0.891 N, is exactly what is needed to give the pulley its angular acceleration: (T₂ − T₁) = Iα/R = 0.891 N. [[Different tensions are what spin the pulley up|law]].",
+   "math": "\\unknown{T_2} = 24.05\\ \\text{N},\\quad \\unknown{T_1} = 23.16\\ \\text{N},\\quad T_2 - T_1 = \\frac{I a}{R^2} = 0.891\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the pulley were massless",
+     "effect": "both tensions would be equal at 23.52 N."
+    },
+    {
+     "change": "If the pulley were a hoop instead of a disk",
+     "effect": "the difference would grow to 1.63 N, because a hoop needs more torque to spin up."
+    },
+    {
+     "change": "If you hung the whole thing from a spring scale",
+     "effect": "the ceiling would feel T₁ + T₂ + Mg = 57.02 N, less than the 58.8 N total weight, because the blocks are accelerating (one up, one down, unequal masses)."
+    }
+   ],
+   "measure": [
+    "Two force sensors, one in each side of the string, read T₁ and T₂ at the same time.",
+    "Hang the pulley's axle from a hanging scale: it reads T₁ + T₂ + Mg.",
+    "Compare string stretch on each side (for a slightly elastic cord): more stretch means more tension."
+   ],
+   "note": "",
+   "secs": 88
+  },
+  {
+   "title": "Independent check with energy",
+   "say": "Forget forces. Let block 2 fall [[d = 1 m|given]] from rest. Gravity's work: block 2 loses m₂gd = 29.4 J of height energy, block 1 gains m₁gd = 19.6 J. The net [[9.8 J|law]] becomes motion: ½(m₁ + m₂)v² for the blocks plus ½Iω² for the pulley, with ω = v/R. Solving gives v = [[1.888 m/s]], and indeed v² = 2ad = 3.564 m²/s². Both methods agree.",
+   "math": "(m_2-m_1)g\\,d = \\tfrac12(m_1+m_2)v^2 + \\tfrac12 I\\left(\\tfrac{v}{R}\\right)^2 \\;\\Rightarrow\\; v^2 = 3.564 = 2ad\\ \\checkmark",
+   "whatIf": [
+    {
+     "change": "Where the energy goes",
+     "effect": "blocks get 8.909 J, the spinning pulley 0.8909 J (9.09%)."
+    },
+    {
+     "change": "With a hoop pulley",
+     "effect": "the speed after 1 m would be 1.807 m/s; with a massless pulley 1.98 m/s."
+    },
+    {
+     "change": "If d were 4 m",
+     "effect": "the speed would double to 3.776 m/s, because v grows with √d."
+    }
+   ],
+   "measure": [
+    "Photogate at 1 m below the start: the time a 2 cm card blocks the beam gives v = 0.02 m ÷ time.",
+    "Measure the drop height with a tape measure and the final speed with a video: compare ½mv² totals with the height energy lost.",
+    "Rotary motion sensor: read ω after the fall and check v = ωR."
+   ],
+   "note": "Independent check in the build: a time-stepping simulation where the string is two stiff springs and no-slip is not assumed gives the same distances and tensions to within 0.2%. Real axles have some friction, which would make the measured a a little smaller.",
+   "secs": 85
+  }
+ ],
+ "answer": "a = \\frac{(m_2-m_1)\\,g\\,R^2}{I + (m_1+m_2)R^2} = 1.782\\ \\text{m/s}^2",
+ "official": "MIT's solution gets a = (m₂ − m₁)gR²/(I + (m₁ + m₂)R²) and notes that I = 0 gives the familiar (m₂ − m₁)g/(m₁ + m₂); our numbers (1.782 m/s²) come from that same formula and are confirmed by an energy calculation and a spring-string simulation in the build."
+}

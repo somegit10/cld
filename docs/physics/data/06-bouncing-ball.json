@@ -1,0 +1,261 @@
+{
+ "slug": "06-bouncing-ball",
+ "number": 6,
+ "title": "The bouncing ball",
+ "topic": "Momentum and impulse",
+ "source": {
+  "title": "15.3 Worked Example: Bouncing Ball",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/15-3-worked-example-bouncing-ball/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A ball of mass m is let go from rest at height hᵢ above a table. It hits the table, stays in contact for a short time T, and bounces straight back up to a highest point h_f. How big, on average, is the force the table exerts on the ball during the contact?",
+ "givens": [
+  {
+   "sym": "m",
+   "meaning": "mass of the ball",
+   "value": "0.057 kg (our example, about a tennis ball)"
+  },
+  {
+   "sym": "hᵢ",
+   "meaning": "release height",
+   "value": "1 m (our example)"
+  },
+  {
+   "sym": "h_f",
+   "meaning": "height after the bounce",
+   "value": "0.6 m (our example)"
+  },
+  {
+   "sym": "T",
+   "meaning": "contact time",
+   "value": "5 ms (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravitational acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Split the story into three parts and pick 'up' as positive",
+   "say": "The ball [[falls|given]] from 1 m, is [[squashed against the table|warn]] for a very short time T, then [[rises|given]] to 0.6 m. We handle each part separately. Velocities change direction during the bounce, so signs matter: we call [[up positive|law]] and keep that choice to the end. Anything moving down gets a minus sign.",
+   "math": "\\text{positive} = \\uparrow, \\qquad \\text{fall} \\to \\text{contact (time } \\given{T}) \\to \\text{rise}",
+   "whatIf": [
+    {
+     "change": "If we chose down as positive",
+     "effect": "v_before would be +4.427 m/s and v_after −3.429 m/s. The force's size comes out the same, 90.12 N; only its sign label flips."
+    },
+    {
+     "change": "If we skipped splitting and tried one formula for the whole motion",
+     "effect": "we'd mix two kinds of motion: free fall (only gravity acts) and contact (a huge, changing table force). Splitting lets us use simple free-fall rules where they apply."
+    }
+   ],
+   "measure": [
+    "Film the drop beside a metre stick, with the phone camera at mid-height to avoid a viewing-angle error.",
+    "A motion sensor (ultrasonic ranger) above the ball records its height many times a second.",
+    "Mark the drop height with tape on a wall."
+   ],
+   "note": "",
+   "secs": 79
+  },
+  {
+   "title": "Speed just before hitting: from the drop height",
+   "say": "During the fall only gravity acts, so the ball gains speed steadily. The free-fall rule [[v² = 2 g h|law]] (from energy: mgh of height becomes ½mv² of motion) gives speed √(2 × 9.8 × 1) = 4.427 m/s. It is moving [[down|warn]], so with up positive: [[v_before = −4.427 m/s|unknown]].",
+   "math": "\\unknown{v_\\text{before}} = -\\sqrt{2 g \\given{h_i}} = -4.427\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If dropped from 2 m (double)",
+     "effect": "speed grows by √2 to 6.261 m/s, not double, because height is inside a square root."
+    },
+    {
+     "change": "If dropped on the Moon (g = 1.62 m/s²)",
+     "effect": "it would hit at only 1.8 m/s."
+    },
+    {
+     "change": "If air resistance mattered (light, large ball like a balloon)",
+     "effect": "the real speed would be lower than √(2gh); for a tennis ball from 1 m the difference is small, a few percent at most."
+    }
+   ],
+   "measure": [
+    "High-speed video: distance moved between the last two frames ÷ time between frames.",
+    "Time the fall from release to impact (slow-motion video, or a sound-triggered stopwatch app started by the click of a release clamp and stopped by the impact): v = g × fall time (here 0.452 s).",
+    "Two light gates a few centimetres apart just above the table: gap ÷ time between them."
+   ],
+   "note": "Assumes air resistance is negligible over a 1 m drop. Released from rest, as MIT states.",
+   "secs": 89
+  },
+  {
+   "title": "Speed just after leaving: work backwards from the bounce height",
+   "say": "After the bounce only gravity acts again, so the same rule works in reverse: to reach 0.6 m it must have left with speed √(2 × 9.8 × 0.6) = 3.429 m/s. It moves [[up|given]], so [[v_after = +3.429 m/s|unknown]]. It is smaller than the incoming speed: the ball lost 223 mJ to heat and sound.",
+   "math": "\\unknown{v_\\text{after}} = +\\sqrt{2 g \\given{h_f}} = +3.429\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If the bounce were perfect (h_f = 1 m)",
+     "effect": "v_after = +4.427 m/s, the same size as before, just reversed."
+    },
+    {
+     "change": "If the ball stuck to the table (h_f = 0, like putty)",
+     "effect": "v_after = 0."
+    },
+    {
+     "change": "If h_f were 0.3 m",
+     "effect": "v_after = 2.425 m/s: half the height gives 1/√2 of the speed."
+    }
+   ],
+   "measure": [
+    "Film the rise and read the peak height off a metre stick behind the ball.",
+    "Record the sound of two bounces with a phone: the gap is the flight time t = 2v/g (here 0.7 s), so v = g t / 2.",
+    "Bounce ratio: v_after ÷ |v_before| = √(h_f/h_i) = 0.775. Sports rules test balls this way by drop-and-rebound height."
+   ],
+   "note": "",
+   "secs": 81
+  },
+  {
+   "title": "Change in momentum: a minus minus becomes a plus",
+   "say": "Momentum is mass × velocity. The change is (after) − (before) = m v_after − m v_before = 0.057 × (3.429 − (−4.427)). Subtracting a [[negative|warn]] number adds its size: the ball must first be [[stopped]] (4.427 m/s) and then [[thrown back up]] (3.429 m/s). Total: [[Δp = 0.4478 kg·m/s|unknown]], pointing up.",
+   "math": "\\Delta p = m\\,v_\\text{after} - m\\,v_\\text{before} = m\\left(\\sqrt{2gh_f}+\\sqrt{2gh_i}\\right) = \\unknown{0.4478\\ \\text{kg m/s}}",
+   "whatIf": [
+    {
+     "change": "If we forgot the minus sign on v_before",
+     "effect": "we'd compute 0.057 × (3.429 − 4.427) = −0.0569 kg·m/s: about 7.9 times too small and pointing the wrong way. Carried through, it would give N_ave = −10.8 N instead of +90.12 N: a table pulling the ball down, which a table cannot do."
+    },
+    {
+     "change": "If the bounce were perfect",
+     "effect": "Δp = 2 m v = 0.5047 kg·m/s, the biggest possible for this drop."
+    },
+    {
+     "change": "If the ball stuck",
+     "effect": "Δp = m × 4.427 = 0.2523 kg·m/s: only the stopping part. A bouncing ball needs more push than a sticking one."
+    }
+   ],
+   "measure": [
+    "Mass from a kitchen scale; velocities from video; multiply.",
+    "A force plate under the table records force against time; the area under that curve minus mg·T is Δp.",
+    "Two light gates just above the table time the ball going down and coming back up; each speed × mass gives a momentum, then subtract."
+   ],
+   "note": "",
+   "secs": 96
+  },
+  {
+   "title": "Which forces act during the squash",
+   "say": "While touching, two forces act: the [[table's push N|unknown]] up and [[gravity mg|given]] down, mg = 0.057 × 9.8 = 0.559 N. N is [[not constant|warn]]: it starts at zero, peaks when the ball is most squashed, and falls back to zero as it leaves. So the net upward force at each instant is N(t) − mg.",
+   "math": "F_\\text{net}(t) = \\unknown{N(t)} - \\given{m g}, \\qquad m g = 0.559\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If we forgot gravity during contact",
+     "effect": "we'd use N alone as the net force. Step 8 shows that costs 0.62% here."
+    },
+    {
+     "change": "If the ball were twice as heavy (same heights, same T)",
+     "effect": "mg doubles to 1.12 N and everything else in the answer doubles too: N_ave = 180.2 N."
+    }
+   ],
+   "measure": [
+    "Kitchen scale for m.",
+    "A force plate (or a cheap load cell under a small board) records N(t) during contact.",
+    "A piezo disc taped under the table gives a voltage spike whose shape follows N(t)."
+   ],
+   "note": "We treat the ball as moving straight up and down, with no spin and no sideways motion.",
+   "secs": 68
+  },
+  {
+   "title": "Impulse: force × time equals change in momentum",
+   "say": "Newton's second law says net force = rate of change of momentum. Adding that up over the contact gives the [[impulse law|law]]: the area under the net-force-vs-time graph equals Δp. The [[average force|unknown]] is defined so that a rectangle of height N_ave and width T has the same area as the real hump. So (N_ave − mg) × T = Δp, with [[T = 5 ms|given]].",
+   "math": "\\law{\\int_0^T (N - mg)\\,dt = \\Delta p} \\;\\Rightarrow\\; (\\unknown{N_\\text{ave}} - mg)\\,\\given{T} = \\Delta p",
+   "whatIf": [
+    {
+     "change": "If the contact lasted twice as long (10 ms, a softer floor)",
+     "effect": "the same Δp spread over double the time: the collision part halves to 44.78 N, so N_ave = 45.34 N."
+    },
+    {
+     "change": "If the real force were a smooth half-sine hump instead of a flat rectangle",
+     "effect": "its peak would be π/2 times the average, 141.6 N, but the bounce would be identical. Our build simulates that hump and gets exactly v_after."
+    }
+   ],
+   "measure": [
+    "High-speed video (1000+ frames per second): count frames of contact.",
+    "Electrical method: put foil on the ball and the table and time how long the circuit is closed.",
+    "Force plate: the width of the spike on its trace is T."
+   ],
+   "note": "T = 5 ms is our example; real tennis-ball contacts on hard surfaces are a few milliseconds.",
+   "secs": 84
+  },
+  {
+   "title": "Solve for the average push",
+   "say": "Move mg to the other side: N_ave = Δp/T + mg = 0.4478 / 0.005 + 0.559 = 89.56 + 0.559 = [[90.12 N|unknown]]. That is about [[161 times the ball's weight|warn]], for a few milliseconds.",
+   "math": "\\hl{\\unknown{N_\\text{ave}} = \\frac{m\\left(\\sqrt{2gh_f}+\\sqrt{2gh_i}\\right)}{T} + mg} = 90.12\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the bounce were perfect (h_f = h_i)",
+     "effect": "N_ave = 101.5 N."
+    },
+    {
+     "change": "If the ball stuck (h_f = 0)",
+     "effect": "N_ave = 51.03 N."
+    },
+    {
+     "change": "If T were doubled to 10 ms",
+     "effect": "N_ave = 45.34 N. Note the mg part does not halve, so it's slightly more than half of 90.12 N."
+    }
+   ],
+   "measure": [
+    "Average a force-plate trace over the contact time.",
+    "Compute it from video: heights give the speeds, frame count gives T.",
+    "Rough cross-check: press the ball slowly onto a scale until it flattens as much as in a high-speed video of the bounce; the reading is of the same order as the peak force (the ball acts roughly like a spring)."
+   ],
+   "note": "This is an average. The peak force during the hump is larger.",
+   "secs": 70
+  },
+  {
+   "title": "How much does gravity matter here?",
+   "say": "The collision part is 89.56 N; gravity adds only 0.559 N, which is [[0.62%|warn]] of the total. So ignoring gravity during the bounce would make the answer 0.62% too low: usually acceptable for hard, quick bounces. It matters only when T is long, because then Δp/T is small.",
+   "math": "\\frac{mg}{N_\\text{ave}} = 0.62\\%",
+   "whatIf": [
+    {
+     "change": "If the contact were stretched to T = 0.5 s (a deep cushion; same speeds kept just to isolate the effect of T)",
+     "effect": "N_ave = 1.45 N, and gravity is 38% of it. Ignoring it would be a serious error."
+    },
+    {
+     "change": "If T were 10 ms",
+     "effect": "gravity's share rises to 1.2%."
+    },
+    {
+     "change": "If dropped from 2 m with the same bounce ratio and the same T",
+     "effect": "Δp grows by √2, so gravity's share drops to 0.44%."
+    }
+   ],
+   "measure": [
+    "Compare force-plate area with and without subtracting mg·T.",
+    "Weigh the ball (mg) and compare with the force-plate peak.",
+    "Estimate T from the squash depth d and impact speed: roughly T ≈ πd/v for a spring-like ball."
+   ],
+   "note": "",
+   "secs": 76
+  },
+  {
+   "title": "Independent check: the whole trip from rest to rest",
+   "say": "Look at the whole trip: start at rest, end at rest at the top. Total momentum change = [[0|given]]. So the table's total impulse must cancel gravity's impulse over the whole trip: N_ave T = mg × (fall time + T + rise time) = 0.057 × 9.8 × (0.4518 + 0.005 + 0.3499) s. That gives N_ave = [[90.12 N|unknown]], the same answer by a different route.",
+   "math": "\\unknown{N_\\text{ave}}\\,T = m g\\,(t_\\text{fall} + T + t_\\text{rise}) \\;\\Rightarrow\\; N_\\text{ave} = 90.12\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the bounce were perfect",
+     "effect": "t_rise = t_fall = 0.4518 s, giving N_ave = 101.5 N, matching step 7."
+    },
+    {
+     "change": "If the ball stuck",
+     "effect": "t_rise = 0, giving 51.03 N, matching step 7."
+    }
+   ],
+   "measure": [
+    "Stopwatch or audio timing of the fall and of the rise.",
+    "Video timestamps: release, impact, leaving the table, top of bounce.",
+    "Same force plate data, checked against the flight times."
+   ],
+   "note": "This works because gravity is the only other force over the whole trip (air resistance neglected).",
+   "secs": 63
+  }
+ ],
+ "answer": "N_\\text{ave} = \\frac{m\\left(\\sqrt{2gh_f}+\\sqrt{2gh_i}\\right)}{T} + mg = 90.12\\ \\text{N}",
+ "official": "MIT gets the same formula, N_ave = m(√(2g h_f) + √(2g hᵢ))/T + mg, including gravity during contact; with our example numbers it gives 90.12 N, which we confirm by a simulated force pulse and by the whole-trip impulse."
+}
