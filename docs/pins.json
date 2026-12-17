@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:28:47.633Z",
+ "updated": "2026-12-17T21:12:49.540Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 940,
+  "kept": 941,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/256283035041020046/",
+   "link": "https://www.pinterest.com/pin/256283035041020046/",
+   "title": "Count down to the holidays with our curated gifting advent calendar. Photo by Andrés Jaña, Styled by Jill Nicholls",
+   "text": "Count down to the holidays with our curated gifting advent calendar. Photo by Andrés Jaña, Styled by Jill Nicholls",
+   "img": "https://i.pinimg.com/736x/df/22/5c/df225c92d3e0d086dc18fe241d476fa8.jpg",
+   "out": "",
+   "date": "2026-12-17T20:33:01.000Z",
+   "board": "archdigest",
+   "cat": "Interiors"
+  },
   {
    "id": "https://www.pinterest.com/pin/90212798782905329/",
    "link": "https://www.pinterest.com/pin/90212798782905329/",
