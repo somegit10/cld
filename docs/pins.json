@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:35:20.636Z",
+ "updated": "2026-12-17T19:53:01.310Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 876,
+  "kept": 895,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -7067,6 +7067,28 @@
    "cat": "Brutalism"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyis4JgKp4RQI0N-uoJHQKjd0d1q8iaCd42En8DB2CF1n8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyis4JgKp4RQI0N-uoJHQKjd0d1q8iaCd42En8DB2CF1n8/",
+   "title": "The concrete structure is an example of post-war Slovenian architecture.",
+   "text": "The concrete structure is an example of post-war Slovenian architecture.",
+   "img": "https://i.pinimg.com/736x/0b/8e/8f/0b8e8f15d65783556f321cc977a6ad4b.jpg",
+   "out": "",
+   "date": "2024-10-22T03:36:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx8t8aVmgRpS2hywPrzmz7dEtktwRrLCtrk5HfS9dlmXxg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx8t8aVmgRpS2hywPrzmz7dEtktwRrLCtrk5HfS9dlmXxg/",
+   "title": "OFIS Arhitekti has transformed a former printing house into offices in Slovenia.",
+   "text": "OFIS Arhitekti has transformed a former printing house into offices in Slovenia.",
+   "img": "https://i.pinimg.com/736x/6f/cf/db/6fcfdbd5493c1e5238e1a54d67011fcf.jpg",
+   "out": "",
+   "date": "2024-10-22T02:50:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzJ1w1V4PE7wa5w6KtqWoCM51mjYPzSGlCHpoECH7tDUJU/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzJ1w1V4PE7wa5w6KtqWoCM51mjYPzSGlCHpoECH7tDUJU/",
    "title": "OFIS Arhitekti has transformed a former printing house into offices in Slovenia.",
@@ -7074,6 +7096,28 @@
    "img": "https://i.pinimg.com/736x/08/0b/25/080b257e8342f24b760732f93ad4d123.jpg",
    "out": "",
    "date": "2024-10-22T02:04:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy8Kxt8ZBpW-ftXnsZfTCqtUH5lsy_E7v44le2t_s10Upg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy8Kxt8ZBpW-ftXnsZfTCqtUH5lsy_E7v44le2t_s10Upg/",
+   "title": "Open-plan offices are housed in the existing print halls.",
+   "text": "Open-plan offices are housed in the existing print halls.",
+   "img": "https://i.pinimg.com/736x/45/66/36/45663680e8331ce812c6a088cf91d98d.jpg",
+   "out": "",
+   "date": "2024-10-22T01:18:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxKZEmDsSkhLcAhS9ObwDxdb86A1fUsclLJCOSAEJ9ZL9k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxKZEmDsSkhLcAhS9ObwDxdb86A1fUsclLJCOSAEJ9ZL9k/",
+   "title": "The concrete structure is an example of post-war Slovenian architecture.",
+   "text": "The concrete structure is an example of post-war Slovenian architecture.",
+   "img": "https://i.pinimg.com/736x/b2/9a/07/b29a070932ef31065736a9e42d8e0d72.jpg",
+   "out": "",
+   "date": "2024-10-22T00:32:00.000Z",
    "board": "dezeen/brutalism",
    "cat": "Brutalism"
   },
@@ -7177,6 +7221,50 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz3uzPPbXmNzhjzyymTSPNZ6W57_iGflsgq3qkl51hXigU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz3uzPPbXmNzhjzyymTSPNZ6W57_iGflsgq3qkl51hXigU/",
+   "title": "The partitions are mounted on metal tracks and can be opened and closed as desired to alter the layout.",
+   "text": "The partitions are mounted on metal tracks and can be opened and closed as desired to alter the layout.",
+   "img": "https://i.pinimg.com/736x/e0/20/e9/e020e915d9d89a1b25863f6aac7362a3.jpg",
+   "out": "",
+   "date": "2024-09-20T05:08:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwFUq3IfUtvG7IsITVyarhoZCVfT_0Ot-JQM171fwQ3sLk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwFUq3IfUtvG7IsITVyarhoZCVfT_0Ot-JQM171fwQ3sLk/",
+   "title": "Verville inserted a series of glass and mirrored partitions to divide up the space, allowing for various layout options.",
+   "text": "Verville inserted a series of glass and mirrored partitions to divide up the space, allowing for various layout options.",
+   "img": "https://i.pinimg.com/736x/93/19/c5/9319c5b4f8a27e7a11bb191874224d18.jpg",
+   "out": "",
+   "date": "2024-09-20T04:22:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzKk6V_fVH_XR9K5RiiQLqNWafYTheCNLWy3_81EdEZmRg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzKk6V_fVH_XR9K5RiiQLqNWafYTheCNLWy3_81EdEZmRg/",
+   "title": "A pair of bright yellow lamps extend over the commercial restaurant furniture in the live-work apartment's kitchen.",
+   "text": "A pair of bright yellow lamps extend over the commercial restaurant furniture in the live-work apartment&#39;s kitchen.",
+   "img": "https://i.pinimg.com/736x/7a/d8/0c/7ad80caeeed414253642c0156d93937d.jpg",
+   "out": "",
+   "date": "2024-09-20T03:36:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxNSpiA3zA_SSyabxfw6PpSM4ZjTAjcY10R6G64yE8_bRg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxNSpiA3zA_SSyabxfw6PpSM4ZjTAjcY10R6G64yE8_bRg/",
+   "title": "The stainless steel furniture blends with the raw concrete shell of the brutalist building.",
+   "text": "The stainless steel furniture blends with the raw concrete shell of the brutalist building.",
+   "img": "https://i.pinimg.com/736x/84/ed/f4/84edf4494f267cbb4d3916b3d2ad82d0.jpg",
+   "out": "",
+   "date": "2024-09-20T02:50:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyX2K6xHqT2ZGFtil7gkjLtLRJHiFxiye6reMDgqtc3_JA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyX2K6xHqT2ZGFtil7gkjLtLRJHiFxiye6reMDgqtc3_JA/",
    "title": "An area furnished as a living room contains a rust-coloured sofa and a black-lacquered chair.",
@@ -7184,6 +7272,39 @@
    "img": "https://i.pinimg.com/736x/2c/3d/69/2c3d6960815ec84ae0c84ccb8b48cf3b.jpg",
    "out": "",
    "date": "2024-09-20T02:04:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwgnC9WdFQcyVW9Tn_cfhjYIdn8DA833IrLdXCtzD9hN6M/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwgnC9WdFQcyVW9Tn_cfhjYIdn8DA833IrLdXCtzD9hN6M/",
+   "title": "An area furnished as a living room contains a rust-coloured sofa and a black-lacquered chair.",
+   "text": "An area furnished as a living room contains a rust-coloured sofa and a black-lacquered chair.",
+   "img": "https://i.pinimg.com/736x/3f/6b/d3/3f6bd3b33ab6b0d76d046c9bc5f16b4d.jpg",
+   "out": "",
+   "date": "2024-09-20T01:18:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy8lMVFk_zbJ_5rOoFsYUQAMN6LU91euvD8na2htZfP01g/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy8lMVFk_zbJ_5rOoFsYUQAMN6LU91euvD8na2htZfP01g/",
+   "title": "The concrete bedroom is solely furnished with a low bed.",
+   "text": "The concrete bedroom is solely furnished with a low bed.",
+   "img": "https://i.pinimg.com/736x/46/2d/3b/462d3b9eafc10af4175b8082d6c280b7.jpg",
+   "out": "",
+   "date": "2024-09-20T00:32:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz9Ov1_zrMXw47H0NnCHLU7VG-d2Limg29zMHDkOlbwBQ0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz9Ov1_zrMXw47H0NnCHLU7VG-d2Limg29zMHDkOlbwBQ0/",
+   "title": "Verville frequently inserts himself into the photo sets of his projects.",
+   "text": "Verville frequently inserts himself into the photo sets of his projects.",
+   "img": "https://i.pinimg.com/736x/2f/b3/03/2fb303eca0c0ae51b09a6fee2916728f.jpg",
+   "out": "",
+   "date": "2024-09-19T23:46:00.000Z",
    "board": "dezeen/brutalism",
    "cat": "Brutalism"
   },
@@ -7782,6 +7903,39 @@
    "cat": "Pools"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx60qNEr2ZhZIuITnERwgz2GlxRdHUO-6nW3ECjMnnUh4U/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx60qNEr2ZhZIuITnERwgz2GlxRdHUO-6nW3ECjMnnUh4U/",
+   "title": "One of the buildings is a brutalist 1950s volume.",
+   "text": "One of the buildings is a brutalist 1950s volume.",
+   "img": "https://i.pinimg.com/736x/5b/d9/24/5bd924f57a763cbc86ee03a5b49bdbb8.jpg",
+   "out": "",
+   "date": "2023-08-22T22:00:06.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzf0dnU0O1MpNUiGTZhulULcnXER0BYq0MaAUEx0DDOAaM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzf0dnU0O1MpNUiGTZhulULcnXER0BYq0MaAUEx0DDOAaM/",
+   "title": "Elkus Manfredi Architects re-orientated various aspects of the campus.",
+   "text": "Elkus Manfredi Architects re-orientated various aspects of the campus.",
+   "img": "https://i.pinimg.com/736x/b8/b0/73/b8b073ca997281e8cbbff8aac6a68a64.jpg",
+   "out": "",
+   "date": "2023-08-22T21:00:06.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShylpG1m4ZRZQH0sUpuiet6tqLuiZAIfmQyzDjabfGfXTyw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShylpG1m4ZRZQH0sUpuiet6tqLuiZAIfmQyzDjabfGfXTyw/",
+   "title": "The campus is located in Washington DC.",
+   "text": "The campus is located in Washington DC.",
+   "img": "https://i.pinimg.com/736x/b6/4f/1f/b64f1f2d1ec941f2d17baa73ff84da1c.jpg",
+   "out": "",
+   "date": "2023-08-22T20:00:08.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzbtCDxPiN5dVZrRjqJaz0nHLV92j0aiTfaiI8jMHuM63o/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzbtCDxPiN5dVZrRjqJaz0nHLV92j0aiTfaiI8jMHuM63o/",
    "title": "The kitchen units feature metal edging.",
@@ -7881,6 +8035,28 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz_6P-k9kxTDSd9Wv1s9Wxi-sqpGOWXJOHT2fOy2URG9KY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz_6P-k9kxTDSd9Wv1s9Wxi-sqpGOWXJOHT2fOy2URG9KY/",
+   "title": "Sotheby's will maintain a collection there that it says will be open to the public.",
+   "text": "Sotheby&#39;s will maintain a collection there that it says will be open to the public.",
+   "img": "https://i.pinimg.com/736x/37/0b/db/370bdb789e572826fe9db76652fcfd29.jpg",
+   "out": "",
+   "date": "2023-06-05T15:52:37.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzVQteZ6czzR1Qf-W0tw1axJ5_d4--NX46K_O0WFVRHq78/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzVQteZ6czzR1Qf-W0tw1axJ5_d4--NX46K_O0WFVRHq78/",
+   "title": "The brutalist structure has a stepped form with a concrete-panel facade.",
+   "text": "The brutalist structure has a stepped form with a concrete-panel facade.",
+   "img": "https://i.pinimg.com/736x/36/0a/43/360a43fd8f7f1ec3cac4de63385ad3b7.jpg",
+   "out": "",
+   "date": "2023-06-05T15:51:22.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzqBrTAhTxo7r8Z_wFruo4YkWZN75KyZJJQJmSTRPnS8ro/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzqBrTAhTxo7r8Z_wFruo4YkWZN75KyZJJQJmSTRPnS8ro/",
    "title": "Rodolphe Parente has renovated a Haussmann-era apartment in Paris.",
@@ -7958,6 +8134,17 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyvCmoyGl5VwjhR0ZfqJzhxRYdSAav9013sKD5IFc5oPE4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyvCmoyGl5VwjhR0ZfqJzhxRYdSAav9013sKD5IFc5oPE4/",
+   "title": "Canadian studio Superkül has updated the reading room at the University of Toronto's Robarts Library.",
+   "text": "Canadian studio Superkül has updated the reading room at the University of Toronto&#39;s Robarts Library.",
+   "img": "https://i.pinimg.com/736x/72/ba/ce/72baceeb2a904e3304ddfe864ad18924.jpg",
+   "out": "",
+   "date": "2023-03-26T12:00:07.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw3OAi-x5mUjq7ABsE2-XtZa_3UaXflg4ydrpeQVIP7WZs/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShw3OAi-x5mUjq7ABsE2-XtZa_3UaXflg4ydrpeQVIP7WZs/",
    "title": "Canadian studio Superkül has updated the reading room at the University of Toronto's Robarts Library.",
@@ -7976,6 +8163,28 @@
    "img": "https://i.pinimg.com/736x/d2/9d/2e/d29d2e82593023ea46196dfedbc1f390.jpg",
    "out": "",
    "date": "2023-03-23T11:12:25.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx4EgXE-xWiIY79GMKwa5zvt8vRcVJAf82F3RJHS1TQQBU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx4EgXE-xWiIY79GMKwa5zvt8vRcVJAf82F3RJHS1TQQBU/",
+   "title": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "text": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "img": "https://i.pinimg.com/736x/9f/15/c8/9f15c83a0a9091261f9e359b1978b52b.jpg",
+   "out": "",
+   "date": "2023-03-23T11:12:13.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyzgBdrVemfajSspTmfpmV3X_ZyJXlh2myFo3vfzYnsTTA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyzgBdrVemfajSspTmfpmV3X_ZyJXlh2myFo3vfzYnsTTA/",
+   "title": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "text": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "img": "https://i.pinimg.com/736x/35/48/18/3548181c1465d082342228b57fb1988b.jpg",
+   "out": "",
+   "date": "2023-03-22T17:11:17.000Z",
    "board": "dezeen/brutalism",
    "cat": "Brutalism"
   },
