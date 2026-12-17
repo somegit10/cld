@@ -1,0 +1,550 @@
+{
+ "slug": "21-bird-on-branch",
+ "number": 21,
+ "title": "How far does the branch sag under a bird?",
+ "topic": "Simple harmonic motion: period to static sag",
+ "course": "8.03",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "RES.8-005 Fall 2012, Simple Harmonic Motion and Introduction to Problem Solving (problem 4)",
+  "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/",
+  "credit": "MIT OpenCourseWare, 8.03SC Vibrations and Waves (Fall 2016) / RES.8-005 Vibrations and Waves Problem Solving (Fall 2012), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A bird settles on the end of a branch, which bobs up and down and slowly stops. You count five complete bobs in ten seconds. Treating the branch as a spring and the bird as a point mass, predict how far below its original position the branch tip ends up once everything is still.",
+ "givens": [
+  {
+   "sym": "N",
+   "meaning": "oscillations counted",
+   "value": "5"
+  },
+  {
+   "sym": "t",
+   "meaning": "time for those oscillations",
+   "value": "10 s"
+  },
+  {
+   "sym": "g",
+   "meaning": "free-fall acceleration",
+   "value": "9.8 m/s² (our value)"
+  },
+  {
+   "sym": "m",
+   "meaning": "bird's mass",
+   "value": "0.3 kg (our example; it cancels)"
+  },
+  {
+   "sym": "Q",
+   "meaning": "quality factor of the damping",
+   "value": "10 (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Model: a mass on a spring",
+   "say": "A bird lands on the tip of a thin branch, and the branch bobs up and down. We replace the real branch by a [[massless spring|law]] of stiffness k and the bird by a [[point mass m|given]]. We measure [[y downward|given]] from where the tip rested before the bird landed, so y = l at the end is the sag we want.",
+   "math": "\\text{bird: } \\given{m}, \\quad \\text{branch: spring } \\given{k}, \\quad y \\text{ downward}, \\; \\given{y(0) = 0}",
+   "whatIf": [
+    {
+     "change": "If the branch's moving parts added 10% to the bird's inertia",
+     "effect": "the measured period would really be 2π√((m + branch's effective mass)/k), while the sag is still mg/k. The true sag would then be 0.903 m, about 9.1% less than the simple model's 0.993 m."
+    },
+    {
+     "change": "If we measured y upward instead",
+     "effect": "the bird would settle at y = −0.993 m. Same branch, same sag; only the sign on paper flips."
+    }
+   ],
+   "measure": [
+    "Clamp a stick horizontally, hang known weights from its tip, and read the tip's drop on a ruler: if the drop doubles when the weight doubles, the spring model holds.",
+    "Measure k directly: a spring balance pulling the tip down reads force in newtons; divide by the drop in metres.",
+    "Weigh the bird on a kitchen scale (it reads the downward force and displays it as mass, force ÷ g)."
+   ],
+   "note": "A branch is not an ideal spring: it twists and sways sideways too, and for bends as large as a metre the push may not grow exactly in proportion. MIT itself presents it only as a reasonable approximation.",
+   "whys": [
+    {
+     "claim": "Why may we treat the branch as a spring?",
+     "because": [
+      "Because, for modest bends, the upward push of a bent branch on whatever weighs down its tip grows in proportion to how far the tip has been pushed down, which is exactly how an ideal spring behaves (Hooke's law).",
+      "The push grows in proportion because bending stretches the wood fibres on the top of the branch and squeezes those underneath, each by an amount proportional to the bend.",
+      "Each fibre resists with a force proportional to its own stretch or squeeze, as long as that stretch is a small fraction of its length (the elastic range of the wood).",
+      "Small stretches give proportional forces because the atoms of the wood sit at the bottoms of energy wells made by their neighbours, and any smooth well looks like a parabola close to its bottom; a parabolic well pushes back in proportion to the displacement.",
+      "Those energy wells exist because the electrons and nuclei of neighbouring atoms attract and repel each other electrically, in the arrangement that quantum mechanics allows."
+     ],
+     "root": {
+      "key": "quantum",
+      "kind": "law",
+      "text": "Quantum mechanics is the fundamental theory of matter at atomic and smaller scales. It is not derived from anything deeper, and its predictions are confirmed to extraordinary precision. What its mathematics means physically (its interpretation), and how to combine it with gravity, are still open questions."
+     }
+    },
+    {
+     "claim": "Why may we leave out the branch's own mass?",
+     "because": [
+      "Because leaving it out changes the period only a little, as long as the branch is light compared with the bird.",
+      "It changes the period only a little because, for bobbing at the tip, a uniform branch clamped at one end acts like an extra mass of only about 24% of its own mass sitting at the tip (a standard result, 33/140, from comparing kinetic energies, Rayleigh's method).",
+      "Only about a quarter counts because most of the branch moves more slowly than the tip, and a piece moving at a fraction f of the tip's speed carries only f² of the kinetic energy it would carry at the tip (kinetic energy is ½mv²).",
+      "Most of the branch moves more slowly than the tip because the end at the trunk is held still, so the up-and-down motion grows from zero at the trunk to its largest at the tip.",
+      "The trunk end is held still because the trunk is far stiffer and heavier than the branch, so the branch's tug barely moves it. All of this is a simplification we choose; the note and step 3's what-if say what it costs."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why measure y downward from where the branch tip rested before the bird landed?",
+     "because": [
+      "Because then y is exactly the extra sag the question asks about, and 'down' is the way the bird's weight pulls, so the answer comes out positive.",
+      "Any other zero point or direction would give the same physical prediction; only the numbers written down would shift or flip sign.",
+      "They would only shift or flip because moving the zero adds the same constant to every position, and reversing the direction multiplies every position, velocity and force component by −1 at once.",
+      "Every equation we use (Newton's second law, the spring law) keeps its form under those changes, because both sides change in the same way.",
+      "Both sides change in the same way because positions and forces are real things on the tree; an axis is only a label we attach to describe them."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 334
+  },
+  {
+   "title": "Read the period off the count",
+   "say": "[[5 full oscillations|given]] take [[10 s|given]]. One oscillation is down, up and back to the same point moving the same way. Each takes the same time, so the period is [[T = 2 s|unknown]], and the frequency is 0.5 Hz.",
+   "math": "T = \\frac{\\given{10\\ \\text{s}}}{\\given{5}} = \\unknown{2\\ \\text{s}}",
+   "whatIf": [
+    {
+     "change": "If the stopwatch was stopped 0.2 s late over the 5 oscillations",
+     "effect": "T would read 2.04 s and the predicted sag would be 1.03 m, 4% too big."
+    },
+    {
+     "change": "If you timed one oscillation with the same 0.2 s error",
+     "effect": "T would read 2.2 s and the sag would come out 1.2 m, 21% too big. Counting many oscillations shrinks the error."
+    }
+   ],
+   "measure": [
+    "A stopwatch: start at a turning point, count five returns to it, stop; divide by 5.",
+    "Film with a phone at 30 frames per second and count the frames from one lowest point to the next lowest point (one full period, not half): each frame is 1/30 s.",
+    "Tape a phone to the branch tip; its accelerometer app plots acceleration against time, and the time between peaks is the period (a spectrum view shows a peak at the frequency, 1/T). The phone's own mass (roughly 0.2 kg) bobs too, so this gives the period of bird plus phone, and gT²/(4π²) then predicts the sag under both together."
+   ],
+   "note": "Counting assumes every bob takes the same time; that holds for a spring that obeys Hooke's law and weak damping.",
+   "whys": [
+    {
+     "claim": "Why is one period 10 s ÷ 5 = 2 s?",
+     "because": [
+      "Because the period is defined as the time for one full oscillation (down, up, and back to the same point moving the same way), and the five oscillations take equal times, so each takes a fifth of the total.",
+      "They take equal times even though the bobs shrink, because a spring oscillator's period does not depend on how big the swing is.",
+      "It does not depend on the size because the restoring force is proportional to the displacement: double every displacement and you double every force and every acceleration.",
+      "With doubled accelerations the bird covers twice the distance at twice the speed at every instant, so it finishes each swing in the same time.",
+      "That is a property of linear equations: if y(t) solves one, so does 2y(t), with exactly the same timing."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why time five oscillations instead of one?",
+     "because": [
+      "Because the error in starting and stopping a stopwatch by hand is about the same whether you time one oscillation or five, and dividing the total by 5 divides that error by 5 as well.",
+      "The error is about the same because it comes from the two moments you press the button, not from the time in between.",
+      "Each press is off by an amount that changes from press to press (so it does not cancel between start and stop), because your eye, brain and finger need a reaction time, typically a tenth to a quarter of a second, to notice the branch is at a turning point and act, and that time varies.",
+      "That delay exists because nerve signals travel at tens of metres per second and the brain needs time to recognise what it sees and decide to act.",
+      "Those speeds and processing times are measured facts about human bodies; they vary from person to person, which is why timing many cycles is the standard trick."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 244
+  },
+  {
+   "title": "Forces on the bird",
+   "say": "Two forces act along the vertical: the bird's [[weight mg|law]] pulling down (+), and the branch's push [[−ky|law]], back toward the tip's old position. Newton's second law adds them.",
+   "math": "m\\,\\frac{d^2y}{dt^2} = \\law{mg} \\;\\law{-\\,k\\,y}",
+   "whatIf": [
+    {
+     "change": "If the branch were twice as stiff (2k)",
+     "effect": "the push at every y would double, so the bird would be pulled back twice as hard; the period would drop to 1.41 s."
+    },
+    {
+     "change": "If we forgot the minus sign on ky",
+     "effect": "the branch would push the bird further down the more it bent, and y would run away instead of bobbing. A restoring force must point back toward the rest position."
+    }
+   ],
+   "measure": [
+    "A spring balance hooked to the tip reads the branch's push (in newtons) at each drop you hold it at.",
+    "Weight: a kitchen scale measures the downward push of the bird and displays it as a mass (push ÷ g); for our 0.3 kg bird it shows 300 g, and the weight is 0.3 × 9.8 = 2.94 N.",
+    "A phone accelerometer on the branch reads acceleration directly (subtract the steady g it shows at rest)."
+   ],
+   "note": "Air drag is left out here; step 6 shows why it barely matters for the period.",
+   "whys": [
+    {
+     "claim": "Why is the bird's weight mg?",
+     "because": [
+      "Because with only gravity acting the bird would fall with acceleration g, and by Newton's second law (F = ma) the force that gives mass m an acceleration g has size m × g.",
+      "The bird would fall with the same g as anything else (about 9.8 m/s², measured near Earth's surface) because Earth's pull on a body is proportional to the body's mass, and that same mass is what resists being accelerated, so the mass cancels in a = F/m.",
+      "The pull is proportional to exactly the mass that resists acceleration because the two kinds of mass, 'gravitational' (what gravity pulls on) and 'inertial' (what resists acceleration), are found to be equal for every material tested.",
+      "We know they are equal from experiments that compare how different materials fall, from drop tests to torsion balances and satellites, which agree to better than 1 part in 10¹⁴.",
+      "Physics takes this equality (the equivalence principle) as a starting point rather than deriving it; no deeper reason for it is known."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does the branch's force carry a minus sign, −ky?",
+     "because": [
+      "Because with y measured downward, a branch bent down (y > 0) pushes the bird up, which is the −y direction; and a branch lifted above its rest position (y < 0) pulls it down, the +y direction.",
+      "It pushes back toward its rest shape because a bent branch stores elastic energy, and that stored energy is smallest at the shape it had before the bird landed.",
+      "A force always points the way that lowers stored energy because a conservative force is minus the slope of its potential energy, F = −dU/dy; here U = ½ky², so F = −ky.",
+      "F = −dU/dy because potential energy is defined so that its drop equals the work the force does: over a small move dy the force does work F·dy, so U changes by dU = −F·dy.",
+      "Defining potential energy this way is chosen so that kinetic plus potential energy stays constant whenever only such forces act, which is what makes energy bookkeeping work."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why does the net force set the acceleration through m·d²y/dt² = mg − ky?",
+     "because": [
+      "Because the bird's acceleration is the net force on it divided by its mass, and the net force is the sum of the forces acting: weight mg downward (+) and the branch's −ky (air drag is left out until step 6).",
+      "We may add the two as plain signed numbers because both act along the same vertical line, and forces add as arrows.",
+      "Forces add as arrows because each force on its own would give the bird its own acceleration (that force ÷ m), and the separate accelerations combine as arrows.",
+      "Accelerations combine as arrows because acceleration is the rate of change of velocity, and velocity is the rate of change of position, which is itself an arrow.",
+      "That each force acts independently and the total acceleration equals the total force divided by the mass is Newton's second law, an experimental law."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 312
+  },
+  {
+   "title": "Where does the bird end up?",
+   "say": "Once everything is still, the acceleration is zero, so the forces balance: [[mg = kl|law]]. The tip has sunk by [[l = mg/k|unknown]]. We do not know k for the real branch, which is why we need the period. (For our 0.3 kg example bird, the branch that gives a 2 s period has k = 2.96 N/m, so l = 0.3 × 9.8 ÷ 2.96 = 0.993 m.)",
+   "math": "\\law{mg = k\\,l} \\;\\Rightarrow\\; \\unknown{l} = \\frac{mg}{k}",
+   "whatIf": [
+    {
+     "change": "If a bird twice as heavy sat on the same branch",
+     "effect": "the sag would double to 1.99 m (if the branch stayed springlike that far)."
+    },
+    {
+     "change": "On the Moon (g = 1.62 m/s²), same bird and branch",
+     "effect": "the sag would be only 0.164 m, because the weight is smaller while the stiffness is the same."
+    }
+   ],
+   "measure": [
+    "Mark the tip's height against a vertical ruler or a wall before the bird lands and after it settles; the difference is l.",
+    "Photograph the branch against a background grid before and after, and compare pixel heights with a known length in the picture.",
+    "A laser rangefinder on the ground directly below the tip, aimed straight up, reads the distance to it; the change in reading is the sag (keep the spot on the tip, which also moves slightly sideways as the branch bends)."
+   ],
+   "note": "This assumes the branch obeys Hooke's law over the whole sag, which may break for large bends. Real wood also creeps slowly under a steady load, so the measured sag can keep growing a little over minutes to hours.",
+   "whys": [
+    {
+     "claim": "Why does the bird come to rest exactly where mg = kl?",
+     "because": [
+      "Because once the bird is still, the only forces left on it are its weight mg and the branch's push −kl, and these must cancel, since a still bird has zero acceleration and Newton's second law then demands zero net force.",
+      "Only these two are left because the damping forces that slowed the bobbing (air drag and rubbing inside the bending wood, step 6) act only while things move, and at rest nothing moves.",
+      "They act only while things move because they come from layers of air, and fibres inside the wood, sliding past one another; with no motion there is no sliding.",
+      "Sliding produces a force because the molecules of one layer bump into and tug on those of the neighbouring layer, handing momentum from the faster layer to the slower one, which slows the faster one.",
+      "Those bumps and tugs are electromagnetic forces between atoms, with quantum mechanics setting how close atoms can get."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why does ky count only the extra bending caused by the bird, and not the branch's own weight?",
+     "because": [
+      "Because we put y = 0 where the branch already rested under its own weight before the bird landed; there the branch's push already exactly holds the branch itself up, and −ky is only the change in push caused by the extra bend.",
+      "The part of the push that holds the branch up is unchanged by the bird because the total push splits into the push for the old bend plus the push for the extra bend.",
+      "It splits like that because the push is proportional to the bend, and k × (old bend + extra bend) = k × old bend + k × extra bend.",
+      "The push is proportional to the bend because each wood fibre's force is proportional to its own small stretch or squeeze, and the fibres' stretches are proportional to the bend (step 1).",
+      "Each fibre's force is proportional to a small stretch because its atoms sit near the bottoms of smooth energy wells, which are parabolic close to the bottom; so this splitting (superposition) holds for small bends and only approximately for large ones."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    }
+   ],
+   "secs": 264
+  },
+  {
+   "title": "The bobbing is a simple harmonic motion",
+   "say": "Measure from the resting point: u = y − l. Gravity then [[drops out|law]], leaving m·u″ = −ku. Its solutions are cosines with [[ω = √(k/m)|law]], so the period is [[T = 2π√(m/k)|unknown]]. For our numbers ω = 3.142 rad/s.",
+   "math": "m\\,\\ddot u = -k\\,u \\;\\Rightarrow\\; \\omega_0 = \\sqrt{\\tfrac{k}{m}}, \\quad \\unknown{T = 2\\pi\\sqrt{\\tfrac{m}{k}}}",
+   "whatIf": [
+    {
+     "change": "If the bird's mass doubled on the same branch",
+     "effect": "T would grow by √2, from 2 s to 2.83 s."
+    },
+    {
+     "change": "If we had not shifted to u",
+     "effect": "the equation would still have a constant mg term; the bobbing has the same period, but it is centred on y = l, not y = 0."
+    }
+   ],
+   "measure": [
+    "Video the bird against a ruler and plot height against time: it traces a wave whose peak-to-peak time is T.",
+    "A phone taped to the branch: its accelerometer's spectrum view shows a single peak at f = 1/T (for the bird plus the phone, whose mass adds to the bird's).",
+    "Check the model: hang a known mass from the branch tip, measure k from the sag, compute 2π√(m/k), and compare with a stopwatch."
+   ],
+   "note": "The cosine solution requires the spring to obey Hooke's law and the branch to be massless (step 1).",
+   "whys": [
+    {
+     "claim": "Why does gravity drop out once we measure from the resting point (u = y − l)?",
+     "because": [
+      "Because substituting y = l + u into mg − ky gives mg − kl − ku, and mg − kl is exactly zero by the definition of l.",
+      "Also d²y/dt² = d²u/dt², because y and u differ only by the constant l, so the equation becomes m·d²u/dt² = −ku.",
+      "Constants vanish from rates of change because a derivative measures how a quantity changes, and a constant never changes.",
+      "A constant never changes in the derivative's sense because its values at any two moments are equal, so the change between them is zero, and zero divided by the time between them is zero.",
+      "The derivative is defined as exactly that ratio, change ÷ time, in the limit of a vanishing time interval; a ratio that is zero for every interval has the limit zero."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does m·d²u/dt² = −ku give ω = √(k/m) and T = 2π√(m/k)?",
+     "because": [
+      "Because every motion allowed by this equation is u = A cos(ωt + φ) with ω² = k/m, and one full cycle of a cosine takes ωt to grow by 2π, so T = 2π/ω = 2π√(m/k).",
+      "Every motion has that cosine form because the cosine solves the equation (when ω² = k/m) and its two free numbers, A and φ, can match any starting position and velocity; an equation of this kind has only one solution for each starting pair.",
+      "The cosine solves the equation when ω² = k/m because its second derivative is −ω² times itself, which matches the equation's −(k/m)u.",
+      "Its second derivative is −ω² times itself because d/dt cos(ωt + φ) = −ω sin(ωt + φ) and d/dt sin(ωt + φ) = ω cos(ωt + φ), each step bringing out a factor ω by the chain rule.",
+      "Those derivative rules and the one-solution-per-start theorem are proved from the definition of the derivative: facts of mathematics."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does a heavier bird on the same branch bob more slowly?",
+     "because": [
+      "Because at the same displacement the branch pushes with the same force ku, and a heavier bird gets a smaller acceleration from it.",
+      "With less acceleration per metre of displacement, it takes longer to be swung back through the centre and out the other side.",
+      "Acceleration per metre is k/m, and the swing time scales as 1/√(k/m) = √(m/k), so four times the mass gives twice the period.",
+      "The square root appears because displacement grows like acceleration × time², so to cover the same distance with a quarter of the acceleration needs twice the time.",
+      "Displacement grows like acceleration × time² because acceleration builds up speed in proportion to the time elapsed, and the distance is that growing speed added up over the time: the area of a triangle, ½ × t × (a·t) = ½at²."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    }
+   ],
+   "secs": 294
+  },
+  {
+   "title": "Friction barely changes the period",
+   "say": "Air and internal friction make the bobbing [[die away|warn]]. For weak damping (our example: Q = 10), the period grows only by a factor 1/√(1 − 1/(4Q²)), from 2 s to [[2.0025 s]]. That is why MIT, which notes the period hardly depends on weak damping, uses the undamped formula.",
+   "math": "\\omega_d = \\omega_0\\sqrt{1-\\tfrac{1}{4Q^2}} \\;\\Rightarrow\\; T_d = 2.0025\\ \\text{s} \\approx T",
+   "whatIf": [
+    {
+     "change": "If we used the damped period for Q = 10",
+     "effect": "the sag would come out 0.9954 m instead of 0.9929 m, only 0.25% off."
+    },
+    {
+     "change": "If damping were heavy (Q = 1)",
+     "effect": "the period would be 2.31 s, and the same calculation would give 1.32 m, 33% too big. You would also barely see any bobs."
+    },
+    {
+     "change": "How fast it dies for Q = 10",
+     "effect": "after 5 bobs the swing is 21% of its starting size, small but still countable."
+    }
+   ],
+   "measure": [
+    "Film the bobbing and measure how much each swing shrinks: if each swing is r times the one before, Q ≈ π ÷ ln(1/r). For Q = 10, r = 0.73.",
+    "Count how many oscillations it takes for the swing to halve; Q is about π ÷ ln 2 ≈ 4.53 times that count (for Q = 10, about 2.2 oscillations).",
+    "A phone taped to the branch: its accelerometer's spectrum view shows a peak whose width ÷ centre frequency is about 1/Q (width measured at half the peak's height, in a power spectrum). For Q = 10 the width is only 0.05 Hz, so the recording must last well over Q/f = 20 s for the app to resolve it."
+   ],
+   "note": "The formula assumes drag proportional to speed; real air drag is not exactly that, but as long as damping is weak the period still changes very little.",
+   "whys": [
+    {
+     "claim": "Why does light damping hardly change the period?",
+     "because": [
+      "Because the damped angular frequency is ω₀√(1 − 1/(4Q²)), and for Q = 10 the square root differs from 1 by only about 0.13%.",
+      "The change is tiny because the small number 1/Q enters squared.",
+      "It enters squared because the damped frequency satisfies ω_d² = ω₀² − (b/2m)²: damping subtracts the square of b/2m from ω₀².",
+      "That comes from the roots of ms² + bs + k = 0, which are s = −b/2m ± i√(k/m − b²/4m²); the imaginary part is the oscillation rate.",
+      "That quadratic appears because trying u = e^{st} in m·u'' + b·u' + k·u = 0 turns every derivative into a factor s.",
+      "The exponential works because it is the function whose rate of change is proportional to itself."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why do the bobs die away?",
+     "because": [
+      "Because each bob loses some of its motion energy to air drag on the bird and the leaves and to rubbing inside the bending wood.",
+      "Energy is lost because those forces always push against the motion, so the work they do on the bird is negative, and negative work removes kinetic energy. (The energy is not destroyed: it ends up as heat, the random jiggling of air and wood molecules, and does not come back as organised bobbing.)",
+      "They push against the motion because they come from molecules bumping into and rubbing past each other as the bird and branch move through the air and the wood fibres slide; each bump hands momentum from the faster-moving side to the slower one.",
+      "Each bump slows the faster side because, in a collision, the two molecules push on each other equally and oppositely, so whatever momentum the slower side gains, the faster side loses.",
+      "Those molecular pushes are electromagnetic forces between atoms, with quantum mechanics setting how close atoms can get."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    }
+   ],
+   "secs": 256
+  },
+  {
+   "title": "Combine: the period tells us the sag",
+   "say": "From step 4, m/k = l/g. Put that into T = 2π√(m/k): [[T = 2π√(l/g)|law]]. Solve for l: [[l = gT²/(4π²)|unknown]] = 9.8 × 2² ÷ (4π²) = [[0.993 m|unknown]], about a metre.",
+   "math": "T = 2\\pi\\sqrt{\\tfrac{l}{g}} \\;\\Rightarrow\\; \\unknown{l = \\frac{gT^2}{4\\pi^2}} = \\frac{9.8\\times 2^2}{4\\pi^2} = \\hl{0.993\\ \\text{m}}",
+   "whatIf": [
+    {
+     "change": "If five oscillations had taken 5 s (T = 1 s)",
+     "effect": "the sag would be a quarter as big: 0.248 m. Sag grows as the square of the period."
+    },
+    {
+     "change": "With g = 9.81 m/s² instead of 9.8",
+     "effect": "l = 0.994 m: the third digit barely moves."
+    },
+    {
+     "change": "Compare a pendulum",
+     "effect": "a pendulum 0.993 m long also has a 2 s period; both have the same pull-back per metre, g/l."
+    }
+   ],
+   "measure": [
+    "The prediction is checked by marking the tip's height before landing and after settling, with a ruler.",
+    "A pendulum test: hang a weight on a string 0.993 m long and time it; one full swing, there and back, should also take 2 s.",
+    "A camera or laser rangefinder, as in step 4, gives the actual sag to compare."
+   ],
+   "note": "This holds only if the branch is springlike and light compared to the bird; MIT calls the result roughly one metre.",
+   "whys": [
+    {
+     "claim": "Why does the sag equal gT²/(4π²)?",
+     "because": [
+      "Because squaring T = 2π√(l/g) gives T² = 4π²·l/g, and multiplying both sides by g/(4π²) leaves l on its own.",
+      "T = 2π√(l/g) holds because the period formula contains m/k (step 5), and at rest m/k = l/g.",
+      "m/k = l/g because mg = kl at rest (step 4), divided on both sides by the non-zero number k·g.",
+      "mg = kl at rest because the bird then has no acceleration, so the forces on it balance.",
+      "Zero acceleration needs zero net force by Newton's second law."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is this the same as the length of a simple pendulum with the same period?",
+     "because": [
+      "Because both obey the same equation, acceleration = −(g/l) × displacement: for the bird the pull-back per metre is k/m, which equals g/l at rest (step 4), and for a pendulum of length l it is g/l. Same equation, same period, 2π√(l/g).",
+      "The pendulum's pull-back per metre is g/l because, for small swings, the part of gravity along the arc is mg·sinθ ≈ mg·θ = mg·x/l (sinθ ≈ θ to within 1% up to about 14°), and dividing by m gives (g/l)·x.",
+      "Only the part of gravity along the arc counts because the string's pull and the rest of gravity point along the string, at right angles to the bob's motion, so they cannot speed it up or slow it down.",
+      "A force at right angles to the motion cannot change the speed because the work it does (force × distance moved along the force) is zero, and zero work means no change in kinetic energy.",
+      "Work changing kinetic energy by exactly its own amount is the work-energy theorem, which follows from Newton's second law once work and kinetic energy are defined as force × distance and ½mv²."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    }
+   ],
+   "secs": 211
+  },
+  {
+   "title": "The bird's mass cancels; checking the motion",
+   "say": "The answer has no m in it. A heavier bird sags more and bobs more slowly, in linked amounts. For our 0.3 kg bird the branch would have k = 2.96 N/m. If the bird lands gently, without damping it first dips to [[2l = 1.99 m|warn]] after 1 s; with Q = 10, to 1.84 m. It then settles at [[0.993 m|unknown]].",
+   "math": "k = \\frac{4\\pi^2 m}{T^2} = 2.96\\ \\text{N/m}, \\quad y_\\text{max} = 2l = 1.99\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the bird were a 0.03 kg finch with the same 2 s period",
+     "effect": "the branch would have k = 0.296 N/m, and the sag would still be 0.993 m."
+    },
+    {
+     "change": "If the bird hit the branch moving down at 1 m/s",
+     "effect": "the swing about the resting point would be 1.04 m, so the first dip reaches 2.04 m."
+    },
+    {
+     "change": "If the same bird sat on a branch twice as stiff",
+     "effect": "the period would be 1.41 s, the sag would halve to 0.496 m, and the first gentle-landing dip would be 0.993 m."
+    }
+   ],
+   "measure": [
+    "Weigh the bird on a kitchen scale and measure the settled sag l with a ruler; then k = mg/l, and 2π√(m/k) can be compared with a stopwatch reading.",
+    "Video the landing against a ruler and read off the deepest point of the first dip.",
+    "With no bird on it, pull the tip down 10 cm with a spring balance: it reads k × 0.1 m (for our example branch 0.3 N), giving k."
+   ],
+   "note": "The 2l first dip assumes a gentle landing and an ideal spring; a real branch might bend beyond its springlike range.",
+   "whys": [
+    {
+     "claim": "Why does the answer not depend on the bird's mass?",
+     "because": [
+      "Because the measured period fixes the ratio m/k = T²/(4π²), and the sag l = g·(m/k) depends only on that same ratio.",
+      "The sag depends on m/k because it is the bird's weight mg divided by the stiffness k.",
+      "The same m appears in the weight and in the period because the mass gravity pulls on is the same number as the mass that resists acceleration.",
+      "We know those two masses are equal from experiments comparing how different materials fall (drop tests, torsion balances, satellites), which agree to better than 1 part in 10¹⁴.",
+      "Physics takes this equality, the equivalence principle, as a starting point; no deeper reason for it is known."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does a gently landing bird first dip to about 2l = 1.99 m (without damping)?",
+     "because": [
+      "Because it starts at rest at y = 0, a distance l above the resting point, so it oscillates with amplitude l about that resting point and swings to l below it: y = 2l.",
+      "The amplitude is l because a starting point with zero velocity is a turning point, and the turning points of this motion sit at the centre ± amplitude.",
+      "The two turning points are the same distance from the centre because u = −l·cos(ωt) reaches −l and +l alternately.",
+      "u = −l·cos(ωt) because it satisfies m·u'' = −ku (step 5), starts at u = −l, and has zero starting velocity.",
+      "A solution matching the equation and both starting values is the only one, by the uniqueness theorem for such equations."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does damping with Q = 10 cut the first dip to 1.84 m?",
+     "because": [
+      "Because during the first half-swing (π/ω_d ≈ 1 s) the swing about the resting point shrinks by the factor e^(−γπ/(2ω_d)) = 0.854, so the dip is l × (1 + 0.854) = 1.84 m.",
+      "The swing shrinks by that exponential factor because, with drag proportional to speed, the motion is u = −l·e^(−γt/2)·(cos ω_d t + (γ/2ω_d)·sin ω_d t), with γ = b/m = ω₀/Q; its size decays as e^(−γt/2), and at ω_d t = π it equals l·e^(−γπ/(2ω_d)).",
+      "That decaying cosine is the motion because trying u = e^(st) in m·u″ + b·u′ + k·u = 0 gives complex s whose real part, −b/2m, shrinks the swing and whose imaginary part, ω_d, makes it oscillate; the two constants are fixed by u = −l and zero velocity at the start.",
+      "The real part is −b/2m because the roots of ms² + bs + k = 0 are s = −b/2m ± i√(k/m − b²/4m²), by the quadratic formula.",
+      "Trying e^(st) turns the equation into that quadratic because the derivative of e^(st) is s·e^(st), so each derivative becomes a factor s."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    }
+   ],
+   "secs": 315
+  }
+ ],
+ "answer": "l = \\frac{gT^2}{4\\pi^2} = \\frac{9.8\\times(2\\ \\text{s})^2}{4\\pi^2} \\approx 0.993\\ \\text{m}",
+ "official": "MIT's video reaches the same result: treating the branch as a spring, T = 2π√(m/k) and, at rest, mg = kl, so T = 2π√(l/g). With T = 2 s, the sag is roughly 1 m. MIT does not state a value for g; with g = 9.8 m/s² we get 0.993 m. The build checks this with a step-by-step simulation (undamped and damped) and a pendulum simulation."
+}

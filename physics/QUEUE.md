@@ -115,7 +115,7 @@ Base for short paths: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fal
 
 ## 8.03 Vibrations and Waves
 ### RES.8-005 problem-solving help videos [official: worked in the video; use the transcript PDF linked on the page]
-- [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/ | 4 problems in the transcript (spring, rod pendulum, LC circuit, bird on branch) | done: p1 #12, p2 #15, p3 #18
+- [x] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/ | 4 problems in the transcript (spring, rod pendulum, LC circuit, bird on branch) | done: p1 #12, p2 #15, p3 #18, p4 #21
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/driven-harmonic-oscillators-1/
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/coupled-oscillators-without-damping-1/

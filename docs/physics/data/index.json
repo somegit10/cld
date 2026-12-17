@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:33:40.956986+00:00",
+ "updated": "2026-12-17T15:25:18.934652+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -159,6 +159,14 @@
    "title": "Holding up an electron with a proton",
    "topic": "Coulomb's law versus gravity (force balance)",
    "course": "8.02",
+   "steps": 8
+  },
+  {
+   "slug": "21-bird-on-branch",
+   "number": 21,
+   "title": "How far does the branch sag under a bird?",
+   "topic": "Simple harmonic motion: period to static sag",
+   "course": "8.03",
    "steps": 8
   }
  ]
