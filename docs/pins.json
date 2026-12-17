@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:43:59.030Z",
+ "updated": "2026-12-17T17:12:16.245Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,8 +36,8 @@
   "wired"
  ],
  "stats": {
-  "fetched": 812,
-  "kept": 810,
+  "fetched": 811,
+  "kept": 824,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -72,7 +72,7 @@
    "atlasobscura": 7,
    "smithsonianmag": 24,
    "lonelyplanet": 25,
-   "voguemagazine": 24,
+   "voguemagazine": 23,
    "highsnobiety": 24,
    "hodinkee": 25,
    "topgear": 25,
@@ -81,6 +81,28 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/256283035041019674/",
+   "link": "https://www.pinterest.com/pin/256283035041019674/",
+   "title": "Hines Collective transformed a sprawling New York apartment with sculptural details, playful patterns, and a fearless approach to color. Photo by Nicole Franzen, Styled by Katja Greeff",
+   "text": "Hines Collective transformed a sprawling New York apartment with sculptural details, playful patterns, and a fearless approach to color. Photo by Nicole Franzen, Styled by Katja Greeff",
+   "img": "https://i.pinimg.com/736x/52/43/c7/5243c7e1cfebd6367eeaa8a08ca11220.jpg",
+   "out": "",
+   "date": "2026-12-17T17:04:08.000Z",
+   "board": "archdigest",
+   "cat": "Interiors"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/215821007148044903/",
+   "link": "https://www.pinterest.com/pin/215821007148044903/",
+   "title": "Leave it to Jennifer Lawrence to make a pair of gardening clogs look chic, combining sensible shoes with a less-sensible suede coat.",
+   "text": "Leave it to Jennifer Lawrence to make a pair of gardening clogs look chic, combining sensible shoes with a less-sensible suede coat.",
+   "img": "https://i.pinimg.com/736x/31/a0/41/31a04148d039aae3e92750dffd0d9e18.jpg",
+   "out": "",
+   "date": "2026-12-17T16:46:26.000Z",
+   "board": "voguemagazine",
+   "cat": "Fashion"
+  },
   {
    "id": "https://www.pinterest.com/pin/59883870041262357/",
    "link": "https://www.pinterest.com/pin/59883870041262357/",
@@ -5956,6 +5978,50 @@
    "cat": "Staircases"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwEsq63SbyJ-bOJHWNNGmfDRVCeUR8HXIYz1LW09v4ND0g/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwEsq63SbyJ-bOJHWNNGmfDRVCeUR8HXIYz1LW09v4ND0g/",
+   "title": "A blue staircase acts as a focal point.",
+   "text": "A blue staircase acts as a focal point.",
+   "img": "https://i.pinimg.com/736x/dd/8a/e4/dd8ae450f98afc018db4e0f5a280c9b1.jpg",
+   "out": "",
+   "date": "2025-02-12T19:10:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzjbBFRX3jyc4KTWZf1TouQFV-lC44X2SAqYwQY5u6g2Q4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzjbBFRX3jyc4KTWZf1TouQFV-lC44X2SAqYwQY5u6g2Q4/",
+   "title": "A blue staircase acts as a focal point.",
+   "text": "A blue staircase acts as a focal point.",
+   "img": "https://i.pinimg.com/736x/c9/e2/ae/c9e2aeb07e25b2616b66551a1a764e68.jpg",
+   "out": "",
+   "date": "2025-02-12T18:24:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw7eFIpGWjI_giAICbY2HLAqp4MtZPSDbNTHbfvjf65U38/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw7eFIpGWjI_giAICbY2HLAqp4MtZPSDbNTHbfvjf65U38/",
+   "title": "The staircase is tinted in a blue stain that reveals its wood grain.",
+   "text": "The staircase is tinted in a blue stain that reveals its wood grain.",
+   "img": "https://i.pinimg.com/736x/37/af/79/37af79e469eefa62d4e4e100a58a74ed.jpg",
+   "out": "",
+   "date": "2025-02-12T15:20:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShym4Nix8Qb7AMaoh88csK7WDCLnERDm52RlRalh6UMaZD0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShym4Nix8Qb7AMaoh88csK7WDCLnERDm52RlRalh6UMaZD0/",
+   "title": "A blue staircase acts as a focal point.",
+   "text": "A blue staircase acts as a focal point.",
+   "img": "https://i.pinimg.com/736x/dc/55/b5/dc55b5893cc95f433071fab01eda8330.jpg",
+   "out": "",
+   "date": "2025-02-12T13:48:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxZGQ0AjPAA2Xym58zBJYwNvBMUi0DsgMBiVx-Q3H4pe2w/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxZGQ0AjPAA2Xym58zBJYwNvBMUi0DsgMBiVx-Q3H4pe2w/",
    "title": "The interior features a helical staircase made from black cast iron and natural wood.",
@@ -6187,6 +6253,17 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwP64mmqW-x_yMSzUfAoqCqg4AVPNGRKWP3lAhB9sX3tOY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwP64mmqW-x_yMSzUfAoqCqg4AVPNGRKWP3lAhB9sX3tOY/",
+   "title": "The stairwell is glass-walled.",
+   "text": "The stairwell is glass-walled.",
+   "img": "https://i.pinimg.com/736x/6c/9f/97/6c9f972466ae2f18dff45ee9ee852f6a.jpg",
+   "out": "",
+   "date": "2024-12-21T13:24:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwApJ_M_82DM1RXAMoxWRxQJwEHZhZ3nJkvHAHD47Xbqe8/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwApJ_M_82DM1RXAMoxWRxQJwEHZhZ3nJkvHAHD47Xbqe8/",
    "title": "",
@@ -6207,6 +6284,39 @@
    "date": "2024-12-20T09:08:00.000Z",
    "board": "dezeen/kitchens",
    "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzuhGG6Uj3ancrLynfz5AliBNuLpfVSAmIFMPT9SD2t2SA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzuhGG6Uj3ancrLynfz5AliBNuLpfVSAmIFMPT9SD2t2SA/",
+   "title": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "text": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "img": "https://i.pinimg.com/736x/3a/3d/78/3a3d7822f590373a969c53f327545c0f.jpg",
+   "out": "",
+   "date": "2024-12-05T22:00:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwpBlbSlNdtJ3lLIEx9JX7la5WpoKgHjPg1vM62aQmZVGM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwpBlbSlNdtJ3lLIEx9JX7la5WpoKgHjPg1vM62aQmZVGM/",
+   "title": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "text": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "img": "https://i.pinimg.com/736x/cf/02/f1/cf02f15b61f8c90ba02f4495f49238f0.jpg",
+   "out": "",
+   "date": "2024-12-05T19:10:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwZfNTWVSo20mQLfIV_N83MZinpOjnLds44403Yeg2Q6dQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwZfNTWVSo20mQLfIV_N83MZinpOjnLds44403Yeg2Q6dQ/",
+   "title": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "text": "The utilitarian red staircase leads to the first-floor bedrooms.",
+   "img": "https://i.pinimg.com/736x/58/20/8a/58208ab743218f9fd652f39733fed5fc.jpg",
+   "out": "",
+   "date": "2024-12-05T18:24:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwpDg-E-CWmK0sPF3h_xl5WT2stdY-M706EG4CY_KpV0_s/",
@@ -6242,6 +6352,28 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxquYs-wE9_r5IeRtGMtkVpjx0bZqS0U2tNAH6JKUl9fLs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxquYs-wE9_r5IeRtGMtkVpjx0bZqS0U2tNAH6JKUl9fLs/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/3f/e9/99/3fe9994d7a0580b3cb8470a7c67c2a41.jpg",
+   "out": "",
+   "date": "2024-11-15T05:22:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyUsMrZ8maNIBeF4xaLmurzmCfhztD5ysRU1bM7hsdjIH8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyUsMrZ8maNIBeF4xaLmurzmCfhztD5ysRU1bM7hsdjIH8/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/52/7c/1d/527c1d9222eacfe28b55b5782c4cc2c6.jpg",
+   "out": "",
+   "date": "2024-11-15T01:32:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShygaNYIr_tH0m6jaJoYaT-USiLh1Lgim5-5VvB6NJYgxrs/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShygaNYIr_tH0m6jaJoYaT-USiLh1Lgim5-5VvB6NJYgxrs/",
    "title": "",
@@ -6253,6 +6385,17 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwL-DB-ZYmTL-27allIbp2y05_TfxZQeEZ1xjZEmebCUc4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwL-DB-ZYmTL-27allIbp2y05_TfxZQeEZ1xjZEmebCUc4/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/19/e0/a3/19e0a344b198ca1b1d2f4d2054f1f34f.jpg",
+   "out": "",
+   "date": "2024-11-15T00:00:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwJH3oz98BeYVFPtXp6cqWK59Cpa19cfXZbqOJfrusixrI/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwJH3oz98BeYVFPtXp6cqWK59Cpa19cfXZbqOJfrusixrI/",
    "title": "",
@@ -6262,6 +6405,17 @@
    "date": "2024-11-14T18:24:00.000Z",
    "board": "dezeen/kitchens",
    "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxRE0WVD_jcbX_1OTAw3QkQ0BUGjpsSirPUOV7uTKjbCGo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxRE0WVD_jcbX_1OTAw3QkQ0BUGjpsSirPUOV7uTKjbCGo/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/ed/68/b0/ed68b0eaaf3b91d04f2d3b55aef1de1b.jpg",
+   "out": "",
+   "date": "2024-11-14T13:02:00.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxB8T_4PohIR_W_ozO9s2ZuXKgxEIEUrjoVD3m3bQW9irk/",
