@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:43:15.272635+00:00",
+ "updated": "2026-12-17T17:25:46.446014+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -176,6 +176,14 @@
    "topic": "Newton's law of gravitation and superposition",
    "course": "8.01",
    "steps": 8
+  },
+  {
+   "slug": "23-alpha-particle-turned-around",
+   "number": 23,
+   "title": "Turning an alpha particle around",
+   "topic": "Electric field force and constant acceleration",
+   "course": "8.02",
+   "steps": 7
   }
  ]
 }

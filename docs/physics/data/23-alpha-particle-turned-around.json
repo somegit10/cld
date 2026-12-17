@@ -1,0 +1,493 @@
+{
+ "slug": "23-alpha-particle-turned-around",
+ "number": 23,
+ "title": "Turning an alpha particle around",
+ "topic": "Electric field force and constant acceleration",
+ "course": "8.02",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "8.02X Spring 2005, Problem Set 1, Problem 5 (textbook problem Y&F 21.25)",
+  "url": "https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/640bb7647f2a69ce330278b2ce565a76_802x_05_pset1.pdf",
+  "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A helium nucleus (an alpha particle, charge +2e) is heading rightward at 1500 m/s when it crosses into a zone where the electric field has the same strength and direction everywhere. Exactly 2.65 μs later it is heading back leftward, just as fast as before. What field strength, and which direction, would do that?",
+ "givens": [
+  {
+   "sym": "m",
+   "meaning": "alpha particle mass",
+   "value": "6.64 × 10⁻²⁷ kg"
+  },
+  {
+   "sym": "q",
+   "meaning": "alpha particle charge, 2e",
+   "value": "3.204 × 10⁻¹⁹ C"
+  },
+  {
+   "sym": "v₀",
+   "meaning": "initial speed (to the right)",
+   "value": "1500 m/s"
+  },
+  {
+   "sym": "t",
+   "meaning": "time until it moves left at the same speed",
+   "value": "2.65 μs"
+  },
+  {
+   "sym": "g",
+   "meaning": "free-fall acceleration (step 2 comparison)",
+   "value": "9.8 m/s² (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "The particle and the axis",
+   "say": "An [[alpha particle|given]] is a helium nucleus: 2 protons and 2 neutrons, so its charge is [[q = +2e = 3.204 × 10⁻¹⁹ C|given]] and its mass is [[m = 6.64 × 10⁻²⁷ kg|given]]. We point [[+x to the right|law]], the way it first moves, so it starts at [[+1500 m/s|given]] and, 2.65 μs later, is moving at [[−1500 m/s|given]].",
+   "math": "\\given{q = 2e = 3.204\\times10^{-19}\\ \\text{C}}, \\quad \\given{m = 6.64\\times10^{-27}\\ \\text{kg}}, \\quad v_i = +1500\\ \\text{m/s}, \\quad v_f = -1500\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If we pointed +x to the left instead",
+     "effect": "the alpha would start at −1500 m/s and end at +1500 m/s, and the field would come out as +23.5 N/C: positive now means left, so it is the same leftward field."
+    },
+    {
+     "change": "If the alpha had captured one electron (a He⁺ ion)",
+     "effect": "its charge would halve to 1.602 × 10⁻¹⁹ C, while its mass would barely change (+0.014%), so the same turnaround would need twice the field, 46.9 N/C."
+    },
+    {
+     "change": "If it were a proton instead (charge e, mass 1.67 × 10⁻²⁷ kg)",
+     "effect": "its charge-to-mass ratio would be 1.98 times the alpha's, so the same 23.5 N/C field would turn it around in only 1.34 μs instead of 2.65 μs."
+    }
+   ],
+   "measure": [
+    "Bend a beam in a known magnetic field B: the circle's radius is r = mv/(qB), so a ruler or position-sensitive detector reading r, together with a separately measured speed, gives q/m.",
+    "Collect alphas in a metal cup wired to an electrometer, which reads the total charge collected, and divide by the number of alphas a detector counted (Rutherford and Geiger's 1908 method): about 2e each.",
+    "Take the mass from atomic-mass tables, which come from Penning traps: they read an ion's cyclotron frequency f = qB/(2πm) in a known field."
+   ],
+   "note": "Values m = 6.64 × 10⁻²⁷ kg and e = 1.602 × 10⁻¹⁹ C are the ones used in the problem and in MIT's solution.",
+   "whys": [
+    {
+     "claim": "Why is the alpha particle's charge exactly +2e = 3.204 × 10⁻¹⁹ C?",
+     "because": [
+      "Because an alpha particle is a bare helium-4 nucleus: 2 protons and 2 neutrons, with no electrons (that is how it leaves a decaying nucleus, and the problem treats it that way).",
+      "Each proton carries +e = 1.602 × 10⁻¹⁹ C and each neutron carries zero, so the parts carry 2 × e + 2 × 0 = 2e.",
+      "The nucleus carries exactly the sum of its parts' charges, because building it from them (or breaking it apart) cannot create or destroy charge.",
+      "Binding cannot create or destroy charge because no reaction ever measured, nuclear ones included, changes the total charge: in the alpha decay of uranium-238 (charge 92e), for example, the thorium-234 left behind (90e) plus the alpha (2e) add back up to exactly 92e.",
+      "That every reaction balances in this way is the law of conservation of electric charge, which has never been seen to fail."
+     ],
+     "root": {
+      "key": "charge-conservation",
+      "kind": "symmetry",
+      "text": "Electric charge is conserved; in modern physics this follows from a symmetry of the equations (gauge symmetry). It has never been seen to fail in any experiment."
+     }
+    },
+    {
+     "claim": "Why point +x the way the alpha first moves?",
+     "because": [
+      "Because then the starting velocity is +1500 m/s and the final one is −1500 m/s, so the sign of each velocity says at once which way the alpha is going.",
+      "Any other choice would give the same physical answer, because the direction of an axis is a label we add; neither the field nor the alpha 'knows' about it.",
+      "The label does not matter because every equation we use (F = qE, F = ma) stays true when every vector component flips sign together.",
+      "All components flip together because a component only says how much of an arrow points along +x; reversing +x reverses every such number while the arrows themselves stay put.",
+      "The arrows stay put because the field and the motion are physical things in the lab, which exist before we draw any axis."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 264
+  },
+  {
+   "title": "Which forces act?",
+   "say": "Inside the field the alpha feels an electric force [[F = qE|law]]. The field is [[uniform|given]], so this force is the same everywhere it goes. Its weight is only [[8.66 × 10⁻⁹|warn]] of the electric force, so we [[ignore gravity]].",
+   "math": "\\law{\\vec F = q\\vec E}, \\qquad \\frac{mg}{|qE|} = 8.66\\times10^{-9}\\ \\ (\\text{negligible})",
+   "whatIf": [
+    {
+     "change": "If the field were 10 times weaker (2.35 N/C)",
+     "effect": "gravity would still be only 8.66 × 10⁻⁸ of the electric force: still negligible."
+    },
+    {
+     "change": "If we kept gravity anyway",
+     "effect": "in the whole 2.65 μs trip it would pull the alpha down by ½gt² = 3.44 × 10⁻¹¹ m, less than the width of one atom (about 10⁻¹⁰ m)."
+    },
+    {
+     "change": "If an electron sat in the same 23.5 N/C field",
+     "effect": "its acceleration would be 4.13 × 10¹² m/s², 3640 times the alpha's, because it has half the charge but about 1/7300 of the mass."
+    }
+   ],
+   "measure": [
+    "Measure the voltage between the two plates that make the field with a voltmeter (it reads the potential difference between its probes) and divide by the plate gap: for 23.5 N/C and a 1 cm gap expect 235 mV.",
+    "Map the field with an electric field mill (a few centimetres across, so it is mounted flush in the surface of one plate rather than squeezed into the gap); it reads the field arriving at its sensing face, and readings at several spots across the plate check that the field really is uniform.",
+    "Test that gravity does not matter: turn the apparatus on its side (field horizontal, then vertical) and check that the measured return time does not change (gravity could shift it by at most about 9 × 10⁻⁹ of itself, far below any timing precision)."
+   ],
+   "note": "Assumes a vacuum (no collisions), a steady uniform field, and that the alpha keeps its charge. The alpha's de Broglie wavelength, 6.65 × 10⁻¹¹ m, is far smaller than the 0.994 mm scale of its path, so treating it as a classical particle is safe.",
+   "whys": [
+    {
+     "claim": "Why is the force on the alpha F = qE?",
+     "because": [
+      "Because the electric field at a point is defined as the force a test charge feels there divided by its charge, E = F/q; turned around, F = qE.",
+      "That definition gives the same E whatever test charge we use, because at a given point the force on any small charge is exactly proportional to its charge.",
+      "The force is proportional to the charge because it is the sum of Coulomb pulls from all the source charges (for example, those on the plates), and each pull is proportional to the product of the two charges.",
+      "The pulls simply add because electric forces obey superposition: each source charge pulls as if the others were not there.",
+      "And each pull is proportional to the product of the charges because that is the form of Coulomb's law, the experimental law for the force between charges."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why can we leave gravity out?",
+     "because": [
+      "Because the alpha's weight, mg = 6.51 × 10⁻²⁶ N, is only 8.66 × 10⁻⁹ times the electric force on it, 7.52 × 10⁻¹⁸ N, so including it would change the field we find by less than 1 part in 100 million, far below the 1 part in 1000 to which the 3-figure givens are known.",
+      "The ratio is that small because weight ÷ electric force = (m/q) × g ÷ E, and the alpha carries very little mass per unit charge, m/q = 2.07 × 10⁻⁸ kg/C; so even this weak 23.5 N/C field gives it an acceleration 1.2 × 10⁸ times g.",
+      "Its mass per unit charge is so small because, measured against gravity, the elementary charge is enormous: two protons repel each other electrically about 1.2 × 10³⁶ times harder than they attract each other gravitationally, so anything built from a few nucleons and carrying a few elementary charges is pushed far harder by electric fields than it is pulled by gravity.",
+      "That ratio, ke²/(Gm_p²), is set by the elementary charge, the proton's mass and the constants k and G.",
+      "No accepted theory predicts those values; each is measured, and why gravity is so weak compared with electricity between particles is not explained."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why is the force the same everywhere the alpha goes?",
+     "because": [
+      "Because F = qE, and both q and E stay the same along its whole path (q stays 2e because, in a vacuum, the alpha has nothing to pick electrons up from).",
+      "E is the same at every point because the problem says the field is uniform (and steady, so it does not change during the trip).",
+      "A field like that is what two large, closely spaced, oppositely charged parallel plates make between them, away from their edges; that is how we picture this one being made.",
+      "Between such plates the field is the same everywhere because each plate is a wide, flat sheet of charge whose field does not weaken with distance from it, and the two sheets' fields add between them.",
+      "A wide flat sheet's field does not weaken with distance because its field lines leave it straight and parallel, so they never spread apart, and the field's strength is how densely its lines are packed.",
+      "That the field's strength follows the packing of its lines, which start and end only on charges, is Gauss's law, one of Maxwell's equations (real plates fall short of this near their edges, where the lines bulge outward)."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    }
+   ],
+   "secs": 384
+  },
+  {
+   "title": "How much did the velocity change?",
+   "say": "Turning around at the same speed is [[not zero change|warn]]: velocity has a direction. It goes from +1500 to −1500 m/s, a change of [[−3000 m/s|unknown]]. The force is constant, so the acceleration is constant and equals that change divided by the time: [[a = −2v₀/t = −1.13 × 10⁹ m/s²|unknown]].",
+   "math": "\\Delta v = (-v_0) - (+v_0) = -2v_0, \\qquad \\unknown{a = \\frac{\\Delta v}{t} = -\\frac{2v_0}{t}} = -1.13\\times10^{9}\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If we used the change in speed (zero) instead",
+     "effect": "we would get a = 0 and so E = 0: no field at all, and the alpha would sail straight through. Turning around needs the full 2v₀ change."
+    },
+    {
+     "change": "If the trip took twice as long (5.3 μs)",
+     "effect": "the acceleration would halve to −5.66 × 10⁸ m/s²."
+    },
+    {
+     "change": "If, after the same 2.65 μs, it were moving left at only 750 m/s",
+     "effect": "the change would be −2250 m/s, so a = −8.49 × 10⁸ m/s²; at that moment it would still be inside the field, 0.994 mm from the entrance, since in a uniform field it only gets back to the entrance at full speed."
+    }
+   ],
+   "measure": [
+    "Time-of-flight: chop the beam into short bursts and let each burst fly a known distance to an ion detector (such as a microchannel plate); an oscilloscope shows the chopper's trigger pulse and the detector's pulse against time, and speed = distance ÷ delay (for 1500 m/s over 10 cm the delay is 66.7 μs).",
+    "Send one short burst in and watch a detector placed just beside the entrance on an oscilloscope: the delay between the burst crossing the entrance (the trigger time plus its known flight time from the chopper) and the returning alphas' pulse, minus the short flight from the entrance to the detector, is the time t spent in the field.",
+    "Get the acceleration a second way from the stopping depth: find the depth d at which the alphas just stop getting through a movable mesh back plate (step 6) and use |a| = v₀²/(2d); d = 0.994 mm gives 1.13 × 10⁹ m/s² again."
+   ],
+   "note": "Δv/t is the acceleration at every instant only because the force is constant (uniform, steady field). In a non-uniform field the same Δv and t would give only the average acceleration over the trip.",
+   "whys": [
+    {
+     "claim": "Why is the change in velocity −3000 m/s and not zero?",
+     "because": [
+      "Because the velocity goes from +1500 m/s to −1500 m/s, and change = final − initial = (−1500) − (+1500) = −3000 m/s.",
+      "The two velocities have opposite signs, even though the speeds are equal, because a velocity records which way the particle moves as well as how fast.",
+      "It records the direction because velocity is the rate of change of position, and along x the position can be increasing (moving right, +) or decreasing (moving left, −).",
+      "The position itself carries a sign because we measure it from a chosen zero in a chosen positive direction (step 1), so a position that is shrinking over time has a negative rate of change.",
+      "Velocity is defined as that signed rate, not just as a speed, because the signed quantity is the one whose change Newton's second law ties to force: going from +1 to −1 needs a push, even though the speed is unchanged."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why is the acceleration −2v₀/t = −1.13 × 10⁹ m/s²?",
+     "because": [
+      "Because acceleration is the rate of change of velocity, and when that rate is steady it is the total change divided by the time it took: (−3000 m/s) ÷ (2.65 × 10⁻⁶ s).",
+      "The rate is steady, so this is the acceleration at every instant and not just an average, because the force on the alpha does not change during the trip.",
+      "The force does not change because it is qE, and both the charge and the uniform, steady field are the same all along the path (step 2).",
+      "An unchanging force gives an unchanging acceleration because Newton's second law ties them together, a = F/m, and the alpha's mass is fixed.",
+      "Newton's second law in this simple form applies because the alpha is slow, 5.00 × 10⁻⁶ of the speed of light, so relativistic corrections (about (v/c)² ≈ 2.5 × 10⁻¹¹) are invisible, and its path is far longer than its de Broglie wavelength, 6.65 × 10⁻¹¹ m, so quantum effects are too."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 304
+  },
+  {
+   "title": "Newton's second law gives the field strength",
+   "say": "The electric force is the only force, so [[qE = ma|law]]. Solving for E: [[E = −2mv₀/(qt)|unknown]]. With the numbers, the force has size 7.52 × 10⁻¹⁸ N, and dividing by the charge 3.204 × 10⁻¹⁹ C gives [[|E| = 23.5 N/C|unknown]].",
+   "math": "E = \\frac{ma}{q} = \\unknown{-\\frac{2 m v_0}{q t}}, \\qquad |E| = \\frac{2(6.64\\times10^{-27})(1.50\\times10^{3})}{(3.204\\times10^{-19})(2.65\\times10^{-6})} = \\hl{23.5\\ \\text{N/C}}",
+   "whatIf": [
+    {
+     "change": "If the speed were doubled to 3000 m/s (same time)",
+     "effect": "the field would double to 46.9 N/C."
+    },
+    {
+     "change": "If the particle were a proton (same speeds and time)",
+     "effect": "the field would be 11.8 N/C, because the proton has a smaller mass per unit charge."
+    },
+    {
+     "change": "If it were an electron (same speeds and time)",
+     "effect": "only 6.44 × 10⁻³ N/C would be needed (pointing the other way), because an electron is about 7300 times lighter than an alpha but carries half its charge."
+    }
+   ],
+   "measure": [
+    "Set the plate voltage with a lab supply and confirm it with a voltmeter across the plates: 23.5 N/C across a 1 cm gap is 235 mV (on the voltmeter's millivolt range).",
+    "Read the field directly with an electric field mill mounted flush in one plate; it should report about 23.5 V/m (the same as N/C).",
+    "Fire the beam across the field instead of along it: over 3 mm of field at 1500 m/s it is pushed sideways by y = ½(qE/m)(L/v₀)² = 2.26 mm, which a position-sensitive detector reads; solving for E gives 23.5 N/C again."
+   ],
+   "note": "N/C is the same unit as V/m. Our 23.5 N/C matches MIT's 23.5 N/C; the build also confirms it by impulse (force × time = mass × change in velocity). F = ma in this simple form is valid because v/c is only 5.0 × 10⁻⁶.",
+   "whys": [
+    {
+     "claim": "Why is the force on the alpha m × a = 7.52 × 10⁻¹⁸ N in size?",
+     "because": [
+      "Because Newton's second law says the net force on a body equals its mass times its acceleration, and here the electric force is the net force: 6.64 × 10⁻²⁷ kg × 1.13 × 10⁹ m/s² = 7.52 × 10⁻¹⁸ N.",
+      "The electric force is the net force because every other force is missing or negligible: gravity is only 8.66 × 10⁻⁹ of it (step 2), and in a vacuum there are no gas atoms to collide with.",
+      "In a vacuum nothing else can act, because the only forces that reach across empty space are gravity and electromagnetism, and this problem has an electric field but no magnetic one.",
+      "Only those two reach across empty space because the other two known fundamental forces, the strong and weak nuclear forces, act only over about 10⁻¹⁵ m or less, roughly the size of a nucleus.",
+      "That nature has just these four fundamental interactions, two long-ranged and two confined to nuclear distances, is what every experiment so far has found; physics does not explain why there are four."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why do we divide the force by the charge 2e to get the field?",
+     "because": [
+      "Because the field is defined as force per unit charge, E = F/q.",
+      "Defining it per unit charge makes E a property of the place, not of whichever particle we put there.",
+      "It is a property of the place because, at a given point, every small charge feels a force exactly proportional to its own charge, so F/q comes out the same for all of them.",
+      "The force is proportional to the charge because each Coulomb pull from the source charges is proportional to the product of the two charges, and the pulls add.",
+      "The pulls add because electric forces obey superposition: each source acts as if the others were not there."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    }
+   ],
+   "secs": 248
+  },
+  {
+   "title": "Which way does the field point?",
+   "say": "The velocity changed by a [[leftward|warn]] amount, so the acceleration and the force point [[left|unknown]]. For a [[positive charge|given]], F = qE means the force points [[along the field|law]]. So E points [[left|unknown]], against the alpha's first motion, which is why our E came out negative.",
+   "math": "q>0:\\ \\vec F \\parallel \\vec E \\;\\Rightarrow\\; \\unknown{\\vec E\\ \\text{points in } {-x}}",
+   "whatIf": [
+    {
+     "change": "If the particle were an electron",
+     "effect": "its negative charge would make the force point opposite to the field, so to turn it around the field would have to point right (+x)."
+    },
+    {
+     "change": "If the field pointed right instead",
+     "effect": "the alpha would speed up: after 2.65 μs it would be moving right at 4500 m/s, three times faster, instead of coming back."
+    }
+   ],
+   "measure": [
+    "Read the plate voltages: a voltmeter (red probe on the right-hand plate, black on the left) reads positive if the right plate is at higher potential, and the field points from higher to lower potential, so here it must read positive.",
+    "Watch where the beam goes: if detectors at the entrance (not the far side) catch the alphas, the force on them is pointing back, against their motion.",
+    "Use an electric field mill mounted flush in the left plate: its reading is signed, telling whether field lines end on its face or start from it; with the field pointing left, the lines end on the left plate, which is the negative one."
+   ],
+   "note": "In our picture (ours, not the problem's) the field is made by two parallel plates with the alpha entering through a fine mesh in the left plate; the right plate is then the positive one.",
+   "whys": [
+    {
+     "claim": "Why must the force on the alpha point left?",
+     "because": [
+      "Because the force points the same way as the acceleration, and the acceleration points left.",
+      "The acceleration points left because it is the change in velocity per unit time, and the velocity changed by −3000 m/s, a leftward change; dividing by a positive time keeps that direction.",
+      "Force and acceleration point the same way because F = ma with m a positive number, and multiplying a vector by a positive number keeps its direction.",
+      "Mass is positive because it measures how strongly a body resists a change in its motion, and every body resists: none moves toward the side it is pushed from.",
+      "That every body resists in this way is the experimental content of Newton's second law, confirmed for charged particles by electric and magnetic deflection experiments."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does a leftward force on the alpha mean a leftward field?",
+     "because": [
+      "Because F = qE and the alpha's charge q = +2e is positive.",
+      "A positive number times a vector points the same way as the vector, so F and E are parallel, not opposite.",
+      "F = qE carries this sign because the field is defined as the force per unit charge on a positive test charge, so E points the way a positive charge is pushed.",
+      "Which kind of charge is called positive is a convention dating from Benjamin Franklin; swapping the names would flip every charge sign and every field arrow together.",
+      "Flipping both together leaves every force, and so every motion, unchanged, which is why the convention is free to choose and the alpha still turns around the same way."
+     ],
+     "root": {
+      "key": "def-charge-field",
+      "kind": "definition",
+      "text": "The electric and magnetic fields are defined by the force they put on a test charge: F = q(E + v × B). The field idea is kept because fields carry energy and momentum, so they are physically real."
+     }
+    }
+   ],
+   "secs": 226
+  },
+  {
+   "title": "Where does it turn around?",
+   "say": "The velocity falls steadily, so it reaches zero [[halfway through|unknown]], at t/2 = 1.325 μs. Moving at an average 750 m/s for that time, it gets [[0.994 mm|unknown]] into the field. Then it retraces its path and leaves at the entry point, at 1500 m/s, after exactly t.",
+   "math": "t_\\text{stop} = \\frac{t}{2} = 1.325\\ \\mu\\text{s}, \\qquad \\unknown{d = \\frac{v_0^2}{2|a|} = \\frac{v_0 t}{4}} = 0.994\\ \\text{mm}",
+   "whatIf": [
+    {
+     "change": "If the field region were only 0.5 mm deep",
+     "effect": "the alpha would punch through and leave the far side at 1060 m/s instead of turning back."
+    },
+    {
+     "change": "If the alpha came in at 3000 m/s with the same 23.5 N/C field",
+     "effect": "it would take twice as long to stop (2.65 μs) and go 4 times as deep, 3.98 mm."
+    },
+    {
+     "change": "If the field were doubled to 46.9 N/C (same 1500 m/s entry)",
+     "effect": "the deceleration would double, so the alpha would stop in half the time (0.6625 μs) and half the depth, 0.497 mm, and be back out after 1.325 μs."
+    }
+   ],
+   "measure": [
+    "Use a field region of adjustable depth (make the back plate a fine mesh and move it): the alphas pass through only when the region is shallower than about 0.994 mm, which a detector behind the mesh shows.",
+    "Put a detector just beside the entrance: an oscilloscope shows the returning alphas arriving a time t after they entered.",
+    "Simulate it: the build steps the motion forward in tiny time steps and confirms the stop depth, the return to the entrance and the final velocity."
+   ],
+   "note": "This assumes the field fills at least 0.994 mm of depth; if it is shallower, the alpha escapes out the far side.",
+   "whys": [
+    {
+     "claim": "Why does the alpha stop exactly halfway through, at t/2 = 1.325 μs?",
+     "because": [
+      "Because its velocity at a time τ after entering is v₀ + aτ with a = −2v₀/t, and v₀ − 2v₀τ/t = 0 exactly when τ = t/2.",
+      "v = v₀ + aτ holds because the acceleration is constant, so the velocity drops by the same amount in every equal stretch of time.",
+      "The acceleration is constant because the force qE is constant (uniform, steady field and fixed charge), the mass is fixed, and a = F/m.",
+      "The mass is fixed because the alpha neither gains nor loses particles on the way.",
+      "It does not gain or lose particles because the region is a vacuum, so there is nothing for it to collide with or pick up; and at 5.00 × 10⁻⁶ of light speed no relativistic change of its effective mass is detectable either, so a = F/m, Newton's second law, applies as it stands."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does it get only 0.994 mm into the field?",
+     "because": [
+      "Because distance = average velocity × time, and from entry to stop the velocity falls steadily from 1500 to 0 m/s, averaging 750 m/s, for 1.325 μs: 750 × 1.325 × 10⁻⁶ = 9.94 × 10⁻⁴ m.",
+      "The average of a steadily changing velocity is the midpoint of its start and end values because the velocity-time graph is a straight line, symmetric about its middle.",
+      "Distance equals average velocity × time because distance is the area under the velocity-time graph, and here that area is a triangle, ½ × base × height.",
+      "The area under the velocity graph equals the distance because each thin strip, velocity × tiny time, is the tiny distance covered in that moment.",
+      "Adding all the strips gives the total distance; making them infinitely thin makes this exact, which is what an integral is."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does it come back out at the entry point, at the same speed, exactly at time t?",
+     "because": [
+      "Because the way back is the way in played backwards: starting from rest at the turning point it takes another 1.325 μs to cover the 0.994 mm and regain 1500 m/s, so it is back at the entrance at t/2 + t/2 = t.",
+      "The way back mirrors the way in because, measured from the turning point (where the speed is zero), a constant acceleration gives a distance ½|a|τ² and a speed |a||τ|, where τ is the time since the stop (or, before it, minus the time until it).",
+      "Those two expressions are the same for τ and −τ, because they depend only on τ² and |τ|; so equal times before and after the stop put the alpha at the same place with the same speed.",
+      "Same place, same speed is also forced by energy: the force depends only on where the alpha is, not on its velocity or on the time, so it can be described by a potential energy.",
+      "With a potential energy, kinetic + potential energy stays constant; at the same place the potential energy is the same, so the kinetic energy, and the speed, must be too."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 343
+  },
+  {
+   "title": "Energy check: the stopping voltage",
+   "say": "The alpha's kinetic energy is [[½mv₀² = 7.47 × 10⁻²¹ J|given]]. The field takes all of it over the distance d: [[qE·d = ½mv₀²|law]]. Per unit charge that is a potential difference of only [[23.3 mV|unknown]], the same as E × d. So this alpha is [[extremely slow|warn]] for an alpha particle.",
+   "math": "\\law{qEd = \\tfrac12 m v_0^2} \\;\\Rightarrow\\; \\unknown{\\Delta V = Ed = \\frac{m v_0^2}{2q}} = 23.3\\ \\text{mV}",
+   "whatIf": [
+    {
+     "change": "If it came in at 3000 m/s",
+     "effect": "its kinetic energy would be 4 times as big, so it would take 93.3 mV to stop it."
+    },
+    {
+     "change": "If we compare with helium gas at room temperature",
+     "effect": "its energy is 0.0466 eV, and helium atoms at 300 K have an rms speed of about 1370 m/s, close to this alpha's 1500 m/s: it moves like a thermal helium ion, not like a fresh alpha from radioactive decay (those carry several MeV)."
+    },
+    {
+     "change": "If the alpha had captured one electron (charge e)",
+     "effect": "the same kinetic energy would need 46.6 mV to stop it, twice as much, because each coulomb of charge now carries twice the energy."
+    }
+   ],
+   "measure": [
+    "A retarding-potential analyser: a grid in front of a collector is raised in voltage while a picoammeter reads the collector current; the current drops to zero once the grid is about 23.3 mV above the potential at the point where the alphas move at 1500 m/s (in practice the beam's own spread of speeds rounds off this edge).",
+    "Measure the speed by time-of-flight (step 3) and calculate ½mv₀² = 7.47 × 10⁻²¹ J.",
+    "Read the plate voltage with a voltmeter, then scale by depth ÷ plate gap to get the voltage across the stopping distance."
+   ],
+   "note": "Kinetic energy ½mv² is the low-speed form; at v/c ≈ 5 × 10⁻⁶ it is accurate to about 2 × 10⁻¹¹ (the relativistic correction is about ¾(v/c)²).",
+   "whys": [
+    {
+     "claim": "Why does the field's work on the alpha, qE × d, equal its starting kinetic energy ½mv₀²?",
+     "because": [
+      "Because the alpha goes from ½mv₀² to zero kinetic energy between entering and stopping, and the work-energy theorem says the net work done on it equals that change.",
+      "The net work is the electric force times the distance moved along it, −qE × d (negative because force and motion are opposite), since gravity's work is negligible.",
+      "The work-energy theorem holds because it follows from Newton's second law: multiply F = ma by each small displacement dx and add up.",
+      "Adding up m·a·dx gives the change in ½mv² because a·dx = (dv/dt)·dx = v·dv, and adding up v·dv gives ½v² (calculus).",
+      "Work and kinetic energy are defined precisely so that this identity holds."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why is the voltage across that 0.994 mm equal to E × d = 23.3 mV?",
+     "because": [
+      "Because in a uniform field the potential difference between two points along the field is the field strength times the distance between them.",
+      "That is because the potential difference is the work the field does per unit charge between the two points, and in a uniform field that work per charge is just E × d.",
+      "Potential difference is a single well-defined number for each pair of points because a static electric field does the same work whatever path a charge takes between them.",
+      "The work is path-independent because a static electric field has no 'swirl' (zero curl), which is what Faraday's law says when no magnetic field is changing.",
+      "Faraday's law is one of Maxwell's equations, the fundamental laws of classical electromagnetism."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    },
+    {
+     "claim": "Why is this alpha 'extremely slow' compared with the alphas from radioactive decay?",
+     "because": [
+      "Because its kinetic energy is only 0.0466 eV, while a typical decay alpha leaves the nucleus with about 5 MeV, roughly 1 × 10⁸ times more.",
+      "Decay alphas carry millions of electronvolts because the energy released in a decay is the difference between the binding energies of the nuclei before and after, and nuclear binding energies are millions of electronvolts.",
+      "Nuclear energies are about a million times larger than chemical ones (a few eV) because nucleons are held about 10⁵ times closer together (about 10⁻¹⁵ m instead of about 10⁻¹⁰ m) by the far stronger nuclear force.",
+      "Holding particles closer together means larger energies because a particle squeezed into a smaller region must have a larger spread of momentum, and so more kinetic energy, which the binding force must overcome.",
+      "That squeezed particles must have larger momenta is the uncertainty principle, a basic result of quantum mechanics."
+     ],
+     "root": {
+      "key": "quantum",
+      "kind": "law",
+      "text": "Quantum mechanics is the fundamental theory of matter at atomic and smaller scales. It is not derived from anything deeper, and its predictions are confirmed to extraordinary precision. What its mathematics means physically (its interpretation), and how to combine it with gravity, are still open questions."
+     }
+    }
+   ],
+   "secs": 316
+  }
+ ],
+ "answer": "\\vec E = -\\frac{2 m v_0}{q t}\\,\\hat x, \\qquad |E| \\approx 23.5\\ \\text{N/C, pointing left (against the initial motion)}",
+ "official": "MIT's solution uses a = −2v₀/t and E = ma/q with q = 2e, finding |E| ≈ 23.5 N/C pointing opposite to the initial velocity; our 23.5 N/C and direction agree. The impulse check, the turnaround depth (confirmed by a step-by-step simulation in the build), and the stopping-voltage energy check are our additions."
+}
