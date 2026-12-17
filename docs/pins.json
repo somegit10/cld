@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-17T02:43:10.007Z",
+ "updated": "2026-12-17T02:45:20.911Z",
  "sources": [
-  "dezeen/brutalist-architecture",
+  "dezeen/brutalism",
+  "dezeen/brutalist-buildings",
   "dezeen/japanese-houses",
   "dezeen/cabins",
   "dezeen/staircases",
@@ -11,12 +12,13 @@
   "dwellmagazine/prefab",
   "dezeen/chairs",
   "dezeen/lighting",
-  "designmilk/workspaces",
+  "dezeen/workspaces",
+  "dezeen/kitchens",
+  "dezeen/swimming-pools",
   "archdigest",
   "kinfolk",
   "metmuseum",
   "rijksmuseum",
-  "thisiscolossal",
   "itsnicethat",
   "behance",
   "magnumphotos",
@@ -25,7 +27,6 @@
   "skyandtelescope",
   "natgeo",
   "audubonsociety",
-  "bbcearth",
   "bonsaiempire",
   "atlasobscura",
   "smithsonianmag",
@@ -37,27 +38,30 @@
   "wired"
  ],
  "stats": {
-  "fetched": 645,
-  "kept": 600,
+  "fetched": 813,
+  "kept": 777,
   "dropped": {
-   "duplicate": 22,
+   "noimage": 12,
+   "duplicate": 23,
    "word": 1
   },
   "bySource": {
-   "dezeen/japanese-houses": 15,
-   "dezeen/cabins": 15,
-   "dezeen/staircases": 15,
-   "dezeen/concrete-houses": 15,
-   "dezeen/libraries": 15,
-   "dezeen/treehouses": 15,
-   "dwellmagazine/prefab": 15,
-   "dezeen/chairs": 15,
-   "dezeen/lighting": 15,
+   "dezeen/brutalism": 25,
+   "dezeen/japanese-houses": 25,
+   "dezeen/cabins": 25,
+   "dezeen/staircases": 25,
+   "dezeen/concrete-houses": 25,
+   "dezeen/libraries": 25,
+   "dezeen/treehouses": 25,
+   "dwellmagazine/prefab": 25,
+   "dezeen/chairs": 25,
+   "dezeen/lighting": 25,
+   "dezeen/kitchens": 24,
+   "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
    "metmuseum": 25,
    "rijksmuseum": 23,
-   "thisiscolossal": 0,
    "itsnicethat": 25,
    "behance": 25,
    "magnumphotos": 21,
@@ -66,7 +70,6 @@
    "skyandtelescope": 10,
    "natgeo": 24,
    "audubonsociety": 25,
-   "bbcearth": 0,
    "bonsaiempire": 24,
    "atlasobscura": 7,
    "smithsonianmag": 24,
@@ -78,19 +81,8 @@
    "wired": 23
   },
   "failed": [
-   "dezeen/brutalist-architecture",
-   "dezeen/japanese-houses",
-   "dezeen/cabins",
-   "dezeen/staircases",
-   "dezeen/concrete-houses",
-   "dezeen/libraries",
-   "dezeen/treehouses",
-   "dwellmagazine/prefab",
-   "dezeen/chairs",
-   "dezeen/lighting",
-   "designmilk/workspaces",
-   "thisiscolossal",
-   "bbcearth"
+   "dezeen/brutalist-buildings",
+   "dezeen/workspaces"
   ]
  },
  "pins": [
@@ -3505,6 +3497,17 @@
    "cat": "Space"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyyjsbsyFLJB8zdy_Oq_HO2F-_EGFGFxjvcjxpDpfO50SY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyyjsbsyFLJB8zdy_Oq_HO2F-_EGFGFxjvcjxpDpfO50SY/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/96/c8/e2/96c8e278ccf2b865009590117d666699.jpg",
+   "out": "",
+   "date": "2026-05-27T14:01:33.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx7vEgifwuepkdIt7abgiWIcbtIYoogkAnQiC_zw0eDtaM/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx7vEgifwuepkdIt7abgiWIcbtIYoogkAnQiC_zw0eDtaM/",
    "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
@@ -3538,6 +3541,39 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwlHHhyhYo6sFmJiujPgJsF5wF6JFXjN-mYhO-2CAJRSj8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwlHHhyhYo6sFmJiujPgJsF5wF6JFXjN-mYhO-2CAJRSj8/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/06/76/db/0676db87f887140b1f0212405d62f6a0.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:25.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzZIw83hr1xO8CxbzvejllKHxsOq7oZLLKLsazfyzilKTM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzZIw83hr1xO8CxbzvejllKHxsOq7oZLLKLsazfyzilKTM/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/19/7f/82/197f8271d5b72dcea08fdfe409c98276.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:27.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyD9FyQPGcf_hJLWH6Zec8vGuYX3DJvof-576qWoRTZgMI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyD9FyQPGcf_hJLWH6Zec8vGuYX3DJvof-576qWoRTZgMI/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/2f/04/7c/2f047cb4134133e26c997806171c868c.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:19.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/142567144448690562/",
    "link": "https://www.pinterest.com/pin/142567144448690562/",
    "title": "Have you ever kicked a soccer ball and wondered why it curves, spins, or sometimes wobbles? NASA astronaut Jessica Meir aboard the International Space Station explains the science hidden inside every ball. Engineers carefully design soccer balls so they fly smoothly whether they’re being kicked in your backyard or in the World Cup.\n\nWatch our short video explainer!",
@@ -3567,6 +3603,17 @@
    "img": "https://i.pinimg.com/736x/df/cf/1f/dfcf1f84e21bd0a547a1d408a711d151.jpg",
    "out": "",
    "date": "2026-04-29T14:56:55.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxairmYLehxE0fETG9JYCl8vZO3LdAVNNA9rhxppMvGNI0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxairmYLehxE0fETG9JYCl8vZO3LdAVNNA9rhxppMvGNI0/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/dd/18/8b/dd188b540e78e72b19869136148d6da3.jpg",
+   "out": "",
+   "date": "2026-04-29T14:56:44.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
   },
@@ -3690,6 +3737,28 @@
    "date": "2026-03-09T18:50:27.000Z",
    "board": "nasa",
    "cat": "Space"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzAPw_6Rmjlo1gFDco4L-HZjtLOBxddp5JUDYBuNJ5dF_o/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzAPw_6Rmjlo1gFDco4L-HZjtLOBxddp5JUDYBuNJ5dF_o/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/8e/44/07/8e440779a26e5869c2a5f0a6f6e54bd8.jpg",
+   "out": "",
+   "date": "2026-03-04T12:21:24.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxX_GKkToYOZTysy-zb-WF560tnzOPRyH54eaoUcuW8E40/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxX_GKkToYOZTysy-zb-WF560tnzOPRyH54eaoUcuW8E40/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/6e/48/6c/6e486cb31d2692178dfeeb99107a7112.jpg",
+   "out": "",
+   "date": "2026-03-04T12:19:21.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
   },
   {
    "id": "https://www.pinterest.com/pin/155233518401433290/",
@@ -3989,6 +4058,17 @@
    "cat": "Birds"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzIpkaXhhsXcWzNW98q3Dw533qOCk39o8OoaxXo43hZZL0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzIpkaXhhsXcWzNW98q3Dw533qOCk39o8OoaxXo43hZZL0/",
+   "title": "The Ghost in the Shell chairs were shown at SKAC.",
+   "text": "The Ghost in the Shell chairs were shown at SKAC.",
+   "img": "https://i.pinimg.com/736x/22/3d/12/223d127dd10375c2b9f15324a1d43b14.jpg",
+   "out": "",
+   "date": "2026-01-10T12:09:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz7LH26PbgioH4xTVJinM6YcA6V32nYFk6juZFlOhKVjD0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShz7LH26PbgioH4xTVJinM6YcA6V32nYFk6juZFlOhKVjD0/",
    "title": "The Ghost in the Shell chairs were shown at SKAC.",
@@ -3996,6 +4076,17 @@
    "img": "https://i.pinimg.com/736x/3e/a3/7a/3ea37a0249aa79fcb626613f2149e133.jpg",
    "out": "",
    "date": "2026-01-10T11:05:00.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShytYrdBKoqEN2E-nC-hRHYjAZ4kzCet0ZMjyMmUhnQMY1I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShytYrdBKoqEN2E-nC-hRHYjAZ4kzCet0ZMjyMmUhnQMY1I/",
+   "title": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "text": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "img": "https://i.pinimg.com/736x/8a/10/e4/8a10e4bf70ec6a2e6328096d9e70ebb2.jpg",
+   "out": "",
+   "date": "2026-01-09T17:29:01.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
   },
@@ -4009,6 +4100,28 @@
    "date": "2026-01-09T15:21:01.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxXSg6OMhF0xrYnT1n2TO4hPpxhPtW5oTeQMgAL0r6B3TI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxXSg6OMhF0xrYnT1n2TO4hPpxhPtW5oTeQMgAL0r6B3TI/",
+   "title": "The seats have sculptural geometric shapes.",
+   "text": "The seats have sculptural geometric shapes.",
+   "img": "https://i.pinimg.com/736x/cb/53/69/cb53690b5ce48a9a1bb606ff18659b71.jpg",
+   "out": "",
+   "date": "2026-01-09T12:09:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyh2iX-R5eVAYJsyirEI0BIhVKMi8jH7dg-SMFoIrMv8i0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyh2iX-R5eVAYJsyirEI0BIhVKMi8jH7dg-SMFoIrMv8i0/",
+   "title": "Olin Petzold nestles self-built treehouse in Swiss valley",
+   "text": "Olin Petzold nestles self-built treehouse in Swiss valley",
+   "img": "https://i.pinimg.com/736x/22/d3/96/22d396d5d9d08df3f33706b747cdd04d.jpg",
+   "out": "",
+   "date": "2026-01-08T16:39:45.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyU8jNUABKRdzDyKVxdmMpjkX0IwfUiPao9GiMLzu4u2Fg/",
@@ -4029,6 +4142,17 @@
    "img": "https://i.pinimg.com/736x/b5/0f/c4/b50fc494dfde73d9e977b2f4a6b8168e.jpg",
    "out": "",
    "date": "2026-01-08T16:39:33.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx7I28Uk1Zsy9BWgJj8wHS0wdAMFTzOdLmpjT3dfZDUhNs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx7I28Uk1Zsy9BWgJj8wHS0wdAMFTzOdLmpjT3dfZDUhNs/",
+   "title": "Olin Petzold nestles self-built treehouse in Swiss valley",
+   "text": "Olin Petzold nestles self-built treehouse in Swiss valley",
+   "img": "https://i.pinimg.com/736x/7b/4f/d5/7b4fd52d113d0e68ce8a2660f678031b.jpg",
+   "out": "",
+   "date": "2026-01-08T16:39:22.000Z",
    "board": "dezeen/treehouses",
    "cat": "Treehouses"
   },
@@ -4176,6 +4300,17 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxCZZinDw8DysagwCTA3WICuE-58ABAPl6D3RabxdBiGNE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxCZZinDw8DysagwCTA3WICuE-58ABAPl6D3RabxdBiGNE/",
+   "title": "Cedar was used heavily in the interior and outside.",
+   "text": "Cedar was used heavily in the interior and outside.",
+   "img": "https://i.pinimg.com/736x/cc/34/93/cc34930b795f056ae9784527a153d1a8.jpg",
+   "out": "",
+   "date": "2025-12-23T12:09:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShy4tgmYTdJUMR6Z5ZExkKKuz6EooN87VAUaoTc9AUwzzyU/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShy4tgmYTdJUMR6Z5ZExkKKuz6EooN87VAUaoTc9AUwzzyU/",
    "title": "Omer Arbel Office has designed a home near the water on a British Columbia island.",
@@ -4227,6 +4362,83 @@
    "img": "https://i.pinimg.com/736x/ca/0c/c2/ca0cc219b65661026917249a9b040874.jpg",
    "out": "",
    "date": "2025-12-16T15:02:16.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwI_WoPdh3PUdwS6y0Q7tIR0rJkP7DyXom8PQ9FVqYoIXI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwI_WoPdh3PUdwS6y0Q7tIR0rJkP7DyXom8PQ9FVqYoIXI/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/fd/31/76/fd3176896067566fbdb135397ac80dd9.jpg",
+   "out": "",
+   "date": "2025-12-16T05:41:58.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxiXu9pPreGcx60UEteownbn5KNieHAGoOhOv2R_zLsiMU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxiXu9pPreGcx60UEteownbn5KNieHAGoOhOv2R_zLsiMU/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/b2/ee/d4/b2eed48c207cce968805716f836d69eb.jpg",
+   "out": "",
+   "date": "2025-12-16T05:13:55.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx566FkuHOJE0p8XsEB83kRfLHHSxO1SvZQGqpus_AVAyA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx566FkuHOJE0p8XsEB83kRfLHHSxO1SvZQGqpus_AVAyA/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/46/67/d3/4667d3f1abe5bcddf16ace7ea792e58e.jpg",
+   "out": "",
+   "date": "2025-12-16T04:55:56.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzofUvWoW80bb0EnoEcT0Js2JRSrxlIgd4n9lBN8RJ8pVQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzofUvWoW80bb0EnoEcT0Js2JRSrxlIgd4n9lBN8RJ8pVQ/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/94/7e/a8/947ea896a8e5a2cc444b096eb2954716.jpg",
+   "out": "",
+   "date": "2025-12-16T04:46:56.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz45Y5-cpIAwHGGmtfOY3TyIYSDDLtpVV4ql9fLP5CvlEI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz45Y5-cpIAwHGGmtfOY3TyIYSDDLtpVV4ql9fLP5CvlEI/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/96/a2/4e/96a24e98fa9f62c4f4abd0ea7baf8be9.jpg",
+   "out": "",
+   "date": "2025-12-16T04:17:55.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw8jfdAxWyCqDAQpV4unjScbgRK3bghD2dtT6XOaNcycuo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw8jfdAxWyCqDAQpV4unjScbgRK3bghD2dtT6XOaNcycuo/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/e5/e3/52/e5e352417c9d5077b5f5da66b9c23e2d.jpg",
+   "out": "",
+   "date": "2025-12-16T04:14:56.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx90TAcL5t3vZZ2pbHlGy6NLN-Q_jjZS5ApqjXmUq5x-Ds/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx90TAcL5t3vZZ2pbHlGy6NLN-Q_jjZS5ApqjXmUq5x-Ds/",
+   "title": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome #tinyliving #modernhouse #modernhome #hometour #residentialarchitecture #cozyhome #backyardshed #shedrenovation #garagerenovation #homeideas #homeinspiration #home",
+   "text": "An art studio and a Pilates space live in harmony in Annalisa Chasan’s two-fold creative haven by Obata Noblin Office. #interiordesign #interiorarchitecture #backyardstudio #backyardideas #artstudio #tinyhome",
+   "img": "https://i.pinimg.com/736x/8d/a0/55/8da055867b2a3489f20aae2ecdc5919b.jpg",
+   "out": "",
+   "date": "2025-12-16T03:46:56.000Z",
    "board": "dwellmagazine/prefab",
    "cat": "Prefab homes"
   },
@@ -4407,6 +4619,39 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShymlBtaiJGThYpYgVLGbvQArtu92t2gsRjBdg_kkBGqhUA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShymlBtaiJGThYpYgVLGbvQArtu92t2gsRjBdg_kkBGqhUA/",
+   "title": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "text": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "img": "https://i.pinimg.com/736x/87/ab/65/87ab659922e402bacf7d139251ba08e2.jpg",
+   "out": "",
+   "date": "2025-10-08T15:24:01.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx935hCpgadWQcT_Dy4DCgtVFuDviu9Z7K-UrHwBHHoCUY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx935hCpgadWQcT_Dy4DCgtVFuDviu9Z7K-UrHwBHHoCUY/",
+   "title": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "text": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "img": "https://i.pinimg.com/736x/d5/c6/50/d5c650db95edb52c27d9ede5007f71db.jpg",
+   "out": "",
+   "date": "2025-10-08T15:23:35.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzg8G1_r6mRCXBQ2hOW2L_BoJ2qDkUCk0fpUkjC1R3Fl8k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzg8G1_r6mRCXBQ2hOW2L_BoJ2qDkUCk0fpUkjC1R3Fl8k/",
+   "title": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "text": "Pedro & Juana creates tunnel staircase to bridge Mexico house extension",
+   "img": "https://i.pinimg.com/736x/9b/a5/12/9ba5125e0b5575a00a04213f60748a63.jpg",
+   "out": "",
+   "date": "2025-10-08T15:19:39.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/142567144448020912/",
    "link": "https://www.pinterest.com/pin/142567144448020912/",
    "title": "“There and Back with EGS,” written by Lane Polak and illustrated by Heather Rose Legge-Click, is the third in a series of children’s books that introduces young explorers ages 3 to 8 to some of the unique elements and programs needed for the Artemis missions to get to deep space and the Moon, such as NASA’s Exploration Ground Systems or EGS for short. \n\nWhen the mighty SLS (Space Launch System) rocket and dependable Orion spacecraft are ready for their big mission, they travel to NASA’s Kennedy Space Center in Florida, where EGS takes over. The EGS team are the ones that get the rocket and spacecraft ready for launch, sends them to the Moon, and helps bring them home again! So hop aboard and take a tour, as we introduce you to the incredible program that takes us there and back!",
@@ -4427,6 +4672,83 @@
    "date": "2025-09-10T13:18:20.000Z",
    "board": "nasa",
    "cat": "Space"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz12pvNwMs7Dez4lgh3JkdQFSjBkwXNs_jCo9MjMKU9Hl8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz12pvNwMs7Dez4lgh3JkdQFSjBkwXNs_jCo9MjMKU9Hl8/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/09/e6/fe/09e6fe107deab5940399332d06730d1a.jpg",
+   "out": "",
+   "date": "2025-09-03T10:22:42.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwSPr5NgZBMsDemIbEHsKAnjcXZj9KKj4X_crPqmbCxkZs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwSPr5NgZBMsDemIbEHsKAnjcXZj9KKj4X_crPqmbCxkZs/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/d7/1a/17/d71a1787e1b48a27644d47c3494c8188.jpg",
+   "out": "",
+   "date": "2025-09-03T10:20:26.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzVXkVO3Do5XAoOtz8QXoKsZJsGZUqIdJ-ULHkYM8dIkVU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzVXkVO3Do5XAoOtz8QXoKsZJsGZUqIdJ-ULHkYM8dIkVU/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/49/db/77/49db77218d7bc0a05156ec9d92dd794b.jpg",
+   "out": "",
+   "date": "2025-09-03T10:20:17.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzGDKH6cHRDExcSB6QWzB3_Xm6HaIyhIhTbZUf8qjxehwE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzGDKH6cHRDExcSB6QWzB3_Xm6HaIyhIhTbZUf8qjxehwE/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/3b/c7/c5/3bc7c5404c4cad8c0cdcb978f1eea9dd.jpg",
+   "out": "",
+   "date": "2025-09-03T10:20:13.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzoIr9ulYC1_HN9gG3S_Vi6Q60uIKjZxHLgW19wYXRDD1k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzoIr9ulYC1_HN9gG3S_Vi6Q60uIKjZxHLgW19wYXRDD1k/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/10/a7/c2/10a7c265421fa14d1725513f408a8242.jpg",
+   "out": "",
+   "date": "2025-09-03T10:20:08.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwsxhTKOJdFd2KqumVmz5wzm22O6aZC2xxTFhLfp8v9tNo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwsxhTKOJdFd2KqumVmz5wzm22O6aZC2xxTFhLfp8v9tNo/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/14/ee/32/14ee3278b5dff5b4a06022d78cf5bfdb.jpg",
+   "out": "",
+   "date": "2025-09-03T10:20:02.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxOexlSJTM-Rk-f0EpAw0MaZabj5Fv0g03uWADzSwWA7QA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxOexlSJTM-Rk-f0EpAw0MaZabj5Fv0g03uWADzSwWA7QA/",
+   "title": "Architects protest planned demolition of Valhallabadet pool",
+   "text": "Architects protest planned demolition of Valhallabadet pool",
+   "img": "https://i.pinimg.com/736x/bb/8e/4a/bb8e4a23a42918f9af8f5d04c87144b6.jpg",
+   "out": "",
+   "date": "2025-09-03T10:19:18.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzf0iT-hQgnxiZu0uEbhzTVPdLCKefzgJuJWH_mEhXU9QA/",
@@ -4495,6 +4817,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwqOd-pX_5tvkOEOufUVBT6r910vKYkrO2aF7dvcWUj2do/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwqOd-pX_5tvkOEOufUVBT6r910vKYkrO2aF7dvcWUj2do/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/f3/06/1c/f3061c0f30abd6cd236ff9e978dcf5d0.jpg",
+   "out": "",
+   "date": "2025-08-13T16:23:54.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzCeEsRejDvyNt_eZAf60hjMUxDrXMDw0dATaLEk_N8bRo/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzCeEsRejDvyNt_eZAf60hjMUxDrXMDw0dATaLEk_N8bRo/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -4513,6 +4846,39 @@
    "img": "https://i.pinimg.com/736x/3b/54/d5/3b54d590033eb0a97b5cfa285fd94775.jpg",
    "out": "",
    "date": "2025-08-13T16:23:41.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzd59Ls7B66KAs_MaECdLg4JuPb6KX6r0BQfmYJ4AYvJlc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzd59Ls7B66KAs_MaECdLg4JuPb6KX6r0BQfmYJ4AYvJlc/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/83/6b/c6/836bc6bddd0954ddac969c017b4c177c.jpg",
+   "out": "",
+   "date": "2025-08-13T16:23:36.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz2I-oUfBY_ZCoueAAldbB70RGd4r4PQB2SFTRjOIUV4wM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz2I-oUfBY_ZCoueAAldbB70RGd4r4PQB2SFTRjOIUV4wM/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/83/5e/31/835e3123985be902ef2d3292586d8dd6.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:27.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx9rqvf1BOdsZ6DqKgsG4EDeiAQftSFk7NlRpLI2ExLg94/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx9rqvf1BOdsZ6DqKgsG4EDeiAQftSFk7NlRpLI2ExLg94/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/e7/01/00/e70100acc415f4dbce45b59cc9937b5e.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:14.000Z",
    "board": "dezeen/concrete-houses",
    "cat": "Concrete houses"
   },
@@ -4550,6 +4916,28 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwHCw9On0Jo6pwF69c2DkXaM7MYRw3HL5szor_sPFRu5hk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwHCw9On0Jo6pwF69c2DkXaM7MYRw3HL5szor_sPFRu5hk/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/08/d3/29/08d329dbaf461d81f657151ae015bfbd.jpg",
+   "out": "",
+   "date": "2025-08-13T16:20:26.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzTw-nFfIKIp5mFZOgQ-ljwA2_iNaZ8hxRIf8VzSu7ZQYg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzTw-nFfIKIp5mFZOgQ-ljwA2_iNaZ8hxRIf8VzSu7ZQYg/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/4f/0d/a6/4f0da64aeb64510208f5e9ca1a859f93.jpg",
+   "out": "",
+   "date": "2025-08-13T16:20:17.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/256423772531014728/",
    "link": "https://www.pinterest.com/pin/256423772531014728/",
    "title": "The popular Perseid meteor shower has been active since July, but the spectacle is expected to reach its peak on Tuesday night and into Wednesday morning. Here are some tips to make the most of the celestial event.",
@@ -4559,6 +4947,17 @@
    "date": "2025-08-11T19:36:52.000Z",
    "board": "smithsonianmag",
    "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwSbrnNvbyuUWS1LjdoBCTC6jr3hAkIiOBvbAPSi4kUUoI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwSbrnNvbyuUWS1LjdoBCTC6jr3hAkIiOBvbAPSi4kUUoI/",
+   "title": "Coastal Irish home by Pasparakis Friel embraces \"exposed island context\"",
+   "text": "Coastal Irish home by Pasparakis Friel embraces &quot;exposed island context&quot;",
+   "img": "https://i.pinimg.com/736x/47/1d/54/471d54421a7096f9f5d47c1e4d65b737.jpg",
+   "out": "",
+   "date": "2025-07-28T10:49:06.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/146859637843554687/",
@@ -4704,6 +5103,94 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwa8dYVMjePtz-n1MAdtnyfohgvbGnEgneEdGF33VZZYQk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwa8dYVMjePtz-n1MAdtnyfohgvbGnEgneEdGF33VZZYQk/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/bf/58/44/bf5844a89ff248c52c82c1027892438a.jpg",
+   "out": "",
+   "date": "2025-06-25T15:09:37.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwtp8b9CZtmiavZM_gTNBfnZdCFycSPzPY6PBrXL6FA_xo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwtp8b9CZtmiavZM_gTNBfnZdCFycSPzPY6PBrXL6FA_xo/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/92/72/3c/92723cbf47fff001a1668a9701815acc.jpg",
+   "out": "",
+   "date": "2025-06-25T15:09:22.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwZ20slnDcBL04uAhgyfn_pXfI3gqOodtR1QmI6ukVB3HE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwZ20slnDcBL04uAhgyfn_pXfI3gqOodtR1QmI6ukVB3HE/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/5b/2a/31/5b2a31c3af720bb5502f9d691d486eca.jpg",
+   "out": "",
+   "date": "2025-06-25T15:08:23.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzXwLBjvXqb_mjtt0qVtI6Bxhs7y84KH782qXLqw6ubNok/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzXwLBjvXqb_mjtt0qVtI6Bxhs7y84KH782qXLqw6ubNok/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/c9/87/48/c9874877e67bc525253f1e3c99d3faf3.jpg",
+   "out": "",
+   "date": "2025-06-25T15:07:56.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx8waH7KwplbHcNP_KPWIO70n7kIc1hOvsqnHzE7g9hrzo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx8waH7KwplbHcNP_KPWIO70n7kIc1hOvsqnHzE7g9hrzo/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/7d/37/b2/7d37b23f4a7d1e3a80356780016526f2.jpg",
+   "out": "",
+   "date": "2025-06-25T15:07:48.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyjaRjiqREwPJnZE3PyU-H41vvcb2cTzfmpOnzxZ8YuMwk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyjaRjiqREwPJnZE3PyU-H41vvcb2cTzfmpOnzxZ8YuMwk/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/fb/29/ec/fb29ecb9c50b45d0236598e48db3ae94.jpg",
+   "out": "",
+   "date": "2025-06-25T15:07:42.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxK-mY3wrfY0rz-UZ9blKYDMjgPesUiFE-POQ-0FhGPYp4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxK-mY3wrfY0rz-UZ9blKYDMjgPesUiFE-POQ-0FhGPYp4/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/f3/c2/c5/f3c2c56aeb74ff2f081ae2f402a9e99d.jpg",
+   "out": "",
+   "date": "2025-06-25T15:07:34.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzUA8FSjE9WqSmiO17jchNRuAC1asKePz4SS_Ow8AbgLGE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzUA8FSjE9WqSmiO17jchNRuAC1asKePz4SS_Ow8AbgLGE/",
+   "title": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "text": "Eight luxurious houses with refreshing outdoor swimming pools",
+   "img": "https://i.pinimg.com/736x/58/ab/23/58ab23071251ed51cfb07811f73d43f3.jpg",
+   "out": "",
+   "date": "2025-06-25T15:07:30.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
    "id": "https://www.pinterest.com/pin/146859637843483155/",
    "link": "https://www.pinterest.com/pin/146859637843483155/",
    "title": "From the thrills of the Palio di Siena to the marble mountains of Colonnata, there's so much more to Tuscany than meets the eye. \n\n#TucciInItaly is now streaming on Disney+ and Hulu.",
@@ -4768,6 +5255,94 @@
    "date": "2025-06-09T16:05:52.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShziVQv4nyKAmvv6AvlbwZW7XyCstBbvwQ8HzTRDcfnUxmU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShziVQv4nyKAmvv6AvlbwZW7XyCstBbvwQ8HzTRDcfnUxmU/",
+   "title": "Rotterdam's first mass-timber apartment building homage to post-war housing",
+   "text": "Rotterdam&#39;s first mass-timber apartment building homage to post-war housing",
+   "img": "https://i.pinimg.com/736x/a4/e7/94/a4e7941dfe4d415d82d6eff01d7aec87.jpg",
+   "out": "",
+   "date": "2025-06-09T16:05:40.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyBmb_6b9UchI5PgVZe8opdKW4C7U7_rsFlpiV0G2s1YuI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyBmb_6b9UchI5PgVZe8opdKW4C7U7_rsFlpiV0G2s1YuI/",
+   "title": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "text": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "img": "https://i.pinimg.com/736x/f1/52/19/f15219c6ea5ca72f94b607c580fd364f.jpg",
+   "out": "",
+   "date": "2025-06-09T15:17:17.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwa273o-eKEjBK6S40T5f3HbMVWb_cn5IaCA77A-grEsvA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwa273o-eKEjBK6S40T5f3HbMVWb_cn5IaCA77A-grEsvA/",
+   "title": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "text": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "img": "https://i.pinimg.com/736x/59/89/78/5989782eb742ad81916935b640f93ac9.jpg",
+   "out": "",
+   "date": "2025-06-09T15:16:57.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwsWROM9GTakw3D3nuT85SSvrijof6RfW9-0SQokEOX-IE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwsWROM9GTakw3D3nuT85SSvrijof6RfW9-0SQokEOX-IE/",
+   "title": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "text": "Tuckey Design Studio renovates historic recording studio in Somerset",
+   "img": "https://i.pinimg.com/736x/0b/04/f6/0b04f6ed06ac8d604d2ddd40a79d82e1.jpg",
+   "out": "",
+   "date": "2025-06-09T15:16:34.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzSwgaK-74i36SUSONICmA0IkT1X7kfMuDdiFI1lRSMU8Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzSwgaK-74i36SUSONICmA0IkT1X7kfMuDdiFI1lRSMU8Q/",
+   "title": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "text": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "img": "https://i.pinimg.com/736x/08/6a/d8/086ad8b43d9b5b522e35dc74876b83cd.jpg",
+   "out": "",
+   "date": "2025-06-09T14:57:25.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzGCD-ACUF2PhB9YhtTiW5Rsz8DO3GjKFpLH6hWBN_b5M8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzGCD-ACUF2PhB9YhtTiW5Rsz8DO3GjKFpLH6hWBN_b5M8/",
+   "title": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "text": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "img": "https://i.pinimg.com/736x/92/d9/ff/92d9ffcb1a1bb31d8935c14abc6a5422.jpg",
+   "out": "",
+   "date": "2025-06-09T14:56:53.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyApZ6CPqMIaJEdgHlv6ylZofc4lTR7aw6m2l7h3-K_o7Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyApZ6CPqMIaJEdgHlv6ylZofc4lTR7aw6m2l7h3-K_o7Q/",
+   "title": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "text": "Kieron Gait updates Balmoral Hillside House with timber undercroft",
+   "img": "https://i.pinimg.com/736x/6d/6a/83/6d6a834ddc247bce88c026680109ae91.jpg",
+   "out": "",
+   "date": "2025-06-09T14:56:46.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx5A3tgchwRnDK0daFIj9ThxfKa6Sklvj6YggSWK9WlMuo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx5A3tgchwRnDK0daFIj9ThxfKa6Sklvj6YggSWK9WlMuo/",
+   "title": "Suzuko Yamada casts stairs and furniture within Nakano House",
+   "text": "Suzuko Yamada casts stairs and furniture within Nakano House",
+   "img": "https://i.pinimg.com/736x/86/06/d1/8606d18239e6628978248baaaeea2520.jpg",
+   "out": "",
+   "date": "2025-06-09T14:51:36.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
   },
   {
    "id": "https://www.pinterest.com/pin/146859637843456276/",
@@ -4957,6 +5532,28 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwFZ9zGzbIHYAyYngNYUWvfMwB5yIvuT6pCRGaG1Uynoco/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwFZ9zGzbIHYAyYngNYUWvfMwB5yIvuT6pCRGaG1Uynoco/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/59/65/6a/59656aa093ac97ca5dd7bcc445977e2c.jpg",
+   "out": "",
+   "date": "2025-04-16T11:21:42.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy0Ld_zfCC-BiEaDlszA5mwHJk5qDeFRJrxf8FT3rBe_kQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy0Ld_zfCC-BiEaDlszA5mwHJk5qDeFRJrxf8FT3rBe_kQ/",
+   "title": "Quentin Desfarges punctuates woodland cabin with circular windows",
+   "text": "Quentin Desfarges punctuates woodland cabin with circular windows",
+   "img": "https://i.pinimg.com/736x/b3/54/d8/b354d8a7aa51754dcd07c4d251182681.jpg",
+   "out": "",
+   "date": "2025-04-15T15:51:15.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShznh6kZh7ibzfr0pb_oGVtOOtopIO4oCsxpV4Uj7PwjOCk/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShznh6kZh7ibzfr0pb_oGVtOOtopIO4oCsxpV4Uj7PwjOCk/",
    "title": "Quentin Desfarges punctuates woodland cabin with circular windows",
@@ -4979,6 +5576,17 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxB_2tp0h0ZNKOKUOClnxLerz2xDcxyatHUFXIIhIZ2zQs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxB_2tp0h0ZNKOKUOClnxLerz2xDcxyatHUFXIIhIZ2zQs/",
+   "title": "Solar panel facade cloaks off-grid home by Florian Busch Architects",
+   "text": "Solar panel facade cloaks off-grid home by Florian Busch Architects",
+   "img": "https://i.pinimg.com/736x/ff/0d/f7/ff0df76ddb49544acfed4d3f415c6903.jpg",
+   "out": "",
+   "date": "2025-04-11T14:18:30.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzDqUOvsVYS92hULJOrkTf7iRkWMuNyPF2TiGeoBRgoVek/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzDqUOvsVYS92hULJOrkTf7iRkWMuNyPF2TiGeoBRgoVek/",
    "title": "TEST places maroon holiday cabin in Barcelona woodland",
@@ -4986,6 +5594,39 @@
    "img": "https://i.pinimg.com/736x/6e/11/f7/6e11f790b813abee941a9cfef45c7931.jpg",
    "out": "",
    "date": "2025-04-11T14:12:15.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxGSLV3637o6nabm06VxvlDqnqUYUyzlglT86KEK5w9T9I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxGSLV3637o6nabm06VxvlDqnqUYUyzlglT86KEK5w9T9I/",
+   "title": "TEST places maroon holiday cabin in Barcelona woodland",
+   "text": "TEST places maroon holiday cabin in Barcelona woodland",
+   "img": "https://i.pinimg.com/736x/4f/93/70/4f937015eac706f8d7bbcd097fbe9304.jpg",
+   "out": "",
+   "date": "2025-04-11T14:11:57.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyYdrmXbysf4liJWC-Eb7M_FbN7razZUSxM9d0u2ZAv-Jw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyYdrmXbysf4liJWC-Eb7M_FbN7razZUSxM9d0u2ZAv-Jw/",
+   "title": "TEST places maroon holiday cabin in Barcelona woodland",
+   "text": "TEST places maroon holiday cabin in Barcelona woodland",
+   "img": "https://i.pinimg.com/736x/2f/4b/6b/2f4b6bf563f281600d45897728f971a4.jpg",
+   "out": "",
+   "date": "2025-04-11T14:11:25.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzD9qylkaBxGaT7OQDxXu8wHGLeL74rY3NL1smKHCmn04I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzD9qylkaBxGaT7OQDxXu8wHGLeL74rY3NL1smKHCmn04I/",
+   "title": "TEST places maroon holiday cabin in Barcelona woodland",
+   "text": "TEST places maroon holiday cabin in Barcelona woodland",
+   "img": "https://i.pinimg.com/736x/0c/21/47/0c2147f79b98ff5139b2091dc41a512a.jpg",
+   "out": "",
+   "date": "2025-04-11T14:11:16.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
   },
@@ -5023,6 +5664,28 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxGhbzIHt582WRXtCYnmE1iosYeNbg1oiBGlvW-clsPbCA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxGhbzIHt582WRXtCYnmE1iosYeNbg1oiBGlvW-clsPbCA/",
+   "title": "Laurids Gallée also joined Rotterdam's first design biennale as one of their ambassadorial hosts.",
+   "text": "Laurids Gallée also joined Rotterdam&#39;s first design biennale as one of their ambassadorial hosts.",
+   "img": "https://i.pinimg.com/736x/31/83/65/318365314c9813ffb0c683f54d5204e4.jpg",
+   "out": "",
+   "date": "2025-03-14T03:50:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzzGMu8gesIvXQmwEZUc1_h_JTmefaKcZpMssU_zsfn604/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzzGMu8gesIvXQmwEZUc1_h_JTmefaKcZpMssU_zsfn604/",
+   "title": "M+TRO Studio has wrapped Kho Rèn House in angled concrete panels.",
+   "text": "M+TRO Studio has wrapped Kho Rèn House in angled concrete panels.",
+   "img": "https://i.pinimg.com/736x/4c/ff/3c/4cff3c98394fe55f252ef24fe63a58ff.jpg",
+   "out": "",
+   "date": "2025-03-01T03:50:00.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx3fay-BSLtCgAS8BjFNDLO0mVQEHMEcyrBQ9_-8o09O-A/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx3fay-BSLtCgAS8BjFNDLO0mVQEHMEcyrBQ9_-8o09O-A/",
    "title": "M+TRO Studio has wrapped Kho Rèn House in angled concrete panels.",
@@ -5034,6 +5697,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyeub5O6V-dAIBJcs8eFfwqx4EikXJzF-OE9CQN5yCAltQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyeub5O6V-dAIBJcs8eFfwqx4EikXJzF-OE9CQN5yCAltQ/",
+   "title": "Metro Arquitetos Associados adds black tower to Lina Bo Bardi's MASP",
+   "text": "Metro Arquitetos Associados adds black tower to Lina Bo Bardi&#39;s MASP",
+   "img": "https://i.pinimg.com/736x/36/1b/c3/361bc3aa8aff2ffcc3a22f9cab1c7897.jpg",
+   "out": "",
+   "date": "2025-02-20T16:09:53.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyLXeiL_ckgg9_RWAa1RH8xpLgaBtNQputpVwUJfDh8bBE/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyLXeiL_ckgg9_RWAa1RH8xpLgaBtNQputpVwUJfDh8bBE/",
    "title": "Metro Arquitetos Associados adds black tower to Lina Bo Bardi's MASP",
@@ -5041,6 +5715,28 @@
    "img": "https://i.pinimg.com/736x/c2/89/20/c28920b40c0db86c67f175919207601c.jpg",
    "out": "",
    "date": "2025-02-20T16:09:44.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzt1IuuZTEFpR8ZBN4tkNHwl2qTmVkDAh7wM9FXEyHgYt4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzt1IuuZTEFpR8ZBN4tkNHwl2qTmVkDAh7wM9FXEyHgYt4/",
+   "title": "India Mahdavi completes first museum project in Norway",
+   "text": "India Mahdavi completes first museum project in Norway",
+   "img": "https://i.pinimg.com/736x/fa/88/ad/fa88ade7fcbaf0fc74da554776875d56.jpg",
+   "out": "",
+   "date": "2025-02-19T15:53:13.000Z",
+   "board": "dezeen/staircases",
+   "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyWgGNOwANDHIHuq8oeq1iHlWLHLqgSa7oZSkN0a7U3zLc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyWgGNOwANDHIHuq8oeq1iHlWLHLqgSa7oZSkN0a7U3zLc/",
+   "title": "Foils has remodelled a former coach house in south London.",
+   "text": "Foils has remodelled a former coach house in south London.",
+   "img": "https://i.pinimg.com/736x/ee/91/cb/ee91cb92b5c717e870dcc97407a54b63.jpg",
+   "out": "",
+   "date": "2025-02-12T20:00:01.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
   },
@@ -5067,6 +5763,39 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzoYlHfGhamzTY3H8ZJhELLq2UwHgsevHwpniyJfDKYX-k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzoYlHfGhamzTY3H8ZJhELLq2UwHgsevHwpniyJfDKYX-k/",
+   "title": "The cabin is elevated above ground with four slim posts.",
+   "text": "The cabin is elevated above ground with four slim posts.",
+   "img": "https://i.pinimg.com/736x/51/d8/58/51d85889e7fffe3cac42dedf9fb78d11.jpg",
+   "out": "",
+   "date": "2025-02-10T00:00:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzJH8SuYte0miTvPJkeBxIJBXeIfoOAnJpbKCdvlLoz8wQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzJH8SuYte0miTvPJkeBxIJBXeIfoOAnJpbKCdvlLoz8wQ/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/50/2a/14/502a14617975c37839095cc455be89ff.jpg",
+   "out": "",
+   "date": "2025-02-08T02:18:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwyUhx83uPp4oD0J4TJ5KXmj26miL87dp13ZJgwhIR78Mg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwyUhx83uPp4oD0J4TJ5KXmj26miL87dp13ZJgwhIR78Mg/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/9a/0b/f5/9a0bf550b621062d622296c5c74179b5.jpg",
+   "out": "",
+   "date": "2025-02-08T01:32:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx08-c_EinslSow4U-YQQX1tsJemLhcvvBj0394NR6w0G0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx08-c_EinslSow4U-YQQX1tsJemLhcvvBj0394NR6w0G0/",
    "title": "The modular, circular bookshelves create semi-private zones.",
@@ -5089,6 +5818,50 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzLX6iX0HRMILVIuqkPE438O-aE95Y-rL7-dWNuUjrSra8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzLX6iX0HRMILVIuqkPE438O-aE95Y-rL7-dWNuUjrSra8/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/b5/3c/0e/b53c0eec688e860e2a6641cfeaf9278b.jpg",
+   "out": "",
+   "date": "2025-01-19T13:48:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwVDooblZPIIvB59zgt3IQFUaADrLh4zob2B-e6F7w5vxU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwVDooblZPIIvB59zgt3IQFUaADrLh4zob2B-e6F7w5vxU/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/34/b1/c9/34b1c98518b7fb21da7b26be41ff60b8.jpg",
+   "out": "",
+   "date": "2025-01-19T13:02:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxDrgg4HFqnY-xUiS2C8BPR2y-iWZ9xwbWNGFmZVT9vUZ0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxDrgg4HFqnY-xUiS2C8BPR2y-iWZ9xwbWNGFmZVT9vUZ0/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/e5/b2/df/e5b2df5fb4eb973a07839159c96df1ad.jpg",
+   "out": "",
+   "date": "2025-01-19T12:16:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx283vAuX6qQ7B3FfCXXvGtKPQ3E-l7o0Xpb34uwSNHDgo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx283vAuX6qQ7B3FfCXXvGtKPQ3E-l7o0Xpb34uwSNHDgo/",
+   "title": "Naturehumaine has completed a well-being retreat in Québec.",
+   "text": "Naturehumaine has completed a well-being retreat in Québec.",
+   "img": "https://i.pinimg.com/736x/f3/8a/47/f38a475e822af6ddb2d5f418fd5ba2cf.jpg",
+   "out": "",
+   "date": "2025-01-16T02:44:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwIZtXgqTUc3o0S4xi7kY1SKJWdEzcF27h8GAXjOr1veD0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwIZtXgqTUc3o0S4xi7kY1SKJWdEzcF27h8GAXjOr1veD0/",
    "title": "A skylight illuminates the communal spaces.",
@@ -5098,6 +5871,17 @@
    "date": "2025-01-15T23:00:00.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyXUScoHTrRFb1gW6sir6_hnaMoXOtXv-R2ni9WzjboZCo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyXUScoHTrRFb1gW6sir6_hnaMoXOtXv-R2ni9WzjboZCo/",
+   "title": "GMP Architekten revamps Alsterschwimmhalle swimming pool in Hamburg",
+   "text": "GMP Architekten revamps Alsterschwimmhalle swimming pool in Hamburg",
+   "img": "https://i.pinimg.com/736x/3e/34/d9/3e34d98c9ea568c5181bb54fb76846d9.jpg",
+   "out": "",
+   "date": "2025-01-15T11:21:54.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzjZ0jFnQY_9pMC7BjYoOqK7YZslMA0bm-cL2TGJurlTNs/",
@@ -5111,6 +5895,17 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzje0uwyfnxM0rFhAX0J33pCchOkrOLI2A9B77AHS1o6XQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzje0uwyfnxM0rFhAX0J33pCchOkrOLI2A9B77AHS1o6XQ/",
+   "title": "Hee House is topped with a hat-shaped aluminium roof.",
+   "text": "Hee House is topped with a hat-shaped aluminium roof.",
+   "img": "https://i.pinimg.com/736x/2e/7e/a5/2e7ea53b6f8d546b40e52ff8e1b6e17d.jpg",
+   "out": "",
+   "date": "2024-12-24T08:04:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwApJ_M_82DM1RXAMoxWRxQJwEHZhZ3nJkvHAHD47Xbqe8/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwApJ_M_82DM1RXAMoxWRxQJwEHZhZ3nJkvHAHD47Xbqe8/",
    "title": "",
@@ -5120,6 +5915,17 @@
    "date": "2024-12-20T10:12:00.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzCMo1ofmD32cIjq5WfwD74suonQOvB7EFKl233uw4BrBQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzCMo1ofmD32cIjq5WfwD74suonQOvB7EFKl233uw4BrBQ/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/72/24/73/722473bd3e00417ae485e75e6afdfaf3.jpg",
+   "out": "",
+   "date": "2024-12-20T09:08:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwpDg-E-CWmK0sPF3h_xl5WT2stdY-M706EG4CY_KpV0_s/",
@@ -5155,6 +5961,50 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShygaNYIr_tH0m6jaJoYaT-USiLh1Lgim5-5VvB6NJYgxrs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShygaNYIr_tH0m6jaJoYaT-USiLh1Lgim5-5VvB6NJYgxrs/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/67/2d/9c/672d9ca0bba40607e91d8ef641674ab7.jpg",
+   "out": "",
+   "date": "2024-11-15T00:46:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwJH3oz98BeYVFPtXp6cqWK59Cpa19cfXZbqOJfrusixrI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwJH3oz98BeYVFPtXp6cqWK59Cpa19cfXZbqOJfrusixrI/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/9a/f8/d7/9af8d78e62cbc0a7f2a544aa174d369e.jpg",
+   "out": "",
+   "date": "2024-11-14T18:24:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxB8T_4PohIR_W_ozO9s2ZuXKgxEIEUrjoVD3m3bQW9irk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxB8T_4PohIR_W_ozO9s2ZuXKgxEIEUrjoVD3m3bQW9irk/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/30/e5/00/30e500b2026ecca53c478b24d6fb9bed.jpg",
+   "out": "",
+   "date": "2024-11-14T12:16:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwhP1hlcfji9pwqnEEZF9iFHL1hQGlhjPt8jmJCnlZBagw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwhP1hlcfji9pwqnEEZF9iFHL1hQGlhjPt8jmJCnlZBagw/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/77/d0/9c/77d09c12005d3755d18290154cc85c2a.jpg",
+   "out": "",
+   "date": "2024-11-12T16:06:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwoZrl9Hnp7fw7CxGfYkN_sNd7s8eXeq5PhnQzqh49YAYU/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwoZrl9Hnp7fw7CxGfYkN_sNd7s8eXeq5PhnQzqh49YAYU/",
    "title": "Kerala home blends \"old-world charm with modern architecture\"",
@@ -5164,6 +6014,72 @@
    "date": "2024-11-12T11:53:17.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyaXS4gTO03k35unJgoNrOUi4Onqx503YW7GfLFDUnsUVU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyaXS4gTO03k35unJgoNrOUi4Onqx503YW7GfLFDUnsUVU/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/e7/08/e5/e708e5f3bd0788da3557498ce3b29658.jpg",
+   "out": "",
+   "date": "2024-11-12T09:58:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
+   "title": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "text": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "img": "https://i.pinimg.com/736x/ab/e6/07/abe60722571270dfbbdf7a197d57d638.jpg",
+   "out": "",
+   "date": "2024-11-11T12:15:47.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzeyqcNnljBTv8HC0rcaxObo5fPFiL8Xap1W1THeXyFNnM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzeyqcNnljBTv8HC0rcaxObo5fPFiL8Xap1W1THeXyFNnM/",
+   "title": "MacKay-Lyons Sweetapple adds concrete extension to Québec spa",
+   "text": "MacKay-Lyons Sweetapple adds concrete extension to Québec spa",
+   "img": "https://i.pinimg.com/736x/97/90/05/9790052eaf99a1fc2c20d572114677f0.jpg",
+   "out": "",
+   "date": "2024-10-29T15:54:34.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxfC-MS-ImiDi3CW9M0DiF2gv4r7fpenQ8APuv-8oXg1xo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxfC-MS-ImiDi3CW9M0DiF2gv4r7fpenQ8APuv-8oXg1xo/",
+   "title": "The concrete structure is an example of post-war Slovenian architecture.",
+   "text": "The concrete structure is an example of post-war Slovenian architecture.",
+   "img": "https://i.pinimg.com/736x/fe/a2/4c/fea24cea9aa0e32fd9b979bb62c03427.jpg",
+   "out": "",
+   "date": "2024-10-22T05:08:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy27e0UmGXjJr4MplmX4KLPHihY--nTLyWJOESuu6h1x1c/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy27e0UmGXjJr4MplmX4KLPHihY--nTLyWJOESuu6h1x1c/",
+   "title": "The concrete structure is an example of post-war Slovenian architecture.",
+   "text": "The concrete structure is an example of post-war Slovenian architecture.",
+   "img": "https://i.pinimg.com/736x/15/0c/0b/150c0b633dd5701ebab7d16ea0a82fd5.jpg",
+   "out": "",
+   "date": "2024-10-22T04:22:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzJ1w1V4PE7wa5w6KtqWoCM51mjYPzSGlCHpoECH7tDUJU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzJ1w1V4PE7wa5w6KtqWoCM51mjYPzSGlCHpoECH7tDUJU/",
+   "title": "OFIS Arhitekti has transformed a former printing house into offices in Slovenia.",
+   "text": "OFIS Arhitekti has transformed a former printing house into offices in Slovenia.",
+   "img": "https://i.pinimg.com/736x/08/0b/25/080b257e8342f24b760732f93ad4d123.jpg",
+   "out": "",
+   "date": "2024-10-22T02:04:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyGSZaf9vps4dTh68uOBZzuUoaKDw8XGRPv3ZrAeK1_OiM/",
@@ -5184,6 +6100,17 @@
    "img": "https://i.pinimg.com/736x/6a/0a/9e/6a0a9eb2d61d284727b84fde53bc729f.jpg",
    "out": "",
    "date": "2024-10-05T01:18:00.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwpGpfzX9_n7Bzo6GKACdVASPKOa0LZq-R4BUw75rOe3dM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwpGpfzX9_n7Bzo6GKACdVASPKOa0LZq-R4BUw75rOe3dM/",
+   "title": "Colien House steps down a sloped site in Barcelona.",
+   "text": "Colien House steps down a sloped site in Barcelona.",
+   "img": "https://i.pinimg.com/736x/d0/45/3d/d0453d8b391f3c85ddb2d712a47cc0a3.jpg",
+   "out": "",
+   "date": "2024-10-04T18:10:00.000Z",
    "board": "dezeen/concrete-houses",
    "cat": "Concrete houses"
   },
@@ -5221,6 +6148,28 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyX2K6xHqT2ZGFtil7gkjLtLRJHiFxiye6reMDgqtc3_JA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyX2K6xHqT2ZGFtil7gkjLtLRJHiFxiye6reMDgqtc3_JA/",
+   "title": "An area furnished as a living room contains a rust-coloured sofa and a black-lacquered chair.",
+   "text": "An area furnished as a living room contains a rust-coloured sofa and a black-lacquered chair.",
+   "img": "https://i.pinimg.com/736x/2c/3d/69/2c3d6960815ec84ae0c84ccb8b48cf3b.jpg",
+   "out": "",
+   "date": "2024-09-20T02:04:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyx75sB09GNDaeGYpWqHYTjG1aM5xybMwTB46YyyJ_Qyv0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyx75sB09GNDaeGYpWqHYTjG1aM5xybMwTB46YyyJ_Qyv0/",
+   "title": "The partitions are mounted on metal tracks and can be opened and closed as desired to alter the layout.",
+   "text": "The partitions are mounted on metal tracks and can be opened and closed as desired to alter the layout.",
+   "img": "https://i.pinimg.com/736x/49/ae/e9/49aee909dc0f4b7ad3f5401e857c9dea.jpg",
+   "out": "",
+   "date": "2024-09-19T09:44:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxXBUUeXdl6ALuSfUYSUY6Nr-lcHZMUT1_Iib1gOWPlLr8/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxXBUUeXdl6ALuSfUYSUY6Nr-lcHZMUT1_Iib1gOWPlLr8/",
    "title": "Louvres made from Itauba wood offer privacy.",
@@ -5243,6 +6192,28 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwA5F542ajAPR_UrMqygCAcP8A1blWUpnZ3pR8V1MBbGcc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwA5F542ajAPR_UrMqygCAcP8A1blWUpnZ3pR8V1MBbGcc/",
+   "title": "Chinese studio Trace Architecture Office has repaired and renovated a historic building in Yunnan, China, to house the Weishan Chongzheng Academy Bookstore.",
+   "text": "Chinese studio Trace Architecture Office has repaired and renovated a historic building in Yunnan, China, to house the Weishan Chongzheng Academy Bookstore.",
+   "img": "https://i.pinimg.com/736x/a8/a3/c8/a8a3c811d7a6790cda7e034fd7790846.jpg",
+   "out": "",
+   "date": "2024-08-28T10:30:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzBo5e2mg9zf-CzddYm9WSMLoiRBb5d-8KuuN6VWPViGn4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzBo5e2mg9zf-CzddYm9WSMLoiRBb5d-8KuuN6VWPViGn4/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/ed/f6/23/edf6235848b53104453dfe38237763a8.jpg",
+   "out": "",
+   "date": "2024-08-26T12:48:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzIF-g7yMTsQortGrbo5dzPzBy9SAIe977ub3gu-bZtRRM/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzIF-g7yMTsQortGrbo5dzPzBy9SAIe977ub3gu-bZtRRM/",
    "title": "Texas-based studio Moontower Design Build has constructed a \"plant-based\" cabin in Austin that features cross-laminated timber structural elements and a facade clad in cork.",
@@ -5254,6 +6225,28 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy5I3tIiCw4_T3CstyYOcfE5Q4Twzod0wDEIBGLlpyu1Ig/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy5I3tIiCw4_T3CstyYOcfE5Q4Twzod0wDEIBGLlpyu1Ig/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/86/67/0f/86670f653f4b21bb1fa2fddb337f0afa.jpg",
+   "out": "",
+   "date": "2024-08-15T11:55:19.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyxvZhzKuNn5kUIGts1jxpwOy1I70M38aKWO6-GVnkjvQg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyxvZhzKuNn5kUIGts1jxpwOy1I70M38aKWO6-GVnkjvQg/",
+   "title": "Between the Wall (left) and Anton Sayenko (right) explored colour associations.",
+   "text": "Between the Wall (left) and Anton Sayenko (right) explored colour associations.",
+   "img": "https://i.pinimg.com/736x/2a/0a/1f/2a0a1f46f11e455d5fe71437ef6a31f2.jpg",
+   "out": "",
+   "date": "2024-08-01T12:02:00.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw_2nL2FcSL96euXCBNs39RFdZsKsPay8hfwI-VvCRCxL4/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShw_2nL2FcSL96euXCBNs39RFdZsKsPay8hfwI-VvCRCxL4/",
    "title": "",
@@ -5263,6 +6256,17 @@
    "date": "2024-07-28T08:12:00.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwy7Jvyd0GAtgMk5gk0NBpu9OB0wnBlUDInZLS10DC2oHw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwy7Jvyd0GAtgMk5gk0NBpu9OB0wnBlUDInZLS10DC2oHw/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/c3/bd/fd/c3bdfdaf104f6f16cffecdef8b136fd2.jpg",
+   "out": "",
+   "date": "2024-07-27T01:18:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyNi_9hiufCK64MA5eZReGukR8CHju2Y5MFea2oaxwYVqg/",
@@ -5287,6 +6291,50 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxzmbUxCx2WVYyQaSuJz0Fi-x_v6HET-S2skwb4_nrg9Eg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxzmbUxCx2WVYyQaSuJz0Fi-x_v6HET-S2skwb4_nrg9Eg/",
+   "title": "Japanese practice Schemata Architects has nestled a guesthouse and bar into a hill on the coast of an island in the Seto Inland Sea.",
+   "text": "Japanese practice Schemata Architects has nestled a guesthouse and bar into a hill on the coast of an island in the Seto Inland Sea.",
+   "img": "https://i.pinimg.com/736x/7d/f7/57/7df757fc12ee9e82c100023acc6794a8.jpg",
+   "out": "",
+   "date": "2024-07-25T15:06:00.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzRToMyw3jSZfFnhFk_9UjCjHRex7fz_jDZcDwpqi_HCpE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzRToMyw3jSZfFnhFk_9UjCjHRex7fz_jDZcDwpqi_HCpE/",
+   "title": "Glass bricks divide spaces in Suprematism apartment in Kyiv",
+   "text": "Glass bricks divide spaces in Suprematism apartment in Kyiv",
+   "img": "https://i.pinimg.com/736x/a5/58/0a/a5580a2332399c52a051d103776707e0.jpg",
+   "out": "",
+   "date": "2024-07-25T12:12:20.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz_EDI81fcc5c5CtUeB7iJFN7z1nT33FbH5SpviH44IskI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz_EDI81fcc5c5CtUeB7iJFN7z1nT33FbH5SpviH44IskI/",
+   "title": "DAB Studio renovates Dutch home from Amsterdam School period",
+   "text": "DAB Studio renovates Dutch home from Amsterdam School period",
+   "img": "https://i.pinimg.com/736x/87/24/7e/87247e90bc0b7fd4eb82c3d6775e2f9d.jpg",
+   "out": "",
+   "date": "2024-07-25T12:08:58.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzEODhFgysxs8wRQmBLNw6_-iEQ9ECyIaDKuNDj8Tco9a8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzEODhFgysxs8wRQmBLNw6_-iEQ9ECyIaDKuNDj8Tco9a8/",
+   "title": "Studio Cochi Architects has completed an exposed concrete home in Japan.",
+   "text": "Studio Cochi Architects has completed an exposed concrete home in Japan.",
+   "img": "https://i.pinimg.com/736x/34/c5/ed/34c5ed8ea8c83fdcdcb81bd752613a10.jpg",
+   "out": "",
+   "date": "2024-07-12T19:00:02.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw4INV49vBGq2XeLoTK2yQx7HJSo2uq4jVpHsGu3UoDmkI/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShw4INV49vBGq2XeLoTK2yQx7HJSo2uq4jVpHsGu3UoDmkI/",
    "title": "Sketches of Seating author reveals seven drawings of designer chairs",
@@ -5305,6 +6353,39 @@
    "img": "https://i.pinimg.com/736x/c2/8d/07/c28d074732f81b2fb5d6a9e03882ee14.jpg",
    "out": "",
    "date": "2024-06-19T15:18:44.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxA4BJLVm_-n70BqjzST-8LGHZ3IIykeWEssV7-UOezZjU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxA4BJLVm_-n70BqjzST-8LGHZ3IIykeWEssV7-UOezZjU/",
+   "title": "Sketches of Seating author reveals seven drawings of designer chairs",
+   "text": "Sketches of Seating author reveals seven drawings of designer chairs",
+   "img": "https://i.pinimg.com/736x/e0/a5/21/e0a521db1cea797db19ebf9c7fe6489d.jpg",
+   "out": "",
+   "date": "2024-06-19T15:18:30.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy8NvxEvBwd3uloGGB25pIJRW4ME0xHkbiy5SqPdbK654I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy8NvxEvBwd3uloGGB25pIJRW4ME0xHkbiy5SqPdbK654I/",
+   "title": "Sketches of Seating author reveals seven drawings of designer chairs",
+   "text": "Sketches of Seating author reveals seven drawings of designer chairs",
+   "img": "https://i.pinimg.com/736x/25/5b/d5/255bd5b65871a79888be423b4e6c6209.jpg",
+   "out": "",
+   "date": "2024-06-19T15:18:21.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzumcHQddbuPfxcPoobnb2GIHjjEjtvGaD1ME_FmkWSKZI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzumcHQddbuPfxcPoobnb2GIHjjEjtvGaD1ME_FmkWSKZI/",
+   "title": "The Fortune chair was designed by Jumbo founders Justin Donnelly and Monling Lee to evoke the instantly recognisable form of the cookies often served in Chinese restaurants.",
+   "text": "The Fortune chair was designed by Jumbo founders Justin Donnelly and Monling Lee to evoke the instantly recognisable form of the cookies often served in Chinese restaurants.",
+   "img": "https://i.pinimg.com/736x/48/10/35/481035aff9fc65b6229b95649e65ec57.jpg",
+   "out": "",
+   "date": "2024-06-14T11:16:00.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
   },
@@ -5364,6 +6445,39 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxUDf6ZbwcMq7wlHuPnCT6Ss58vKdJS83wAXNqOvOeYrOw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxUDf6ZbwcMq7wlHuPnCT6Ss58vKdJS83wAXNqOvOeYrOw/",
+   "title": "Black wood lines the kitchen island and cabinets",
+   "text": "Black wood lines the kitchen island and cabinets",
+   "img": "https://i.pinimg.com/736x/53/27/0f/53270f95d8fd5f03ca956cea7645df9b.jpg",
+   "out": "",
+   "date": "2024-05-22T16:38:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzp-3x6bNctxJoE_2fpK1b917OadPnXVcQLEXHO-GwFogc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzp-3x6bNctxJoE_2fpK1b917OadPnXVcQLEXHO-GwFogc/",
+   "title": "Lee Broom unveils lighting informed by \"mythology\" in New York penthouse",
+   "text": "Lee Broom unveils lighting informed by &quot;mythology&quot; in New York penthouse",
+   "img": "https://i.pinimg.com/736x/50/3b/15/503b15149bce53403d8d6459acc384c5.jpg",
+   "out": "",
+   "date": "2024-05-17T11:29:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyirMa6mAyqwUfrE7w1u-BSGtC19xnNzCQ1o_NOnb2sNas/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyirMa6mAyqwUfrE7w1u-BSGtC19xnNzCQ1o_NOnb2sNas/",
+   "title": "Pierre Yovanovitch and Christian Louboutin have designed a series of chairs.",
+   "text": "Pierre Yovanovitch and Christian Louboutin have designed a series of chairs.",
+   "img": "https://i.pinimg.com/736x/87/a7/3e/87a73ef3446b9c62777da40bcec0a9fe.jpg",
+   "out": "",
+   "date": "2024-05-17T11:16:00.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzaWchICI0QCO8BUI44YrEcYEWJYVUVyv3yhNhTetzWtH0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzaWchICI0QCO8BUI44YrEcYEWJYVUVyv3yhNhTetzWtH0/",
    "title": "Pierre Yovanovitch and Christian Louboutin have designed a series of chairs.",
@@ -5386,6 +6500,17 @@
    "cat": "Libraries"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyM45Pc33zW1SqYaHVrKiULAQELUJOKf0oZTJwu-VUpOxA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyM45Pc33zW1SqYaHVrKiULAQELUJOKf0oZTJwu-VUpOxA/",
+   "title": "Apparatus updates Los Angeles showroom to include a \"modernist grotto\"",
+   "text": "Apparatus updates Los Angeles showroom to include a &quot;modernist grotto&quot;",
+   "img": "https://i.pinimg.com/736x/50/46/36/50463656d64b20aeb2f58bb7139ef4e2.jpg",
+   "out": "",
+   "date": "2024-04-03T10:03:26.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyC8ffuURKdj9n26cWL_z-Ighz8qCbzSo5U45SeC9Pz03w/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyC8ffuURKdj9n26cWL_z-Ighz8qCbzSo5U45SeC9Pz03w/",
    "title": "Apparatus updates Los Angeles showroom to include a \"modernist grotto\"",
@@ -5406,6 +6531,17 @@
    "date": "2024-04-01T13:34:01.000Z",
    "board": "dezeen/lighting",
    "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxf3hnbTRNA625Kap3dXXjv57B2XPOCrJOxSozLxk_TO4c/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxf3hnbTRNA625Kap3dXXjv57B2XPOCrJOxSozLxk_TO4c/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/fb/31/b1/fb31b153d0c82e769a81dec5dce6d95d.jpg",
+   "out": "",
+   "date": "2024-03-30T11:30:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShych2CMuUcJjV32hAhUXHaVmrqnbVBsqR80QIHiUfs1ziY/",
@@ -5463,6 +6599,17 @@
    "cat": "Libraries"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwFQlXBSu1Wdzp1Lrn6GYfum_4JwiAmDX-8davNSWSHOQU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwFQlXBSu1Wdzp1Lrn6GYfum_4JwiAmDX-8davNSWSHOQU/",
+   "title": "Designer David Taylor has created Knuckle, a duo of lighting designs for Swedish furniture brand Hem.",
+   "text": "Designer David Taylor has created Knuckle, a duo of lighting designs for Swedish furniture brand Hem.",
+   "img": "https://i.pinimg.com/736x/82/af/3a/82af3a18e904f8eb54f835f0766fab56.jpg",
+   "out": "",
+   "date": "2023-11-22T15:00:05.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzIC5RdGPoSDX3ijVLY8lEQ75uM4vwevd7gdm8GUkFLflI/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzIC5RdGPoSDX3ijVLY8lEQ75uM4vwevd7gdm8GUkFLflI/",
    "title": "The floor was decorated with a leaf pattern.",
@@ -5472,6 +6619,50 @@
    "date": "2023-11-03T00:00:02.000Z",
    "board": "dezeen/libraries",
    "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy17TWUdjerRT75DzeYiVbWKbGmQ9Ldm6abiEz4XgZaUP0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy17TWUdjerRT75DzeYiVbWKbGmQ9Ldm6abiEz4XgZaUP0/",
+   "title": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome #prefab #outdoors #modernhome#customadehome #nordichome",
+   "text": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome",
+   "img": "https://i.pinimg.com/736x/6b/f5/3d/6bf53dae0b8de7efafde2838a0f969f1.jpg",
+   "out": "",
+   "date": "2023-10-26T22:11:56.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzvlv8rvw5it2xDb_Guz-D_1uF8GoUhJaCK1N0FafO_WfU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzvlv8rvw5it2xDb_Guz-D_1uF8GoUhJaCK1N0FafO_WfU/",
+   "title": "Yukawa Design Lab arranged this children's library around giant wooden steps.",
+   "text": "Yukawa Design Lab arranged this children&#39;s library around giant wooden steps.",
+   "img": "https://i.pinimg.com/736x/dc/4b/eb/dc4beb2a140df40ae1dab16286dce6b4.jpg",
+   "out": "",
+   "date": "2023-10-26T22:00:01.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShydBZMfaJGOa869okesA0splCDVJ60JZcOnVWzV7IEfge0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShydBZMfaJGOa869okesA0splCDVJ60JZcOnVWzV7IEfge0/",
+   "title": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome #prefab #outdoors #modernhome#customadehome #nordichome",
+   "text": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome",
+   "img": "https://i.pinimg.com/736x/09/d0/b5/09d0b5822711b35bb783a1ed13500c87.jpg",
+   "out": "",
+   "date": "2023-10-26T21:49:55.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzu81YI55kFTEMi8YAar1POjyamB9KGTPy3sgUVCoF2dzc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzu81YI55kFTEMi8YAar1POjyamB9KGTPy3sgUVCoF2dzc/",
+   "title": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome #prefab #outdoors #modernhome#customadehome #nordichome",
+   "text": "ÖÖD House covers its tiny homes in floor-to-ceiling reflective panels that make them disappear into their setting. #tinyhome #naturehome #scandinavianhome #woodhome",
+   "img": "https://i.pinimg.com/736x/4c/27/c7/4c27c7a53ddbce8f24fbc810012b58ae.jpg",
+   "out": "",
+   "date": "2023-10-26T21:35:56.000Z",
+   "board": "dwellmagazine/prefab",
+   "cat": "Prefab homes"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxdod8RBnKuQeIiPnBFCUfGzKbA3pUiCPOPNxwGIr3XVI0/",
@@ -5496,6 +6687,28 @@
    "cat": "Prefab homes"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwATWzWAqYEdZTq354p8bl3-fpfCEs2hw2zfpx1mwa94jo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwATWzWAqYEdZTq354p8bl3-fpfCEs2hw2zfpx1mwa94jo/",
+   "title": "A green wall sits beside an outdoor swimming pool.",
+   "text": "A green wall sits beside an outdoor swimming pool.",
+   "img": "https://i.pinimg.com/736x/29/fb/b0/29fbb064d73417607cc2dcef9f0735d3.jpg",
+   "out": "",
+   "date": "2023-08-26T20:56:01.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzbtCDxPiN5dVZrRjqJaz0nHLV92j0aiTfaiI8jMHuM63o/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzbtCDxPiN5dVZrRjqJaz0nHLV92j0aiTfaiI8jMHuM63o/",
+   "title": "The kitchen units feature metal edging.",
+   "text": "The kitchen units feature metal edging.",
+   "img": "https://i.pinimg.com/736x/15/c7/66/15c7667ce0e2672c23846cca9056da05.jpg",
+   "out": "",
+   "date": "2023-08-14T18:10:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwGNFzSbY6rm0FF25oVqY7hSdBgtOr-m0mFoL6vHa_KMmc/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwGNFzSbY6rm0FF25oVqY7hSdBgtOr-m0mFoL6vHa_KMmc/",
    "title": "We round up eight of the most popular staircases with Dezeen's followers on Pinterest.",
@@ -5505,6 +6718,50 @@
    "date": "2023-08-07T17:00:03.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw_Kmu3iWi44fAIXr05hdB5P3cWjPGw9zM7lA5uI7glpTE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw_Kmu3iWi44fAIXr05hdB5P3cWjPGw9zM7lA5uI7glpTE/",
+   "title": "Studio Saxe have created a series of \"tree-inspired pods\" that were designed to minimise environmental disruption.",
+   "text": "Studio Saxe have created a series of &quot;tree-inspired pods&quot; that were designed to minimise environmental disruption.",
+   "img": "https://i.pinimg.com/736x/28/15/57/2815572a23a7b0f5f149241816de52a5.jpg",
+   "out": "",
+   "date": "2023-07-25T16:40:01.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy9ap-UnDZik5rJPFIEESx4HFNhStmBVgxRbOzmj5Z5vGI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy9ap-UnDZik5rJPFIEESx4HFNhStmBVgxRbOzmj5Z5vGI/",
+   "title": "This hotel is located in Sardinal, a region known for its lush jungles, agricultural fields and nature preserves.",
+   "text": "This hotel is located in Sardinal, a region known for its lush jungles, agricultural fields and nature preserves.",
+   "img": "https://i.pinimg.com/736x/80/69/25/80692500b51a246fa028553295fe0bdc.jpg",
+   "out": "",
+   "date": "2023-07-25T15:36:00.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxZFVf8cnAACUYjmVt1pzajEmKWLjKgV-Fv2KZh20jr8lI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxZFVf8cnAACUYjmVt1pzajEmKWLjKgV-Fv2KZh20jr8lI/",
+   "title": "Tree House by the Lake is a house by H2.",
+   "text": "Tree House by the Lake is a house by H2.",
+   "img": "https://i.pinimg.com/736x/f1/e8/32/f1e832f2ebca165843572f837ae411ee.jpg",
+   "out": "",
+   "date": "2023-06-29T16:11:57.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyMMoNFdwqedl_wfoqH3MntSFMmuFyMLVX_NXngFO8lmQM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyMMoNFdwqedl_wfoqH3MntSFMmuFyMLVX_NXngFO8lmQM/",
+   "title": "Adjaye also designed the interiors.",
+   "text": "Adjaye also designed the interiors.",
+   "img": "https://i.pinimg.com/736x/cb/b9/22/cbb9220c2fce6c34400649b5a85c38be.jpg",
+   "out": "",
+   "date": "2023-06-29T09:52:21.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShy3Y2afOPTksbVMd8ofuEm5qYRutAf04Kl7oMpUUHb3neQ/",
@@ -5529,6 +6786,72 @@
    "cat": "Staircases"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwx5XaPoC5EtzTdyD0l-hrGGufINrhAMAGkYz5hLNt8AzQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwx5XaPoC5EtzTdyD0l-hrGGufINrhAMAGkYz5hLNt8AzQ/",
+   "title": "The kitchen features a monolithic marble island.",
+   "text": "The kitchen features a monolithic marble island.",
+   "img": "https://i.pinimg.com/736x/1d/68/65/1d6865dd817feff012a82bd22422ff65.jpg",
+   "out": "",
+   "date": "2023-06-11T07:30:02.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzqBrTAhTxo7r8Z_wFruo4YkWZN75KyZJJQJmSTRPnS8ro/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzqBrTAhTxo7r8Z_wFruo4YkWZN75KyZJJQJmSTRPnS8ro/",
+   "title": "Rodolphe Parente has renovated a Haussmann-era apartment in Paris.",
+   "text": "Rodolphe Parente has renovated a Haussmann-era apartment in Paris.",
+   "img": "https://i.pinimg.com/736x/8a/b2/48/8ab248c4f3ca94f98558f68e6bca3147.jpg",
+   "out": "",
+   "date": "2023-05-13T16:00:14.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwxDeU0SuUCAA9R75pP-0BHGoSh-9_m0VSisxiiugN3QOg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwxDeU0SuUCAA9R75pP-0BHGoSh-9_m0VSisxiiugN3QOg/",
+   "title": "Casa Pulpo has three purple-coloured buildings.",
+   "text": "Casa Pulpo has three purple-coloured buildings.",
+   "img": "https://i.pinimg.com/736x/56/76/1f/56761f660439a4e8434c7a8f0bcc2f6d.jpg",
+   "out": "",
+   "date": "2023-05-07T13:00:09.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzpfcy7NxtcD9khiMhdZg1F5gVEtUWHLUGYowVUkBCge2k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzpfcy7NxtcD9khiMhdZg1F5gVEtUWHLUGYowVUkBCge2k/",
+   "title": "Casa Pulpo has three purple-coloured buildings.",
+   "text": "Casa Pulpo has three purple-coloured buildings.",
+   "img": "https://i.pinimg.com/736x/14/99/c2/1499c2fc076cec5e72ab5aff4a37f52a.jpg",
+   "out": "",
+   "date": "2023-05-07T09:30:01.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "title": "Georgian design duo Rooms has furnished the entire front room.",
+   "text": "Georgian design duo Rooms has furnished the entire front room.",
+   "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
+   "out": "",
+   "date": "2023-04-20T03:00:02.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
+   "title": "Georgian design duo Rooms has furnished the entire front room.",
+   "text": "Georgian design duo Rooms has furnished the entire front room.",
+   "img": "https://i.pinimg.com/736x/3c/9e/c4/3c9ec47547cb7785b9bca05dafe6511f.jpg",
+   "out": "",
+   "date": "2023-04-20T02:30:01.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzjHyDpXdYoDpRY7LvLDVrWB-WsPaN0eWeP4WpXLs-A6q4/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzjHyDpXdYoDpRY7LvLDVrWB-WsPaN0eWeP4WpXLs-A6q4/",
    "title": "The house was designed in 1922 by Belgian architect Jean-Baptiste Dewin.",
@@ -5540,6 +6863,61 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyrGxJVBlHuvWfa70DJalH44VfR9f3myFnOUgBJuQxyJ5M/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyrGxJVBlHuvWfa70DJalH44VfR9f3myFnOUgBJuQxyJ5M/",
+   "title": "Álvaro Catalán de Ocón marks PET Lamp anniversary in Madrid exhibition.",
+   "text": "Álvaro Catalán de Ocón marks PET Lamp anniversary in Madrid exhibition.",
+   "img": "https://i.pinimg.com/736x/e7/f6/f8/e7f6f85f23fdef99cebd7c805409201d.jpg",
+   "out": "",
+   "date": "2023-04-18T16:45:06.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw3OAi-x5mUjq7ABsE2-XtZa_3UaXflg4ydrpeQVIP7WZs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw3OAi-x5mUjq7ABsE2-XtZa_3UaXflg4ydrpeQVIP7WZs/",
+   "title": "Canadian studio Superkül has updated the reading room at the University of Toronto's Robarts Library.",
+   "text": "Canadian studio Superkül has updated the reading room at the University of Toronto&#39;s Robarts Library.",
+   "img": "https://i.pinimg.com/736x/9f/ac/f0/9facf02ba08c64b74ffba8bd46a6646a.jpg",
+   "out": "",
+   "date": "2023-03-26T11:30:01.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzPzT9oXnzvNkIPWfobbPdLz0cQHwXecvfwtUaoZfJCHH8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzPzT9oXnzvNkIPWfobbPdLz0cQHwXecvfwtUaoZfJCHH8/",
+   "title": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "text": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "img": "https://i.pinimg.com/736x/d2/9d/2e/d29d2e82593023ea46196dfedbc1f390.jpg",
+   "out": "",
+   "date": "2023-03-23T11:12:25.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxhbKWe6eqRZqsLvENR64dDYm3W7LVOM2U1LMDv1sUFE-8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxhbKWe6eqRZqsLvENR64dDYm3W7LVOM2U1LMDv1sUFE-8/",
+   "title": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "text": "Mexico City-based architect Ludwig Godefroy designed a brutalist concrete holiday home in a Mexican pine forest.",
+   "img": "https://i.pinimg.com/736x/a7/32/5d/a7325d37407133e886a3305610cbd45c.jpg",
+   "out": "",
+   "date": "2023-03-21T15:33:34.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwcgV6ffUjyZ7mKKt0EDZBVflSIcPTuhHvsXwhsezHIfFE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwcgV6ffUjyZ7mKKt0EDZBVflSIcPTuhHvsXwhsezHIfFE/",
+   "title": "Kolman Boye Architects has completed a weekend retreat in Lillesand, Norway.",
+   "text": "Kolman Boye Architects has completed a weekend retreat in Lillesand, Norway.",
+   "img": "https://i.pinimg.com/736x/4b/15/5b/4b155b8e61efc1579f35faff24f361d2.jpg",
+   "out": "",
+   "date": "2023-02-28T10:00:15.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxDtZwqit_8jUBfeHBoy6Josajps_xXNdO605v1gFA4q3I/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxDtZwqit_8jUBfeHBoy6Josajps_xXNdO605v1gFA4q3I/",
    "title": "Behnisch Architekten has designed an office in Southern California.",
@@ -5549,6 +6927,17 @@
    "date": "2023-02-25T19:00:05.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy1nu9BwPGyxykGwsv163lv5V8UjRIcVEFlwc_vFQO_5mM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy1nu9BwPGyxykGwsv163lv5V8UjRIcVEFlwc_vFQO_5mM/",
+   "title": "This lookbook collects eight homes with spacious open-plan interiors.",
+   "text": "This lookbook collects eight homes with spacious open-plan interiors.",
+   "img": "https://i.pinimg.com/736x/d2/21/db/d221db0edb2d0e75f515dc66e1aab714.jpg",
+   "out": "",
+   "date": "2023-02-25T10:45:01.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyNpZaGhXr9r1w2zDyTWV4ctd2c1bIIKvC-J4ZvglyTjys/",
@@ -5584,6 +6973,17 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwtvmOFPpxUMsUfoV2KGc-A5WT2uAYBcO_qW4xk1HcwVP8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwtvmOFPpxUMsUfoV2KGc-A5WT2uAYBcO_qW4xk1HcwVP8/",
+   "title": "British lighting company Curiousa has created a blown glass chandelier that takes cues from the naturally weathered quality of sea glass.",
+   "text": "British lighting company Curiousa has created a blown glass chandelier that takes cues from the naturally weathered quality of sea glass.",
+   "img": "https://i.pinimg.com/736x/8e/f8/ad/8ef8ad8740274efaa3b71a835f747347.jpg",
+   "out": "",
+   "date": "2023-02-24T09:40:09.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwCRqLNVGMfS7CZZyEjG4ULHeb57JaSKvWR6IEIViNGpfQ/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwCRqLNVGMfS7CZZyEjG4ULHeb57JaSKvWR6IEIViNGpfQ/",
    "title": "Designer Keiji Ashizawa used muted tones to make the most of the sunlight in this apartment in central Tokyo.",
@@ -5593,6 +6993,39 @@
    "date": "2023-02-23T10:12:09.000Z",
    "board": "dezeen/japanese-houses",
    "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxWVhpRP5-c5bOUdns6YW8aFU0DPMBJyv_pmOjSYT9z7ls/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxWVhpRP5-c5bOUdns6YW8aFU0DPMBJyv_pmOjSYT9z7ls/",
+   "title": "Designer Keiji Ashizawa used muted tones to make the most of the sunlight in this apartment in central Tokyo.",
+   "text": "Designer Keiji Ashizawa used muted tones to make the most of the sunlight in this apartment in central Tokyo.",
+   "img": "https://i.pinimg.com/736x/a3/5f/a1/a35fa112af08fd1bc23fbd8f8eaae370.jpg",
+   "out": "",
+   "date": "2023-02-23T09:53:57.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyiTRlpIDq8Me3zXEoaZQPV3O_Wbg7LezRuwp3bKHRRGsE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyiTRlpIDq8Me3zXEoaZQPV3O_Wbg7LezRuwp3bKHRRGsE/",
+   "title": "Designer Keiji Ashizawa used muted tones to make the most of the sunlight in this apartment in central Tokyo.",
+   "text": "Designer Keiji Ashizawa used muted tones to make the most of the sunlight in this apartment in central Tokyo.",
+   "img": "https://i.pinimg.com/736x/39/5a/8f/395a8f58ac1b2ccd77bb2f5861ff753a.jpg",
+   "out": "",
+   "date": "2023-02-23T09:48:44.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwVzxboF2gerPHsGrGfiGqPBFhVJJiPVkBvLbOYeeIdBCE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwVzxboF2gerPHsGrGfiGqPBFhVJJiPVkBvLbOYeeIdBCE/",
+   "title": "Architecture studio Surman Weston has created a pool house in the gardens of a large home in Surrey, UK.",
+   "text": "Architecture studio Surman Weston has created a pool house in the gardens of a large home in Surrey, UK.",
+   "img": "https://i.pinimg.com/736x/b3/91/b1/b391b1a49c7a293b380bb3a11214a72b.jpg",
+   "out": "",
+   "date": "2023-02-07T15:08:10.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw5IX3oYuQAEFDn0955CL2YTX9SFB3Z958GpsZFmhJ0Zh0/",
@@ -5626,6 +7059,72 @@
    "date": "2023-02-07T09:29:39.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxiBCbO7DOLYNpGyVKfC2Vf91a-5qTdbwTofGQR5gE9Mlk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxiBCbO7DOLYNpGyVKfC2Vf91a-5qTdbwTofGQR5gE9Mlk/",
+   "title": "US studio Hacker Architects has updated a 1970s library building.",
+   "text": "US studio Hacker Architects has updated a 1970s library building.",
+   "img": "https://i.pinimg.com/736x/0d/31/0b/0d310baf00802a7a1bbaff7347ab540a.jpg",
+   "out": "",
+   "date": "2023-01-19T16:16:42.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyQeUL_gCZjJtrrt5nff8J5IP2Yqu0rs8TYhmvLxDWUSOI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyQeUL_gCZjJtrrt5nff8J5IP2Yqu0rs8TYhmvLxDWUSOI/",
+   "title": "US studio Hacker Architects has updated a 1970s library building.",
+   "text": "US studio Hacker Architects has updated a 1970s library building.",
+   "img": "https://i.pinimg.com/736x/3a/76/e5/3a76e50ad24e313554e27cf2058063fa.jpg",
+   "out": "",
+   "date": "2023-01-19T16:07:20.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxfDykBtL8_CNoIkCOyB4dv1qg4Q4_V-tufssBU_WZEGi8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxfDykBtL8_CNoIkCOyB4dv1qg4Q4_V-tufssBU_WZEGi8/",
+   "title": "French practice Bruno Gaudin Architectes has completed a 15-year project to renovate and open up the historic rue de Richelieu site of the National Library of France in Paris.",
+   "text": "French practice Bruno Gaudin Architectes has completed a 15-year project to renovate and open up the historic rue de Richelieu site of the National Library of France in Paris.",
+   "img": "https://i.pinimg.com/736x/95/eb/e2/95ebe2c485cee0477a7084e0d6cd2683.jpg",
+   "out": "",
+   "date": "2022-12-27T12:15:01.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwi3ouzM3nKdG1qBeUkxVT5-VzAiVGLE9X3O1Q-Aa32c3g/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwi3ouzM3nKdG1qBeUkxVT5-VzAiVGLE9X3O1Q-Aa32c3g/",
+   "title": "Blown-up maps of Toulon act as decoration.",
+   "text": "Blown-up maps of Toulon act as decoration.",
+   "img": "https://i.pinimg.com/736x/a7/3a/38/a73a3889182f2ce960dbb590ebfff02b.jpg",
+   "out": "",
+   "date": "2022-11-15T10:16:41.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwcgMRXgvpIsp1HsgW2IFooGOdfQDKVBwWdIduaSdxaXng/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwcgMRXgvpIsp1HsgW2IFooGOdfQDKVBwWdIduaSdxaXng/",
+   "title": "A \"cafe-style\" area provides seating for staff.",
+   "text": "A &quot;cafe-style&quot; area provides seating for staff.",
+   "img": "https://i.pinimg.com/736x/8e/e8/81/8ee881ed319bb0eafb56bdcadfbd4533.jpg",
+   "out": "",
+   "date": "2022-11-14T17:36:57.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyZ1iHLU14g5jWOrxtnxa_PpBzddI4msVEDHg05yoYqZ_U/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyZ1iHLU14g5jWOrxtnxa_PpBzddI4msVEDHg05yoYqZ_U/",
+   "title": "The Magpie House extension is designed as a backdrop to the client's furniture collection.",
+   "text": "The Magpie House extension is designed as a backdrop to the client&#39;s furniture collection.",
+   "img": "https://i.pinimg.com/736x/e1/ed/ad/e1edadb867f456c6163efdbb2a5f3697.jpg",
+   "out": "",
+   "date": "2022-10-20T15:30:28.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyB5vkvBD-_0LZ15x1Kv11qgPE232160tUA_QihniIkifE/",
@@ -5672,6 +7171,17 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxowvDW0eHnc5QfAUxuXwD5slkVCxTwvYKWcjLagCEVQ9I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxowvDW0eHnc5QfAUxuXwD5slkVCxTwvYKWcjLagCEVQ9I/",
+   "title": "As the name suggests, House of Concrete Experiments features sculptural concrete walls. Warm wood detailing offsets the grey hues, while the concrete floor has been inlaid with black stones to create an interesting pattern.",
+   "text": "As the name suggests, House of Concrete Experiments features sculptural concrete walls. Warm wood detailing offsets the grey hues, while the concrete floor has been inlaid with black stones to create an interesting pattern.",
+   "img": "https://i.pinimg.com/736x/51/f3/db/51f3dbb5137a9bf06686566f43e6023a.jpg",
+   "out": "",
+   "date": "2022-09-21T11:06:34.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxxtgwAbidZlcjIWbLeq8tWScsQNIMHFr7YGoQTCFwH5Og/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxxtgwAbidZlcjIWbLeq8tWScsQNIMHFr7YGoQTCFwH5Og/",
    "title": "The siding features a shou sugi ban finish, a Japanese technique of charring wood to make it weather and pest resistant. PolyRoom by French design studio Cutwork is a compact, flexible living space designed for endless applications.",
@@ -5681,6 +7191,17 @@
    "date": "2022-09-20T17:16:56.000Z",
    "board": "dwellmagazine/prefab",
    "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzFGEbKJNttviuXzCPresTRjRGfJlcvj3SmQvxiZtGW8pE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzFGEbKJNttviuXzCPresTRjRGfJlcvj3SmQvxiZtGW8pE/",
+   "title": "A staircase leads to the apartments on the upper storeys.",
+   "text": "A staircase leads to the apartments on the upper storeys.",
+   "img": "https://i.pinimg.com/736x/00/96/f8/0096f8997ac5202cbe6b67e141ff95d0.jpg",
+   "out": "",
+   "date": "2022-09-13T15:46:58.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShymu7RLDM9Dn_gd3JL2xE7QX6fmrbzo-MnK4jFspqx5KvU/",
@@ -5703,6 +7224,28 @@
    "date": "2022-09-05T20:28:03.000Z",
    "board": "dwellmagazine/prefab",
    "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxhaBNoK__PU2Z4cjsWqpEs25kB4MRpBQu26bB-85JXtuk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxhaBNoK__PU2Z4cjsWqpEs25kB4MRpBQu26bB-85JXtuk/",
+   "title": "The house is split into two rectangular blocks set at different heights.",
+   "text": "The house is split into two rectangular blocks set at different heights.",
+   "img": "https://i.pinimg.com/736x/67/70/08/67700897ffeac79d7b9ec12a5d933df4.jpg",
+   "out": "",
+   "date": "2022-08-31T16:10:09.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyN4kwg_tsNJyVCGeD4qe9WINHlJ30qxD3Upl2a-BVr178/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyN4kwg_tsNJyVCGeD4qe9WINHlJ30qxD3Upl2a-BVr178/",
+   "title": "Danish architecture studio BIG has revealed its Biosphere treehouse at the Treehotel in Swedish Lapland, which is surrounded by birdhouses.",
+   "text": "Danish architecture studio BIG has revealed its Biosphere treehouse at the Treehotel in Swedish Lapland, which is surrounded by birdhouses.",
+   "img": "https://i.pinimg.com/736x/22/bb/55/22bb5515ca5305be2835c66dc7b1fafc.jpg",
+   "out": "",
+   "date": "2022-06-23T15:22:09.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyyQCrPeXCKUAvPRaayl53t4bWPkttrzJpzaHtU3PPfw4g/",
@@ -5782,6 +7325,28 @@
    "cat": "Libraries"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyp8MrQhNgB9z-vgB82RGdNRUeeILULcLgFBMmu0CVM9iQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyp8MrQhNgB9z-vgB82RGdNRUeeILULcLgFBMmu0CVM9iQ/",
+   "title": "The vestibule space incorporates an arched window overlooking the walkway, which descends gradually through a dark, vaulted gallery displaying layers of construction unearthed during the excavations.",
+   "text": "The vestibule space incorporates an arched window overlooking the walkway, which descends gradually through a dark, vaulted gallery displaying layers of construction unearthed during the excavations.",
+   "img": "https://i.pinimg.com/736x/23/a1/2a/23a12a6e2cf79a5ceaa15a96acb31a2b.jpg",
+   "out": "",
+   "date": "2021-07-30T15:59:38.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzTh0y9wHCcQm4vHaVTRF1wEJw6yN3-SADQ3Drt6rvGq_Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzTh0y9wHCcQm4vHaVTRF1wEJw6yN3-SADQ3Drt6rvGq_Q/",
+   "title": "Following the latest restoration phase, the Domus Aurea planned to reopen in 2020 with an exhibition dedicated to the Renaissance artist Raphael, who was inspired by paintings discovered at the site in the late 15th and early 16th centuries.",
+   "text": "Following the latest restoration phase, the Domus Aurea planned to reopen in 2020 with an exhibition dedicated to the Renaissance artist Raphael, who was inspired by paintings discovered at the site in the late 15th and early 16th centuries.",
+   "img": "https://i.pinimg.com/736x/53/14/a3/5314a38a904890abaf30575e5b0682aa.jpg",
+   "out": "",
+   "date": "2021-07-30T15:59:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyjU6wonK4J9EmtnfKz99xsZi2FKa3dRAWBQ1-lSd1xsA8/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyjU6wonK4J9EmtnfKz99xsZi2FKa3dRAWBQ1-lSd1xsA8/",
    "title": "Its curved lines are echoed in the false ceiling overhead, where globe-shaped lights are positioned like pearls within oyster-shaped reliefs made from textured lime plaster.",
@@ -5804,6 +7369,28 @@
    "cat": "Libraries"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwU8-3uVB3wb7mcCwEZYAKwefBRnkO8iejh6qH72_zCEmc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwU8-3uVB3wb7mcCwEZYAKwefBRnkO8iejh6qH72_zCEmc/",
+   "title": "Brutalist office in Greece revived by Georges Batzios Architects.",
+   "text": "Brutalist office in Greece revived by Georges Batzios Architects.",
+   "img": "https://i.pinimg.com/736x/0e/a8/d5/0ea8d5e0d129990a3110deafd1394be0.jpg",
+   "out": "",
+   "date": "2021-03-29T16:48:59.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwh-cz_ePLK3F8mwrCrgAX3DvAkqXCia8TlOXrb5fJl3TM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwh-cz_ePLK3F8mwrCrgAX3DvAkqXCia8TlOXrb5fJl3TM/",
+   "title": "Brutalist office in Greece revived by Georges Batzios Architects.",
+   "text": "Brutalist office in Greece revived by Georges Batzios Architects.",
+   "img": "https://i.pinimg.com/736x/40/e7/0a/40e70a383fd5caa2aad3875ad3a9fb37.jpg",
+   "out": "",
+   "date": "2021-03-29T16:47:49.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyuYU2olzgpl5V3lJyuh_Iob-ZTSrsTENISQKVNT7kw0W0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyuYU2olzgpl5V3lJyuh_Iob-ZTSrsTENISQKVNT7kw0W0/",
    "title": "Kengo Kuma and Associates has collaborated with Mad Arkitekter on the design of a library that will curve around existing trees in a small urban park in Skien, Norway.",
@@ -5813,6 +7400,17 @@
    "date": "2021-03-22T18:04:11.000Z",
    "board": "dezeen/libraries",
    "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxQvtiQqpOT_QOgx78Vl7hV5HV9lS1_4vZWP98dFhOQFUM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxQvtiQqpOT_QOgx78Vl7hV5HV9lS1_4vZWP98dFhOQFUM/",
+   "title": "Torres Blancas, a 71-metre-high building, with its cylindrical details that lend it an organic feel, is Conte's own favourite.",
+   "text": "Torres Blancas, a 71-metre-high building, with its cylindrical details that lend it an organic feel, is Conte&#39;s own favourite.",
+   "img": "https://i.pinimg.com/736x/e4/8c/21/e48c2134ace5b4b108e614f48ac5cfee.jpg",
+   "out": "",
+   "date": "2021-02-25T16:58:05.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx5jO29dv79E0zhCsYGHttG0I4eUF3Z-S35QWRqTczR9Ko/",
@@ -6112,6 +7710,17 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx6Av88P-cbKzEnwh-va4vjkaXAxc57AxM5naXBopHTh9Y/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx6Av88P-cbKzEnwh-va4vjkaXAxc57AxM5naXBopHTh9Y/",
+   "title": "Exterior LED lights are added to draw attention to the Boston City Hall's tripartite facade at night and feature a range of colours.",
+   "text": "Exterior LED lights are added to draw attention to the Boston City Hall&#39;s tripartite facade at night and feature a range of colours.",
+   "img": "https://i.pinimg.com/736x/e0/44/31/e04431737725de665dd03fc46f6ef4a5.jpg",
+   "out": "",
+   "date": "2019-10-23T16:02:44.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/91127592449049962/",
    "link": "https://www.pinterest.com/pin/91127592449049962/",
    "title": "AMG makes no claims about the performance benefits of the Pro’s stripes, but we all know they’re worth an extra 15bhp. Minimum. Running over the bonnet roof and boot, they’re green if you go for the ‘selenite grey’ paint. Or matte dark grey on any other paint job.",
@@ -6387,6 +7996,17 @@
    "cat": "Cars"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyRCcxSEH-Dx-dz-Yt648V3UzTfdEwaAUZABxBuWjZbIy0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyRCcxSEH-Dx-dz-Yt648V3UzTfdEwaAUZABxBuWjZbIy0/",
+   "title": "Axel Arigato looks to brutalism for interiors of Copenhagen flagship",
+   "text": "Axel Arigato looks to brutalism for interiors of Copenhagen flagship",
+   "img": "https://i.pinimg.com/736x/df/c4/6c/dfc46c3d2944638d77d3e13c78e767a5.jpg",
+   "out": "",
+   "date": "2019-07-26T12:13:00.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
    "id": "https://www.pinterest.com/pin/828451293935048870/",
    "link": "https://www.pinterest.com/pin/828451293935048870/",
    "title": "kristina pimenova",
@@ -6519,6 +8139,17 @@
    "cat": "Treehouses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyIpDPo8mN9IeQrYh2XqLKWSR2KIXJs81omF5bmA5KyT9I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyIpDPo8mN9IeQrYh2XqLKWSR2KIXJs81omF5bmA5KyT9I/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/8a/2a/d6/8a2ad6525af02b6699291bf2f085edfd.jpg",
+   "out": "",
+   "date": "2017-11-27T17:38:05.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwSEpi1Ip1Br02lLJB9NG6xvpzkYzIkrbCsWWgc9PmOzg4/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwSEpi1Ip1Br02lLJB9NG6xvpzkYzIkrbCsWWgc9PmOzg4/",
    "title": "",
@@ -6526,6 +8157,28 @@
    "img": "https://i.pinimg.com/736x/d9/dc/4c/d9dc4ca53fd630c624b3df0ac668c2fb.jpg",
    "out": "",
    "date": "2017-10-30T11:28:22.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyPm7CB6WvplIpfTxKHVLQ1KVzu3kA-KTs5wRb5dl23lIs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyPm7CB6WvplIpfTxKHVLQ1KVzu3kA-KTs5wRb5dl23lIs/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/e9/ad/ab/e9adab3011583666af428c9b050176bb.jpg",
+   "out": "",
+   "date": "2017-10-30T11:11:57.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwRP1Px070LU3m3EYrypKt1Ao5L9JtZ31FHp4xfcfZUhDg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwRP1Px070LU3m3EYrypKt1Ao5L9JtZ31FHp4xfcfZUhDg/",
+   "title": "Pinecone treehouse by Architetto Claudio Beltrame and Domus Gaia",
+   "text": "Pinecone treehouse by Architetto Claudio Beltrame and Domus Gaia",
+   "img": "https://i.pinimg.com/736x/b2/ea/7f/b2ea7f152ecee3b8e8fef69586c4c8aa.jpg",
+   "out": "",
+   "date": "2017-10-11T08:22:21.000Z",
    "board": "dezeen/treehouses",
    "cat": "Treehouses"
   },
@@ -6693,6 +8346,292 @@
    "date": "2017-08-17T14:45:30.000Z",
    "board": "smithsonianmag",
    "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517605295/",
+   "link": "https://www.pinterest.com/pin/256423772517605295/",
+   "title": "Quiet Morning by Vanessa Buholzer. See more photo contest entries at smithsonianmag.com | Photography | Nature | Bugs | Smithsonian Photo |",
+   "text": "Quiet Morning by Vanessa Buholzer. See more photo contest entries at smithsonianmag.com | Photography | Nature | Bugs | Smithsonian Photo |",
+   "img": "https://i.pinimg.com/736x/71/2e/0e/712e0e3cfa8d4d4e9dab30a31977cdc5.jpg",
+   "out": "",
+   "date": "2017-08-17T13:30:01.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517601367/",
+   "link": "https://www.pinterest.com/pin/256423772517601367/",
+   "title": "Who knew coins could confirm history...Read about it on smithsonianmag.com | History | Ancient Rome | Coins | Discovery | Artifacts | Science |",
+   "text": "Who knew coins could confirm history...Read about it on smithsonianmag.com | History | Ancient Rome | Coins | Discovery | Artifacts | Science |",
+   "img": "https://i.pinimg.com/736x/53/27/c2/5327c2f9851ccce17dffc19e7ce39b16.jpg",
+   "out": "",
+   "date": "2017-08-16T20:13:25.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517600633/",
+   "link": "https://www.pinterest.com/pin/256423772517600633/",
+   "title": "Discover the amazing lake on smithsonianmag.com | Summer | Nature | Outdoor Activities | Swimming | Camping |",
+   "text": "Discover the amazing lake on smithsonianmag.com | Summer | Nature | Outdoor Activities | Swimming | Camping |",
+   "img": "https://i.pinimg.com/736x/a4/08/54/a408546112650de065cf06f496c17927.jpg",
+   "out": "",
+   "date": "2017-08-16T18:07:02.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517600628/",
+   "link": "https://www.pinterest.com/pin/256423772517600628/",
+   "title": "Its the darkest color out there. Read more at smithsonianmag.com | Painting | Art | Colors | Interesting Facts |",
+   "text": "Its the darkest color out there. Read more at smithsonianmag.com | Painting | Art | Colors | Interesting Facts |",
+   "img": "https://i.pinimg.com/736x/56/08/2c/56082c37ead5ff4492a00a09e742ac10.jpg",
+   "out": "",
+   "date": "2017-08-16T18:05:54.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517600622/",
+   "link": "https://www.pinterest.com/pin/256423772517600622/",
+   "title": "Read about the replicas used in a unique way on smithsonianmag.com | Artifacts | Fossils | Archaeology | Discovery |",
+   "text": "Read about the replicas used in a unique way on smithsonianmag.com | Artifacts | Fossils | Archaeology | Discovery |",
+   "img": "https://i.pinimg.com/736x/f6/91/14/f691140d43437c5d34f2d4da9b448af2.jpg",
+   "out": "",
+   "date": "2017-08-16T18:04:45.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517600614/",
+   "link": "https://www.pinterest.com/pin/256423772517600614/",
+   "title": "Learn about him on smithsonianmag.com | History | Abolition | Slavery | American History |",
+   "text": "Learn about him on smithsonianmag.com | History | Abolition | Slavery | American History |",
+   "img": "https://i.pinimg.com/736x/b4/0a/ad/b40aaded4e2c9f3ad42727e77470439c.jpg",
+   "out": "",
+   "date": "2017-08-16T18:03:34.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517595417/",
+   "link": "https://www.pinterest.com/pin/256423772517595417/",
+   "title": "Read about the bravery behind the document at smithsonianmag.com | Documents | History | Artifacts | Civil War |",
+   "text": "Read about the bravery behind the document at smithsonianmag.com | Documents | History | Artifacts | Civil War |",
+   "img": "https://i.pinimg.com/736x/3f/b1/c7/3fb1c7de72a828d3082a44bdb7c6d605.jpg",
+   "out": "",
+   "date": "2017-08-15T19:40:35.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517595298/",
+   "link": "https://www.pinterest.com/pin/256423772517595298/",
+   "title": "Scientists are knowing more day by day. Read about their discoveries on smithsonianmag.com | Science | Weather | Climate Change |",
+   "text": "Scientists are knowing more day by day. Read about their discoveries on smithsonianmag.com | Science | Weather | Climate Change |",
+   "img": "https://i.pinimg.com/736x/d8/87/f4/d887f4655192ac6764a040322725a036.jpg",
+   "out": "",
+   "date": "2017-08-15T19:05:29.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwB65sVNfvwkW3I9sMqhxnZwGLygTCPudogHP_lTCoUveU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwB65sVNfvwkW3I9sMqhxnZwGLygTCPudogHP_lTCoUveU/",
+   "title": "Brutalist illustrations by Marta Colmenero for GoCompare",
+   "text": "Brutalist illustrations by Marta Colmenero for GoCompare",
+   "img": "https://i.pinimg.com/736x/90/77/69/907769c15a41a13cd1ce73ae1b98ac6b.jpg",
+   "out": "",
+   "date": "2017-03-12T17:32:47.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxNSUUMMPfSh4eG1j__WgKrjTjRNI8Zgm62FYDATY-qGG8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxNSUUMMPfSh4eG1j__WgKrjTjRNI8Zgm62FYDATY-qGG8/",
+   "title": "\"I guess that after nearly 70 years we are looking at Brutalism retrospectively,\" said Ovalle",
+   "text": "&quot;I guess that after nearly 70 years we are looking at Brutalism retrospectively,&quot; said Ovalle",
+   "img": "https://i.pinimg.com/736x/09/d6/40/09d64004ae1fc4f93686d2b47373dea4.jpg",
+   "out": "",
+   "date": "2016-12-19T11:04:23.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzec_E6sL1a6hdisQuIqXQLCY40GL3M9_d4D_vn0mq8Uuc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzec_E6sL1a6hdisQuIqXQLCY40GL3M9_d4D_vn0mq8Uuc/",
+   "title": "En Concreto by Lilliana Ovalle includes four pieces based on structures associated with brutalism.",
+   "text": "En Concreto by Lilliana Ovalle includes four pieces based on structures associated with brutalism.",
+   "img": "https://i.pinimg.com/736x/2e/3b/f8/2e3bf8fff0e0234a2fe136e262dcc010.jpg",
+   "out": "",
+   "date": "2016-12-19T11:02:23.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyRn8qejDxfsgwzI1Ztq-eXrrmGFrYY2QbBcWEDKT4W6H0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyRn8qejDxfsgwzI1Ztq-eXrrmGFrYY2QbBcWEDKT4W6H0/",
+   "title": "The lower level of The Met Breuer museum in New York now houses a space for visitors to dine and drink in the surrounds of the brutalist-style building.",
+   "text": "The lower level of The Met Breuer museum in New York now houses a space for visitors to dine and drink in the surrounds of the brutalist-style building.",
+   "img": "https://i.pinimg.com/736x/91/02/d6/9102d6cdb3fd2cf783b94c2be1c81989.jpg",
+   "out": "",
+   "date": "2016-10-20T09:45:47.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxZTaSoPV6twaSS91SiztrywCErHUJr-VKb04JMFZHqsCE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxZTaSoPV6twaSS91SiztrywCErHUJr-VKb04JMFZHqsCE/",
+   "title": "UC Innovation Center by Pritzker Price Winner Alejandro Aravena recreated in Lego by Arndt Schlaudraff",
+   "text": "UC Innovation Center by Pritzker Price Winner Alejandro Aravena recreated in Lego by Arndt Schlaudraff",
+   "img": "https://i.pinimg.com/736x/1a/50/5e/1a505e5ea6afdfa1c3a777989881cdc5.jpg",
+   "out": "",
+   "date": "2016-09-02T11:43:19.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShynPADFLxIPjKhgVtxUWkboNkhjuPOR8LH-vcgsUkEDaoI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShynPADFLxIPjKhgVtxUWkboNkhjuPOR8LH-vcgsUkEDaoI/",
+   "title": "Via 57 West by BIG recreated in Lego by Arndt Schlaudraff",
+   "text": "Via 57 West by BIG recreated in Lego by Arndt Schlaudraff",
+   "img": "https://i.pinimg.com/736x/26/b4/bb/26b4bbf8061424ef33eab9b1b078c504.jpg",
+   "out": "",
+   "date": "2016-09-02T11:42:34.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxNBC15GHcpHGyLRJmLzXQT7qDQAYejRRi3Y3Dfys2v5EI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxNBC15GHcpHGyLRJmLzXQT7qDQAYejRRi3Y3Dfys2v5EI/",
+   "title": "The design for the clover-shaped tower of Bertrand Goldberg's Prentice Women's Hospital in Chicago was enabled by the pioneering application of one of the earliest three-dimensional modelling programmes, seen here in an image from the archives",
+   "text": "The design for the clover-shaped tower of Bertrand Goldberg&#39;s Prentice Women&#39;s Hospital in Chicago was enabled by the pioneering application of one of the earliest three-dimensional modelling programmes, seen here in an image from the archives",
+   "img": "https://i.pinimg.com/736x/0a/1d/2b/0a1d2bd724edb3d1338b566aea98eea2.jpg",
+   "out": "",
+   "date": "2016-09-02T11:08:11.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw-VL66ez9OIwFFJsrSLQEerA4lx6n4rFk6sSZQGM9Y-mY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw-VL66ez9OIwFFJsrSLQEerA4lx6n4rFk6sSZQGM9Y-mY/",
+   "title": "Le Corbusier's first Unité d'Habitation is arguably the most influential Brutalist building of all time",
+   "text": "Le Corbusier&#39;s first Unité d&#39;Habitation is arguably the most influential Brutalist building of all time",
+   "img": "https://i.pinimg.com/736x/5f/3f/90/5f3f90dafafe0e2adaf1c87a21764194.jpg",
+   "out": "",
+   "date": "2016-09-02T11:00:09.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyHxB48jQ7Dh43-i5UFD6dFx9Vhe73cMqlCykjLaynF7qU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyHxB48jQ7Dh43-i5UFD6dFx9Vhe73cMqlCykjLaynF7qU/",
+   "title": "Described by Queen Elizabeth as \"one of the modern wonders of the world\", the Barbican Estate by Chamberline, Powell and Bon in London is one of the largest examples of the Brutalist style and represents a utopian ideal for inner-city living",
+   "text": "Described by Queen Elizabeth as &quot;one of the modern wonders of the world&quot;, the Barbican Estate by Chamberline, Powell and Bon in London is one of the largest examples of the Brutalist style and represents a utopian ideal for inner-city living",
+   "img": "https://i.pinimg.com/736x/06/73/e0/0673e05a88cd3adbdb068bafb80fd72b.jpg",
+   "out": "",
+   "date": "2016-09-02T10:58:20.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzE23GgWCWiENsenJ690Djk2ww14i4kuG7hRO75AWl9xbI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzE23GgWCWiENsenJ690Djk2ww14i4kuG7hRO75AWl9xbI/",
+   "title": "Four rows of sculptural concrete fins make up the brazenly brutalist facade of Preston Bus Station in Lancashire, England, as this image from the archives shows",
+   "text": "Four rows of sculptural concrete fins make up the brazenly brutalist facade of Preston Bus Station in Lancashire, England, as this image from the archives shows",
+   "img": "https://i.pinimg.com/736x/a5/0d/0e/a50d0ec8171e184f3b49145e5b3ce800.jpg",
+   "out": "",
+   "date": "2016-09-02T10:56:28.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy9VtbEjrA8TP_3jG_nneM0rdhj3UPeqdkkgPg4LZJGIpQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy9VtbEjrA8TP_3jG_nneM0rdhj3UPeqdkkgPg4LZJGIpQ/",
+   "title": "Habitat 67, the experimental modular housing presented by Moshe Safdie at the 1967 World Expo in Montreal as a vision for the future of cities",
+   "text": "Habitat 67, the experimental modular housing presented by Moshe Safdie at the 1967 World Expo in Montreal as a vision for the future of cities",
+   "img": "https://i.pinimg.com/736x/60/7a/fc/607afcd8b18e37e0b26634d66aef485b.jpg",
+   "out": "",
+   "date": "2016-09-02T10:54:24.000Z",
+   "board": "dezeen/brutalism",
+   "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw-4d-tp8MirRAxe9D_pC4My91TG_UpuhLx4LUI4HsiZkw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw-4d-tp8MirRAxe9D_pC4My91TG_UpuhLx4LUI4HsiZkw/",
+   "title": "The long narrow bodies of snakes inspired the shapes of this pair of matching woodland hideaways",
+   "text": "The long narrow bodies of snakes inspired the shapes of this pair of matching woodland hideaways",
+   "img": "https://i.pinimg.com/736x/d0/20/09/d0200922f9c1d3333afa1d0a555692a4.jpg",
+   "out": "",
+   "date": "2014-05-02T10:49:03.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzulbKC4CRJWavgVOdfJcXKerUKCxL9LbTz9IrH93eG0qU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzulbKC4CRJWavgVOdfJcXKerUKCxL9LbTz9IrH93eG0qU/",
+   "title": "These tree house-like cabins are built up around the column of a building rather than over the branches of a tree.",
+   "text": "These tree house-like cabins are built up around the column of a building rather than over the branches of a tree.",
+   "img": "https://i.pinimg.com/736x/e6/c2/cf/e6c2cf4b3445e8a4a5dc447a3e4ff24c.jpg",
+   "out": "",
+   "date": "2014-05-02T10:31:37.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzdHOA1cIvxM-66487shDVR2-U7jCl0Zws2ZUXA3Y6OhaE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzdHOA1cIvxM-66487shDVR2-U7jCl0Zws2ZUXA3Y6OhaE/",
+   "title": "These tree house-like cabins are built up around the column of a building rather than over the branches of a tree.",
+   "text": "These tree house-like cabins are built up around the column of a building rather than over the branches of a tree.",
+   "img": "https://i.pinimg.com/736x/6a/c0/f6/6ac0f694378c7aec290d1e4fdedd2808.jpg",
+   "out": "",
+   "date": "2014-05-02T10:31:22.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxo21MnOEN2GtKxtW5aEn1twvHRF40REHHZt4JaN_XVsXs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxo21MnOEN2GtKxtW5aEn1twvHRF40REHHZt4JaN_XVsXs/",
+   "title": "This huge nest with a retractable staircase forms part of a hotel in the trees in northern Sweden.",
+   "text": "This huge nest with a retractable staircase forms part of a hotel in the trees in northern Sweden.",
+   "img": "https://i.pinimg.com/736x/e2/d3/51/e2d351fc11175b862a0ca7ad73da871d.jpg",
+   "out": "",
+   "date": "2014-05-02T10:22:50.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz8VIDP2bqLzPwkCI2kaEz1yQqgqikv-2WMaegyFLD5Tsw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz8VIDP2bqLzPwkCI2kaEz1yQqgqikv-2WMaegyFLD5Tsw/",
+   "title": "This huge nest with a retractable staircase forms part of a hotel in the trees in northern Sweden.",
+   "text": "This huge nest with a retractable staircase forms part of a hotel in the trees in northern Sweden.",
+   "img": "https://i.pinimg.com/736x/43/ac/f8/43acf8f900939dd962c3322859ce5640.jpg",
+   "out": "",
+   "date": "2014-05-02T10:22:19.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxRQjgQ1uN4klQ68FzvG9lQzDmPHggTNYEWm3A0Oee883s/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxRQjgQ1uN4klQ68FzvG9lQzDmPHggTNYEWm3A0Oee883s/",
+   "title": "This trapezium-shaped box sitting on four slanting legs is a garden playhouse",
+   "text": "This trapezium-shaped box sitting on four slanting legs is a garden playhouse",
+   "img": "https://i.pinimg.com/736x/72/c4/88/72c488d3d99e8f0e7510b3a30cb4d8e2.jpg",
+   "out": "",
+   "date": "2014-05-02T10:19:06.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwXlb4ocAkmsAYLGpkHIc09JE3KqnJVlQ_Zdq-yhHcCf5Y/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwXlb4ocAkmsAYLGpkHIc09JE3KqnJVlQ_Zdq-yhHcCf5Y/",
+   "title": "This wooden treehouse houses an artists' studio in Glen Nevis, Scotland.",
+   "text": "This wooden treehouse houses an artists&#39; studio in Glen Nevis, Scotland.",
+   "img": "https://i.pinimg.com/736x/26/c7/40/26c74070112d071638acdc36ade843b3.jpg",
+   "out": "",
+   "date": "2014-05-02T10:15:53.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   }
  ]
 }
