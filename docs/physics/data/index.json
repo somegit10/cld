@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:24:40.981496+00:00",
+ "updated": "2026-12-17T13:31:10.255635+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -143,6 +143,14 @@
    "title": "Charge sloshing in an LC circuit",
    "topic": "LC circuit as a harmonic oscillator",
    "course": "8.03",
+   "steps": 8
+  },
+  {
+   "slug": "19-pushing-stacked-blocks",
+   "number": 19,
+   "title": "Pushing a stack of two blocks",
+   "topic": "Newton's laws with friction (two bodies)",
+   "course": "8.01",
    "steps": 8
   }
  ]
