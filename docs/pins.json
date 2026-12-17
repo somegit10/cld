@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:31:37.727Z",
+ "updated": "2026-12-17T14:16:18.298Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 777,
+  "kept": 779,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,28 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/282530576621901408/",
+   "link": "https://www.pinterest.com/pin/282530576621901408/",
+   "title": "Did you know that the same Tuscan region where the Gladiator was filmed is also known for unique festivals throughout the year? Lonely Planet Correspondents Cristina and Andrea take us to the Palio del Boscaiolo (lumberjack festival) in Castiglione, Val d'Orcia and recommend marking your calendars for: June's Festa del Barbarossa (medieval festival) in San Quirico d'Orcia, September's Fiera del Cacio (famous cheese-rolling competition) in Pienza, and October's Sagra del Tordo (medieval festival) in Montalcino and Palio del Boscaiolo 🇮🇹",
+   "text": "Did you know that the same Tuscan region where the Gladiator was filmed is also known for unique festivals throughout the year? Lonely Planet Correspondents Cristina and Andrea take us to the Palio del Boscaiolo (lumberjack festival) in Castiglione, Val d'Orcia and recommend mark",
+   "img": "https://i.pinimg.com/736x/c1/19/74/c119749b93bfb80162bbe7b98d9ad363.jpg",
+   "out": "",
+   "date": "2026-12-17T14:12:32.000Z",
+   "board": "lonelyplanet",
+   "cat": "Travel"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256283035041019410/",
+   "link": "https://www.pinterest.com/pin/256283035041019410/",
+   "title": "Writer Sophia Herring and gallerist Paul Henkel’s eclectic SoHo apartment is a celebration of their heritage. Photo by Björn Wallander, Styled by Madeline O'Malley",
+   "text": "Writer Sophia Herring and gallerist Paul Henkel’s eclectic SoHo apartment is a celebration of their heritage. Photo by Björn Wallander, Styled by Madeline O'Malley",
+   "img": "https://i.pinimg.com/736x/ac/d7/0f/acd70fe87cf4881a09e8a285320cb77a.jpg",
+   "out": "",
+   "date": "2026-12-17T14:03:42.000Z",
+   "board": "archdigest",
+   "cat": "Interiors"
+  },
   {
    "id": "https://www.pinterest.com/pin/256283035041017960/",
    "link": "https://www.pinterest.com/pin/256283035041017960/",
