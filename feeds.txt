@@ -4,7 +4,6 @@
 
 # Architecture, by type
 dezeen/brutalism                | Brutalism
-dezeen/brutalist-buildings      | Brutalism
 dezeen/japanese-houses          | Japanese houses
 dezeen/cabins                   | Cabins
 dezeen/staircases               | Staircases
@@ -15,7 +14,6 @@ dwellmagazine/prefab            | Prefab homes
 # Objects & interiors
 dezeen/chairs                   | Chairs
 dezeen/lighting                 | Lighting design
-dezeen/workspaces               | Desk setups
 dezeen/kitchens                 | Kitchens
 dezeen/swimming-pools           | Pools
 archdigest                      | Interiors
