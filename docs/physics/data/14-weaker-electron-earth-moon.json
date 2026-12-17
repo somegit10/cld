@@ -1,0 +1,555 @@
+{
+ "slug": "14-weaker-electron-earth-moon",
+ "number": 14,
+ "title": "If the electron's charge were a little smaller",
+ "topic": "Coulomb's law, neutrality and gravity",
+ "course": "8.02",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "8.02X Spring 2005, Problem Set 1, Problem 2",
+  "url": "https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/640bb7647f2a69ce330278b2ce565a76_802x_05_pset1.pdf",
+  "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "Imagine the electron's charge were smaller in size than the proton's by one part in a hundred billion (10⁻⁹ %), with everything else unchanged. Earth and the Moon would then each carry a net charge. (a) How many times stronger would their electric force on each other be than their gravitational force? (b) Could they still orbit each other?",
+ "givens": [
+  {
+   "sym": "δ",
+   "meaning": "fractional reduction of the electron's charge (10⁻⁹ %)",
+   "value": "10⁻¹¹"
+  },
+  {
+   "sym": "e",
+   "meaning": "elementary charge",
+   "value": "1.602 × 10⁻¹⁹ C"
+  },
+  {
+   "sym": "mₚ",
+   "meaning": "proton mass",
+   "value": "1.673 × 10⁻²⁷ kg"
+  },
+  {
+   "sym": "M_E",
+   "meaning": "Earth mass",
+   "value": "5.972 × 10²⁴ kg"
+  },
+  {
+   "sym": "M_M",
+   "meaning": "Moon mass",
+   "value": "7.342 × 10²² kg"
+  },
+  {
+   "sym": "d",
+   "meaning": "mean Earth–Moon centre distance",
+   "value": "3.844 × 10⁸ m"
+  },
+  {
+   "sym": "k, G",
+   "meaning": "Coulomb and gravitational constants",
+   "value": "8.988 × 10⁹ N·m²/C², 6.674 × 10⁻¹¹ N·m²/kg²"
+  },
+  {
+   "sym": "σ, ρ",
+   "meaning": "tensile strength and density of crustal rock (step 8)",
+   "value": "1 × 10⁷ Pa, 2700 kg/m³ (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "The thought experiment: a slightly weaker electron",
+   "say": "In nature an electron's charge is [[exactly −e|given]], the same size as a proton's +e, so an atom with equal numbers of each is neutral. MIT asks: what if the electron's charge were smaller in size by [[10⁻⁹ %|given]], a factor [[(1 − 10⁻¹¹)|given]], while the proton's stayed e? Then every proton–electron pair would be left with a charge of [[+10⁻¹¹ e|unknown]] = 1.60 × 10⁻³⁰ C. We keep exactly one electron per proton, as in matter today.",
+   "math": "q_\\text{pair} = (+e) + \\bigl(-(1-\\given{10^{-11}})\\,e\\bigr) = \\unknown{+10^{-11}\\,e} = 1.60\\times10^{-30}\\ \\text{C}",
+   "whatIf": [
+    {
+     "change": "If the change were 10⁻⁹ (not 10⁻⁹ %)",
+     "effect": "each pair would carry +10⁻⁹ e = 1.60 × 10⁻²⁸ C: 100 times more, because the percent sign hides a factor of 100."
+    },
+    {
+     "change": "If the electron's charge were instead slightly larger than the proton's",
+     "effect": "each pair would carry −10⁻¹¹ e = −1.60 × 10⁻³⁰ C. Both bodies would be negative, and they would still repel, just as strongly."
+    },
+    {
+     "change": "If we let each body collect one extra electron per 10¹¹ protons",
+     "effect": "the leftover charge would be cancelled and the bodies would be neutral again; there would be no electric push at all. MIT's problem rules this out by keeping today's particle numbers."
+    }
+   ],
+   "measure": [
+    "Gas-efflux test: let a large, known amount of gas flow out of an insulated metal container while an electrometer connected to it reads the container's net charge. Real experiments see no change, showing the proton and electron charges are equal in size to better than about 1 part in 10¹⁹; other methods (e.g. looking for sound waves driven by an alternating field in a gas) push the limit to about 1 part in 10²¹.",
+    "Molecular-beam test: send a beam of neutral atoms between two plates at high voltage. A detector downstream records where the beam lands; any net charge per atom would deflect it. None is seen.",
+    "The value of e itself: Millikan's oil-drop method. Adjust the voltage until a charged drop hovers between two plates; its charge is (weight × plate gap) ÷ voltage, always a whole multiple of e."
+   ],
+   "note": "This is a hypothetical world. In our world the charges are equal in size to extraordinary precision; within the Standard Model this equality is tied to the mathematical consistency of the theory (anomaly cancellation), and grand unified theories would explain it more directly, but those theories are unconfirmed. Like MIT, we also assume each body keeps today's numbers of protons and electrons; in such a world matter would tend to gather spare electrons and cancel its charge, if any were available.",
+   "whys": [
+    {
+     "claim": "Why does 'smaller by 10⁻⁹ %' mean the electron's charge is multiplied by (1 − 10⁻¹¹)?",
+     "because": [
+      "Because shrinking a quantity by a fraction δ of itself leaves (1 − δ) of it, and here the fraction is δ = 10⁻¹¹.",
+      "Shrinking by δ leaves (1 − δ) because we subtract δ × q from q, and q − δq = (1 − δ)q (taking out the common factor q).",
+      "The fraction is 10⁻¹¹ because '%' means 'hundredths', so 10⁻⁹ % = 10⁻⁹ ÷ 100 = 10⁻¹¹.",
+      "Dividing 10⁻⁹ by 100 = 10² gives 10⁻⁹⁻² = 10⁻¹¹ because dividing powers of ten subtracts their exponents.",
+      "Exponents subtract because 10ⁿ is n tens multiplied together, and dividing by 10² cancels two of those tens."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why would every proton–electron pair be left with a charge of +10⁻¹¹ e?",
+     "because": [
+      "Because the pair's charges add to +e − (1 − 10⁻¹¹)e = +10⁻¹¹ e, which is 1.60 × 10⁻³⁰ C, instead of to zero.",
+      "Their charges simply add because the total charge of any group of particles is the sum of the charges of its members.",
+      "Charges add because charge is read off from the field a group makes far away, and the field of a group is the sum of its members' fields.",
+      "Fields of separate charges add because the equations of electromagnetism (Maxwell's equations) are linear: two sources together make the sum of what each makes alone.",
+      "Linear means the charges and fields appear in the equations only to the first power, so the field of two sources together is exactly the field of one plus the field of the other; in classical electromagnetism separate charges do not alter each other's fields."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    },
+    {
+     "claim": "Why do we keep exactly one electron for every proton?",
+     "because": [
+      "Because the problem changes only the size of the electron's charge and asks what that change alone does, so the number of electrons in each body stays as it is today.",
+      "Today bulk matter holds as many electrons as protons to extreme precision, because any surplus charge attracts opposite charges from its surroundings (or repels like ones) until it is neutralised.",
+      "That neutralising pull is very effective because electric forces are enormously strong: between an electron and a proton about 10³⁹ times their gravity (exercise 11).",
+      "Gravity is so much weaker between them because it grows with the product of the two masses, and an electron (about 10⁻³⁰ kg) and a proton (about 10⁻²⁷ kg) are extremely light, while the electric force depends on their charges, which are not small in the same sense.",
+      "Why the particles' masses are so tiny compared with the mass scale set by G (the Planck mass, about 2 × 10⁻⁸ kg, some 10¹⁹ times a proton's) is an open question in physics, sometimes called the hierarchy problem."
+     ],
+     "root": {
+      "key": "frontier",
+      "kind": "frontier",
+      "text": "Here physics stops: there is no accepted deeper explanation. This is a genuine open question, not a gap in this explanation."
+     }
+    }
+   ],
+   "secs": 363
+  },
+  {
+   "title": "Count the protons in Earth and the Moon",
+   "say": "Each body is mostly rock and metal, made of nuclei with about as many neutrons as protons. So about [[half the mass is protons]], and the electrons add only 0.027 %. Dividing half the mass by the proton mass gives the counts: Earth has [[N_E = 1.79 × 10⁵¹|unknown]] protons and the Moon [[N_M = 2.19 × 10⁴⁹|unknown]].",
+   "math": "N = \\frac{M}{2\\,\\given{m_p}} \\;\\Rightarrow\\; \\unknown{N_E} = \\frac{5.972\\times10^{24}}{2(1.673\\times10^{-27})} = 1.79\\times10^{51}, \\quad \\unknown{N_M} = 2.19\\times10^{49}",
+   "whatIf": [
+    {
+     "change": "If all of each body's mass were protons (like a ball of hydrogen)",
+     "effect": "Earth would hold twice as many, 3.57 × 10⁵¹, and every charge in the following steps would double."
+    },
+    {
+     "change": "If we forgot the factor ½",
+     "effect": "every later force ratio would come out 4 times too large, because the ½ appears once in each body's count and the force multiplies the two counts."
+    },
+    {
+     "change": "For a 70 kg person",
+     "effect": "the same rule gives 2.09 × 10²⁸ protons."
+    }
+   ],
+   "measure": [
+    "Earth's mass: measure g with a pendulum (time 20 swings with a stopwatch; g = 4π²L/T²), know Earth's radius, and take G from a Cavendish torsion balance: M = gR²/G.",
+    "The Moon's mass: track spacecraft orbiting the Moon by radio Doppler (receivers read the frequency shift of their signal, i.e. their speed along the line of sight); the orbit's size and period give M_Moon through Kepler's third law.",
+    "The proton share: a mass spectrometer reads the mass-to-charge ratio of ions from rock samples, giving which isotopes are present; each isotope's protons and neutrons are then known. (The composition of Earth's deep interior is inferred from meteorites and seismic data, not sampled directly.)"
+   ],
+   "note": "Earth's real proton share is a little below one half (iron, with 26 protons in 56 nucleons, is about a third of Earth's mass). MIT uses one half; the answer is good to roughly 10 %.",
+   "whys": [
+    {
+     "claim": "Why is about half of Earth's and the Moon's mass made of protons?",
+     "because": [
+      "Because they are made mostly of oxygen, silicon, magnesium and iron, whose nuclei hold about as many neutrons as protons (oxygen-16: 8 and 8; silicon-28: 14 and 14; iron-56: 26 and 30), and a neutron's mass is almost the same as a proton's (0.14 % more).",
+      "Light and medium nuclei hold about equal numbers because a nucleus with many more of one kind has more energy and converts the spare kind by beta decay (a neutron turning into a proton, or the reverse) until it reaches a stable balance.",
+      "Too many of one kind costs energy largely because protons and neutrons each obey the Pauli exclusion principle separately: no two identical particles share a state, so extra particles of one kind must go into higher-energy states. (The nuclear force between a proton and a neutron also adds to this preference.)",
+      "Identical protons (or identical neutrons) cannot share a state because they are spin-½ particles (fermions), and the spin-statistics theorem says such particles cannot share a state.",
+      "The spin-statistics theorem is proved from the basic requirements of relativistic quantum field theory (energy bounded below, and no influence travelling faster than light); it holds as long as those foundations do."
+     ],
+     "root": {
+      "key": "quantum",
+      "kind": "law",
+      "text": "Quantum mechanics is the fundamental theory of matter at atomic and smaller scales. It is not derived from anything deeper, and its predictions are confirmed to extraordinary precision. What its mathematics means physically (its interpretation), and how to combine it with gravity, are still open questions."
+     }
+    },
+    {
+     "claim": "Why can we ignore the electrons' contribution to the mass?",
+     "because": [
+      "Because the electrons make up only about 0.027 % of the mass, far less than the few-per-cent uncertainty already in the 'half' share.",
+      "They make up so little because there is one electron per proton and each has only 1/1836 of a proton's mass, while protons are about half the mass: ½ × 1/1836 ≈ 0.03 %.",
+      "An electron is about 1836 times lighter than a proton because their masses have different origins: the electron is an elementary particle whose mass comes from its interaction with the Higgs field, while about 99 % of the proton's mass is the energy of the quarks and gluons confined inside it (E = mc²).",
+      "These origins give very different sizes because the strong force confines the quarks so tightly that their energy is about 938 MeV, while the electron's interaction with the Higgs field is weak and gives it only 0.511 MeV.",
+      "Why the electron's Higgs interaction and the strong force have the strengths they have is not predicted by current physics; both are measured (the ratio 1836.15 is measured by comparing how fast the two particles circle in the same magnetic field in Penning traps)."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 304
+  },
+  {
+   "title": "Each body's leftover charge",
+   "say": "Each pair leaves +10⁻¹¹ e, so a body with N pairs carries [[Q = 10⁻¹¹ · e · N|law]]. Earth: [[Q_E = 2.86 × 10²¹ C|unknown]]. Moon: [[Q_M = 3.52 × 10¹⁹ C|unknown]]. Both are [[positive|warn]], so the two bodies repel. Every kilogram of this matter carries the same 4.79 × 10⁻⁴ C.",
+   "math": "\\unknown{Q_E} = 10^{-11}\\,e\\,N_E = 2.86\\times10^{21}\\ \\text{C}, \\qquad \\unknown{Q_M} = 3.52\\times10^{19}\\ \\text{C}",
+   "whatIf": [
+    {
+     "change": "If the change were 10⁻¹⁰ instead of 10⁻¹¹",
+     "effect": "each charge would be 10 times larger: Earth would carry 2.86 × 10²² C."
+    },
+    {
+     "change": "For a 70 kg person in this world",
+     "effect": "the charge would be 3.35 × 10⁻² C, more than ten thousand times the charge on a rubbed balloon (typically less than 10⁻⁶ C)."
+    },
+    {
+     "change": "Compared with today's Earth",
+     "effect": "the fair-weather field (about 100 V/m) implies Earth's surface carries roughly 5 × 10⁵ C today (negative), 6 × 10¹⁵ times less."
+    }
+   ],
+   "measure": [
+    "A Faraday cup (a metal can on an insulating stand) connected to an electrometer: drop a sample in and the meter reads the sample's net charge.",
+    "A coulombmeter reads the net charge of an object touched to its input, down to about a nanocoulomb.",
+    "For a whole planet: an electric field mill reads the field at the ground, and Gauss's law gives the charge: Q ≈ E·R²/k."
+   ],
+   "note": "We assume the charge sits where the matter is, every kilogram equally charged. A real conductor's charge would move to its surface, but that does not change the force from outside a sphere.",
+   "whys": [
+    {
+     "claim": "Why is such a tiny change per pair a huge charge for Earth, 2.86 × 10²¹ C?",
+     "because": [
+      "Because the tiny leftover is multiplied by an enormous count: Earth holds about 1.79 × 10⁵¹ protons, so 10⁻¹¹ e from each adds to 1.79 × 10⁴⁰ e, which is 2.86 × 10²¹ C.",
+      "The count is enormous because each proton is extremely light: half of Earth's mass, 2.99 × 10²⁴ kg, divided by 1.67 × 10⁻²⁷ kg per proton gives 1.79 × 10⁵¹.",
+      "That quotient is huge because a proton is a single subatomic particle while the kilogram is a human-scale unit: one kilogram of matter contains about 6 × 10²⁶ nucleons (protons plus neutrons), and Earth has about 6 × 10²⁴ kilograms.",
+      "A nucleon is that light in kilogram units because almost all of its mass is the energy of the quarks and gluons confined inside it, about 938 MeV = 1.5 × 10⁻¹⁰ J, and by E = mc² a kilogram corresponds to 9 × 10¹⁶ J, so 1.5 × 10⁻¹⁰ J is only 1.67 × 10⁻²⁷ kg.",
+      "How much energy is locked inside a nucleon is set by the strength of the strong force, which is measured, not predicted."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why are both bodies positively charged, so that they repel?",
+     "because": [
+      "Because in every pair the positive charge (+e) is slightly larger in size than the negative one ((1 − 10⁻¹¹)e), so each pair leaves a positive leftover.",
+      "Both bodies end up positive because they are built from the same kind of pairs, so their leftovers have the same sign.",
+      "Two charges of the same sign push each other apart: Coulomb's force is proportional to the product q₁q₂, and a positive product means repulsion.",
+      "The sign rule 'like charges repel, unlike attract' is what every experiment with charged objects finds, and it is built into Maxwell's equations.",
+      "Quantum field theory goes one level deeper: forces carried by a spin-1 particle (the photon) make like charges repel; why nature's force carriers are what they are is not explained."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    }
+   ],
+   "secs": 248
+  },
+  {
+   "title": "The electric push between Earth and the Moon",
+   "say": "[[Coulomb's law|law]] gives the push: k·Q_E·Q_M/d², with d = 384400 km between the centres. Because each body's charge is spread through it as evenly as its mass, it acts as if it were concentrated at the centre. The push is [[F_E = 6.12 × 10³³ N|unknown]], away from each other.",
+   "math": "\\law{F_E = \\frac{k\\,Q_E Q_M}{d^2}} = \\frac{(8.988\\times10^{9})(2.86\\times10^{21})(3.52\\times10^{19})}{(3.844\\times10^{8})^2} = \\unknown{6.12\\times10^{33}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If the Moon were twice as far away",
+     "effect": "the push would fall to a quarter, 1.53 × 10³³ N, because of the d² in the bottom."
+    },
+    {
+     "change": "If the change were doubled to 2 × 10⁻¹¹",
+     "effect": "both charges would double and the push would grow 4 times, to 2.45 × 10³⁴ N."
+    },
+    {
+     "change": "If only Earth were charged and the Moon neutral",
+     "effect": "the Coulomb push between net charges would vanish, since it needs charge on both bodies. (Earth's huge field would still polarise the Moon's rock and pull on it, a different effect we do not compute here.)"
+    }
+   ],
+   "measure": [
+    "A Coulomb torsion balance: two small charged spheres, one on a rod hanging from a thin fibre. You read the rod's twist angle; force = (torsion constant × angle) ÷ arm length.",
+    "A digital balance with a charged sphere on the pan and another fixed above it: the reading changes by F/g, so the change in kilograms × 9.8 gives the force in newtons.",
+    "For the bodies themselves: the force would show up in the Moon's motion, tracked by lunar laser ranging (the timer reads round-trip times of light pulses, giving distance to about a centimetre or better)."
+   ],
+   "note": "Treating each body as a point at its centre is exact for spherically layered bodies (shell theorem); Earth's slight flattening changes the force by far less than the 10 % model uncertainty.",
+   "whys": [
+    {
+     "claim": "Why can we treat Earth and the Moon as point charges at their centres?",
+     "because": [
+      "Because each body's charge is spread through it in proportion to its mass (every kilogram carries the same leftover charge), and both bodies are very nearly spherically layered, so their charge is spherically symmetric too.",
+      "A spherically symmetric charge acts, everywhere outside it, exactly like the same charge concentrated at its centre (the shell theorem).",
+      "The shell theorem holds because of Gauss's law: the total field crossing a sphere drawn around the body depends only on the charge inside, and by symmetry that field points straight out with the same strength all over the sphere, which is just what a point charge at the centre would give.",
+      "Gauss's law holds because field lines begin and end only on charges, so every line from the charge inside crosses the sphere; it is the same statement as the 1/r² law.",
+      "Gauss's law is one of Maxwell's equations, confirmed by experiment (the power 2 in 1/r² is measured to better than 1 part in 10¹⁵)."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    },
+    {
+     "claim": "Why is the push so enormous, 6.12 × 10³³ N?",
+     "because": [
+      "Because both charges are enormous (2.86 × 10²¹ C and 3.52 × 10¹⁹ C) and Coulomb's constant is large, k = 8.99 × 10⁹ N·m²/C², so even divided by the distance squared, 1.48 × 10¹⁷ m², the product is huge.",
+      "k is large because the coulomb is a huge amount of charge by everyday standards: two 1 C charges 1 m apart would push with 8.99 × 10⁹ N, while a rubbed balloon typically carries less than a microcoulomb.",
+      "The coulomb is so big because it was defined for currents (one ampere for one second), and everyday currents move vast numbers of electrons: 1 C is about 6.24 × 10¹⁸ of them.",
+      "Moving that many electrons is easy in a wire because the wire stays neutral: as many electrons flow in as out, so no net charge builds up to push back.",
+      "Stored as a net charge, a coulomb is overwhelming: the field 1 m from it would be 8.99 × 10⁹ V/m, thousands of times what tears air apart into sparks (about 3 × 10⁶ V/m)."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    }
+   ],
+   "secs": 280
+  },
+  {
+   "title": "The gravitational pull between them",
+   "say": "[[Newton's law of gravitation|law]] has the same shape with masses in place of charges: G·M_E·M_M/d². It gives [[F_G = 1.98 × 10²⁰ N|unknown]], an attraction. This is the pull that holds the Moon in orbit today. A check: the Moon's 27.3-day orbit needs an inward force of 1.98 × 10²⁰ N, which matches.",
+   "math": "\\law{F_G = \\frac{G\\,M_E M_M}{d^2}} = \\frac{(6.674\\times10^{-11})(5.972\\times10^{24})(7.342\\times10^{22})}{(3.844\\times10^{8})^2} = \\unknown{1.98\\times10^{20}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If the Moon were twice as far away",
+     "effect": "gravity would also fall to a quarter, 4.95 × 10¹⁹ N: exactly the same factor as the electric push."
+    },
+    {
+     "change": "If the Moon had twice its mass",
+     "effect": "gravity would double to 3.96 × 10²⁰ N, and so would the electric push (twice the mass carries twice the charge)."
+    },
+    {
+     "change": "Compared with the electric push of step 4",
+     "effect": "gravity is 3.1 × 10¹³ times weaker: it is a rounding error."
+    }
+   ],
+   "measure": [
+    "A Cavendish torsion balance gives G: a laser bounced off a mirror on the fibre moves a spot on the wall when big lead balls are brought close; the spot's shift gives the twist, and from it the tiny attraction.",
+    "Lunar laser ranging gives d: a timer reads the round trip of laser pulses to the Moon's reflectors, and d = c × time ÷ 2.",
+    "From the orbit: the Moon's period (27.3 days, from timing its position against the stars) and d give the needed inward force, μ·(2π/T)²·d, a check on G·M_E·M_M/d²; here μ = M_E·M_M/(M_E + M_M) is the Moon's mass reduced by about 1 % to allow for Earth's own wobble about their common centre."
+   ],
+   "note": "The Earth–Moon distance varies between about 363 000 and 406 000 km over each orbit; we use the average. The ratio in the next step does not depend on d at all.",
+   "whys": [
+    {
+     "claim": "Why do we use 384400 km for the distance?",
+     "because": [
+      "Because, by the shell theorem, the gravitational and electric forces between spherical bodies depend on the distance between their centres, and the standard mean Earth–Moon centre distance (the size of the orbit, its semi-major axis) is 384400 km.",
+      "That distance is measured by lunar laser ranging: short laser pulses are bounced off reflectors left on the Moon by Apollo astronauts and Soviet rovers, and the distance is c × (round-trip time) ÷ 2.",
+      "We halve c × time because the light travels there and back, and it travels at the fixed speed c the whole way.",
+      "Light's speed is the same for every observer and in every direction; since 1983 the metre has been defined from it, so c = 299 792 458 m/s exactly.",
+      "That light speed is the same for everyone is a measured fact (Michelson–Morley and many later tests), which Einstein's relativity takes as a starting point."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why is the gravitational force an attraction, which the electric push must fight?",
+     "because": [
+      "Because gravity acts on mass, and every mass ever measured is positive, so Newton's law always gives a pull.",
+      "Every mass is positive in the sense that every body ever weighed is pulled down, and no body that falls up has ever been found.",
+      "Even antimatter falls down: the ALPHA-g experiment at CERN (2023) found antihydrogen falling toward Earth at a rate consistent with ordinary matter, within its roughly 25 % uncertainty.",
+      "So no 'negative' gravitational mass, which could cancel the positive kind as negative charge cancels positive, has ever been found.",
+      "Why mass has only one sign has no accepted deeper explanation within Newton's theory; general relativity builds it in through the positive energy of ordinary matter."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 248
+  },
+  {
+   "title": "Part (a): divide, and almost everything cancels",
+   "say": "Dividing the push by the pull, d² cancels and so do both masses, since each charge is proportional to its body's mass. What remains is [[F_E/F_G = 10⁻²²·ke²/(4G·mₚ²)|law]] = [[3.1 × 10¹³|unknown]]: the repulsion would be about thirty trillion times stronger than gravity. MIT's solution sets up the same formula but prints [[about 1 × 10¹⁴|warn]]; that number matches the formula with the factor 4 left out. Keeping the 4, even rounded constants give 3.1 × 10¹³. Either way the repulsion wins by more than 13 powers of ten, so part (b) is unaffected.",
+   "math": "\\frac{F_E}{F_G} = \\frac{k\\,(10^{-11}e)^2\\,\\frac{M_E}{2m_p}\\frac{M_M}{2m_p}}{G\\,M_E M_M} = \\hl{\\frac{10^{-22}\\,k\\,e^2}{4\\,G\\,m_p^2}} = \\unknown{3.09\\times10^{13}}",
+   "whatIf": [
+    {
+     "change": "If the change were twice as large (2 × 10⁻¹¹)",
+     "effect": "the ratio would grow 4 times, to 1.2 × 10¹⁴, because it goes as the change squared."
+    },
+    {
+     "change": "How small would the change have to be for the two forces to balance?",
+     "effect": "Since the ratio goes as δ², δ would have to be 10⁻¹¹ ÷ √(3.1 × 10¹³) = 1.8 × 10⁻¹⁸."
+    },
+    {
+     "change": "At the experimental limit on any real charge difference (|q_p + q_e| below about 10⁻²¹ e)",
+     "effect": "the ratio would be at most about 3 × 10⁻⁷: far too small to notice in the Moon's orbit."
+    }
+   ],
+   "measure": [
+    "You cannot measure this ratio in our world, because the change is imaginary. What you can measure is each ingredient: e (Millikan), G (Cavendish), mₚ (Penning trap: mass = eB ÷ (2π × circling frequency)), k = 1/(4πε₀) (from the fine-structure constant α, measured to parts in 10¹⁰ via the electron's magnetic moment or atom-recoil experiments: k = αħc/e²).",
+    "A table-top analogue: hang two equal light charged spheres from threads and read the angle between the threads with a protractor; the repulsion that spreads them is easy to see, while their mutual gravity is far too small to detect.",
+    "Compare the two kinds of force with torsion balances: a Coulomb balance reads a clear twist from charged spheres carrying only nanocoulombs, while a Cavendish balance needs kilogram lead balls, a laser spot and a quiet room to read the twist from gravity."
+   ],
+   "note": "The ratio is the same for any two lumps of this matter at any distance. The 'half protons' model makes it uncertain by roughly 10 %, which does not matter for an answer that wins by 13 powers of ten.",
+   "whys": [
+    {
+     "claim": "Why do the masses and the distance cancel out of the ratio?",
+     "because": [
+      "Because both forces contain the same 1/d², and both contain M_E × M_M: gravity directly, and the electric push because each body's charge is a fixed number of coulombs per kilogram times its mass.",
+      "Each charge is a fixed multiple of its mass because charge = 10⁻¹¹ e × (number of protons) and the number of protons is M ÷ (2mₚ) for both bodies, giving 4.79 × 10⁻⁴ C per kilogram.",
+      "The same rule M ÷ (2mₚ) fits both because both bodies are made of nuclei with about as many neutrons as protons (step 2).",
+      "So when we divide one force by the other, d² and M_E M_M sit on both top and bottom, and anything divided by itself is 1.",
+      "Any nonzero quantity divided by itself is 1 because division asks how many times one quantity fits into another, and a quantity fits into itself exactly once."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the ratio depend on the square of the change, (10⁻¹¹)²?",
+     "because": [
+      "Because each body's charge is proportional to the change δ, and the electric force is proportional to the product of the two charges, so it goes as δ × δ = δ².",
+      "The force is proportional to the product of the charges because doubling either charge alone doubles the force.",
+      "Doubling either one doubles the force because one charge sets the strength of the field, and the other sets how strongly it responds to that field (force = charge × field).",
+      "The field is proportional to its source charge because twice the charge is two copies of the same field, which add (superposition).",
+      "Fields add because Maxwell's equations are linear."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    },
+    {
+     "claim": "Why do we say MIT's printed 'about 1 × 10¹⁴' is a slip, when its own formula gives 3.1 × 10¹³?",
+     "because": [
+      "Because evaluating MIT's formula, 10⁻²²ke²/(4Gmₚ²), even with rounded constants (k = 9 × 10⁹, e = 1.6 × 10⁻¹⁹, G = 6.67 × 10⁻¹¹, mₚ = 1.67 × 10⁻²⁷) gives 3.1 × 10¹³, while 1 × 10¹⁴ matches the value without the 4, 1.2 × 10¹⁴.",
+      "The 4 does belong in the formula because each body's proton count carries a factor ½, and the force multiplies the two counts: ½ × ½ = ¼.",
+      "Each count carries a ½ because only about half of each body's mass is protons (step 2); MIT writes this factor itself, N ≈ (M/mₚ)/2.",
+      "The force multiplies the two counts because Coulomb's force is proportional to the product of the two charges, and each body's charge is proportional to its count.",
+      "The force is proportional to the product of the charges because doubling either charge doubles the force: twice the charge is two copies of the same field, and fields add."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    }
+   ],
+   "secs": 364
+  },
+  {
+   "title": "Part (b): could the Moon stay in orbit?",
+   "say": "No. An orbit needs a net pull [[toward Earth|law]] to keep bending the Moon's path. Here the net force, [[6.12 × 10³³ N|unknown]], points [[away|warn]]. The gap between the bodies would start to grow at [[8.43 × 10¹⁰ m/s²|unknown]], about 3 × 10¹³ times the acceleration gravity gives the Moon today. The Earth–Moon system would [[fly apart|unknown]].",
+   "math": "F_\\text{net} = F_E - F_G = 6.12\\times10^{33}\\ \\text{N (outward)}, \\quad \\unknown{a_\\text{gap}} = F_\\text{net}\\Bigl(\\frac{1}{M_M}+\\frac{1}{M_E}\\Bigr) = 8.43\\times10^{10}\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If the Moon were moving much faster in its orbit",
+     "effect": "it would still fly off: at any speed (today 1020 m/s) an orbit needs an inward net force, and here there is none."
+    },
+    {
+     "change": "If the Moon were twice as far away",
+     "effect": "the net outward force would drop to a quarter, 1.53 × 10³³ N, but it would still point outward: distance cannot rescue the orbit."
+    },
+    {
+     "change": "How long could Newton's laws describe the escape?",
+     "effect": "At 8.4 × 10¹⁰ m/s² the gap would grow at a tenth of the speed of light after only 4 × 10⁻⁴ s; the stored electric energy, 2 × 10⁴² J, is 4 × 10² times the Moon's rest energy Mc². Relativity would be needed for the details; the conclusion, no orbit, does not change."
+    }
+   ],
+   "measure": [
+    "Lunar laser ranging would show the distance growing instead of staying near 384 400 km: the timer reads ever-longer round-trip times.",
+    "Radio tracking of the Moon's motion: the Doppler shift of a signal reflected from it gives its speed along the line of sight, which would grow without limit.",
+    "A telescope camera reads the Moon's angular diameter; distance = Moon's diameter ÷ angle (in radians), so a steadily shrinking image would show the Moon receding."
+   ],
+   "note": "We used the forces at today's distance; as the gap grows both forces shrink as 1/d², but the outward one always stays 3 × 10¹³ times bigger.",
+   "whys": [
+    {
+     "claim": "Why can't the Moon stay in orbit?",
+     "because": [
+      "Because an orbit needs a net force on the Moon pointing toward Earth, to keep bending its path around Earth, and here the net force points away.",
+      "A curved path around Earth needs an inward net force because, with no net force, the Moon would keep its velocity and move in a straight line (Newton's first law); bending toward Earth is an acceleration toward Earth.",
+      "An acceleration toward Earth needs a net force toward Earth because acceleration = net force ÷ mass, and points the same way as the net force.",
+      "Here the net force points away because the outward electric push is 3.1 × 10¹³ times the inward gravitational pull, so their sum, 6.12 × 10³³ N, points outward.",
+      "The push is that much larger because each body carries 4.79 × 10⁻⁴ C per kilogram, about 5.6 × 10⁶ times the 8.6 × 10⁻¹¹ C/kg at which electric repulsion would just balance gravity, and the force ratio is the square of that factor.",
+      "Charge per kilogram compares this way because Coulomb's force is k·q₁q₂/d² and Newton's is G·m₁m₂/d²: they have the same form, so their ratio is k(q₁/m₁)(q₂/m₂)/G, which equals 1 when each body carries √(G/k) coulombs per kilogram."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why does the gap between them start to grow at 8.43 × 10¹⁰ m/s²?",
+     "because": [
+      "Because the outward net force pushes the Moon away from Earth and, equally hard, pushes Earth away from the Moon, and the gap grows at the sum of their two accelerations.",
+      "The gap grows at the sum because the two move in opposite directions along the line between them, so each one's motion adds to the separation.",
+      "Earth is pushed equally hard because forces come in equal and opposite pairs (Newton's third law); being 81.3 times heavier, it gets 81.3 times less acceleration.",
+      "Each acceleration is force ÷ mass, so the Moon gets 8.33 × 10¹⁰ m/s², about 3.1 × 10¹³ times the 2.7 × 10⁻³ m/s² that gravity gives it today.",
+      "Force ÷ mass gives the acceleration because of Newton's second law."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 279
+  },
+  {
+   "title": "Even the Earth alone would come apart",
+   "say": "The same cancellation applies to any two lumps: Earth pushes every kilogram of its own surface rock outward with [[3.1 × 10¹³ times|warn]] its weight. The net outward pull is [[3.0 × 10¹⁴ N per kg|unknown]]. Rock can withstand pulling of only about 1 × 10⁷ Pa, enough to hold a layer just [[1 × 10⁻¹¹ m|unknown]] thick, less than an atom. So neither body could hold together, let alone orbit: MIT's 'not stable' is an understatement.",
+   "math": "\\frac{F_E}{F_G}\\Big|_\\text{surface} = \\frac{k\\,Q_E\\,(Q/M)}{G\\,M_E} = 3.09\\times10^{13}, \\qquad h_\\text{max} = \\frac{\\sigma}{\\rho\\,a} \\approx \\unknown{1\\times10^{-11}\\ \\text{m}}",
+   "whatIf": [
+    {
+     "change": "If the crust were high-strength steel (about 5 × 10⁸ Pa) instead of rock",
+     "effect": "it could hold a layer only 2 × 10⁻¹⁰ m thick: about the size of a single atom."
+    },
+    {
+     "change": "On the Moon's surface",
+     "effect": "its own charge pushes its surface rock outward by the same ratio, 3.1 × 10¹³ times its weight there: an electric push of 5.0 × 10¹³ m/s² outward against 1.6 m/s² of gravity."
+    },
+    {
+     "change": "If the change were small enough to balance gravity (δ ≈ 1.8 × 10⁻¹⁸)",
+     "effect": "in this model every lump of matter would weigh nothing: the electric push would cancel gravity between any two lumps, so nothing would pull matter together into planets."
+    }
+   ],
+   "measure": [
+    "A lab version of the comparison: hang a small charged sphere from a spring scale (or set it on a digital balance) above a charged plate. The scale reads the force needed to hold the sphere still; the change in reading when the plate is charged is the electric force, which you compare with the sphere's weight, the reading with the plate uncharged.",
+    "A tensile-test machine pulls a rock core until it breaks, and its load cell reads the peak force; force ÷ cross-section is the tensile strength σ (roughly 10⁶–10⁷ Pa for rock).",
+    "Today an electric field mill at the ground reads about 100 V/m in fair weather. In the imagined world Gauss's law gives 6.3 × 10¹⁷ V/m at the surface, about 1 × 10⁶ times the field a proton exerts on the electron in a hydrogen atom, so no instrument (or atom) could survive to read it. This field times the charge per kilogram is the outward push per kilogram."
+   ],
+   "note": "The tensile strength 1 × 10⁷ Pa and crust density 2700 kg/m³ are our round values. Stronger materials raise h, but even carbon nanotubes (about 10¹¹ Pa, 1300 kg/m³) could hold only about 3 × 10⁻⁷ m, while Earth's crust is tens of kilometres thick. In such a world, matter would probably capture extra electrons to cancel its charge, if they were available; MIT's problem keeps particle numbers fixed.",
+   "whys": [
+    {
+     "claim": "Why is the outward electric push on surface rock 3.1 × 10¹³ times its weight, the same ratio as for the Moon?",
+     "because": [
+      "Because both forces on a piece of surface rock come from the whole Earth acting as if concentrated at its centre (shell theorem), so the ratio has the same form as for the Moon: k·Q_E·q ÷ (G·M_E·m), with the rock's charge q and mass m in place of the Moon's.",
+      "That ratio equals k(Q_E/M_E)(q/m) ÷ G, so it depends only on the charge per kilogram of Earth and of the rock.",
+      "Earth and the rock have the same charge per kilogram, 4.79 × 10⁻⁴ C/kg, because the charge per kilogram depends only on the change δ and the proton share, not on how big the lump is.",
+      "The charge per kilogram is the same for every lump because it equals the leftover per pair, 10⁻¹¹ e, divided by the mass that comes with each pair, about two nucleon masses (2mₚ).",
+      "Each pair comes with about two nucleon masses because, in our model, every proton is accompanied on average by one neutron of almost the same mass (step 2); real rock deviates from this by only a few per cent."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why couldn't the rock's strength hold the surface on?",
+     "because": [
+      "Because a layer of rock of thickness h is pulled outward with force ρ·h·a per square metre, and the rock beneath can hold it with at most its tensile strength σ; even taking σ ≈ 1 × 10⁷ Pa, the thickest layer it could hold is h = σ ÷ (ρa) ≈ 1 × 10⁻¹¹ m, smaller than an atom.",
+      "The outward force per square metre is ρha because the layer's mass per square metre is density × thickness, and force = mass × acceleration (here the net outward force per kilogram).",
+      "Rock can resist with at most its tensile strength because pulling harder than that breaks the atomic bonds at the tips of the tiny cracks always present in rock, where the stress piles up, so the cracks grow and run through it (this is why rock breaks far below the strength of a flawless crystal).",
+      "Bonds break beyond a certain stretch because each bond is an electric attraction between atoms that grows as they are pulled apart only up to a maximum, then weakens.",
+      "Those bonds are electromagnetic forces between electrons and nuclei, shaped by quantum mechanics."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    }
+   ],
+   "secs": 345
+  }
+ ],
+ "answer": "\\frac{F_E}{F_G}=\\frac{10^{-22}\\,k\\,e^2}{4\\,G\\,m_p^2}\\approx3.1\\times10^{13}\\ \\Rightarrow\\ \\text{no stable orbit}",
+ "official": "MIT's official solution uses the same model (half of each body's mass is protons, so N ≈ M/(2mₚ)) and the same formula, 10⁻²²·ke²/(4G·mₚ²), and concludes the system would be unstable, as we do. Its printed value, about 1 × 10¹⁴, does not follow from that formula: it matches the formula with the factor 4 left out (1.2 × 10¹⁴ with rounded constants), while including the 4 the same rounded constants give 3.1 × 10¹³, which agrees with our 3.1 × 10¹³. So the printed number is too large by a factor of about 3 to 4, an arithmetic slip that does not affect part (b). The net-force, acceleration and Earth-surface steps are our additions."
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:25:15.557418+00:00",
+ "updated": "2026-12-17T08:27:03.577224+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -103,6 +103,14 @@
    "title": "Rocket: from height to acceleration",
    "topic": "1D kinematics (derivatives)",
    "course": "8.01",
+   "steps": 8
+  },
+  {
+   "slug": "14-weaker-electron-earth-moon",
+   "number": 14,
+   "title": "If the electron's charge were a little smaller",
+   "topic": "Coulomb's law, neutrality and gravity",
+   "course": "8.02",
    "steps": 8
   }
  ]
