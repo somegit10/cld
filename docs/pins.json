@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:25:56.867Z",
+ "updated": "2026-12-17T15:44:33.639Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 779,
+  "kept": 800,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -5549,6 +5549,94 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxtuBkf28TzF1Ro5oVXdtkc_UTR7TIw4vZsmeBvntMGcys/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxtuBkf28TzF1Ro5oVXdtkc_UTR7TIw4vZsmeBvntMGcys/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/97/ab/e6/97abe6a4854cefdbace6a8c4da841bd8.jpg",
+   "out": "",
+   "date": "2025-04-16T11:22:43.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxA4AUpw27NMMq4bYd0_UbMH_PnXygv6-43TWJwyJWCtRw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxA4AUpw27NMMq4bYd0_UbMH_PnXygv6-43TWJwyJWCtRw/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/d5/15/98/d51598a31269568cbba41d8f4a7a44c7.jpg",
+   "out": "",
+   "date": "2025-04-16T11:22:30.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwh5G4uOXXxRgyFBk0AXwmcrgEwrX7AsUU7i8J9Sr0giW4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwh5G4uOXXxRgyFBk0AXwmcrgEwrX7AsUU7i8J9Sr0giW4/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/a1/9e/f2/a19ef2a3e0ce7db853b75fbde9ef6d15.jpg",
+   "out": "",
+   "date": "2025-04-16T11:22:25.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyI3cmUp8WX__1c2z9Z9WVYBxTDvxWfqNxSGg0MW5SvpJw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyI3cmUp8WX__1c2z9Z9WVYBxTDvxWfqNxSGg0MW5SvpJw/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/aa/ad/da/aaadda6d01df520f6faec923b78fb8ef.jpg",
+   "out": "",
+   "date": "2025-04-16T11:22:18.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwEIWyfdkUxpDGiIgvUE5BHgjo0Y-ekigsrLslp3rUUd54/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwEIWyfdkUxpDGiIgvUE5BHgjo0Y-ekigsrLslp3rUUd54/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/c3/4b/4f/c34b4f9ec8bc8580e609a43614214d24.jpg",
+   "out": "",
+   "date": "2025-04-16T11:22:13.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyK8g75w8B04UpPR879di16EodP6qEysEmmKIsJahJCK54/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyK8g75w8B04UpPR879di16EodP6qEysEmmKIsJahJCK54/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/a0/89/34/a08934b7388a599d4e373c4f5d8b2f41.jpg",
+   "out": "",
+   "date": "2025-04-16T11:21:59.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxf3CwqbbgxUCNYeYfSlD3y-1b6yOx3xcGfj7EATiSOCxk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxf3CwqbbgxUCNYeYfSlD3y-1b6yOx3xcGfj7EATiSOCxk/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/74/fe/1c/74fe1c3e551ce7ef79d909def5b67ef9.jpg",
+   "out": "",
+   "date": "2025-04-16T11:21:53.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxblhVJHHjIdjV_DyDWt_8pz40LEZhlluls_3Naqo01Kpo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxblhVJHHjIdjV_DyDWt_8pz40LEZhlluls_3Naqo01Kpo/",
+   "title": "Arched openings frame village library in India by PK_Inception",
+   "text": "Arched openings frame village library in India by PK_Inception",
+   "img": "https://i.pinimg.com/736x/9d/b5/5a/9db55a397ace30839786e0c0f2460239.jpg",
+   "out": "",
+   "date": "2025-04-16T11:21:46.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwFZ9zGzbIHYAyYngNYUWvfMwB5yIvuT6pCRGaG1Uynoco/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwFZ9zGzbIHYAyYngNYUWvfMwB5yIvuT6pCRGaG1Uynoco/",
    "title": "Arched openings frame village library in India by PK_Inception",
@@ -5791,6 +5879,28 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzhglndOn-2e2kBWtyFEGsFhZd_0xWDt_OS4W_MqjizygQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzhglndOn-2e2kBWtyFEGsFhZd_0xWDt_OS4W_MqjizygQ/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/7c/27/6e/7c276e7050fb06ffcf85ca754e9e3d38.jpg",
+   "out": "",
+   "date": "2025-02-08T03:50:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwGnlXOz1qUexQUFfzl6MYvBqAkaj5p3QuWFvgDFScZRRM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwGnlXOz1qUexQUFfzl6MYvBqAkaj5p3QuWFvgDFScZRRM/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/ca/26/d5/ca26d56cbbea0496c4fe2f291173d46b.jpg",
+   "out": "",
+   "date": "2025-02-08T03:04:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzJH8SuYte0miTvPJkeBxIJBXeIfoOAnJpbKCdvlLoz8wQ/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzJH8SuYte0miTvPJkeBxIJBXeIfoOAnJpbKCdvlLoz8wQ/",
    "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
@@ -5813,6 +5923,28 @@
    "cat": "Libraries"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyYphI2rSiLoNv2VyQT19GIZEXAuIh5CBILcdbYAJ6BHfw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyYphI2rSiLoNv2VyQT19GIZEXAuIh5CBILcdbYAJ6BHfw/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/87/69/b7/8769b76251b8a3dbca39c00c84e21681.jpg",
+   "out": "",
+   "date": "2025-02-08T00:46:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxsWUNniOpQqK8iIiOT-d4uxEc-pEBC4nc5T3lhhx6m5F4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxsWUNniOpQqK8iIiOT-d4uxEc-pEBC4nc5T3lhhx6m5F4/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/d6/c3/54/d6c3547f9bcf9ae7c183bc9e63cf0fff.jpg",
+   "out": "",
+   "date": "2025-02-08T00:00:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx08-c_EinslSow4U-YQQX1tsJemLhcvvBj0394NR6w0G0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx08-c_EinslSow4U-YQQX1tsJemLhcvvBj0394NR6w0G0/",
    "title": "The modular, circular bookshelves create semi-private zones.",
@@ -5820,6 +5952,28 @@
    "img": "https://i.pinimg.com/736x/48/8d/42/488d42386cfe1fdb719a3c1e37c7a8b2.jpg",
    "out": "",
    "date": "2025-02-07T23:00:04.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzezxbz03PQs1Xk3Be_8jRCT7Cz5cWkY8g6-FZUsTDb54A/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzezxbz03PQs1Xk3Be_8jRCT7Cz5cWkY8g6-FZUsTDb54A/",
+   "title": "A temple hut with a cone-shaped roof rises above the bookshelves.",
+   "text": "A temple hut with a cone-shaped roof rises above the bookshelves.",
+   "img": "https://i.pinimg.com/736x/5e/fe/8d/5efe8d2520eae3e9d74a3b3680cc71d3.jpg",
+   "out": "",
+   "date": "2025-02-07T22:00:04.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwU_UljLTCCPsOY85e0tm-kx4P0hK2dQeXBE5BZdSplio8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwU_UljLTCCPsOY85e0tm-kx4P0hK2dQeXBE5BZdSplio8/",
+   "title": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "text": "Studio Vapore has reimagined an elementary school library in Beijing.",
+   "img": "https://i.pinimg.com/736x/25/a9/0a/25a90a2354f11692c6841b2241e03557.jpg",
+   "out": "",
+   "date": "2025-02-07T21:00:01.000Z",
    "board": "dezeen/libraries",
    "cat": "Libraries"
   },
@@ -6066,6 +6220,50 @@
    "cat": "Pools"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyM11zr2Lz-UT6H2gi0essai4_kpVAjimkN75arDEQcqRs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyM11zr2Lz-UT6H2gi0essai4_kpVAjimkN75arDEQcqRs/",
+   "title": "The tops and sides of the shelves are coloured in five bold hues.",
+   "text": "The tops and sides of the shelves are coloured in five bold hues.",
+   "img": "https://i.pinimg.com/736x/1a/d2/5e/1ad25eb73f914fa4b009406f6f474f69.jpg",
+   "out": "",
+   "date": "2024-10-22T17:24:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwL5hXeqPGGuJME7l6YtAK-qJ75U8mpX1SUh3wPJwabnZE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwL5hXeqPGGuJME7l6YtAK-qJ75U8mpX1SUh3wPJwabnZE/",
+   "title": "The shelves sit away from the building's glass walls so that visitors can circulate around the perimeter.",
+   "text": "The shelves sit away from the building&#39;s glass walls so that visitors can circulate around the perimeter.",
+   "img": "https://i.pinimg.com/736x/61/9b/e3/619be38e621adc7060ee408fd72b932c.jpg",
+   "out": "",
+   "date": "2024-10-22T16:38:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxVR0ItGrFREiVOwY6VTMddW0c6ZHO_D7ZBiUb29ocIwZU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxVR0ItGrFREiVOwY6VTMddW0c6ZHO_D7ZBiUb29ocIwZU/",
+   "title": "The shelves are fabricated from plywood elements and joined to resemble traditional Korean architectural details.",
+   "text": "The shelves are fabricated from plywood elements and joined to resemble traditional Korean architectural details.",
+   "img": "https://i.pinimg.com/736x/d1/6f/11/d16f1149c321bb49d2870df06a9858a7.jpg",
+   "out": "",
+   "date": "2024-10-22T15:52:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz_1yLhFvdLbpuXpHZ4HtHeTcLrx5BSDMwWSZnvc0Nq3Dc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz_1yLhFvdLbpuXpHZ4HtHeTcLrx5BSDMwWSZnvc0Nq3Dc/",
+   "title": "The library is arranged to from a central courtyard formed by bookshelves.",
+   "text": "The library is arranged to from a central courtyard formed by bookshelves.",
+   "img": "https://i.pinimg.com/736x/c8/89/7e/c8897eee19eadca5360a41520f63ff4c.jpg",
+   "out": "",
+   "date": "2024-10-22T15:06:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxfC-MS-ImiDi3CW9M0DiF2gv4r7fpenQ8APuv-8oXg1xo/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxfC-MS-ImiDi3CW9M0DiF2gv4r7fpenQ8APuv-8oXg1xo/",
    "title": "The concrete structure is an example of post-war Slovenian architecture.",
@@ -6097,6 +6295,39 @@
    "date": "2024-10-22T02:04:00.000Z",
    "board": "dezeen/brutalism",
    "cat": "Brutalism"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy08rCY7-FEXg8ebwyVgmcePTjFtNvWH3JYc7CDBaQducE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy08rCY7-FEXg8ebwyVgmcePTjFtNvWH3JYc7CDBaQducE/",
+   "title": "The ombre effect is a nod to sunsets of the area.",
+   "text": "The ombre effect is a nod to sunsets of the area.",
+   "img": "https://i.pinimg.com/736x/70/b2/d6/70b2d6f539d741ce750f467649341dd5.jpg",
+   "out": "",
+   "date": "2024-10-17T14:20:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShykORHgRfMFvaZdaw0-reD8wD9qnh0SoCHU1YbhBnTfNlk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShykORHgRfMFvaZdaw0-reD8wD9qnh0SoCHU1YbhBnTfNlk/",
+   "title": "The facade features a mural by artist José Parlá.",
+   "text": "The facade features a mural by artist José Parlá.",
+   "img": "https://i.pinimg.com/736x/f9/e3/b5/f9e3b5e6e58a3762cec7b3e90094866e.jpg",
+   "out": "",
+   "date": "2024-10-17T13:34:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwQq95wKvIQS7pCIOUmhoiqITjnrDh4rI0ohsPkwEp_PHU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwQq95wKvIQS7pCIOUmhoiqITjnrDh4rI0ohsPkwEp_PHU/",
+   "title": "Snøhetta has unveiled the Far Rockaway Library in Queens.",
+   "text": "Snøhetta has unveiled the Far Rockaway Library in Queens.",
+   "img": "https://i.pinimg.com/736x/f9/7f/42/f97f423a6a0c7c0ec28abfc7177629f6.jpg",
+   "out": "",
+   "date": "2024-10-17T12:48:00.000Z",
+   "board": "dezeen/libraries",
+   "cat": "Libraries"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyGSZaf9vps4dTh68uOBZzuUoaKDw8XGRPv3ZrAeK1_OiM/",
