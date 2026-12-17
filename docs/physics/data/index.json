@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:26:40.796577+00:00",
+ "updated": "2026-12-17T21:24:46.963485+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -207,6 +207,14 @@
    "title": "Steering an electron between charged plates",
    "topic": "Charged particles in a uniform field: projectile-like motion",
    "course": "8.02",
+   "steps": 8
+  },
+  {
+   "slug": "27-rlc-discharge",
+   "number": 27,
+   "title": "When does a discharging RLC circuit ring?",
+   "topic": "Damped oscillations in an RLC circuit",
+   "course": "8.03",
    "steps": 8
   }
  ]
