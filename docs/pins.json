@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:53:01.310Z",
+ "updated": "2026-12-17T20:27:20.241Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 895,
+  "kept": 934,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -3690,6 +3690,17 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyL4SfdacsyKqzdrQg56T1VdCA9WFQVad1mcLRkAxPQ3iI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyL4SfdacsyKqzdrQg56T1VdCA9WFQVad1mcLRkAxPQ3iI/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/38/05/7b/38057bc2141ebe03db066e7afe28c09f.jpg",
+   "out": "",
+   "date": "2026-05-27T14:01:12.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzSwysqRvyIP6zuGXfaLBbt_bx5V9Ky6KaLB-BxT1t3lZA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzSwysqRvyIP6zuGXfaLBbt_bx5V9Ky6KaLB-BxT1t3lZA/",
    "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
@@ -3701,6 +3712,61 @@
    "cat": "Japanese houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxV36a8XotC5M8eQu6isfhJA8bIiUlkg8LesPLQtY-O4Ys/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxV36a8XotC5M8eQu6isfhJA8bIiUlkg8LesPLQtY-O4Ys/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/05/9e/d4/059ed49e0b1b584dd5516c57aac24933.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:59.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzF7i2a3IWUCft3GccQEiKYYYwQkWuUiqYBos5uF61rQaA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzF7i2a3IWUCft3GccQEiKYYYwQkWuUiqYBos5uF61rQaA/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/b7/2d/92/b72d92350a778429ba433c9b4db77f17.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:53.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzGj-_2AS-6xnf6c_uHHbAhCxSQzGKOnFnlibo5ZW5wGfI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzGj-_2AS-6xnf6c_uHHbAhCxSQzGKOnFnlibo5ZW5wGfI/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/a9/c5/ce/a9c5ce80c7e68f25608e5bea41835fef.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:47.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxUprxdP0MtPw6Jy0aBwneMns4TrlsDKMame4hvZULKUSo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxUprxdP0MtPw6Jy0aBwneMns4TrlsDKMame4hvZULKUSo/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/4d/b1/ba/4db1ba04dbfc4073a044a19d5e5b2e39.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:41.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwQUIdi1NtT5Zsj1-TnpTUOfCRPMiVx16-d5KFrnyef7Sw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwQUIdi1NtT5Zsj1-TnpTUOfCRPMiVx16-d5KFrnyef7Sw/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/89/33/ca/8933ca9c4389e8ecd6791c3d29cec8b5.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:33.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwlHHhyhYo6sFmJiujPgJsF5wF6JFXjN-mYhO-2CAJRSj8/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShwlHHhyhYo6sFmJiujPgJsF5wF6JFXjN-mYhO-2CAJRSj8/",
    "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
@@ -3708,6 +3774,83 @@
    "img": "https://i.pinimg.com/736x/06/76/db/0676db87f887140b1f0212405d62f6a0.jpg",
    "out": "",
    "date": "2026-05-27T14:00:25.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwpAEd1neyMKGXEonFxOkOo5PL28L-aGm3XC8t83hs2NVw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwpAEd1neyMKGXEonFxOkOo5PL28L-aGm3XC8t83hs2NVw/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/fd/9a/ff/fd9aff4e64ef4539567ac559386d3ad3.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:15.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwqGJGv5y1tOJPIOmrn8qPqQ9syvBx_VE4TptU9ig9WfPk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwqGJGv5y1tOJPIOmrn8qPqQ9syvBx_VE4TptU9ig9WfPk/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/4e/93/90/4e93904f7c429c6f80656543361f7daa.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:08.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyGNQja8Cg0Vf3if3IMUR39NCLM3UrwlwlzpRCxG_Ca_8E/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyGNQja8Cg0Vf3if3IMUR39NCLM3UrwlwlzpRCxG_Ca_8E/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/fa/2f/a1/fa2fa1b7fa8070d5caa9e0bdd7bf42ac.jpg",
+   "out": "",
+   "date": "2026-05-27T14:00:01.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShySwuPDgaHcrRl0pogBeiiZgd-GCcdygvbhmAm3Yu-vBmw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShySwuPDgaHcrRl0pogBeiiZgd-GCcdygvbhmAm3Yu-vBmw/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/51/28/7b/51287b09c9bf7c2ba6aff8deba051903.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:54.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz4A_tTS2Id22e53VVZqkSvBI3aiXIJdoZ_TC-xyTKJ8M4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz4A_tTS2Id22e53VVZqkSvBI3aiXIJdoZ_TC-xyTKJ8M4/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/ed/fa/d8/edfad85e0737bcee946a5a20a40bade4.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:45.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxQftfaSWT9BZMOd65Ba4YnnwISreCraUDT9cuLDogaon4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxQftfaSWT9BZMOd65Ba4YnnwISreCraUDT9cuLDogaon4/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/84/22/34/84223482cb5fe55c652561a34ee7b0f5.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:39.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzEK08E83OdIj9orY19ZJYEzdiAInJu7el8eRFISS1MG8M/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzEK08E83OdIj9orY19ZJYEzdiAInJu7el8eRFISS1MG8M/",
+   "title": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "text": "Apollo Architects & Associates prioritises privacy for Tokyo home",
+   "img": "https://i.pinimg.com/736x/8b/86/55/8b86551342ab50ffbeb9c21a496db4d0.jpg",
+   "out": "",
+   "date": "2026-05-27T13:59:32.000Z",
    "board": "dezeen/japanese-houses",
    "cat": "Japanese houses"
   },
@@ -3932,6 +4075,28 @@
    "cat": "Space"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzqXrDdxUoW3LEdGesys7IcaM-KQcTjiqR6W07Wq8Yx8as/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzqXrDdxUoW3LEdGesys7IcaM-KQcTjiqR6W07Wq8Yx8as/",
+   "title": "I IN designs Lulla House in Japan to make most of ocean view",
+   "text": "I IN designs Lulla House in Japan to make most of ocean view",
+   "img": "https://i.pinimg.com/736x/3a/40/20/3a4020361e303ab114702a45ba344da2.jpg",
+   "out": "",
+   "date": "2026-03-11T15:18:25.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx9GHdC9EFwkCJTU-7h86CKfRmLOdNS5SlqM6TYuB4W5x4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx9GHdC9EFwkCJTU-7h86CKfRmLOdNS5SlqM6TYuB4W5x4/",
+   "title": "I IN designs Lulla House in Japan to make most of ocean view",
+   "text": "I IN designs Lulla House in Japan to make most of ocean view",
+   "img": "https://i.pinimg.com/736x/0c/17/01/0c1701f0bacee1e0de64350d4c76aa27.jpg",
+   "out": "",
+   "date": "2026-03-11T15:18:20.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxaXiBM2gdQeDNz6nGPfKHM-hNRJSPv9hm5VfMB18Z7IJk/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxaXiBM2gdQeDNz6nGPfKHM-hNRJSPv9hm5VfMB18Z7IJk/",
    "title": "I IN designs Lulla House in Japan to make most of ocean view",
@@ -3950,6 +4115,17 @@
    "img": "https://i.pinimg.com/736x/94/66/10/946610c9ae4869fd427cdcd96754c641.jpg",
    "out": "",
    "date": "2026-03-11T15:18:05.000Z",
+   "board": "dezeen/japanese-houses",
+   "cat": "Japanese houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy1CLZ4SjFcb_v6s4gSq66kOVJ9h9gZNvBuMkIMrD1SU-I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy1CLZ4SjFcb_v6s4gSq66kOVJ9h9gZNvBuMkIMrD1SU-I/",
+   "title": "I IN designs Lulla House in Japan to make most of ocean view",
+   "text": "I IN designs Lulla House in Japan to make most of ocean view",
+   "img": "https://i.pinimg.com/736x/f6/91/0c/f6910cbe3b57b46ca41a99c50e549b36.jpg",
+   "out": "",
+   "date": "2026-03-11T15:17:59.000Z",
    "board": "dezeen/japanese-houses",
    "cat": "Japanese houses"
   },
@@ -6979,6 +7155,17 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzJAWOKsOujXxW0wG5dA5lIjNPiQYHVF5X8P1S4oCYMTEU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzJAWOKsOujXxW0wG5dA5lIjNPiQYHVF5X8P1S4oCYMTEU/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/19/f4/c6/19f4c6d3e48307d04865abc3d898d465.jpg",
+   "out": "",
+   "date": "2024-11-12T09:12:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
    "title": "Builtin Studio combines and renovates two Upper West Side apartments",
@@ -6986,6 +7173,17 @@
    "img": "https://i.pinimg.com/736x/ab/e6/07/abe60722571270dfbbdf7a197d57d638.jpg",
    "out": "",
    "date": "2024-11-11T12:15:47.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz5geoKhiC51_QBPFc7O-3I5gZfV_e740ePFnFgHLCXArM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz5geoKhiC51_QBPFc7O-3I5gZfV_e740ePFnFgHLCXArM/",
+   "title": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "text": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "img": "https://i.pinimg.com/736x/5f/72/b4/5f72b41a87f8b0dc2348a48b8f9e6b23.jpg",
+   "out": "",
+   "date": "2024-11-11T12:15:27.000Z",
    "board": "dezeen/kitchens",
    "cat": "Kitchens"
   },
@@ -7375,6 +7573,94 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyUCqxTBfH3EVu1vGL564WA3KkCfOCq2m-z0ayH67RFFW4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyUCqxTBfH3EVu1vGL564WA3KkCfOCq2m-z0ayH67RFFW4/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/e5/53/30/e553304bbb07380cb596ce7294f3242a.jpg",
+   "out": "",
+   "date": "2024-08-15T13:41:11.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxbsXhrLH3iQpv42LvpK3jfUG4EE44wPnCa4fycyFl6JKw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxbsXhrLH3iQpv42LvpK3jfUG4EE44wPnCa4fycyFl6JKw/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/05/c9/5a/05c95a681f8a868ced528a75b7d0339a.jpg",
+   "out": "",
+   "date": "2024-08-15T13:41:05.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwh0xAYtVlGtzbMZWY35H_PA0NMwbB8mPrtvHtrxIBQGxE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwh0xAYtVlGtzbMZWY35H_PA0NMwbB8mPrtvHtrxIBQGxE/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/69/97/d5/6997d5be3fa1f735460ee4617e09dd2b.jpg",
+   "out": "",
+   "date": "2024-08-15T13:40:59.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxqI1svurEtChqSPXp8ImfkuY-78GNCr_FxE8WLsQkb0YM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxqI1svurEtChqSPXp8ImfkuY-78GNCr_FxE8WLsQkb0YM/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/79/4b/ee/794beeff71dee84240bb55c9537ddee6.jpg",
+   "out": "",
+   "date": "2024-08-15T11:56:01.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwHDUKIG_mIyNrhzPq47Rqr5QUrDDgl5Dl9QUYp2asFhJI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwHDUKIG_mIyNrhzPq47Rqr5QUrDDgl5Dl9QUYp2asFhJI/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/11/8d/40/118d40167d0b5d999f66d2e5c31cf61d.jpg",
+   "out": "",
+   "date": "2024-08-15T11:55:55.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz6KTv8ahAukdYZoAtXKk-ioBDkdsCBCuCFs_zAWz46UME/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz6KTv8ahAukdYZoAtXKk-ioBDkdsCBCuCFs_zAWz46UME/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/bd/98/6a/bd986aa4de7111548870e0157c8113b5.jpg",
+   "out": "",
+   "date": "2024-08-15T11:55:46.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy4G6ob0h2gqlqbN-Ur5SSm6PAOkGLiJ04hlaIQsxCFHt4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy4G6ob0h2gqlqbN-Ur5SSm6PAOkGLiJ04hlaIQsxCFHt4/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/1b/60/db/1b60db3377589e38195aa56d745cc7a5.jpg",
+   "out": "",
+   "date": "2024-08-15T11:55:31.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzFv6NiHypqDyx7Xg7E21d5DjKNarsnAVeulQIqmvwUfMg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzFv6NiHypqDyx7Xg7E21d5DjKNarsnAVeulQIqmvwUfMg/",
+   "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "text": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
+   "img": "https://i.pinimg.com/736x/bf/e4/40/bfe4408b373c9ab9c27ddd36d593909b.jpg",
+   "out": "",
+   "date": "2024-08-15T11:55:24.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShy5I3tIiCw4_T3CstyYOcfE5Q4Twzod0wDEIBGLlpyu1Ig/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShy5I3tIiCw4_T3CstyYOcfE5Q4Twzod0wDEIBGLlpyu1Ig/",
    "title": "Transspecies Kitchen by Andrés Jaque promotes carbon-free cooking",
@@ -7428,6 +7714,17 @@
    "date": "2024-07-26T20:00:10.000Z",
    "board": "dezeen/staircases",
    "cat": "Staircases"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx0fpIhbEoVTiKEog98jxC_x05ToN5kDEZWMtzFL2Lbxyg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx0fpIhbEoVTiKEog98jxC_x05ToN5kDEZWMtzFL2Lbxyg/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/08/02/56/0802569a2519ef224b3aae048f516967.jpg",
+   "out": "",
+   "date": "2024-07-26T15:52:00.000Z",
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz0lrHKta9ExZZ4fodfmI_1HHC_qoypXgDOj28L5BTrzI0/",
@@ -8552,6 +8849,28 @@
    "cat": "Staircases"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzcLXuJqbdPmTSdx-kZVA3PHmNtvHz84Hkd8IUUJ6vXq68/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzcLXuJqbdPmTSdx-kZVA3PHmNtvHz84Hkd8IUUJ6vXq68/",
+   "title": "Triangular windows feature on the outside.",
+   "text": "Triangular windows feature on the outside.",
+   "img": "https://i.pinimg.com/736x/0f/17/b2/0f17b28a110e927a72db3ac4ab05363a.jpg",
+   "out": "",
+   "date": "2022-05-25T15:47:17.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyFM95k_2uI6NFjVJ9Zo3l0ZorpM5h0E2OxNWiDmxi0wgI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyFM95k_2uI6NFjVJ9Zo3l0ZorpM5h0E2OxNWiDmxi0wgI/",
+   "title": "Architecture studio De Matos Ryan has created a \"treeless treehouse\" named Penfold in the garden of a London home, with a pyramidal timber structure that is accessible only by crawling beneath it.",
+   "text": "Architecture studio De Matos Ryan has created a &quot;treeless treehouse&quot; named Penfold in the garden of a London home, with a pyramidal timber structure that is accessible only by crawling beneath it.",
+   "img": "https://i.pinimg.com/736x/72/73/f1/7273f1bb5ad56f4feeb1432892e9372f.jpg",
+   "out": "",
+   "date": "2022-05-25T15:46:45.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzui18h_Sa-JaCeQN_th7-CGYYa3Z5sxIslptyIf7ihUdU/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzui18h_Sa-JaCeQN_th7-CGYYa3Z5sxIslptyIf7ihUdU/",
    "title": "This guardless cast-concrete staircase spirals between the floors of an austere seaside house in Japan's Hiroshima Prefecture, designed by Kazunori Fujimoto Architect & Associates.",
@@ -8574,6 +8893,72 @@
    "cat": "Staircases"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShydq78qpNGgfd-1ygHiId0WGlHzx2UyupKgdKwq_1zSg3Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShydq78qpNGgfd-1ygHiId0WGlHzx2UyupKgdKwq_1zSg3Q/",
+   "title": "Dark furnishes feature throughout.",
+   "text": "Dark furnishes feature throughout.",
+   "img": "https://i.pinimg.com/736x/3a/31/c5/3a31c56bcfd6a8abf0d113602c35fb2f.jpg",
+   "out": "",
+   "date": "2022-04-06T11:48:03.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyBvDiq-ryKQLAZgg6E9YtEEJIU75S5Ra9SB0mEPiJiHh0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyBvDiq-ryKQLAZgg6E9YtEEJIU75S5Ra9SB0mEPiJiHh0/",
+   "title": "The CLT structure is exposed inside.",
+   "text": "The CLT structure is exposed inside.",
+   "img": "https://i.pinimg.com/736x/ac/c6/cd/acc6cdab6ace70f7766674cb2eedde54.jpg",
+   "out": "",
+   "date": "2022-04-06T11:47:38.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz6JfzFDUfwlkOrvt4rXmEYwFyYFjRhDii6NY-iihVcyMI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz6JfzFDUfwlkOrvt4rXmEYwFyYFjRhDii6NY-iihVcyMI/",
+   "title": "The interior fit-outs are also modular to align with the curved structures.",
+   "text": "The interior fit-outs are also modular to align with the curved structures.",
+   "img": "https://i.pinimg.com/736x/e2/0f/bd/e20fbd93cc392f350e1566c020b1d594.jpg",
+   "out": "",
+   "date": "2022-04-06T11:47:19.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxjYtIJxAMtiGpp_S1R-iEmDq60qxXvJROwVPPnXJ5kHn8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxjYtIJxAMtiGpp_S1R-iEmDq60qxXvJROwVPPnXJ5kHn8/",
+   "title": "The big windows and balconies are intended to evoke cartoon eyes.",
+   "text": "The big windows and balconies are intended to evoke cartoon eyes.",
+   "img": "https://i.pinimg.com/736x/a0/79/8b/a0798b3be142ead945b6c498bf3649ee.jpg",
+   "out": "",
+   "date": "2022-04-06T11:46:46.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyHFgYF0k9ob91T0ZujsHzFIHJsHey33tqbvGxifYgmqZ8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyHFgYF0k9ob91T0ZujsHzFIHJsHey33tqbvGxifYgmqZ8/",
+   "title": "They feature modular tube-like structures.",
+   "text": "They feature modular tube-like structures.",
+   "img": "https://i.pinimg.com/736x/6e/16/39/6e163932e786889647ddb1c956117d6c.jpg",
+   "out": "",
+   "date": "2022-04-06T11:45:38.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxrickNPbAGuAyXLMIUJFAPHa1ISmJ_-prh79u72SXOM5o/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxrickNPbAGuAyXLMIUJFAPHa1ISmJ_-prh79u72SXOM5o/",
+   "title": "Precht has create a series of CLT dwellings in Austria. Photo is by Tom Klocker.",
+   "text": "Precht has create a series of CLT dwellings in Austria. Photo is by Tom Klocker.",
+   "img": "https://i.pinimg.com/736x/93/b1/61/93b1611bc5eaaad6b000855d51823609.jpg",
+   "out": "",
+   "date": "2022-04-06T11:44:17.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw4o3vXB6_iOfULqxCgeys9Y03P-HoXQjfn8afm6d0eyyw/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShw4o3vXB6_iOfULqxCgeys9Y03P-HoXQjfn8afm6d0eyyw/",
    "title": "Melbourne designer Robbie Walker reconfigures two containers with plywood paneling, a hydraulic deck, and steel screens to create a rugged, all-weather escape. #shippingcontainerhome #adaptivereuse #offgridhome #architecture #prefab",
@@ -8583,6 +8968,17 @@
    "date": "2022-02-13T08:02:10.000Z",
    "board": "dwellmagazine/prefab",
    "cat": "Prefab homes"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzYEjrOXab2o8Zb9F44vCMujzN9eCFUeZ8Czx-YNam3aIk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzYEjrOXab2o8Zb9F44vCMujzN9eCFUeZ8Czx-YNam3aIk/",
+   "title": "Designed to resemble \"a treehouse, raised above the landscape\", this Maggie's centre for cancer care by WilkinsonEyre was built within a wooded area in the Churchill Hospital site in Oxford.",
+   "text": "Designed to resemble &quot;a treehouse, raised above the landscape&quot;, this Maggie&#39;s centre for cancer care by WilkinsonEyre was built within a wooded area in the Churchill Hospital site in Oxford.",
+   "img": "https://i.pinimg.com/736x/4f/ae/26/4fae268308aaeddcba99cd1185a497b4.jpg",
+   "out": "",
+   "date": "2021-12-17T12:55:29.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw8ZqtAUyrO5Lr1XXpXeXDhVIrY_vtBW2qwdtE3nJ8yk9I/",
@@ -8605,6 +9001,17 @@
    "date": "2021-11-02T10:55:36.000Z",
    "board": "dezeen/lighting",
    "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwvcKiZwCGCj71lG9yKClJzD1AR55GnolN1Iy3-s6IXJP8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwvcKiZwCGCj71lG9yKClJzD1AR55GnolN1Iy3-s6IXJP8/",
+   "title": "Austrian architecture studio Precht recently completed Bert, a modular treehouse shaped like a tree trunk with large round windows.",
+   "text": "Austrian architecture studio Precht recently completed Bert, a modular treehouse shaped like a tree trunk with large round windows.",
+   "img": "https://i.pinimg.com/736x/75/9f/27/759f27f1fd186114553d5ee0b354afbe.jpg",
+   "out": "",
+   "date": "2021-10-29T10:01:31.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz-tOPmhDCsQCHtkjadIbyXi6_oW7tb7VTGhioAPN1A6m4/",
@@ -8660,6 +9067,28 @@
    "date": "2021-06-10T15:54:45.000Z",
    "board": "dezeen/libraries",
    "cat": "Libraries"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxtrWFKpnBUWW6s9MHIAPUN5nPXRRZuEBBk3Dcg1ffxLMU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxtrWFKpnBUWW6s9MHIAPUN5nPXRRZuEBBk3Dcg1ffxLMU/",
+   "title": "The cabin is made from a combination of English ash, sweet chestnut and larch woods.",
+   "text": "The cabin is made from a combination of English ash, sweet chestnut and larch woods.",
+   "img": "https://i.pinimg.com/736x/cc/2a/c3/cc2ac3a31aeeb6901a15d7c5ee33d4c7.jpg",
+   "out": "",
+   "date": "2021-05-19T15:41:32.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzop3ImTzCSUe1KQokfNUBz_1UEfBTsUTI3XasQQSJdsrs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzop3ImTzCSUe1KQokfNUBz_1UEfBTsUTI3XasQQSJdsrs/",
+   "title": "Designer Sebastian Cox has designed a treehouse in the English countryside that features scorched larch cladding, a shingled roof and a balustrade of chestnut branches.",
+   "text": "Designer Sebastian Cox has designed a treehouse in the English countryside that features scorched larch cladding, a shingled roof and a balustrade of chestnut branches.",
+   "img": "https://i.pinimg.com/736x/65/55/3e/65553ef4fd1bfe40ab43784121ccf4bc.jpg",
+   "out": "",
+   "date": "2021-05-19T15:41:00.000Z",
+   "board": "dezeen/treehouses",
+   "cat": "Treehouses"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShwU8-3uVB3wb7mcCwEZYAKwefBRnkO8iejh6qH72_zCEmc/",
