@@ -116,7 +116,8 @@ Base for short paths: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fal
 ## 8.03 Vibrations and Waves
 ### RES.8-005 problem-solving help videos [official: worked in the video; use the transcript PDF linked on the page]
 - [x] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/ | 4 problems in the transcript (spring, rod pendulum, LC circuit, bird on branch) | done: p1 #12, p2 #15, p3 #18, p4 #21
-- [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/
+- [x] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/ | 1 problem in the transcript (damped pivoted rod) | done: p1 #24
+- [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/problems/ | [official: answers inline under View/Hide Answer] 2 extra problems: p1 damped oscillator read off a graph (needs the figure), p2 RLC circuit discharge (underdamped condition, Q(t), I(t), R for 1/e energy in 10 cycles)
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/driven-harmonic-oscillators-1/
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/coupled-oscillators-without-damping-1/
 - [ ] https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/traveling-waves-without-damping-1/

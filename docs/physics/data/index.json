@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:25:46.446014+00:00",
+ "updated": "2026-12-17T18:32:42.452806+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -184,6 +184,14 @@
    "topic": "Electric field force and constant acceleration",
    "course": "8.02",
    "steps": 7
+  },
+  {
+   "slug": "24-damped-rod-swing",
+   "number": 24,
+   "title": "How fast does a damped swing die away?",
+   "topic": "Damped harmonic oscillator: heavy and light damping, Q",
+   "course": "8.03",
+   "steps": 8
   }
  ]
 }
