@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:24:01.021019+00:00",
+ "updated": "2026-12-17T12:24:40.981496+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -135,6 +135,14 @@
    "title": "Balancing a charge between two others",
    "topic": "Coulomb's law, superposition and stability",
    "course": "8.02",
+   "steps": 8
+  },
+  {
+   "slug": "18-lc-circuit-oscillation",
+   "number": 18,
+   "title": "Charge sloshing in an LC circuit",
+   "topic": "LC circuit as a harmonic oscillator",
+   "course": "8.03",
    "steps": 8
   }
  ]
