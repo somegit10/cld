@@ -1,0 +1,16 @@
+# One Pinterest source per line. Public boards and profiles only.
+#   user/board   -> https://www.pinterest.com/user/board.rss
+#   user         -> https://www.pinterest.com/user/feed.rss (a profile's recent pins)
+# Curated publishers = high signal. Feeds that fail are skipped and logged.
+natgeo
+nasa
+smithsonianmag
+dwellmagazine
+archdigest
+designmilk
+apartmenttherapy
+food52
+bonappetit
+nytcooking
+behance
+metmuseum

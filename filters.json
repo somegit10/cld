@@ -1,0 +1,7 @@
+{
+  "blockWords": ["sale", "% off", "discount", "coupon", "promo code", "buy now", "shop now", "affiliate", "giveaway", "free shipping", "dropship", "click here", "link in bio"],
+  "blockDomains": ["amazon.", "amzn.", "aliexpress.", "temu.", "shein.", "etsy.com/listing", "bit.ly", "linktr.ee"],
+  "requireWords": [],
+  "minDescriptionChars": 0,
+  "maxPins": 600
+}

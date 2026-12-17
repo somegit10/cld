@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driftboard</title>
+<meta name="description" content="A hands-free, auto-scrolling wall of hand-picked Pinterest boards, with ads, shop links and duplicates filtered out.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1116;--card:#171b22;--ink:#eef1f5;--dim:#8a93a3;--acc:#ffb400;--line:#262c36}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button,input,select{font:inherit;color:inherit}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 16px;background:rgba(14,17,22,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:transform .3s}
+body.zen header{transform:translateY(-100%)}
+h1{margin:0 8px 0 0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+h1 b{color:var(--acc)}
+.ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header button,header select,header input[type=search]{height:40px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 12px;cursor:pointer}
+header button:focus-visible,header input:focus-visible,header select:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+#play{background:var(--acc);color:#111;border-color:var(--acc);font-weight:800;min-width:92px}
+#q{width:170px;cursor:text}
+label.sp{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:14px}
+input[type=range]{accent-color:var(--acc);width:110px}
+#meta{margin-left:auto;color:var(--dim);font-size:13px}
+</style>
+<header>
+  <h1>Drift<b>board</b></h1>
+  <div class="ctl">
+    <button id="play" title="Space">❚❚ Pause</button>
+    <label class="sp">Speed <input id="speed" type="range" min="10" max="300" value="60"></label>
+    <select id="cols" aria-label="Columns"><option value="0">Auto columns</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+    <input id="q" type="search" placeholder="Filter (e.g. kitchen)">
+    <button id="cap" aria-pressed="true">Captions</button>
+    <button id="shuf">Shuffle</button>
+    <button id="zen" title="Z">Zen</button>
+  </div>
+  <span id="meta">Loading pins…</span>
+</header>
+
+<style>
+main{padding:16px;max-width:1800px;margin:auto}
+#wall{columns:var(--cols,260px);column-gap:14px}
+.pin{break-inside:avoid;margin:0 0 14px;background:var(--card);border-radius:14px;overflow:hidden;display:block;color:inherit;text-decoration:none;border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.pin:hover,.pin:focus-visible{transform:translateY(-2px);border-color:var(--acc);outline:none}
+.pin img{display:block;width:100%;height:auto;background:#1e232c;min-height:120px}
+.pin p{margin:0;padding:10px 12px 12px;font-size:14px;line-height:1.4;color:var(--dim);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pin p b{color:var(--ink);font-weight:600}
+body.nocap .pin p{display:none}
+#empty{display:none;max-width:560px;margin:12vh auto;text-align:center;color:var(--dim)}
+#empty h2{color:var(--ink);font-size:32px;line-height:1.1;margin:0 0 10px}
+#empty code{color:var(--acc)}
+#hint{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--dim);opacity:.85}
+</style>
+<main>
+  <div id="wall"></div>
+  <div id="empty"><h2>No pins yet</h2><p>Add boards to <code>feeds.txt</code> and run the <b>Refresh pins</b> workflow. The wall fills itself and refreshes every few hours.</p></div>
+</main>
+<div id="hint">Space pause · ↑↓ speed · Z zen · hover to hold</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const wall = $('wall'), meta = $('meta');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k, d) { try { const v = localStorage.getItem('db:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+                set(k, v) { try { localStorage.setItem('db:' + k, JSON.stringify(v)); } catch {} } };
+
+let all = [], list = [], cursor = 0, playing = true, hover = false, acc = 0, last = 0;
+const speed = $('speed'), cols = $('cols'), q = $('q');
+speed.value = store.get('speed', 60); cols.value = store.get('cols', '0');
+document.body.classList.toggle('nocap', !store.get('cap', true));
+$('cap').setAttribute('aria-pressed', store.get('cap', true));
+
+function applyCols() { wall.style.setProperty('--cols', cols.value === '0' ? '260px' : cols.value); }
+applyCols();
+
+function card(p) {
+  const href = p.link || p.out || '#';
+  const txt = p.text && p.text !== p.title ? p.text : '';
+  return `<a class="pin" href="${esc(href)}" target="_blank" rel="noopener noreferrer">
+    <img src="${esc(p.img)}" alt="${esc(p.title || txt).slice(0,120)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pin').remove()">
+    ${p.title || txt ? `<p>${p.title ? `<b>${esc(p.title)}</b> ` : ''}${esc(txt)}</p>` : ''}</a>`;
+}
+
+// Append the next batch; loops through the list forever so the wall never ends.
+function more(n = 30) {
+  if (!list.length) return;
+  let html = '';
+  for (let i = 0; i < n; i++) { html += card(list[cursor % list.length]); cursor++; }
+  wall.insertAdjacentHTML('beforeend', html);
+  // Trim far-above cards so memory stays flat during long sessions.
+  const kids = wall.children;
+  if (kids.length > 400) {
+    const before = document.documentElement.scrollHeight;
+    for (let i = 0; i < 120; i++) kids[0].remove();
+    window.scrollBy(0, document.documentElement.scrollHeight - before);
+  }
+}
+
+function rebuild() {
+  const term = q.value.trim().toLowerCase();
+  list = term ? all.filter(p => (p.title + ' ' + p.text + ' ' + p.board).toLowerCase().includes(term)) : all.slice();
+  wall.innerHTML = ''; cursor = 0; window.scrollTo(0, 0);
+  more(40);
+  $('empty').style.display = list.length ? 'none' : 'block';
+  meta.textContent = `${list.length} pins${term ? ' match' : ''}`;
+}
+
+function shuffle() { for (let i = all.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [all[i], all[j]] = [all[j], all[i]]; } rebuild(); }
+
+function tick(t) {
+  const dt = last ? Math.min(t - last, 100) : 0; last = t;
+  if (playing && !hover && list.length) {
+    acc += speed.value * dt / 1000;            // px per second
+    const step = acc | 0;
+    if (step) { window.scrollBy(0, step); acc -= step; }
+  }
+  if (window.innerHeight + window.scrollY > document.documentElement.scrollHeight - 1600) more();
+  requestAnimationFrame(tick);
+}
+
+function setPlay(v) { playing = v; $('play').textContent = v ? '❚❚ Pause' : '▶ Play'; }
+
+$('play').onclick = () => setPlay(!playing);
+speed.oninput = () => store.set('speed', +speed.value);
+cols.onchange = () => { store.set('cols', cols.value); applyCols(); };
+let qt; q.oninput = () => { clearTimeout(qt); qt = setTimeout(rebuild, 250); };
+$('cap').onclick = e => { const on = document.body.classList.toggle('nocap') === false; e.target.setAttribute('aria-pressed', on); store.set('cap', on); };
+$('shuf').onclick = shuffle;
+$('zen').onclick = () => document.body.classList.toggle('zen');
+wall.addEventListener('mouseover', e => { hover = !!e.target.closest('.pin'); });
+wall.addEventListener('mouseleave', () => { hover = false; });
+addEventListener('wheel', () => { acc = 0; }, { passive: true });
+addEventListener('keydown', e => {
+  if (e.target === q) return;
+  if (e.code === 'Space') { e.preventDefault(); setPlay(!playing); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); speed.value = Math.min(300, +speed.value + 15); store.set('speed', +speed.value); }
+  else if (e.key === 'ArrowDown') { e.preventDefault(); speed.value = Math.max(10, +speed.value - 15); store.set('speed', +speed.value); }
+  else if (e.key.toLowerCase() === 'z') document.body.classList.toggle('zen');
+});
+document.addEventListener('visibilitychange', () => { last = 0; });
+
+fetch('pins.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  all = (d.pins || []).filter(p => p.img);
+  rebuild();
+  if (d.updated) meta.textContent += ` · updated ${new Date(d.updated).toLocaleString()}`;
+}).catch(() => { $('empty').style.display = 'block'; meta.textContent = 'No pins.json yet'; })
+  .finally(() => requestAnimationFrame(tick));
+}
+</script>
+</body>
+</html>
