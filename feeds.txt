@@ -13,7 +13,6 @@ designmilk
 dezeen
 # Art & photography
 metmuseum
-themuseumofmodernart
 behance
 magnumphotos
 unsplash
@@ -25,5 +24,4 @@ voguemagazine
 highsnobiety
 # Tech, cars & objects
 wired
-popularmechanics
 topgear
