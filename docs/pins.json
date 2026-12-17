@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:49:40.072Z",
+ "updated": "2026-12-17T18:22:24.195Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 825,
+  "kept": 871,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -3745,6 +3745,28 @@
    "cat": "Space"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw_di6DQkEKjG_7_r6V3poMv-llNQgKrleMfowP2QeEnoc/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw_di6DQkEKjG_7_r6V3poMv-llNQgKrleMfowP2QeEnoc/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/a2/58/55/a258555a2226fc1372f293c54f314a87.jpg",
+   "out": "",
+   "date": "2026-04-29T14:57:40.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx2h1Tp3SkfQf7Ysmm4bvyjzdYxiAA0dOLm9WPJ4PQtrHo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx2h1Tp3SkfQf7Ysmm4bvyjzdYxiAA0dOLm9WPJ4PQtrHo/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/f5/b9/28/f5b928de0209eaef7a0f3008bc7e7ea4.jpg",
+   "out": "",
+   "date": "2026-04-29T14:57:34.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyDuGW_xABZ8yq_AlUn2s60SDXgvMWvMcgSt7Y_S73x4Xc/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyDuGW_xABZ8yq_AlUn2s60SDXgvMWvMcgSt7Y_S73x4Xc/",
    "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
@@ -3752,6 +3774,28 @@
    "img": "https://i.pinimg.com/736x/2f/bd/ea/2fbdea515d368e066f09f2657c6e67d9.jpg",
    "out": "",
    "date": "2026-04-29T14:57:25.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwrF7wYk53XTzDETT43hBuFF9b8r9eVYop8Lhki9q_fNGY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwrF7wYk53XTzDETT43hBuFF9b8r9eVYop8Lhki9q_fNGY/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/a1/e3/e4/a1e3e4c9964871ba166e7aacfd12d635.jpg",
+   "out": "",
+   "date": "2026-04-29T14:57:16.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShz427yM94ZbC4OwmvRtFLqx7hMh70UZBdACVl9rbjlWYKM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShz427yM94ZbC4OwmvRtFLqx7hMh70UZBdACVl9rbjlWYKM/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/d7/b3/ac/d7b3ac2e01d722c02e891e66edda6c38.jpg",
+   "out": "",
+   "date": "2026-04-29T14:57:11.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
   },
@@ -3767,6 +3811,17 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwPB2OVaokb2muPx5pbHYkQwW8Pj535bxk7kA24IqL7Zt4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwPB2OVaokb2muPx5pbHYkQwW8Pj535bxk7kA24IqL7Zt4/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/f6/0e/60/f60e601c2533bdb394f616805fd4d3b4.jpg",
+   "out": "",
+   "date": "2026-04-29T14:56:49.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxairmYLehxE0fETG9JYCl8vZO3LdAVNNA9rhxppMvGNI0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxairmYLehxE0fETG9JYCl8vZO3LdAVNNA9rhxppMvGNI0/",
    "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
@@ -3774,6 +3829,17 @@
    "img": "https://i.pinimg.com/736x/dd/18/8b/dd188b540e78e72b19869136148d6da3.jpg",
    "out": "",
    "date": "2026-04-29T14:56:44.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwnMztRexXanRtWKaCMVinovnbl-f7_ApFPbO1AN6mKW14/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwnMztRexXanRtWKaCMVinovnbl-f7_ApFPbO1AN6mKW14/",
+   "title": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "text": "Studio Bucky cloaks Cucu cabin in Ireland with red shingles",
+   "img": "https://i.pinimg.com/736x/2d/02/c3/2d02c3134e9f517eb7834a86c987ec25.jpg",
+   "out": "",
+   "date": "2026-04-29T14:56:39.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
   },
@@ -3807,6 +3873,17 @@
    "img": "https://i.pinimg.com/736x/dc/c6/31/dcc631aa3e14d4d5f6b5e76da5937f29.jpg",
    "out": "",
    "date": "2026-04-22T12:34:02.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxk_X2qbpieSuxN8US5lS_WJVhXWm1lZn2SQuUOw8V-uFk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxk_X2qbpieSuxN8US5lS_WJVhXWm1lZn2SQuUOw8V-uFk/",
+   "title": "IKEA launches inflatable chair at Milan design week",
+   "text": "IKEA launches inflatable chair at Milan design week",
+   "img": "https://i.pinimg.com/736x/56/c3/ff/56c3ff41010902dc2ce1648d7a53eb2d.jpg",
+   "out": "",
+   "date": "2026-04-22T12:33:57.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
   },
@@ -3899,6 +3976,17 @@
    "cat": "Space"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzkgYTnNzR6mM3raW2YHGnic6duMI27X5iFCVBF6N4vl-A/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzkgYTnNzR6mM3raW2YHGnic6duMI27X5iFCVBF6N4vl-A/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/57/b0/8c/57b08ca337a9770a85a226cf70242bea.jpg",
+   "out": "",
+   "date": "2026-03-04T12:21:42.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzAPw_6Rmjlo1gFDco4L-HZjtLOBxddp5JUDYBuNJ5dF_o/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzAPw_6Rmjlo1gFDco4L-HZjtLOBxddp5JUDYBuNJ5dF_o/",
    "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
@@ -3906,6 +3994,94 @@
    "img": "https://i.pinimg.com/736x/8e/44/07/8e440779a26e5869c2a5f0a6f6e54bd8.jpg",
    "out": "",
    "date": "2026-03-04T12:21:24.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwDv1P-VCfgXNw-t_pQ7_RhPP1cUh0vSqddf7huIBEGR1k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwDv1P-VCfgXNw-t_pQ7_RhPP1cUh0vSqddf7huIBEGR1k/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/a9/0b/9b/a90b9bacb50697402e1567e6c2f0aee2.jpg",
+   "out": "",
+   "date": "2026-03-04T12:21:20.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx67dthkYW0Ie6IUyGMVF-VfD-8L9Wq1ta-4f5nLMyY5Jg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx67dthkYW0Ie6IUyGMVF-VfD-8L9Wq1ta-4f5nLMyY5Jg/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/92/3b/7b/923b7bf80531e06bf0506ba9e28dffa4.jpg",
+   "out": "",
+   "date": "2026-03-04T12:21:12.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzKSygZteY1dkc4W9LsbxfeI67LGgFjJL2GUEKtwLTImEw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzKSygZteY1dkc4W9LsbxfeI67LGgFjJL2GUEKtwLTImEw/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/0a/a8/9e/0aa89e93a0516f3bfc04770d8c69576b.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:44.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShykpucSdQeSjhPmnQdW3pjt8au_7XY4QSthQLSdnwqQv7I/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShykpucSdQeSjhPmnQdW3pjt8au_7XY4QSthQLSdnwqQv7I/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/fa/ce/43/face434b318b021446e2f9da4565a92c.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:36.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxwMEKPTkW0jKAhycp46FmAahHqnFXE6f_JGQN6gbOOruU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxwMEKPTkW0jKAhycp46FmAahHqnFXE6f_JGQN6gbOOruU/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/c0/b0/93/c0b093204334911b716a7c141e469d3e.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:30.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxWpVSifxmTgMV3qtWKzStCS6vG-xM6k6Oj0foNCigiAag/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxWpVSifxmTgMV3qtWKzStCS6vG-xM6k6Oj0foNCigiAag/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/56/64/f2/5664f23e504e57a98c4f4bcb709a7d2f.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:25.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyUzadYkYrmn6Jfk2cgi5uq-GE1sDnmeuXFNdlvXs9Anxk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyUzadYkYrmn6Jfk2cgi5uq-GE1sDnmeuXFNdlvXs9Anxk/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/7f/23/00/7f2300984d59f114bff92fad549ef1a1.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:19.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyTVnjEhMHHBAdnkpZWxZmDi-dZI3sVXIhAyE3J8RmGKHA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyTVnjEhMHHBAdnkpZWxZmDi-dZI3sVXIhAyE3J8RmGKHA/",
+   "title": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "text": "Han Seungmin creates chair from the steel fences of Brooklyn",
+   "img": "https://i.pinimg.com/736x/f5/e7/4a/f5e74ac7ed02d5c02674dfb41e07381e.jpg",
+   "out": "",
+   "date": "2026-03-04T12:20:14.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
   },
@@ -4218,6 +4394,17 @@
    "cat": "Birds"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyPPayhqMPGrWy3JEYhRBndF6q2A5iQXsKjVnx4r5IhsUA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyPPayhqMPGrWy3JEYhRBndF6q2A5iQXsKjVnx4r5IhsUA/",
+   "title": "The Ghost in the Shell chairs were shown at SKAC.",
+   "text": "The Ghost in the Shell chairs were shown at SKAC.",
+   "img": "https://i.pinimg.com/736x/45/06/e1/4506e166bfdeb18523299b6b042dcaab.jpg",
+   "out": "",
+   "date": "2026-01-10T13:13:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzIpkaXhhsXcWzNW98q3Dw533qOCk39o8OoaxXo43hZZL0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzIpkaXhhsXcWzNW98q3Dw533qOCk39o8OoaxXo43hZZL0/",
    "title": "The Ghost in the Shell chairs were shown at SKAC.",
@@ -4251,6 +4438,17 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxdEjednXgzPT5PA_hl6VTzgDMKIL9DzwPoj8zpfxdIWAg/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxdEjednXgzPT5PA_hl6VTzgDMKIL9DzwPoj8zpfxdIWAg/",
+   "title": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "text": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "img": "https://i.pinimg.com/736x/69/43/a8/6943a82760f5be985aa5288e3048f598.jpg",
+   "out": "",
+   "date": "2026-01-09T16:25:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzec-pfdhVTNeuXC_2ZSG5PlzuqnUVaF2iDqzMUjpLs-Yw/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzec-pfdhVTNeuXC_2ZSG5PlzuqnUVaF2iDqzMUjpLs-Yw/",
    "title": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
@@ -4258,6 +4456,28 @@
    "img": "https://i.pinimg.com/736x/2d/99/ef/2d99ef23c5ff678abedeb0d33604a60d.jpg",
    "out": "",
    "date": "2026-01-09T15:21:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyCy9a_tq9XQWLXpEgQkSwmEFq-C-iDuO2jgDADuuKk_vY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyCy9a_tq9XQWLXpEgQkSwmEFq-C-iDuO2jgDADuuKk_vY/",
+   "title": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "text": "Kwangho Lee made the chairs from sponge pipes and nylon ropes.",
+   "img": "https://i.pinimg.com/736x/be/f5/12/bef512bfac3813e422b0b6d8769de473.jpg",
+   "out": "",
+   "date": "2026-01-09T14:17:01.000Z",
+   "board": "dezeen/chairs",
+   "cat": "Chairs"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzqji9asyMivJxPrl57YhosWkoCwPUHxXp01A9EerW9bk8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzqji9asyMivJxPrl57YhosWkoCwPUHxXp01A9EerW9bk8/",
+   "title": "The Ghost in the Shell chairs were shown at SKAC.",
+   "text": "The Ghost in the Shell chairs were shown at SKAC.",
+   "img": "https://i.pinimg.com/736x/05/39/06/05390676a0e82845ad838786aee85785.jpg",
+   "out": "",
+   "date": "2026-01-09T13:13:01.000Z",
    "board": "dezeen/chairs",
    "cat": "Chairs"
   },
@@ -4449,6 +4669,39 @@
    "cat": "Prefab homes"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzM-dlZwKIiYPowIZEC4th2VgXoKfYLiwa_bd4xyvm9Y4Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzM-dlZwKIiYPowIZEC4th2VgXoKfYLiwa_bd4xyvm9Y4Q/",
+   "title": "The house was arranged to become a \"focusing device\" for the environment.",
+   "text": "The house was arranged to become a &quot;focusing device&quot; for the environment.",
+   "img": "https://i.pinimg.com/736x/36/76/0c/36760cc383af1af863210532ee78b5ca.jpg",
+   "out": "",
+   "date": "2025-12-24T13:13:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzlpPL5wYDr7l2IbcJLpKIykPGhhmD2uwKVlyzte6RwGgk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzlpPL5wYDr7l2IbcJLpKIykPGhhmD2uwKVlyzte6RwGgk/",
+   "title": "The house was arranged to become a \"focusing device\" for the environment.",
+   "text": "The house was arranged to become a &quot;focusing device&quot; for the environment.",
+   "img": "https://i.pinimg.com/736x/66/e8/83/66e8838c36898ce82ced10ea1c9fed08.jpg",
+   "out": "",
+   "date": "2025-12-24T12:09:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzbSmJ86zMSurJziKbmMZymgKJXv3F6BtuYOdHaJhGC26Q/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzbSmJ86zMSurJziKbmMZymgKJXv3F6BtuYOdHaJhGC26Q/",
+   "title": "Cedar was used heavily in the interior and outside.",
+   "text": "Cedar was used heavily in the interior and outside.",
+   "img": "https://i.pinimg.com/736x/35/e8/4f/35e84f1ca0aaa340b128c8e32770474e.jpg",
+   "out": "",
+   "date": "2025-12-24T11:05:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz8NLElLQ4FqjTHd9u1c7CQAIN0hT9DGv9rqYcemxpqdUA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShz8NLElLQ4FqjTHd9u1c7CQAIN0hT9DGv9rqYcemxpqdUA/",
    "title": "Cedar was used heavily in the interior and outside.",
@@ -4456,6 +4709,28 @@
    "img": "https://i.pinimg.com/736x/f3/35/6c/f3356cd505787ef4238b5039384d0007.jpg",
    "out": "",
    "date": "2025-12-23T15:21:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzYgo6NgfDiKaGV4Bo-wVd8tp1OUoJ6v-l1fB-hjaeHoZU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzYgo6NgfDiKaGV4Bo-wVd8tp1OUoJ6v-l1fB-hjaeHoZU/",
+   "title": "Cedar was used heavily in the interior and outside.",
+   "text": "Cedar was used heavily in the interior and outside.",
+   "img": "https://i.pinimg.com/736x/1b/38/dc/1b38dcb9b323e7769a0e4d9754131681.jpg",
+   "out": "",
+   "date": "2025-12-23T14:17:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzVdPqniooom8C9jGfoCsBd_cOvwg83oPqY-NiO-yaDHY4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzVdPqniooom8C9jGfoCsBd_cOvwg83oPqY-NiO-yaDHY4/",
+   "title": "Cedar was used heavily in the interior and outside.",
+   "text": "Cedar was used heavily in the interior and outside.",
+   "img": "https://i.pinimg.com/736x/dc/fa/f6/dcfaf663dd87bf9ea96f67eb6b5600b4.jpg",
+   "out": "",
+   "date": "2025-12-23T13:13:01.000Z",
    "board": "dezeen/cabins",
    "cat": "Cabins"
   },
@@ -4502,6 +4777,94 @@
    "date": "2025-12-23T04:23:31.000Z",
    "board": "natgeo",
    "cat": "Wildlife"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzBfzso7vkFMKnqeFWTMgD4a1uq39V_MWBet6zau8e8obM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzBfzso7vkFMKnqeFWTMgD4a1uq39V_MWBet6zau8e8obM/",
+   "title": "The house was arranged to become a \"focusing device\" for the environment.",
+   "text": "The house was arranged to become a &quot;focusing device&quot; for the environment.",
+   "img": "https://i.pinimg.com/736x/2b/0b/8d/2b0b8d03297119dce9d4d3ba66a1c07c.jpg",
+   "out": "",
+   "date": "2025-12-22T15:21:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy4XcdeOPgTpKfD8sFvkPMZ4ys2fL46IRbi_1__NoR8Fs8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy4XcdeOPgTpKfD8sFvkPMZ4ys2fL46IRbi_1__NoR8Fs8/",
+   "title": "Aspects of the house were elevated above the ground.",
+   "text": "Aspects of the house were elevated above the ground.",
+   "img": "https://i.pinimg.com/736x/9e/0f/8e/9e0f8eba6400c9bb6dfba455dcb9dca6.jpg",
+   "out": "",
+   "date": "2025-12-22T14:17:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzLxWVphEqh6P2U0vuX3lZrCUvIsxMUg8LB6QsAsyXi4Sw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzLxWVphEqh6P2U0vuX3lZrCUvIsxMUg8LB6QsAsyXi4Sw/",
+   "title": "Aspects of the house were elevated above the ground.",
+   "text": "Aspects of the house were elevated above the ground.",
+   "img": "https://i.pinimg.com/736x/8e/87/b4/8e87b4233061481525e8372bb6d33f8e.jpg",
+   "out": "",
+   "date": "2025-12-22T13:13:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwHH5k_SDC7lcJ9vovnN5dTgOodU5K_9pra7SDfbv4xpMQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwHH5k_SDC7lcJ9vovnN5dTgOodU5K_9pra7SDfbv4xpMQ/",
+   "title": "Omer Arbel Office has designed a home near the water on a British Columbia island.",
+   "text": "Omer Arbel Office has designed a home near the water on a British Columbia island.",
+   "img": "https://i.pinimg.com/736x/83/52/99/835299cd0e40fc9aa0e2f4511adf1a42.jpg",
+   "out": "",
+   "date": "2025-12-22T12:09:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw5oKlvMp68rT7vewFtqTFWiZ6YSyTIaa6_jIf6sYOEeKY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw5oKlvMp68rT7vewFtqTFWiZ6YSyTIaa6_jIf6sYOEeKY/",
+   "title": "Omer Arbel Office has designed a home near the water on a British Columbia island.",
+   "text": "Omer Arbel Office has designed a home near the water on a British Columbia island.",
+   "img": "https://i.pinimg.com/736x/45/35/37/453537da42fc62250b9217331c11acc5.jpg",
+   "out": "",
+   "date": "2025-12-22T11:05:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxFR7NBQhd-EF7G5QSbUEh1olOAnys8ky7GU2fUQd8DyWw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxFR7NBQhd-EF7G5QSbUEh1olOAnys8ky7GU2fUQd8DyWw/",
+   "title": "The sandblasted cedar ends \"evoke stacked lumber\".",
+   "text": "The sandblasted cedar ends &quot;evoke stacked lumber&quot;.",
+   "img": "https://i.pinimg.com/736x/81/98/99/81989926ef74ca35a606d82b3e820f45.jpg",
+   "out": "",
+   "date": "2025-12-21T15:21:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwbfjSwkGDi9PbjaPyVP4aonGvBEzsAJaGtHT7Gj9aRioE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwbfjSwkGDi9PbjaPyVP4aonGvBEzsAJaGtHT7Gj9aRioE/",
+   "title": "It was built to \"expand and contract\" with changing social structures.",
+   "text": "It was built to &quot;expand and contract&quot; with changing social structures.",
+   "img": "https://i.pinimg.com/736x/74/75/34/747534dac0d834fd9e74153fd7421b13.jpg",
+   "out": "",
+   "date": "2025-12-21T14:17:00.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw5jIXrXPJNDLvuNmfgzjJHcUGKBOEKT5Jjx1kjwKZWf5U/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw5jIXrXPJNDLvuNmfgzjJHcUGKBOEKT5Jjx1kjwKZWf5U/",
+   "title": "The house was arranged to become a \"focusing device\" for the environment.",
+   "text": "The house was arranged to become a &quot;focusing device&quot; for the environment.",
+   "img": "https://i.pinimg.com/736x/bd/b6/2b/bdb62b60f18ce39a531bf21493d555a7.jpg",
+   "out": "",
+   "date": "2025-12-21T13:13:01.000Z",
+   "board": "dezeen/cabins",
+   "cat": "Cabins"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzIIOnwGHoQ_EyKOSkSgHg7FTnr_pPkNfjYHB99GONYX9U/",
@@ -4911,6 +5274,39 @@
    "cat": "Pools"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzSRBCOSuDLI8__KORbc0LiZwFL-nXntC1VbpV-8UvnRqU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzSRBCOSuDLI8__KORbc0LiZwFL-nXntC1VbpV-8UvnRqU/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/53/8d/a2/538da2a4dde2ec087167ba30b1237fa2.jpg",
+   "out": "",
+   "date": "2025-08-13T16:25:49.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx4GBgaoiJXEDAqbe-YDxx-z6p8skE78J5he7V7Q8CG8HM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx4GBgaoiJXEDAqbe-YDxx-z6p8skE78J5he7V7Q8CG8HM/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/32/5c/a0/325ca0a3055079aeccf696d1f6c42a9f.jpg",
+   "out": "",
+   "date": "2025-08-13T16:25:45.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxBdXtYM5C0ruYWIaszA-qpWBQyx9qOo9E0-GmyuLwSJaU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxBdXtYM5C0ruYWIaszA-qpWBQyx9qOo9E0-GmyuLwSJaU/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/6d/2b/50/6d2b508b367fcde5d2abb4c0ceb1171e.jpg",
+   "out": "",
+   "date": "2025-08-13T16:25:38.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzf0iT-hQgnxiZu0uEbhzTVPdLCKefzgJuJWH_mEhXU9QA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzf0iT-hQgnxiZu0uEbhzTVPdLCKefzgJuJWH_mEhXU9QA/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -4944,6 +5340,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzVfDakQ0ewkvGttGOa32fYKHwzvfmPX1R2uYP8RRvo6K4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzVfDakQ0ewkvGttGOa32fYKHwzvfmPX1R2uYP8RRvo6K4/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/1d/8a/8c/1d8a8c932c3f00eff5bfbae143e9e0dc.jpg",
+   "out": "",
+   "date": "2025-08-13T16:24:28.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxNXUx7zbuEO5hFjDwHZw-zpq3ReMPwka0fSLZlPPAD5yM/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxNXUx7zbuEO5hFjDwHZw-zpq3ReMPwka0fSLZlPPAD5yM/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -4966,6 +5373,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwAgD0TxnXk4poWP3yV06rg7DPnJdKuiXO3LOejJMdSVBI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwAgD0TxnXk4poWP3yV06rg7DPnJdKuiXO3LOejJMdSVBI/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/05/6b/07/056b07a9051e0e1e941c796d947ea928.jpg",
+   "out": "",
+   "date": "2025-08-13T16:24:12.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxlhMawOt9Vib8Eg5wsEmJN2epidu8z9N0M4BZ00CVV-xA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxlhMawOt9Vib8Eg5wsEmJN2epidu8z9N0M4BZ00CVV-xA/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -4973,6 +5391,17 @@
    "img": "https://i.pinimg.com/736x/8d/64/24/8d6424cae9069820536be2d81fca09ce.jpg",
    "out": "",
    "date": "2025-08-13T16:24:06.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy1qLhWMZFjH5fPgPijilGfplPC6BlfiKJTtYKHOvv1_hE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy1qLhWMZFjH5fPgPijilGfplPC6BlfiKJTtYKHOvv1_hE/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/78/39/54/7839545c3c3f2a4af221ab1a3308ac7d.jpg",
+   "out": "",
+   "date": "2025-08-13T16:24:01.000Z",
    "board": "dezeen/concrete-houses",
    "cat": "Concrete houses"
   },
@@ -4999,6 +5428,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwycoc930XfwIAqjTEBKf8cqgtP2onrnMSaIaiO55GgkI4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwycoc930XfwIAqjTEBKf8cqgtP2onrnMSaIaiO55GgkI4/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/2b/e7/2b/2be72b6bc78acf26d1589fb91a12c103.jpg",
+   "out": "",
+   "date": "2025-08-13T16:23:45.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxBD-WFfszQbEcr922t17p7Q8I4dxY4sNOx_YS2OHkzI3I/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxBD-WFfszQbEcr922t17p7Q8I4dxY4sNOx_YS2OHkzI3I/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -5021,6 +5461,17 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwbGX7xvsaChFQhbH6gtHAdAnUgWBW5F1-CTd2h1LP1Im8/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwbGX7xvsaChFQhbH6gtHAdAnUgWBW5F1-CTd2h1LP1Im8/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/de/1b/23/de1b231e0da9f41876e98160d0710a31.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:33.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz2I-oUfBY_ZCoueAAldbB70RGd4r4PQB2SFTRjOIUV4wM/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShz2I-oUfBY_ZCoueAAldbB70RGd4r4PQB2SFTRjOIUV4wM/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -5032,6 +5483,28 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShySGsa2AsC7_0w0daITFPKsoa7v6AYIsR6FKghkeAZV6lo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShySGsa2AsC7_0w0daITFPKsoa7v6AYIsR6FKghkeAZV6lo/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/b2/5e/43/b25e433283617046ac27c37f5913ff1d.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:23.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw8Cs6Yi2fU1qufm-pGiYMDAxOosZ8ejLDB73y2vMulAk0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw8Cs6Yi2fU1qufm-pGiYMDAxOosZ8ejLDB73y2vMulAk0/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/4b/21/b9/4b21b94e723c30bdd35742d36ad7212c.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:18.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx9rqvf1BOdsZ6DqKgsG4EDeiAQftSFk7NlRpLI2ExLg94/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx9rqvf1BOdsZ6DqKgsG4EDeiAQftSFk7NlRpLI2ExLg94/",
    "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
@@ -5039,6 +5512,39 @@
    "img": "https://i.pinimg.com/736x/e7/01/00/e70100acc415f4dbce45b59cc9937b5e.jpg",
    "out": "",
    "date": "2025-08-13T16:22:14.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw2gK2Wef2J1ZkmIJmTonAHaLLbhEPitv2svleb8cprgQo/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw2gK2Wef2J1ZkmIJmTonAHaLLbhEPitv2svleb8cprgQo/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/c6/81/da/c681daa919b2adf40684adb23a2c61bd.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:10.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwaked-OTfzFJZRdS5-C9gbvv9ZLYPRyhC3mzOo6QfE21Y/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwaked-OTfzFJZRdS5-C9gbvv9ZLYPRyhC3mzOo6QfE21Y/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/ea/b0/2d/eab02d98ea97b1dc3244cd4244fd44f6.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:04.000Z",
+   "board": "dezeen/concrete-houses",
+   "cat": "Concrete houses"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxWSsGjkVcn1TIGjmxdNLFu0yq6spFWmcKlqwKBIcD2_8E/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxWSsGjkVcn1TIGjmxdNLFu0yq6spFWmcKlqwKBIcD2_8E/",
+   "title": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "text": "Buchner Bründler Architekten adds colour to housing blocks in Switzerland",
+   "img": "https://i.pinimg.com/736x/19/cf/7f/19cf7fbf0801fd98f42ab129fbc1db09.jpg",
+   "out": "",
+   "date": "2025-08-13T16:22:00.000Z",
    "board": "dezeen/concrete-houses",
    "cat": "Concrete houses"
   },
