@@ -2,14 +2,28 @@
 #   user/board   -> https://www.pinterest.com/user/board.rss
 #   user         -> https://www.pinterest.com/user/feed.rss (a profile's recent pins)
 # Curated publishers = high signal. Feeds that fail are skipped and logged.
+# Nature & science
 natgeo
 nasa
 smithsonianmag
+# Architecture & design
 dwellmagazine
 archdigest
 designmilk
-food52
-bonappetit
-nytcooking
-behance
+dezeen
+# Art & photography
 metmuseum
+themuseumofmodernart
+behance
+magnumphotos
+unsplash
+# Travel
+lonelyplanet
+cntraveler
+# Fashion & style
+voguemagazine
+highsnobiety
+# Tech, cars & objects
+wired
+popularmechanics
+topgear

@@ -69,7 +69,7 @@ for (const src of feeds) {
 }
 
 // Keep older pins too so the wall grows over time; newest first.
-for (const p of old) { const k = p.img.split('/').pop() || p.id; if (!seen.has(k) && !noisy(p)) { seen.add(k); pins.push(p); } }
+for (const p of old) { if (!feeds.includes(p.board)) continue; const k = p.img.split('/').pop() || p.id; if (!seen.has(k) && !noisy(p)) { seen.add(k); pins.push(p); } }
 pins.sort((a, b) => b.date.localeCompare(a.date));
 const final = pins.slice(0, f.maxPins);
 stats.kept = final.length;
