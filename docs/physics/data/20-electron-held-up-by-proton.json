@@ -1,0 +1,569 @@
+{
+ "slug": "20-electron-held-up-by-proton",
+ "number": 20,
+ "title": "Holding up an electron with a proton",
+ "topic": "Coulomb's law versus gravity (force balance)",
+ "course": "8.02",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "8.02X Spring 2005, Problem Set 1, Problem 4 (textbook problem Y&F 21.9)",
+  "url": "https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/640bb7647f2a69ce330278b2ce565a76_802x_05_pset1.pdf",
+  "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A proton is held in place and an electron sits directly beneath it, near Earth's surface. At what separation does the proton's electric attraction on the electron exactly cancel the pull of Earth's gravity on it (its weight)?",
+ "givens": [
+  {
+   "sym": "m_e",
+   "meaning": "electron mass",
+   "value": "9.109 × 10⁻³¹ kg"
+  },
+  {
+   "sym": "e",
+   "meaning": "elementary charge",
+   "value": "1.602 × 10⁻¹⁹ C"
+  },
+  {
+   "sym": "k",
+   "meaning": "Coulomb constant",
+   "value": "8.988 × 10⁹ N·m²/C²"
+  },
+  {
+   "sym": "g",
+   "meaning": "free-fall acceleration (MIT's value)",
+   "value": "9.8 m/s²"
+  },
+  {
+   "sym": "E_air",
+   "meaning": "fair-weather field in the air (step 8)",
+   "value": "100 V/m (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Draw the picture: a proton holds up an electron",
+   "say": "Picture a [[proton|given]] held fixed, with a free [[electron|given]] directly [[below it|given]]. Two forces act on the electron: Earth's gravity pulls it [[down|warn]], and the proton's electric attraction pulls it [[up|law]], toward the proton. We call [[up positive]]. The question: at what distance [[r|unknown]] do the two pulls cancel?",
+   "math": "\\text{on the electron: } \\law{F_\\text{e}}\\ (\\uparrow) \\quad \\text{and} \\quad W = m_e g\\ (\\downarrow), \\qquad +\\ \\text{is up}",
+   "whatIf": [
+    {
+     "change": "If the proton were placed below the electron instead",
+     "effect": "both forces would point down; at the balance distance the electron would accelerate down at g + g = 19.6 m/s², twice free fall."
+    },
+    {
+     "change": "If a fixed electron sat below the free electron instead of a proton above",
+     "effect": "the push would be a repulsion of the same size, so the same distance, 5.08 m, would balance the weight: only the size of the force matters for the balance."
+    },
+    {
+     "change": "If we called down positive",
+     "effect": "every force would change sign (weight +, pull −), but the condition 'they add to zero' would give exactly the same distance."
+    }
+   ],
+   "measure": [
+    "Hang a plumb line: the string shows the local 'down' direction, which is the direction of the weight.",
+    "In an electron deflection tube, connect the two built-in deflection plates to a power supply (a voltmeter across them reads the voltage between them): the glowing beam bends toward the plate at higher voltage, and swapping the leads swaps the bend, showing that electrons are pulled toward positive charge.",
+    "Hang two light foil-covered balls on threads; charge one by touching it with glass rubbed with silk (positive) and the other with PVC rubbed with wool (negative): they swing toward each other, while two balls charged from the same rod swing apart."
+   ],
+   "note": "Our picture: the proton is held fixed by something we do not need to describe; MIT's problem only asks for the distance at which the two forces are equal in size.",
+   "whys": [
+    {
+     "claim": "Why does the proton pull the electron up, toward itself?",
+     "because": [
+      "The electric force on the electron points straight at the proton, and the proton is directly above it, so the force points up.",
+      "It points at the proton, rather than away from it, because the two charges have opposite signs, and opposite charges attract.",
+      "Opposite charges attract because that is what Coulomb's law says: the force is proportional to the product q₁q₂, repulsive when the product is positive and attractive when it is negative, and (−e)(+e) is negative.",
+      "Coulomb's law says this because it was written to sum up experiments: objects charged alike are always seen to repel and objects charged oppositely to attract, and Coulomb's torsion balance measured how the force depends on the charges and the distance.",
+      "In the modern quantum theory of electromagnetism this pattern is tied to the force being carried by the photon, a particle of spin 1: exchanging a spin-1 particle makes like charges repel and unlike charges attract (gravity, carried by spin 2, makes all masses attract). Why nature's electric force works this way is not explained further."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why does the electron's weight point straight down?",
+     "because": [
+      "'Down' is defined as the direction a plumb line hangs, and a plumb line hangs along gravity's pull at that spot.",
+      "Gravity's pull there points almost exactly toward Earth's centre; Earth's spin and its slight flattening tilt the plumb line away from that direction by at most about 0.2°.",
+      "It points (nearly) toward the centre because the Earth is nearly a sphere built of nearly spherical layers, and such a body pulls on outside objects as if all its mass sat at its centre.",
+      "A sphere does that because when you add the pulls of all its parts, the sideways pieces cancel in pairs by symmetry, and what remains equals the pull of one point mass at the centre (Newton's shell theorem).",
+      "That result depends on each piece pulling toward itself with a strength that falls as 1/r², which is Newton's law of gravitation."
+     ],
+     "root": {
+      "key": "newton-gravity",
+      "kind": "law",
+      "text": "Newton's law of gravitation (F = Gm₁m₂/r²) is an experimental law, tested from tens of micrometres to the scale of the solar system; it has not been tested at atomic distances. General relativity refines it for strong gravity, high speeds and very precise measurements, describing gravity as the curving of spacetime by mass and energy; no tested quantum theory of gravity exists yet. Why mass curves spacetime, and why G has the value it has, has no accepted deeper explanation."
+     }
+    },
+    {
+     "claim": "Why may we call 'up' positive?",
+     "because": [
+      "Because any choice of positive direction gives the same physical answer: picking 'up' only decides which forces get a plus sign.",
+      "It gives the same answer because flipping the axis flips the sign of every force component together, so an equation like 'sum of forces = 0' stays true.",
+      "Every component flips together because a component only says how much of an arrow lies along +y; reversing +y reverses each 'how much' while the arrows themselves stay put.",
+      "The arrows stay put because the forces are real pulls on the electron that exist before we draw any axis.",
+      "An axis is a label we add to describe them, not a feature of nature."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 330
+  },
+  {
+   "title": "The electron's weight is unbelievably small",
+   "say": "Weight is mass times g. The electron's mass is [[m_e = 9.11 × 10⁻³¹ kg|given]] and [[g = 9.8 m/s²|given]] (the value MIT uses), so its weight is [[W = 8.93 × 10⁻³⁰ N|unknown]]. For comparison, a 0.5 mm grain of sand weighs about 1.7 × 10⁻⁶ N, roughly 2 × 10²³ times as much.",
+   "math": "\\hl{W = m_e g} = (9.11\\times10^{-31}\\ \\text{kg})(9.8\\ \\text{m/s}^2) = \\unknown{8.93\\times10^{-30}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If the experiment were done on the Moon (g = 1.62 m/s²)",
+     "effect": "the weight would drop to 1.48 × 10⁻³⁰ N, about 6 times less."
+    },
+    {
+     "change": "If we hung a proton instead of an electron",
+     "effect": "its weight would be 1.64 × 10⁻²⁶ N, 1836 times more, because the proton is that many times heavier."
+    },
+    {
+     "change": "If we used g = 9.81 m/s² instead of 9.8",
+     "effect": "the weight would grow by only 0.1%, to 8.94 × 10⁻³⁰ N; g itself varies by about 0.5% over Earth's surface."
+    }
+   ],
+   "measure": [
+    "Measure g with a pendulum: time 20 swings with a stopwatch and divide by 20 to get the period T, measure the length L with a tape, then g = 4π²L/T².",
+    "Hold a phone still and read its raw accelerometer: at rest it reports about 9.8 m/s² (it senses the push of its support, which balances gravity).",
+    "Measure e/m with an e/m tube: a voltmeter reads the accelerating voltage V, an ammeter reads the Helmholtz-coil current I, which sets the field B (computed from I, the number of turns and the coil radius), and a scale behind the glowing circular beam gives its radius R; e/m = 2V/(B²R²). Dividing the known e by it gives m_e."
+   ],
+   "note": "No balance can weigh a single electron; its weight is computed from its measured mass. Nobody has cleanly watched a free electron fall: in 1967 Witteborn and Fairbank timed very slow electrons travelling along a shielded vertical copper tube and found almost no net force on them, which they attributed to electric fields produced by the tube itself; how to interpret that result is still debated.",
+   "whys": [
+    {
+     "claim": "Why is the electron's weight m_e × g?",
+     "because": [
+      "If gravity were the only force, the electron would fall with acceleration g, and Newton's second law then says the force causing that acceleration is m_e × g.",
+      "It would fall with acceleration g because every object near Earth's surface does, whatever its mass.",
+      "Every object does because gravity's pull on a body is proportional to the same mass that resists being accelerated, so in a = F/m the mass cancels.",
+      "That proportionality is the equivalence principle, tested with ordinary matter to better than 1 part in 10¹⁴.",
+      "We apply it to the electron because electrons are part of every tested sample, so the tests include bound electrons; a single free electron's fall has never been cleanly measured, because stray electric fields swamp its weight (step 8)."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why is m_e = 9.11 × 10⁻³¹ kg?",
+     "because": [
+      "It is the measured mass of the electron (CODATA 2018: 9.1093837015 × 10⁻³¹ kg), rounded.",
+      "We must use a measured value because no accepted theory predicts the electron's mass.",
+      "No theory predicts it because in the Standard Model the electron's mass is set by how strongly it couples to the Higgs field, and that coupling strength is an input to the theory, not an output.",
+      "It is an input because the theory's symmetries allow any value for it; nothing in its structure picks one.",
+      "So the number is read off experiments; the most precise one traps a single carbon nucleus with one electron bound to it (the ion ¹²C⁵⁺) in a Penning trap, and comparing two of its measured frequencies, with the help of quantum electrodynamics theory, gives the electron's mass relative to the carbon atom to a few parts in 10¹¹."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 249
+  },
+  {
+   "title": "The electric pull between them: Coulomb's law",
+   "say": "Opposite charges [[+e|given]] and [[−e|given]] at distance r attract with a force [[k e²/r²|law]], with [[k = 8.988 × 10⁹ N·m²/C²|given]] and [[e = 1.602 × 10⁻¹⁹ C|given]]. At 1 m that is [[2.31 × 10⁻²⁸ N]], about 25.8 times the electron's weight. Double the distance and it drops to a quarter.",
+   "math": "\\law{F_\\text{e} = \\dfrac{k e^2}{r^2}}, \\qquad F_\\text{e}(1\\ \\text{m}) = 2.31\\times10^{-28}\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If r were 2 m instead of 1 m",
+     "effect": "the pull would fall to 5.77 × 10⁻²⁹ N, a quarter, still 6.46 times the weight."
+    },
+    {
+     "change": "If r were 10 m",
+     "effect": "the pull would be 2.31 × 10⁻³⁰ N, only 0.26 of the weight: too weak, and the electron would fall."
+    },
+    {
+     "change": "If the upper particle carried charge 2e (an alpha particle)",
+     "effect": "the pull at 1 m would double to 4.61 × 10⁻²⁸ N."
+    }
+   ],
+   "measure": [
+    "No instrument can feel 2.3 × 10⁻²⁸ N, so the law is tested with larger charges: on Coulomb's torsion balance the twist angle × the fibre's torsion constant ÷ the arm length gives the force between two charged spheres, which falls to ¼ when their distance doubles.",
+    "Measure k through ε₀ (k = 1/(4πε₀)): an LCR meter reads the capacitance C of two parallel plates of area A and gap d, and ε₀ = Cd/A (use a gap much smaller than the plates, and subtract the capacitance of the leads).",
+    "e is fixed exactly by the SI definition; historically it was measured with Millikan's oil drops, timing (with a stopwatch through a microscope) drops falling and rising between charged plates."
+   ],
+   "note": "Coulomb's law is for charges at rest; we treat the electron as at rest, held at the balance point.",
+   "whys": [
+    {
+     "claim": "Why does the pull fall off as 1/r²?",
+     "because": [
+      "The pull on the electron is its charge times the proton's electric field at its position, and that field's strength is proportional to how densely the proton's field lines pass through that region.",
+      "The density falls as 1/r² because the same total number of lines crosses every sphere centred on the proton, spread evenly over it, and a sphere's area is 4πr².",
+      "The same total crosses every sphere because Gauss's law ties the flux through any closed surface to the charge inside it alone, and every such sphere encloses just the proton; the lines are spread evenly because a point charge at rest picks out no direction in space.",
+      "Gauss's law is one of Maxwell's equations, which sum up all experiments on electric and magnetic fields.",
+      "The 1/r² shape it implies has been tested directly in the lab: writing the force as 1/r^(2+q), experiments with nested charged shells find |q| below about 10⁻¹⁵."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    },
+    {
+     "claim": "Why may we treat the proton and the electron as points?",
+     "because": [
+      "Every bit of each particle's charge is at almost exactly the same distance from the other particle, so the separate pulls add up to the pull of a single point.",
+      "Almost the same distance because both particles are vastly smaller than metres: the proton's charge radius is about 0.84 × 10⁻¹⁵ m, and the electron shows no measurable size at all.",
+      "The proton is that small because its charge is carried by quarks held together by the strong force, which confines them within about 10⁻¹⁵ m; the electron shows no size because, as far as every experiment can tell, it has no parts.",
+      "We know these sizes from scattering: electrons fired at protons scatter less at large angles than they would from a point charge, which reveals the proton's spread-out charge, while high-energy electron collisions show no such sign of structure down to roughly 10⁻¹⁸ m.",
+      "Why the strong force confines quarks at that particular scale, and whether the electron has structure at still smaller scales, are not derived; they are what measurements show."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why is k = 8.99 × 10⁹ N·m²/C²?",
+     "because": [
+      "k is the force, in newtons, between two charges of one coulomb each held one metre apart, and that force would be about 9 × 10⁹ N.",
+      "It is that huge because a coulomb is a huge amount of charge, about 6.24 × 10¹⁸ elementary charges, and the force grows as the product of the charges.",
+      "The coulomb is that big because it was sized for currents in everyday wires (one ampere is one coulomb per second), not for charges at rest.",
+      "Once the unit's size is fixed (since 2019 by setting e = 1.602176634 × 10⁻¹⁹ C exactly), the only other ingredient in k is nature's own strength of electric forces: k = αħc/e², where α ≈ 1/137 is the fine-structure constant, a pure number that no choice of units can change.",
+      "α is a measured number: no accepted theory explains why it is about 1/137."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 343
+  },
+  {
+   "title": "Balance: the pull must equal the weight",
+   "say": "For the electron to stay still its [[acceleration is zero|law]], so by Newton's second law the [[net force is zero|law]]. With one force up and one down, that means the two have [[equal size|unknown]]. Only forces acting on the electron count.",
+   "math": "\\sum F = \\law{\\dfrac{k e^2}{r^2}} - m_e g = 0 \\;\\Rightarrow\\; \\hl{\\dfrac{k e^2}{r^2} = m_e g}",
+   "whatIf": [
+    {
+     "change": "If the pull were 1% too strong",
+     "effect": "the electron would accelerate up at 0.098 m/s² and move 4.9 cm toward the proton in the first second."
+    },
+    {
+     "change": "If the pull were 1% too weak",
+     "effect": "it would accelerate down at 0.098 m/s² and drift away; step 7 shows the drift then speeds up."
+    },
+    {
+     "change": "If the electron were moving slowly upward when it passed the balance point",
+     "effect": "the net force there would still be zero, so its velocity would not change at that instant; but as it moves the distance changes, so the balance holds only at that one height."
+    }
+   ],
+   "measure": [
+    "Large-scale analogue: rest a small charged ball on a top-pan balance and lower an oppositely charged plate above it; the reading falls as the pull grows and reaches zero when the pull equals the ball's weight.",
+    "In Millikan's apparatus, adjust the plate voltage until a charged oil drop hangs still in the microscope: then qE = mg for that drop (ignoring the tiny buoyancy of the air), the same balance idea.",
+    "Check 'not accelerating' by filming the object at a known frame rate: equal positions in every frame mean zero velocity and zero acceleration."
+   ],
+   "note": "This is the classical picture of a point particle at rest. Quantum mechanics forbids an electron from being exactly still at an exact place: if its position is uncertain by 1 mm, its speed is uncertain by at least ħ/(2m_eΔx) ≈ 5.8 cm/s. Over a few seconds that blurs the picture, so the answer is a statement about forces, not a practical experiment.",
+   "whys": [
+    {
+     "claim": "Why must the two forces be exactly equal in size for the electron to stay put?",
+     "because": [
+      "Only two forces act on the electron, one up and one down, so they add to zero only if they are equal in size.",
+      "They must add to zero because Newton's second law says net force = mass × acceleration, and the electron's acceleration must be zero.",
+      "Its acceleration must be zero because 'staying put' means its velocity stays at zero, and acceleration is the rate of change of velocity: a velocity that never changes has zero rate of change.",
+      "Net force is tied to acceleration, not to velocity, because an object with no net force keeps whatever velocity it has (Newton's first law); force is what changes motion, not what keeps it going.",
+      "That forces change motion in proportion to the force and in inverse proportion to the mass is what experiments find, from air-track gliders to spacecraft."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why do only forces acting ON the electron matter?",
+     "because": [
+      "We want the electron's motion, and Newton's second law gives a body's acceleration from the net force on that same body.",
+      "The law involves only that body's forces because a force is defined by what it does to the body it acts on: it changes that body's momentum.",
+      "The definition gets its content from force laws that say how big each force on a body is; here Coulomb's law gives the pull on the electron and gravity gives its weight, so forces on the proton (its weight, the push of whatever holds it, the electron's pull back on it) never enter the electron's equation.",
+      "Those forces on the proton could affect the electron only by moving the proton, which is held fixed; the pull on the electron depends only on the two charges and their distance, not on the proton's mass or on how it is held.",
+      "Coulomb's law for charges at rest contains only the charges and the distance; nothing in it refers to the mass of either particle."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    }
+   ],
+   "secs": 261
+  },
+  {
+   "title": "Solve for the distance",
+   "say": "Rearranging gives r² = ke²/(m_e g) = [[25.84 m²]], so [[r = 5.08 m|unknown]]. With MIT's rounded constants (k = 9.0 × 10⁹ N·m²/C², e = 1.602 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg) the same formula gives 5.09 m, which MIT reports as 5.1 m. Check: at 5.08 m the pull is 8.93 × 10⁻³⁰ N, equal to the weight.",
+   "math": "\\unknown{r} = \\sqrt{\\dfrac{k e^2}{m_e g}} = \\sqrt{\\dfrac{2.31\\times10^{-28}\\ \\text{N}\\cdot\\text{m}^2}{8.93\\times10^{-30}\\ \\text{N}}} = \\unknown{5.08\\ \\text{m}}",
+   "whatIf": [
+    {
+     "change": "On the Moon (g = 1.62 m/s²)",
+     "effect": "r = 12.5 m: weaker gravity needs a weaker pull, so the proton can be farther away; r grows as 1/√g."
+    },
+    {
+     "change": "If the upper charge were 2e (an alpha particle)",
+     "effect": "r = 7.19 m, √2 times farther, because doubling the pull at every distance is undone by moving √2 times farther away."
+    },
+    {
+     "change": "If roles were swapped (a fixed electron above holding up a proton)",
+     "effect": "the proton is 1836 times heavier, so r = 11.9 cm, smaller by √1836 ≈ 42.9."
+    }
+   ],
+   "measure": [
+    "Get g with a pendulum or phone accelerometer at your location (step 2) and recompute r: for small changes, r falls by half the percentage by which g rises.",
+    "Take e and m_e from the CODATA tables (themselves the outcome of Penning-trap and other precision measurements) rather than from rounded textbook values.",
+    "A tape measure would read the distance between the two particles' holders; in practice no lab can do this with single particles (step 8 says why)."
+   ],
+   "note": "Valid for two point charges at rest in vacuum, in a uniform g, with no other charges or fields nearby. Because r depends on the square root of ke²/(m_e g), doubling g shrinks r only by √2, not by half.",
+   "whys": [
+    {
+     "claim": "Why does r come out as the square root of ke²/(m_e g)?",
+     "because": [
+      "Multiplying both sides of ke²/r² = m_e g by r² and dividing by m_e g leaves r² = ke²/(m_e g); taking the square root gives r.",
+      "Those moves are allowed because doing the same thing to two equal quantities keeps them equal, as long as we never divide by zero (m_e g is not zero).",
+      "Doing the same thing keeps them equal because 'equal' means they are the same number, and the same operation on the same number gives the same result.",
+      "The square root has two answers, ±, because squaring loses the sign: (−5.08)² = (5.08)². We keep the positive one because r is a distance, and a distance is never negative.",
+      "These are rules of arithmetic and algebra, true whatever the physics."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the answer as large as 5.08 m when atoms are only about 10⁻¹⁰ m across?",
+     "because": [
+      "r² = ke²/(m_e g) is the ratio (pull at 1 m) ÷ (weight) times 1 m², and that ratio is only 25.8, so r = √25.8 m ≈ 5.08 m.",
+      "The ratio is modest, although the electric attraction between an electron and a proton is about 2.3 × 10³⁹ times their gravitational attraction, because the electron's weight is gravity from the whole Earth, about 6 × 10²⁴ kg, not from one particle.",
+      "The whole Earth contributes because gravity from every piece of it adds up and no piece cancels another.",
+      "No piece cancels because every mass attracts: unlike charge, mass has no negative kind.",
+      "That no negative mass exists is an observed fact; even antimatter falls down (in 2023 the ALPHA-g experiment at CERN saw antihydrogen atoms fall, consistent with ordinary gravity)."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 237
+  },
+  {
+   "title": "Compare with the size of an atom",
+   "say": "Inside a hydrogen atom the electron is typically about [[a₀ = 5.29 × 10⁻¹¹ m|given]] from the proton, about 9.6 × 10¹⁰ times closer than 5.08 m. Because the pull grows as 1/r², it is [[9.2 × 10²¹ times the weight]] there. That is why atoms can ignore gravity entirely.",
+   "math": "\\frac{F_\\text{e}(a_0)}{W} = \\left(\\frac{r}{a_0}\\right)^2 = \\left(\\frac{5.08\\ \\text{m}}{5.29\\times10^{-11}\\ \\text{m}}\\right)^2 = \\hl{9.23\\times10^{21}}",
+   "whatIf": [
+    {
+     "change": "At 1 cm instead of the Bohr radius",
+     "effect": "the pull would be 2.6 × 10⁵ times the weight: an electron 1 cm below a proton would shoot up at about 2.5 × 10⁶ m/s²."
+    },
+    {
+     "change": "If the electron were replaced by a muon (same charge, 207 times heavier)",
+     "effect": "the balance distance would shrink only by √207 ≈ 14.4, to 35.4 cm: still enormous compared with an atom."
+    },
+    {
+     "change": "If gravity were as strong as at a neutron star's surface (about 10¹² m/s²)",
+     "effect": "r would shrink to 15.9 μm: still about 3 × 10⁵ times the Bohr radius."
+    }
+   ],
+   "measure": [
+    "Measure hydrogen's spectral lines with a diffraction-grating spectrometer: it reads the angle θ of each line, and in first order wavelength = d·sinθ (d = line spacing of the grating). The red Balmer line near 656 nm, with the Bohr model and the known e, h and ε₀, gives a₀.",
+    "Shine ultraviolet light of known wavelength on atomic hydrogen and detect the ions produced: ions appear only for wavelengths shorter than about 91.2 nm (photons above 13.6 eV), and that binding energy, ke²/(2a₀) = 13.6 eV, is set by the 1/r² pull at atomic distances.",
+    "X-ray diffraction reads the angles at which X-rays reflect from a crystal; the atom spacing it gives (a few × 10⁻¹⁰ m) confirms the atomic scale."
+   ],
+   "note": "Quantum mechanics says the electron in hydrogen has no fixed orbit; in the ground state a₀ is its most likely distance from the proton. The force ratio here is only a size comparison.",
+   "whys": [
+    {
+     "claim": "Why is the pull at the Bohr radius (9.61 × 10¹⁰)² times the pull at 5.08 m?",
+     "because": [
+      "Because the pull is proportional to 1/r² at both distances, so the ratio of the pulls is the square of the inverse ratio of the distances.",
+      "It is the inverse ratio squared because dividing by a fraction turns it upside down: (1/a₀²) ÷ (1/r²) = r²/a₀² = (5.08 m ÷ a₀)².",
+      "We may use the same 1/r² at a₀ as at metres because Coulomb's law has been checked at atomic distances: together with quantum mechanics it predicts hydrogen's spectral lines to many decimal places.",
+      "Those lines test the power law because hydrogen's energy levels depend on the exact shape of the attraction: with a pure 1/r² force, states such as 2s and 2p have (almost) the same energy, and any other power law would split them and shift the lines far more than the tiny, well-understood corrections actually seen.",
+      "Coulomb's law is the experimental law that these measurements confirm."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why can atomic physics and chemistry ignore gravity completely?",
+     "because": [
+      "Because inside an atom the electric pull on an electron is about 9.2 × 10²¹ times its weight, so the weight shifts nothing anyone can measure in an atom or a chemical bond.",
+      "The ratio is that large because the pull grows as 1/r² while the weight does not depend on the distance at all: going from 5.08 m to a₀ (9.6 × 10¹⁰ times closer) multiplies the pull by the square of that factor.",
+      "And already at 5.08 m the pull matched the weight, although the weight is the pull of the entire Earth; that is possible only because, particle for particle, electric forces dwarf gravity: an electron and a proton attract electrically about 2.3 × 10³⁹ times more strongly than gravitationally.",
+      "The gap is that big because the electric strength between two unit charges, α ≈ 1/137 in natural units, is a modest number, while the gravitational strength between an electron and a proton, Gm_em_p/(ħc), is only about 3.2 × 10⁻⁴²: their masses are tiny compared with the Planck mass (about 2.2 × 10⁻⁸ kg), the scale at which gravity between two particles would rival electric forces.",
+      "Why elementary particles are so light compared with the Planck mass (one form of the 'hierarchy problem') has no accepted explanation."
+     ],
+     "root": {
+      "key": "frontier",
+      "kind": "frontier",
+      "text": "Here physics stops: there is no accepted deeper explanation. This is a genuine open question, not a gap in this explanation."
+     }
+    }
+   ],
+   "secs": 300
+  },
+  {
+   "title": "Is the balance stable?",
+   "say": "No, not up and down. If the electron slips [[1 mm|given]] down and is let go from rest, the pull weakens by about 3.93 × 10⁻⁴ of the weight, so the [[net force points down, away|warn]] and the slip grows: 1 mm becomes 1 cm in about [[1.52 s]]. Sideways, though, the tilted pull points back, and the electron swings like a pendulum [[5.08 m long|law]] (period 4.53 s).",
+   "math": "\\ddot y = \\frac{2g}{r}\\,y \\;\\Rightarrow\\; y = y_0\\cosh(\\lambda t),\\ \\ \\lambda=\\sqrt{\\tfrac{2g}{r}} = 1.96\\ \\text{s}^{-1}; \\qquad T_\\text{side} = 2\\pi\\sqrt{\\tfrac{r}{g}} = \\hl{4.53\\ \\text{s}}",
+   "whatIf": [
+    {
+     "change": "If it slipped 1 mm up instead of down",
+     "effect": "the pull would win and it would accelerate up toward the proton, the slip again growing at the same rate: unstable both ways along the vertical."
+    },
+    {
+     "change": "On the Moon",
+     "effect": "the balance would sit at 12.5 m and a slip would grow more slowly: λ = √(2g/r) = 0.509 s⁻¹ instead of 1.96 s⁻¹."
+    },
+    {
+     "change": "With a 10 mm sideways nudge",
+     "effect": "the electron would swing back toward the vertical, one full back-and-forth every 4.53 s; but any vertical error grows about e-fold every 0.51 s, so in practice it falls or flies up before completing a swing."
+    }
+   ],
+   "measure": [
+    "Build the magnetic analogue: a steel ball held up below an electromagnet. Without control it either drops or jumps to the magnet, the same instability; levitation toys add a Hall probe (which reads the magnetic field, and so the ball's height) to adjust the current many times a second.",
+    "Film the analogue with the control switched off at 240 frames/s and read the height in each frame against a scale: the gap grows faster and faster, the cosh-shaped runaway.",
+    "Real electron traps (Penning traps) add a strong magnetic field, and detect the trapped electron's motion as a tiny current it induces in the electrodes."
+   ],
+   "note": "Earnshaw's theorem: no arrangement of fixed charges can hold a charge stably in every direction, which is why real traps use magnetic or alternating fields. The pendulum picture holds only for small nudges (s ≪ r).",
+   "whys": [
+    {
+     "claim": "Why does a 1 mm slip downward weaken the pull by about 2 × (slip ÷ r) of the weight?",
+     "because": [
+      "Because the pull falls as 1/r²: after the slip the pull is (r/(r + y))² times what it was, that is W × (1 + y/r)⁻², with y/r = 1 mm ÷ 5.08 m.",
+      "(1 + x)⁻² ≈ 1 − 2x when x is small, so the pull drops by about 2x = 2y/r of the weight.",
+      "That approximation holds because any smooth curve looks like a straight line (its tangent) when you zoom in close enough, and the tangent to u⁻² at u = 1 has slope −2.",
+      "The slope of uⁿ is n·uⁿ⁻¹, so for n = −2 at u = 1 it is −2.",
+      "That rule for slopes is proved from the definition of the derivative as a limit; it is mathematics, not physics."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the slip keep growing instead of dying away?",
+     "because": [
+      "After a downward slip the pull is smaller but the weight is not, so the net force points down, away from the balance point (after an upward slip it points up, again away).",
+      "A net force pointing away from the balance point accelerates the electron farther away, which makes the slip bigger.",
+      "A bigger slip makes the imbalance bigger (the net force is about 2 m_e g × slip ÷ r, growing in proportion to the slip), so the acceleration away grows too and the slip feeds on itself, growing like cosh(λt) with λ = 1.96 s⁻¹.",
+      "A force that grows with the displacement and points away gives runaway growth, the mirror image of a spring, whose force points back and gives oscillation: y'' = +λ²y instead of y'' = −ω²y.",
+      "That the net force sets the acceleration (not the velocity), so a sustained push away makes the electron speed up, is Newton's second law."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does a sideways nudge make the electron swing back, like a pendulum?",
+     "because": [
+      "After a sideways nudge the line to the proton tilts, so the pull, which points along that line, gains a small sideways part pointing back toward the vertical below the proton.",
+      "It has a sideways part because a force along a tilted line splits into a vertical and a horizontal piece, the horizontal piece being (pull) × sine of the tilt ≈ (pull) × s/r for a nudge s; since the pull ≈ m_e g, that is m_e g s/r, exactly what a string of length r gives a pendulum bob.",
+      "The pull lies along the tilted line because Coulomb's force between two point charges always acts along the line joining them.",
+      "It acts along that line because two point charges at rest single out only that one direction; a force tilted off it would have to prefer one side, and nothing in the setup does.",
+      "Coulomb's law is the experimental law describing that force."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why can't any arrangement of fixed charges hold the electron stably in every direction?",
+     "because": [
+      "Earnshaw's theorem says no set of fixed charges (plus uniform gravity) can make a point where a charge is pushed back from every direction.",
+      "It holds because a stable point needs the force to point inward from every side, so the total force field would have a net inward flux through any small sphere around that point.",
+      "That is impossible for the electric part: Gauss's law says the electric flux out of a small sphere equals the charge inside divided by ε₀, and a sphere around an empty point holds no charge, so the flux is zero (as much in as out).",
+      "Uniform gravity adds nothing to the flux, because a uniform field has as much flux in as out of any small sphere.",
+      "Gauss's law is one of Maxwell's equations; real traps (Penning and Paul traps) get round Earnshaw by adding a magnetic field or a rapidly alternating electric field."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    }
+   ],
+   "secs": 423
+  },
+  {
+   "title": "Why nobody does this experiment",
+   "say": "Any stray field ruins it. The fair-weather electric field in the air, about [[100 V/m|given]], pushes on an electron with 1.60 × 10⁻¹⁷ N, [[1.8 × 10¹² times its weight|warn]]. A field of only [[5.57 × 10⁻¹¹ V/m]] matches the weight. Even a grounded metal floor 2.54 m below would pull it down as hard as gravity (through its 'image charge').",
+   "math": "E_\\text{match} = \\frac{m_e g}{e} = \\hl{5.57\\times10^{-11}\\ \\text{V/m}}, \\qquad \\frac{eE_\\text{air}}{m_e g} = 1.8\\times10^{12}",
+   "whatIf": [
+    {
+     "change": "If the stray field were 1000 times weaker (0.1 V/m)",
+     "effect": "it would still push 1.8 × 10⁹ times harder than gravity."
+    },
+    {
+     "change": "If a metal floor were 1 m below the electron",
+     "effect": "the electron's own image charge (2 m away) would pull it down with 5.77 × 10⁻²⁹ N, 6.46 times the weight; even after adding the small upward push from the proton's image, the net force is 5.95 times the weight, downward, so the electron could not be balanced at 5.08 m."
+    },
+    {
+     "change": "If we used a proton hanging below an electron",
+     "effect": "the field that matches its weight is 1.02 × 10⁻⁷ V/m, still absurdly small, so the problem is the same."
+    }
+   ],
+   "measure": [
+    "An electric field mill (a rotating shutter that alternately covers and uncovers a sensing plate, whose induced current is proportional to the field) reads the atmospheric field in V/m; on a fair day near the ground it shows about 100–150 V/m.",
+    "A radioactive probe (a weak source that ionises the air around a wire) lets the wire settle at the local air potential; an electrometer between it and the ground then reads the voltage difference, about 100–150 V for a probe 1 m up on a fair day.",
+    "Inside a closed metal box (a Faraday cage) the field mill reads almost zero, which is why delicate charge experiments are shielded."
+   ],
+   "note": "This is why the problem is a thought experiment: it shows how feeble gravity is next to electric forces, not something you can set up. The image-charge result assumes a flat, grounded metal sheet much wider than the height.",
+   "whys": [
+    {
+     "claim": "Why would the ordinary electric field in the air outdoors (about 100 V/m) overwhelm the electron's weight?",
+     "because": [
+      "The force on the electron from a field E is eE, here 1.60 × 10⁻¹⁷ N, while its weight is only 8.93 × 10⁻³⁰ N: 1.8 × 10¹² times smaller.",
+      "The gap is that huge because the field that would match the weight, m_e g/e = 5.57 × 10⁻¹¹ V/m, is tiny: the electron carries a full unit of charge but almost no mass (e/m_e ≈ 1.76 × 10¹¹ C/kg).",
+      "And about 100 V/m is ordinary outdoors because, in fair weather, the ground carries a negative charge and the upper atmosphere a positive one, a few hundred thousand volts apart.",
+      "That charge separation is kept up by thunderstorms and electrified clouds around the world, which carry negative charge down to the ground, while the fair-weather air slowly leaks it back.",
+      "This 'global electric circuit' is a measured feature of the atmosphere: the fair-weather field rises and falls each day in step with worldwide thunderstorm activity (the 'Carnegie curve', from ocean measurements in the 1920s)."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    },
+    {
+     "claim": "Why would a metal floor 2.54 m below the electron pull it down as hard as gravity?",
+     "because": [
+      "The electron repels free electrons in the metal surface, leaving a patch of positive charge right under it, and that positive patch pulls it down.",
+      "For a large flat grounded metal sheet, that patch pulls exactly as hard as a single charge +e placed as far below the surface as the electron is above it (an 'image charge'), so at height h the pull is ke²/(2h)², equal to the weight when 2h = 5.08 m.",
+      "The image-charge trick gives the exact answer because its field makes the metal surface a place of constant voltage, as a conductor in equilibrium must be, and only one field fits that condition.",
+      "A conductor's surface must be at constant voltage because otherwise a field along the surface would push its free electrons, and they move until no such field remains.",
+      "Only one field fits because Maxwell's equations for charges at rest, given the charges and the voltages on the boundaries, have exactly one solution (the uniqueness theorem)."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    }
+   ],
+   "secs": 296
+  }
+ ],
+ "answer": "r = \\sqrt{\\dfrac{k e^2}{m_e g}} \\approx 5.08\\ \\text{m}",
+ "official": "MIT's solution sets the electron's weight equal to ke²/r² and finds r ≈ 5.1 m; with the same formula and CODATA 2018 constants we get 5.08 m, and MIT's rounded inputs give 5.09 m, so the two agree. The atomic comparison, the stability analysis and the stray-field estimates are our additions, checked in the build (by simulation, numerical integration and independent formulas)."
+}

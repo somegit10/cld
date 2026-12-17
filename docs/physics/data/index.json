@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:31:10.255635+00:00",
+ "updated": "2026-12-17T14:33:40.956986+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -151,6 +151,14 @@
    "title": "Pushing a stack of two blocks",
    "topic": "Newton's laws with friction (two bodies)",
    "course": "8.01",
+   "steps": 8
+  },
+  {
+   "slug": "20-electron-held-up-by-proton",
+   "number": 20,
+   "title": "Holding up an electron with a proton",
+   "topic": "Coulomb's law versus gravity (force balance)",
+   "course": "8.02",
    "steps": 8
   }
  ]
