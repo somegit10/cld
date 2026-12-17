@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:19:55.542693+00:00",
+ "updated": "2026-12-17T07:25:15.557418+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -95,6 +95,14 @@
    "title": "A mass bouncing on a spring",
    "topic": "Simple harmonic motion",
    "course": "8.03",
+   "steps": 8
+  },
+  {
+   "slug": "13-rocket-derivatives",
+   "number": 13,
+   "title": "Rocket: from height to acceleration",
+   "topic": "1D kinematics (derivatives)",
+   "course": "8.01",
    "steps": 8
   }
  ]

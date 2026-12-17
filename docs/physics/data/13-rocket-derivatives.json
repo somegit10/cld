@@ -1,0 +1,575 @@
+{
+ "slug": "13-rocket-derivatives",
+ "number": 13,
+ "title": "Rocket: from height to acceleration",
+ "topic": "1D kinematics (derivatives)",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "1.7 Worked Example: Derivatives in Kinematics",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/1-7-worked-example-derivatives-in-kinematics/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A model rocket rises straight up from rest on its pad. While its fuel burns (from t = 0 to the burnout time t₀), its height is y(t) = ½(a₀ − g)t² − (a₀/30t₀⁴)t⁶, where a₀ is a positive constant larger than g. Find its acceleration as a function of time during the burn. We then go further: what the engine is doing, when the rocket is fastest, and how high it gets.",
+ "givens": [
+  {
+   "sym": "a₀",
+   "meaning": "push per kilogram at launch (a₀ > g)",
+   "value": "40 m/s² (our example)"
+  },
+  {
+   "sym": "t₀",
+   "meaning": "burn time",
+   "value": "2 s (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "gravitational acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Set up the axis: up is positive, zero at the pad",
+   "say": "A small rocket stands on its pad. We measure height [[y|unknown]] [[upward|law]] from the pad, and start the clock at launch. The given height is y(t) = ½(a₀ − g)t² − (a₀/30t₀⁴)t⁶ while the fuel burns. Check it first: at t = 0 both terms are 0, so [[y(0) = 0]], the rocket starts on the pad. Each term comes out in metres. One second in, our example rocket is at y = 15 m.",
+   "math": "\\hl{y(t) = \\tfrac12(\\given{a_0}-g)\\,t^2 - \\frac{\\given{a_0}}{30\\,\\given{t_0}^4}\\,t^6} \\qquad (0\\le t\\le t_0)",
+   "whatIf": [
+    {
+     "change": "If we measured y downward instead",
+     "effect": "every height would change sign: one second in, y = −15 m, and the starting acceleration would read −30.2 m/s². The flight is the same; only the labels flip."
+    },
+    {
+     "change": "If the pad stood on a 10 m hill and we put y = 0 at the hill's foot",
+     "effect": "every height would be 10 m larger (one second in: 25 m), but velocities and accelerations would not change at all, because adding a constant does not change any rate of change."
+    },
+    {
+     "change": "If a term came out in metres per second instead of metres",
+     "effect": "it could not be added to the other term; that would tell us the formula had been copied wrongly before we did any calculus."
+    }
+   ],
+   "measure": [
+    "A barometric altimeter on board: it reads air pressure and converts it to height above the pressure it read on the pad.",
+    "Film the flight from the side next to a pole of known height and read y off each video frame.",
+    "Stand a known distance from the pad and measure the angle up to the rocket with a clinometer: height = distance × tan(angle)."
+   ],
+   "note": "The given y(t) holds only while the fuel burns (0 ≤ t ≤ t₀). Example values a₀ and t₀ are ours; MIT's problem is symbolic.",
+   "whys": [
+    {
+     "claim": "Why do we have to choose 'up is positive' and 'y = 0 at the pad' before anything else?",
+     "because": [
+      "The formula y(t) gives a single number, and a single number only becomes a place once we know where it is counted from and in which direction.",
+      "The sky has no built-in zero and no built-in 'positive'; those are labels we attach.",
+      "The given formula is positive for small t (its t² term wins when t is small), so for the rocket to rise it must be counting heights upward.",
+      "It must also be counted from the launch pad, because the formula gives y = 0 at t = 0, the moment the rocket sits on the pad.",
+      "So the formula itself fixes our choice: zero at the pad, up positive; any other choice would need a different formula for the same flight."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why do both pieces of y(t) come out in metres?",
+     "because": [
+      "In ½(a₀ − g)t², an acceleration (m/s²) times a time squared (s²) gives m/s² × s² = m.",
+      "In (a₀/30t₀⁴)·t⁶, the t⁶ on top and the t₀⁴ underneath leave two powers of seconds: s⁶ ÷ s⁴ = s².",
+      "So that piece is also (m/s²) × s² = m; the 30 is a pure number with no unit.",
+      "Two quantities can be added or subtracted only if they have the same unit, because you cannot take 'seconds' away from 'metres'.",
+      "So a formula for a height whose pieces all come out in metres passes this basic test; one piece in different units would mean a typing or algebra error."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 241
+  },
+  {
+   "title": "Velocity: differentiate the height once",
+   "say": "Velocity is how fast height changes: [[v = dy/dt|law]]. Use the power rule (tⁿ becomes n·tⁿ⁻¹) on each term. The t² term gives (a₀ − g)t; the t⁶ term gives 6t⁵/30 = t⁵/5. At t = 0 every term is 0, so [[v(0) = 0]], as a rocket at rest should. One second in: v = [[29.7 m/s|unknown]].",
+   "math": "\\unknown{v(t)} = \\frac{dy}{dt} = (a_0-g)\\,t - \\frac{a_0}{5\\,t_0^4}\\,t^5",
+   "whatIf": [
+    {
+     "change": "If a₀ doubled to 80 m/s²",
+     "effect": "the speed at burnout would be 108 m/s instead of 44.4 m/s."
+    },
+    {
+     "change": "If the fuel burned for 1 s instead of 2 s (same a₀)",
+     "effect": "the speed at burnout would be only 22.2 m/s: v(t₀) = t₀(⅘a₀ − g) grows in proportion to the burn time."
+    },
+    {
+     "change": "If we forgot to multiply by the power (wrote t⁵/30 instead of 6t⁵/30)",
+     "effect": "we would get the wrong burnout speed, 57.7 m/s instead of 44.4 m/s."
+    }
+   ],
+   "measure": [
+    "Doppler radar pointed straight up: it reads the frequency shift of the reflected wave, which is proportional to the rocket's speed along the beam.",
+    "Video: height change between two frames ÷ time between frames (1/30 s at 30 frames per second).",
+    "Take the onboard altimeter's height log and divide each change in height by the time between readings."
+   ],
+   "note": "Each derivative is exact; the build also checks v(t) against a numerical slope of the given y(t).",
+   "whys": [
+    {
+     "claim": "Why is the velocity the derivative of y(t)?",
+     "because": [
+      "Velocity is how fast position changes: the change in y divided by the time it took.",
+      "Over a long stretch that division gives only an average; we want the value at one instant.",
+      "So we shrink the time stretch towards zero and see what the ratio settles to.",
+      "That 'settled ratio' as the time stretch shrinks to zero is exactly what a derivative is.",
+      "So by definition, v(t) = dy/dt."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why does the derivative of t⁶ give 6t⁵ (the power rule)?",
+     "because": [
+      "Write (t + Δt)⁶ out in full: it is t⁶ + 6t⁵Δt + (terms with Δt², Δt³, … up to Δt⁶).",
+      "The 6 appears because there are 6 ways to take one Δt and five t's when multiplying six brackets (t + Δt) together.",
+      "So the change (t + Δt)⁶ − t⁶, divided by Δt, is 6t⁵ plus terms that each still contain Δt.",
+      "As Δt shrinks to zero those extra terms vanish, leaving exactly 6t⁵.",
+      "The same counting for any whole power n gives n·tⁿ⁻¹, which is the power rule; it is pure algebra plus the definition of a limit."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why must v(0) come out as 0, and why is it a check rather than an extra assumption?",
+     "because": [
+      "The problem says the rocket is at rest at t = 0, just about to launch.",
+      "'At rest' means its position is not changing at that instant.",
+      "A position that is not changing has zero rate of change, and that rate is the velocity.",
+      "Our formula for v has a t in every term, so putting t = 0 makes every term 0, giving v(0) = 0.",
+      "Since we got that from differentiating the given y(t), not by imposing it, it confirms the given formula really describes a rocket starting from rest."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    }
+   ],
+   "secs": 229
+  },
+  {
+   "title": "Acceleration: differentiate a second time",
+   "say": "Acceleration is how fast velocity changes: [[a = dv/dt|law]]. The (a₀ − g)t term gives the constant (a₀ − g). The t⁵ term gives 5t⁴/5 = t⁴. So a(t) = (a₀ − g) − a₀t⁴/t₀⁴. At launch the rocket speeds up at [[30.2 m/s²|unknown]]; one second in, 27.7 m/s².",
+   "math": "\\hl{\\unknown{a(t)} = (a_0-g) - \\frac{a_0}{t_0^4}\\,t^4}",
+   "whatIf": [
+    {
+     "change": "If a₀ were 80 m/s²",
+     "effect": "the launch acceleration would be 70.2 m/s² instead of 30.2 m/s²."
+    },
+    {
+     "change": "If the same rocket and engine flew on the Moon (g = 1.62 m/s²)",
+     "effect": "the launch acceleration would be 38.4 m/s²: gravity takes much less away."
+    },
+    {
+     "change": "If we wrote +g instead of −g",
+     "effect": "the launch acceleration would come out 49.8 m/s², as if gravity helped the rocket up. A sign check against 'up is positive' catches this."
+    }
+   ],
+   "measure": [
+    "An onboard accelerometer reads a + g (step 5); subtract 9.8 m/s² from its reading to get a.",
+    "Fit a curve to the Doppler-radar speeds and take its slope at each time.",
+    "Video: take the change in speed between frames, divided by the time between them (noisy, so average over several frames)."
+   ],
+   "note": "This a(t) is MIT's answer. The build also checks it against a numerical second derivative of y(t).",
+   "whys": [
+    {
+     "claim": "Why is the acceleration the derivative of the velocity?",
+     "because": [
+      "Acceleration measures how quickly the velocity changes.",
+      "As with velocity, we want its value at one instant, not an average over a stretch.",
+      "So we take the change in velocity over a short time, divide by that time, and let the time shrink to zero.",
+      "That limit is the derivative of v(t), which is also the second derivative of y(t).",
+      "So a(t) = dv/dt = d²y/dt², by the definition of acceleration."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why does the constant term (a₀ − g)t give just (a₀ − g) when differentiated?",
+     "because": [
+      "(a₀ − g) is a fixed number; it does not change with time.",
+      "(a₀ − g)·t grows by exactly (a₀ − g) for every second that passes.",
+      "A quantity that grows by the same amount each second changes at that steady rate.",
+      "Its rate of change is therefore (a₀ − g), the slope of a straight line.",
+      "In power-rule terms, t = t¹ differentiates to 1·t⁰ = 1, so (a₀ − g)·t becomes (a₀ − g)·1."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the starting acceleration a₀ − g = 30.2 m/s², less than a₀?",
+     "because": [
+      "At t = 0 the t⁴ term is zero, so only (a₀ − g) is left.",
+      "The g is there because gravity pulls the rocket down the whole time; in our 'up positive' axis gravity's acceleration is −g.",
+      "The engine (with any other non-gravity push) on its own would give +a₀ at launch; gravity takes g of that away.",
+      "Accelerations from different forces add because forces add, and Newton's second law makes acceleration proportional to the net force.",
+      "So the rocket actually speeds up at 40 − 9.8 = 30.2 m/s² at the start."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 210
+  },
+  {
+   "title": "Check at burnout: only gravity should be left",
+   "say": "At [[t₀|given]] the fuel is gone, so only gravity acts and a must be [[−g|law]]. Put t = t₀: t⁴/t₀⁴ = 1, so a = (a₀ − g) − a₀ = [[−g|unknown]] = −9.8 m/s². The a₀ cancels for every rocket, not just ours. This also shows the acceleration has [[no jump|warn]] at burnout.",
+   "math": "a(t_0) = (a_0-g) - a_0\\cdot\\frac{t_0^4}{t_0^4} = \\hl{-g} = -9.8\\ \\text{m/s}^2",
+   "whatIf": [
+    {
+     "change": "If we had forgotten the power-rule factors (6, then 5)",
+     "effect": "we would get a(t₀) = 28.9 m/s², positive at burnout: impossible for a rocket with no engine. The check catches the mistake."
+    },
+    {
+     "change": "If the t⁶ coefficient were 1/20 instead of 1/30",
+     "effect": "a(t₀) would be −29.8 m/s², a stronger downward pull than gravity alone; with no drag that would need the 'engine' to pull the rocket downward (push per kg a + g = −20 m/s²). The 1/30 in the problem is exactly what makes a(t₀) come out as −g."
+    },
+    {
+     "change": "If a₀ were 80 m/s² or t₀ were 1 s",
+     "effect": "a(t₀) is still exactly −9.8 m/s²; the build checks three different pairs."
+    }
+   ],
+   "measure": [
+    "The onboard accelerometer reads about 0 at burnout (it reads a + g, and a = −g), the same as in free fall.",
+    "Video after burnout: the speed drops by about 9.8 m/s every second, like a thrown ball.",
+    "The altimeter log after burnout fits a parabola whose second derivative is −9.8 m/s²."
+   ],
+   "note": "We ignore air drag. A real rocket also feels drag, which would make the deceleration after burnout a bit bigger than g while it moves up.",
+   "whys": [
+    {
+     "claim": "Why must the acceleration be exactly −g at burnout?",
+     "because": [
+      "At t₀ the fuel is used up, so the engine stops pushing.",
+      "With no engine push (and ignoring air drag), the only force left on the rocket is its weight.",
+      "Weight is m·g downward, so Newton's second law gives acceleration = (−mg)/m = −g in our 'up positive' axis.",
+      "The mass cancels because the same mass sets both the weight and the resistance to acceleration.",
+      "That is why every freely falling object near Earth has acceleration −g, whatever its mass."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does our formula give −g at t₀ for any a₀ and t₀, not just our numbers?",
+     "because": [
+      "Put t = t₀ into a(t) = (a₀ − g) − a₀t⁴/t₀⁴.",
+      "The fraction t⁴/t₀⁴ becomes t₀⁴/t₀⁴ = 1.",
+      "So a(t₀) = (a₀ − g) − a₀·1.",
+      "The a₀ terms cancel exactly, leaving −g.",
+      "No number was plugged in for a₀ or t₀, so the cancellation holds for every rocket this formula describes; the build also tests three different pairs."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does it matter that the acceleration has no jump at t₀?",
+     "because": [
+      "Just after burnout the acceleration is −g (only gravity acts).",
+      "Our formula reaches exactly −g as t approaches t₀, so before and after join smoothly.",
+      "A jump in acceleration would mean the force on the rocket changes suddenly at t₀.",
+      "For this formula the engine push per kilogram, a + g, has already fallen to zero by t₀, so switching the engine off changes nothing.",
+      "So the given y(t) describes an engine whose push fades to nothing exactly at burnout, and the motion joins smoothly onto free flight."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 224
+  },
+  {
+   "title": "What the engine is doing: push per kilogram",
+   "say": "Newton's second law: engine push minus weight = m·a, so the [[push per kilogram = a + g|law]] (ignoring drag). Here that is a₀(1 − t⁴/t₀⁴): [[40 m/s²]] at launch, 37.5 m/s² at 1 s, 27.3 m/s² at 1.5 s, and [[0 at burnout|warn]]. The engine fades out smoothly.",
+   "math": "\\frac{P}{m} = a+g = \\hl{a_0\\Big(1-\\frac{t^4}{t_0^4}\\Big)}",
+   "whatIf": [
+    {
+     "change": "If the rocket's mass at launch were 0.5 kg",
+     "effect": "the engine push at launch would be 0.5 × 40 = 20 N."
+    },
+    {
+     "change": "If the push were constant at a₀ the whole burn instead of fading",
+     "effect": "the acceleration would stay at 30.2 m/s² until burnout and then drop suddenly to −9.8 m/s²: a jump, unlike our smooth formula."
+    },
+    {
+     "change": "If we forgot to add g back",
+     "effect": "we would say the engine pushes only 30.2 m/s² at launch, underestimating it by 9.8 m/s²: part of the push goes into holding the rocket up against its weight."
+    }
+   ],
+   "measure": [
+    "An onboard accelerometer reads this directly: it measures a + g, the non-gravity force per kilogram (strictly, engine push minus drag, per kilogram).",
+    "A thrust stand: clamp the motor to a load cell, which reads the push in newtons over time; divide by the rocket's mass at that moment.",
+    "Read the motor's published thrust curve (newtons vs time) from its maker and divide by the rocket's mass."
+   ],
+   "note": "We treat the push as the only non-gravity force and do not track the fuel mass being lost. P/m here is the push per kilogram of the rocket's mass at that moment; real motors also have a sharp spike at ignition that this smooth formula leaves out.",
+   "whys": [
+    {
+     "claim": "Why is 'acceleration + g' the engine's push per kilogram?",
+     "because": [
+      "Newton's second law: the net force equals mass × acceleration, F_net = m·a.",
+      "The net force is the engine push P (up) plus the weight −mg (down, in our axis), ignoring drag for now.",
+      "So P − mg = m·a, and dividing by m gives P/m = a + g.",
+      "That means: whatever acceleration we see, add g back to undo gravity and you are left with the push per kilogram.",
+      "With a = (a₀ − g) − a₀t⁴/t₀⁴, adding g gives a₀(1 − t⁴/t₀⁴): it starts at a₀ and fades to 0 at t₀."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does an accelerometer on the rocket read a + g, not a?",
+     "because": [
+      "An accelerometer is a small mass on a spring inside a case; it reports how much the spring is stretched or squeezed.",
+      "Gravity pulls the small mass and the case equally per kilogram, so gravity alone never stretches the spring; only the other forces on the case (engine, drag, the pad's support) do.",
+      "So the spring's stretch tracks the non-gravity force per kilogram, which is a + g by the previous chain.",
+      "That is why a phone lying still on a table reads about 9.8 m/s² (a = 0, so a + g = g), and a freely falling phone reads about 0.",
+      "The same equal-pull-per-kilogram of gravity is why astronauts in orbit feel weightless."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 205
+  },
+  {
+   "title": "The fastest moment comes before burnout",
+   "say": "Speed is greatest where [[a = 0|law]]. Set (a₀ − g) = a₀t⁴/t₀⁴: [[t* = 1.864 s|unknown]], before burnout at 2 s. Top speed: [[v = 45.04 m/s|unknown]]. After t* the push per kilogram is below g, so the rocket [[slows down|warn]] even though the engine still fires.",
+   "math": "t^* = t_0\\Big(\\frac{a_0-g}{a_0}\\Big)^{1/4} = 1.864\\ \\text{s}, \\qquad v(t^*) = 45.04\\ \\text{m/s}",
+   "whatIf": [
+    {
+     "change": "If a₀ were 80 m/s²",
+     "effect": "the fastest moment would move later, to 1.936 s, with top speed 108.7 m/s."
+    },
+    {
+     "change": "On the Moon (g = 1.62 m/s²)",
+     "effect": "the fastest moment would be at 1.979 s, nearly at burnout, because the fading push stays above the weak gravity almost to the end."
+    },
+    {
+     "change": "With no gravity at all (deep space)",
+     "effect": "t* would equal t₀ = 2 s: any push at all keeps speeding the rocket up, so it is fastest at burnout."
+    }
+   ],
+   "measure": [
+    "Find the peak of the Doppler-radar speed record and read its time.",
+    "Find when the onboard accelerometer reading drops through 9.8 m/s² (where a + g = g, so a = 0); at 1.864 s for our rocket.",
+    "Fit the video heights and find where the height-vs-time curve is steepest."
+   ],
+   "note": "The build confirms t* and the top speed by scanning v(t) at 200 000 times during the burn.",
+   "whys": [
+    {
+     "claim": "Why is the rocket fastest exactly when a = 0?",
+     "because": [
+      "Acceleration is the rate of change of velocity.",
+      "While a is positive, the velocity is still increasing.",
+      "Once a turns negative, the velocity starts decreasing.",
+      "The changeover from increasing to decreasing is the highest point of the velocity curve, and at that instant the rate of change is zero.",
+      "So the maximum of v(t) is where a(t) = 0, the same reason a hill's top is where the ground is level."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does the rocket start slowing down while its engine is still firing?",
+     "because": [
+      "After t*, a is negative, so velocity falls.",
+      "a = (push per kg) − g, so a is negative once the push per kg is less than g.",
+      "The push per kilogram fades as a₀(1 − t⁴/t₀⁴), from a₀ down to 0.",
+      "It passes through g at some instant before t₀; after that the engine no longer holds up the rocket's own weight.",
+      "An engine push smaller than the weight cannot keep speeding the rocket up, because by Newton's second law the net force then points down."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is t* = t₀·((a₀ − g)/a₀)^¼?",
+     "because": [
+      "Set a(t*) = 0: (a₀ − g) − a₀t*⁴/t₀⁴ = 0.",
+      "Move one term across: a₀t*⁴/t₀⁴ = a₀ − g.",
+      "Divide by a₀ and multiply by t₀⁴: t*⁴ = t₀⁴(a₀ − g)/a₀.",
+      "Take the fourth root (both sides are positive, so the positive root is the time we want): t* = t₀((a₀ − g)/a₀)^¼.",
+      "Since (a₀ − g)/a₀ is between 0 and 1, its fourth root is also between 0 and 1, so t* always comes before burnout."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 205
+  },
+  {
+   "title": "Height and speed at burnout",
+   "say": "Put t = t₀ into v and y. Speed: v(t₀) = t₀(⅘a₀ − g) = [[44.4 m/s|unknown]], upward. Height: y(t₀) = t₀²(½(a₀ − g) − a₀/30) = [[55.07 m|unknown]]. The build gets the same two numbers by stepping the acceleration forward from rest.",
+   "math": "v(t_0) = t_0\\big(\\tfrac45 a_0 - g\\big) = 44.4\\ \\text{m/s},\\quad y(t_0) = 55.07\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the burn lasted 4 s instead of 2 s (same a₀)",
+     "effect": "burnout speed would double to 88.8 m/s and burnout height would quadruple to 220.3 m, because v(t₀) ∝ t₀ and y(t₀) ∝ t₀²."
+    },
+    {
+     "change": "If a₀ were only 1.2g = 11.76 m/s²",
+     "effect": "the burnout speed would be −0.784 m/s: the rocket would already be sinking at burnout (it is falling whenever a₀ < 1.25g), at a height of 2.35 m."
+    },
+    {
+     "change": "If we used the 'average' speed v(t₀)/2 to get the height",
+     "effect": "we would get 44.4 m instead of 55.07 m; that shortcut only works for constant acceleration."
+    }
+   ],
+   "measure": [
+    "The altimeter log: read the height at the moment the accelerometer reading drops to about 0.",
+    "Video: the bright exhaust flame goes out at burnout (a hobby motor's thin smoke trail continues afterwards, from its delay charge); read the height in that frame.",
+    "Doppler radar: read the speed at the burnout time."
+   ],
+   "note": "Formulas assume the given y(t) is exact during the burn and no drag. The 1.25g limit is a property of this particular push profile.",
+   "whys": [
+    {
+     "claim": "Why is the burnout speed t₀(⅘a₀ − g) = 44.4 m/s?",
+     "because": [
+      "Put t = t₀ into v(t) = (a₀ − g)t − a₀t⁵/(5t₀⁴).",
+      "The second term becomes a₀t₀⁵/(5t₀⁴) = a₀t₀/5.",
+      "So v(t₀) = (a₀ − g)t₀ − a₀t₀/5 = t₀(a₀ − a₀/5 − g) = t₀(⅘a₀ − g).",
+      "With our numbers: 2 × (0.8 × 40 − 9.8) = 2 × 22.2 = 44.4 m/s.",
+      "The build confirms it by a separate route: stepping the acceleration forward from rest in 200 000 small time steps gives the same speed."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the burnout speed negative (the rocket already falling) if a₀ is less than 1.25 g?",
+     "because": [
+      "v(t₀) = t₀(⅘a₀ − g), and t₀ is positive.",
+      "So the sign of v(t₀) is the sign of (⅘a₀ − g).",
+      "⅘a₀ − g is negative exactly when ⅘a₀ < g, that is a₀ < 5g/4 = 1.25g.",
+      "Physically, the push per kilogram, a₀(1 − t⁴/t₀⁴), averages only ⅘a₀ over the burn (the average of t⁴/t₀⁴ from 0 to t₀ is ⅕).",
+      "If that average push is less than g, gravity takes away more speed over the burn than the engine adds, so the rocket is moving down by burnout."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    }
+   ],
+   "secs": 181
+  },
+  {
+   "title": "After burnout: coast up to the peak",
+   "say": "After t₀ only gravity acts, so a = [[−g|law]] (as step 4 promised). The speed falls by 9.8 m/s each second, reaching zero after 44.4/9.8 = [[4.53 s]]. Energy gives the extra climb: v²/(2g) = 100.6 m. Peak: [[155.6 m|unknown]] at t = [[6.53 s|unknown]].",
+   "math": "y_\\text{peak} = y(t_0) + \\frac{v(t_0)^2}{2g} = 155.6\\ \\text{m}, \\quad t_\\text{peak} = t_0 + \\frac{v(t_0)}{g} = 6.53\\ \\text{s}",
+   "whatIf": [
+    {
+     "change": "If the burn lasted 4 s",
+     "effect": "the peak would be 622.6 m, exactly 4 times higher: with a₀ fixed, burnout speed ∝ t₀ and burnout height ∝ t₀², so both the burnout height and the extra climb v²/(2g) grow as t₀²."
+    },
+    {
+     "change": "If the burnout speed were doubled",
+     "effect": "the coast would last twice as long (9.06 s) and the extra climb would be four times bigger (402.3 m), because the climb grows with v²."
+    },
+    {
+     "change": "With real air drag",
+     "effect": "the rocket would slow faster than g on the way up, so it would peak lower and sooner than these drag-free numbers."
+    }
+   ],
+   "measure": [
+    "The onboard altimeter's maximum reading (most hobby altimeters report the peak height directly).",
+    "A stopwatch from launch until the rocket stops rising (many model rockets fire a parachute charge near this moment).",
+    "Two people a known distance apart each measure the angle to the peak; triangulate the height."
+   ],
+   "note": "This step is our extension; MIT's worked example ends with a(t). Drag-free numbers are an upper limit for a real rocket.",
+   "whys": [
+    {
+     "claim": "Why is the acceleration exactly −g after burnout?",
+     "because": [
+      "The engine has stopped, and we are ignoring air drag.",
+      "The only force left is the rocket's weight, m·g downward.",
+      "Newton's second law gives a = −mg/m = −g; the mass cancels.",
+      "So the velocity drops by g every second, like any thrown ball.",
+      "That is the same −g our burn formula already reached at t₀, so the two phases join with no jump."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does the rocket climb an extra v²/(2g) = 100.6 m after burnout?",
+     "because": [
+      "The kinetic energy per kilogram at burnout is ½v(t₀)².",
+      "Rising a height h against gravity costs g·h of energy per kilogram, stored as gravitational potential energy.",
+      "With no drag, no energy is lost, so the rocket keeps rising until all ½v² is turned into g·h.",
+      "Setting ½v(t₀)² = g·h gives h = v(t₀)²/(2g).",
+      "No energy leaks away because gravity is the only force doing work, and the work it does depends only on the change in height, so it is stored as potential energy and could be given back in full.",
+      "That bookkeeping always balances because total energy is never created or destroyed."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why does it take v(t₀)/g = 4.53 s to reach the top?",
+     "because": [
+      "At the top the rocket stops rising for an instant: its velocity is 0.",
+      "After burnout the velocity drops by g = 9.8 m/s every second.",
+      "Starting from 44.4 m/s, it takes 44.4 ÷ 9.8 seconds to lose all of it.",
+      "That works because the speed drops by the same amount each second, so total drop = rate × time.",
+      "This uses only the definition of acceleration (change of velocity per second) with a constant value −g."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    }
+   ],
+   "secs": 217
+  }
+ ],
+ "answer": "a(t) = (a_0-g) - \\frac{a_0}{t_0^4}\\,t^4 \\quad (0\\le t\\le t_0),\\qquad a(t_0) = -g",
+ "official": "MIT's video differentiates y(t) twice and gets the same acceleration, a = (a₀ − g) − a₀t⁴/t₀⁴, and notes it equals −g at burnout. Our a(t) and burnout check agree with theirs exactly. The numbers, the engine-push reading and the coasting climb are our own extension, each checked in the build by a separate numerical route."
+}
