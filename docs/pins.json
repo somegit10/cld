@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:27:20.241Z",
+ "updated": "2026-12-17T20:28:47.633Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 934,
+  "kept": 940,
   "dropped": {
    "noimage": 12,
-   "duplicate": 22,
+   "duplicate": 23,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 25,
+   "dezeen/kitchens": 24,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -6891,6 +6891,50 @@
    "cat": "Pools"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwoWRUkc3bRoDDS400H8EdU6V8DRX9LqH4Aja73fYfodxU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwoWRUkc3bRoDDS400H8EdU6V8DRX9LqH4Aja73fYfodxU/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/69/1d/74/691d74f7bce76c1701ed6b1b6d9e9187.jpg",
+   "out": "",
+   "date": "2025-01-19T11:30:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyKOyc5cEG34hKzHoafjavY6jqgP68SnSrhdeg4hbSXVNs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyKOyc5cEG34hKzHoafjavY6jqgP68SnSrhdeg4hbSXVNs/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/6d/f4/08/6df408ec0b991d6ea30433d3990a2a4c.jpg",
+   "out": "",
+   "date": "2025-01-19T10:44:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxbjUdThHhdllQUT3dKqTXKXSA5TiB41kXvoFajv7xq_8c/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxbjUdThHhdllQUT3dKqTXKXSA5TiB41kXvoFajv7xq_8c/",
+   "title": "The black metal roof transitions to an exposed wooden structure.",
+   "text": "The black metal roof transitions to an exposed wooden structure.",
+   "img": "https://i.pinimg.com/736x/23/4a/24/234a2400dab1d802b5337e7daa855957.jpg",
+   "out": "",
+   "date": "2025-01-19T09:58:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwXi3Gs_P3L0XDKPCCA32960yAjy5gNht_392kuZ0Qmuvs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwXi3Gs_P3L0XDKPCCA32960yAjy5gNht_392kuZ0Qmuvs/",
+   "title": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "text": "HCMA has completed an aquatic and community centre in British Columbia.",
+   "img": "https://i.pinimg.com/736x/75/a6/12/75a612d2fb4d671ace00f5f6e0eff524.jpg",
+   "out": "",
+   "date": "2025-01-19T08:26:00.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShx283vAuX6qQ7B3FfCXXvGtKPQ3E-l7o0Xpb34uwSNHDgo/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShx283vAuX6qQ7B3FfCXXvGtKPQ3E-l7o0Xpb34uwSNHDgo/",
    "title": "Naturehumaine has completed a well-being retreat in Québec.",
@@ -6913,6 +6957,17 @@
    "cat": "Cabins"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzny4nFmgW6e1RRyfOYvkmxwsttpLlMdbCGZsYt6ouY_ss/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzny4nFmgW6e1RRyfOYvkmxwsttpLlMdbCGZsYt6ouY_ss/",
+   "title": "GMP Architekten revamps Alsterschwimmhalle swimming pool in Hamburg",
+   "text": "GMP Architekten revamps Alsterschwimmhalle swimming pool in Hamburg",
+   "img": "https://i.pinimg.com/736x/82/82/6b/82826b950df53d6a5357b67a9f6f7aa3.jpg",
+   "out": "",
+   "date": "2025-01-15T11:22:03.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyXUScoHTrRFb1gW6sir6_hnaMoXOtXv-R2ni9WzjboZCo/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShyXUScoHTrRFb1gW6sir6_hnaMoXOtXv-R2ni9WzjboZCo/",
    "title": "GMP Architekten revamps Alsterschwimmhalle swimming pool in Hamburg",
@@ -6920,6 +6975,17 @@
    "img": "https://i.pinimg.com/736x/3e/34/d9/3e34d98c9ea568c5181bb54fb76846d9.jpg",
    "out": "",
    "date": "2025-01-15T11:21:54.000Z",
+   "board": "dezeen/swimming-pools",
+   "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxeCU2hEKXgh38rw0zvBYiGaWUG4uiy9hg3hkn-rd70ZAY/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxeCU2hEKXgh38rw0zvBYiGaWUG4uiy9hg3hkn-rd70ZAY/",
+   "title": "The pool has a \"cityscape-defining\" roof.",
+   "text": "The pool has a &quot;cityscape-defining&quot; roof.",
+   "img": "https://i.pinimg.com/736x/56/f5/51/56f551e283879e749909a2af9c763dfd.jpg",
+   "out": "",
+   "date": "2025-01-15T11:21:25.000Z",
    "board": "dezeen/swimming-pools",
    "cat": "Pools"
   },
