@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:14:11.617676+00:00",
+ "updated": "2026-12-17T05:21:07.369077+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -80,6 +80,14 @@
    "topic": "Rolling motion",
    "course": "8.01",
    "steps": 9
+  },
+  {
+   "slug": "11-hydrogen-electric-vs-gravity",
+   "number": 11,
+   "title": "Electric vs gravitational pull in hydrogen",
+   "topic": "Coulomb's law vs gravity",
+   "course": "8.02",
+   "steps": 7
   }
  ]
 }

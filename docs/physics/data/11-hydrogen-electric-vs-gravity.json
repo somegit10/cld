@@ -1,0 +1,224 @@
+{
+ "slug": "11-hydrogen-electric-vs-gravity",
+ "number": 11,
+ "title": "Electric vs gravitational pull in hydrogen",
+ "topic": "Coulomb's law vs gravity",
+ "course": "8.02",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "8.02X Spring 2005, Problem Set 1, Problem 1",
+  "url": "https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/640bb7647f2a69ce330278b2ce565a76_802x_05_pset1.pdf",
+  "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "The electron and the proton in a hydrogen atom pull on each other in two ways: through their opposite charges and through their masses. (a) How many times stronger is the electric force than the gravitational one? (b) Could a different separation make gravity the stronger of the two? (c) Use these answers to explain why gravity, not electricity, controls the motion of planets and stars.",
+ "givens": [
+  {
+   "sym": "e",
+   "meaning": "elementary charge (proton +e, electron −e)",
+   "value": "1.602 × 10⁻¹⁹ C"
+  },
+  {
+   "sym": "mₑ",
+   "meaning": "electron mass",
+   "value": "9.109 × 10⁻³¹ kg"
+  },
+  {
+   "sym": "mₚ",
+   "meaning": "proton mass",
+   "value": "1.673 × 10⁻²⁷ kg"
+  },
+  {
+   "sym": "k",
+   "meaning": "Coulomb constant 1/(4πε₀)",
+   "value": "8.988 × 10⁹ N·m²/C²"
+  },
+  {
+   "sym": "G",
+   "meaning": "gravitational constant",
+   "value": "6.674 × 10⁻¹¹ N·m²/kg²"
+  },
+  {
+   "sym": "r",
+   "meaning": "electron–proton separation (Bohr radius)",
+   "value": "5.292 × 10⁻¹¹ m (our example)"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Picture the hydrogen atom",
+   "say": "Hydrogen is the simplest atom: one [[proton|given]] (charge +e) and one [[electron|given]] (charge −e), a distance [[r|given]] apart. They pull on each other in two different ways at once: [[electrically|law]], because their charges are opposite, and [[gravitationally|law]], because both have mass. We want to know how the two pulls compare. For concrete numbers we use r = [[5.29 × 10⁻¹¹ m|given]], the Bohr radius (our example). MIT's problem leaves r unspecified, and we will see why that is fine.",
+   "math": "\\text{proton: } +\\given{e},\\ \\given{m_p} \\qquad \\text{electron: } -\\given{e},\\ \\given{m_e} \\qquad \\text{separation } \\given{r} = 5.29\\times10^{-11}\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If we picked r = 1 m instead (a hydrogen atom stretched to the size of a person)",
+     "effect": "both forces become tiny: the electric pull drops to 2.31 × 10⁻²⁸ N and gravity to 1.02 × 10⁻⁶⁷ N. Both shrink by the same factor, (1 m ÷ a₀)² = (1.89 × 10¹⁰)² = 3.57 × 10²⁰."
+    },
+    {
+     "change": "If we compared two protons instead of an electron and a proton",
+     "effect": "the charges are the same size, but the masses are both m_p, so gravity is m_p/m_e = 1836 times stronger than for the electron–proton pair. (Two protons push apart electrically instead of pulling.)"
+    }
+   ],
+   "measure": [
+    "View a hydrogen discharge tube through a diffraction-grating spectrometer: the visible (Balmer) lines near 656, 486 and 434 nm fit 1/λ = R(1/4 − 1/n²). The fitted Rydberg constant R gives the energy needed to pull the electron away, hcR ≈ 13.6 eV, and r = ke²/(2 × 13.6 eV) gives the Bohr radius.",
+    "Look up the electron and proton charge and masses in the CODATA tables (NIST): these are the measured values we use.",
+    "Electron diffraction off a crystal gives atomic spacings of a few × 10⁻¹⁰ m, confirming atoms are this size (it measures spacing between atoms, not the radius of one atom)."
+   ],
+   "note": "Quantum mechanics says the electron has no fixed orbit; the Bohr radius is its most likely distance from the proton in the ground state. The comparison below does not depend on r, so this subtlety does not affect the answer.",
+   "secs": 134
+  },
+  {
+   "title": "The electric pull: Coulomb's law",
+   "say": "[[Coulomb's law|law]] says the electric force between two charges is k times the product of the charges, divided by the distance squared. Here both charges have size e, so the size of the force is [[F_E = ke²/r²|unknown]]. With r = 5.29 × 10⁻¹¹ m that is [[8.24 × 10⁻⁸ N|unknown]]. The charges are opposite, so the force is an [[attraction|law]]: the electron is pulled toward the proton and vice versa, equally hard.",
+   "math": "\\law{F_E = \\frac{k\\,e^2}{r^2}} = \\frac{(8.988\\times10^{9})(1.602\\times10^{-19})^2}{(5.292\\times10^{-11})^2} = \\unknown{8.24\\times10^{-8}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If r were halved",
+     "effect": "the force would be 4 times larger, 3.30 × 10⁻⁷ N, because the distance is squared in the bottom of the fraction."
+    },
+    {
+     "change": "If the nucleus were helium's (charge +2e) with one electron",
+     "effect": "the pull at the same r would double to 1.65 × 10⁻⁷ N: the force is proportional to each charge."
+    },
+    {
+     "change": "Compared with the electron's weight on Earth",
+     "effect": "the electron weighs m_e·g = 8.93 × 10⁻³⁰ N, so inside the atom the electric pull is 9.23 × 10²¹ times its weight."
+    }
+   ],
+   "measure": [
+    "A Coulomb torsion balance: two small charged spheres, one on a hanging rod. The scale reads the rod's twist angle; force = (torsion constant × angle) ÷ arm length.",
+    "A digital balance with a charged sphere fixed above a charged sphere on the pan: the reading changes by F/g, so the change in grams × 0.0098 gives the force in newtons.",
+    "The value of e itself: Millikan's oil-drop experiment. You watch a drop through a microscope and adjust the voltage between two plates until it hovers, so its charge is q = (weight × plate gap) ÷ voltage (the weight comes from its fall speed with the voltage off). Every drop's charge turns out to be a whole-number multiple of one smallest charge, e."
+   ],
+   "note": "Coulomb's law as written holds for point charges at rest. The proton is about 10⁻¹⁵ m across, far smaller than r, so treating both as points is excellent here. The electron is not at rest (in Bohr's picture it moves at about c/137), but the corrections from its motion are only about α² ≈ 5 × 10⁻⁵ of the force.",
+   "secs": 133
+  },
+  {
+   "title": "The gravitational pull: Newton's law of gravity",
+   "say": "[[Newton's law of gravitation|law]] has exactly the same shape as Coulomb's law, but with masses in place of charges and G in place of k: [[F_G = G·m_e·m_p/r²|unknown]]. Gravity always [[attracts|law]], since no negative mass is known. At the same distance this gives [[3.63 × 10⁻⁴⁷ N|unknown]]. Look at that exponent: written out, the number has 46 zeros after the decimal point before its first digit.",
+   "math": "\\law{F_G = \\frac{G\\,m_e m_p}{r^2}} = \\frac{(6.674\\times10^{-11})(9.109\\times10^{-31})(1.673\\times10^{-27})}{(5.292\\times10^{-11})^2} = \\unknown{3.63\\times10^{-47}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If the electron were replaced by a muon (same charge, 207 times the mass)",
+     "effect": "gravity at the same r would grow 207 times, to 7.51 × 10⁻⁴⁵ N, while the electric pull would not change at all, because only the mass changed."
+    },
+    {
+     "change": "If r were doubled",
+     "effect": "gravity would fall to a quarter, 9.08 × 10⁻⁴⁸ N, exactly as the electric force falls to a quarter, 2.06 × 10⁻⁸ N."
+    }
+   ],
+   "measure": [
+    "A Cavendish torsion balance: small lead balls on a rod hanging from a thin fibre, with big lead balls brought close. A laser reflected off a mirror on the fibre moves a spot on the wall; the spot shift gives the twist angle, and from it G.",
+    "The electron mass: an e/m tube (fine-beam tube) in Helmholtz coils. A voltmeter reads the accelerating voltage V, an ammeter reads the coil current (which sets B), and you measure the beam circle's radius with a ruler: e/m = 2V/(B²r²). Combined with Millikan's e, that gives m_e.",
+    "The proton mass: a mass spectrometer or Penning trap, which measures how fast a proton circles in a known magnetic field (its cyclotron frequency); mass = eB ÷ (2π × frequency)."
+   ],
+   "note": "The fields here are so weak that general relativity changes nothing measurable. One honest caveat: gravity's 1/r² law has been tested directly only down to separations of tens of micrometres; using it at atomic distances is an extrapolation that every physicist makes, and no experiment contradicts it.",
+   "secs": 122
+  },
+  {
+   "title": "Divide one by the other: the distance cancels",
+   "say": "To compare, we divide. Both forces have [[r²|warn]] in the bottom, so r² cancels and the ratio is [[ke²/(G·m_e·m_p)|unknown]], with no r left in it. Putting in the numbers: [[F_E/F_G = 2.27 × 10³⁹|unknown]]. The electric pull is about two thousand trillion trillion trillion times stronger. MIT's official solution gets [[about 2 × 10³⁹|law]] with rounded constants, which agrees.",
+   "math": "\\frac{F_E}{F_G} = \\frac{k e^2/\\cancel{r^2}}{G m_e m_p/\\cancel{r^2}} = \\hl{\\frac{k\\,e^2}{G\\,m_e m_p}} = \\unknown{2.27\\times10^{39}}",
+   "whatIf": [
+    {
+     "change": "If we used MIT's rounded constants (k = 9.0 × 10⁹, e = 1.6 × 10⁻¹⁹ C, G = 6.67 × 10⁻¹¹, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg)",
+     "effect": "the ratio comes out 2.27 × 10³⁹: within 0.19% of our value, and both round to 2 × 10³⁹."
+    },
+    {
+     "change": "If we compared two electrons (they repel electrically and attract gravitationally)",
+     "effect": "gravity is weaker still because both masses are tiny: the ratio becomes 4.17 × 10⁴²."
+    },
+    {
+     "change": "If we compared two protons",
+     "effect": "the ratio drops to 1.24 × 10³⁶: still unimaginably large."
+    }
+   ],
+   "measure": [
+    "You cannot weigh the two forces inside one atom directly; you obtain the ratio by measuring each constant separately (Millikan for e, a Cavendish balance for G, an e/m tube and a mass spectrometer for the masses; k is fixed by the speed of light and the definition of the SI units, k ≈ c² × 10⁻⁷) and combining them.",
+    "A table-top feel for it: a balloon rubbed on hair carries only a small charge, yet it lifts bits of paper against the gravitational pull of the entire Earth.",
+    "A cross-check with different constants: ke² equals α·ħ·c, where α ≈ 1/137 is the fine-structure constant measured from the electron's magnetic moment. Using that route gives the same ratio (the build checks this)."
+   ],
+   "note": "The cancellation needs both forces to fall off with the same power of r. Coulomb's 1/r² law is confirmed to extreme precision, including inside atoms; Newton's has been tested directly only down to tens of micrometres, so at atomic distances it is assumed (no experiment contradicts it).",
+   "secs": 129
+  },
+  {
+   "title": "Can moving them closer or farther help gravity win?",
+   "say": "Part (b) asks whether some distance would let gravity beat the electric force. Changing r multiplies [[both|warn]] forces by the same factor, so their ratio never changes. At r = 1 m, at half the Bohr radius, or at the Earth–Moon distance, the ratio is still [[2.27 × 10³⁹|unknown]]. [[No distance|law]] makes gravity stronger between these two particles.",
+   "math": "\\frac{F_E(r)}{F_G(r)} = \\frac{k e^2}{G m_e m_p} \\quad \\text{for every } r \\;\\Rightarrow\\; \\hl{\\text{no crossover}}",
+   "whatIf": [
+    {
+     "change": "If we pull them apart until the electric force is as weak as gravity is now",
+     "effect": "we would need r = a₀·√(ratio) = 2.52 × 10⁹ m, about 6.6 times the Earth–Moon distance. Yet at that distance gravity would have dropped by the same factor, so it is still 2.27 × 10³⁹ times weaker."
+    },
+    {
+     "change": "If gravity instead fell off as 1/r (a made-up law, not ours)",
+     "effect": "the ratio would grow with r, and the two forces would be equal at r = 1.20 × 10²⁹ m. The answer is 'never' only because both laws fall off with the same power of r (both 1/r²)."
+    },
+    {
+     "change": "If we halve r",
+     "effect": "both forces become 4 times bigger: 3.30 × 10⁻⁷ N and 1.45 × 10⁻⁴⁶ N. Their ratio is unchanged."
+    }
+   ],
+   "measure": [
+    "With the torsion balance, measure the electric force between two charged spheres at 10 cm and at 20 cm: the twist angle drops to about a quarter.",
+    "With a Cavendish balance, move the big lead balls from one distance to twice that (centre to centre): the laser-spot shift drops to about a quarter.",
+    "Plot force against 1/r² for several separations: both sets of data fall on straight lines through the origin. That is what '1/r²' means, and why the ratio is the same at every distance."
+   ],
+   "note": "Limits: at about 10⁻¹⁵ m the proton's size matters and it is no longer a point charge, and gravity's 1/r² law is directly tested only down to tens of micrometres. Within the two laws as given, the ratio is the same at every distance.",
+   "secs": 127
+  },
+  {
+   "title": "So why does gravity run the solar system?",
+   "say": "Part (c). Charges come in [[two signs that cancel|law]]: a neutral object has as many protons as electrons, so the pulls and pushes a distant charge feels from it almost exactly cancel. Mass has [[one sign only|law]], so gravity from every particle adds up. Two 1 kg balls of hydrogen 1 m apart attract by gravity with only [[6.67 × 10⁻¹¹ N]]. If every electron were stripped from both, their protons would repel with [[8.24 × 10²⁵ N|warn]]. Real matter stays neutral, so the electric part cancels and only gravity remains between planets: the Earth–Moon pull is [[1.98 × 10²⁰ N|unknown]].",
+   "math": "\\text{neutral: } \\sum q = 0 \\Rightarrow F_E \\approx 0, \\qquad \\sum m > 0 \\Rightarrow \\unknown{F_G^{\\text{Earth-Moon}} = 1.98\\times10^{20}\\ \\text{N}}",
+   "whatIf": [
+    {
+     "change": "If one ball kept only its protons and the other kept only its electrons",
+     "effect": "the two would attract instead of repel, with the same size of force, because the charges are equal and opposite. Either way, electric forces between bulk matter only appear when the charges do not balance."
+    },
+    {
+     "change": "If the Moon were twice as far away",
+     "effect": "the gravitational pull would drop to a quarter, 4.95 × 10¹⁹ N, but it would still be the only significant force between them, because both bodies stay neutral."
+    },
+    {
+     "change": "For a neutral hydrogen atom 1 metre from an electron",
+     "effect": "the proton pulls the electron and the atom's own electron pushes it almost equally hard. Only a tiny attraction remains, because the electron's push slightly shifts the atom's charges apart: about 3.1 × 10⁻⁵⁸ N, versus 2.31 × 10⁻²⁸ N from a bare proton. (Even this leftover is far larger than their gravity, 1.0 × 10⁻⁶⁷ N.)"
+    }
+   ],
+   "measure": [
+    "Hold an electroscope or electrometer near a neutral object: it reads essentially zero charge, while it reads clearly after you rub the object.",
+    "An electric field mill on open ground reads the fair-weather field, on the order of 100 V/m pointing down. Put another way, Earth's surface carries a small negative charge.",
+    "The Earth–Moon force: from the Moon's orbital period (about 27.3 days) and distance (measured by bouncing lasers off retro-reflectors on the Moon), F ≈ M_Moon·(2π/T)²·d (about 1% high, because the Moon actually circles the Earth–Moon centre of mass, slightly short of Earth's centre)."
+   ],
+   "note": "Neutrality is not perfect: thunderclouds and the fair-weather field show local charge separation. But the net charge of planets and stars is tiny compared with their proton count, as the next step quantifies.",
+   "secs": 162
+  },
+  {
+   "title": "How neutral must matter be for gravity to win?",
+   "say": "Suppose a fraction [[f|unknown]] of the electrons were missing from two bodies of hydrogen, so each carries net charge f·(number of protons)·e. Their electric repulsion equals their gravity when f = √(G/k)·m_H/e = [[9.00 × 10⁻¹⁹|unknown]]: fewer than one missing electron in a billion billion. Because the charge then grows with mass, this balance holds for any two such bodies at any distance. Earth's surface charge, from the fair-weather field, is roughly [[4.5 × 10⁵ C|given]] (an estimate), only about 2 × 10⁻²⁷ of its proton charge, far below the f ≈ 1.8 × 10⁻¹⁸ that rocky matter would need. So gravity wins.",
+   "math": "k\\,\\frac{(f N e)^2}{r^2} = G\\,\\frac{(N m_H)^2}{r^2} \\;\\Rightarrow\\; \\hl{f = \\sqrt{\\tfrac{G}{k}}\\,\\frac{m_H}{e}} = \\unknown{9.00\\times10^{-19}}",
+   "whatIf": [
+    {
+     "change": "If the imbalance were 10 times larger",
+     "effect": "f = 9.00 × 10⁻¹⁸ and the electric repulsion would be 10² = 100 times gravity, because the force goes as charge squared."
+    },
+    {
+     "change": "If the bodies were rock or water instead of hydrogen (roughly one proton per two nucleons)",
+     "effect": "each kilogram holds about half as many protons, so the balance needs about twice the fraction, f ≈ 1.8 × 10⁻¹⁸."
+    },
+    {
+     "change": "If Earth and Moon each carried the balancing imbalance (f ≈ 1.8 × 10⁻¹⁸ for rock, i.e. a net charge of √(G/k) = 8.62 × 10⁻¹¹ C per kilogram)",
+     "effect": "the electric repulsion would cancel the 1.98 × 10²⁰ N gravitational pull exactly. Earth would no longer hold the Moon in orbit: the Moon would drift off in a straight line relative to Earth (while both still circle the Sun)."
+    }
+   ],
+   "measure": [
+    "A Faraday cup connected to an electrometer reads the net charge put into the cup, so you can measure how much charge a rubbed object really carries.",
+    "A coulombmeter (a charge-measuring electrometer) reads charges down to about a nanocoulomb. Comparing that with the roughly 5 × 10⁴ C of proton charge in a single gram of ordinary matter shows how good everyday neutrality is.",
+    "For Earth: integrate the field-mill reading over the whole surface (Gauss's law), so Q ≈ E·R²/k with R = 6371 km. That is how we estimated Earth's charge here."
+   ],
+   "note": "The Earth-charge figure is an order-of-magnitude estimate (the fair-weather field varies with weather and location; we used 100 V/m and assumed one proton per two nucleons). It is far from f either way, so the conclusion is safe.",
+   "secs": 155
+  }
+ ],
+ "answer": "\\frac{F_E}{F_G}=\\frac{k\\,e^2}{G\\,m_e m_p}=2.27\\times10^{39}\\ \\ \\text{(independent of } r\\text{)}",
+ "official": "MIT's official solution gives F_E/F_G ≈ 2 × 10³⁹ from the same formula ke²/(G·mₑ·mₚ), notes that it does not depend on distance because both laws go as 1/r², and explains (c) by the charge neutrality of matter on large scales. Our value with CODATA constants, 2.27 × 10³⁹, agrees; MIT's rounded constants give 2.27 × 10³⁹. The forces at the Bohr radius and the neutrality estimate in the last step are our additions."
+}
