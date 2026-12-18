@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:52:16.996Z",
+ "updated": "2026-12-18T14:37:26.962Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 948,
+  "kept": 967,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/256283035041021685/",
+   "link": "https://www.pinterest.com/pin/256283035041021685/",
+   "title": "Neither minimalist nor maximalist, a new look we’re anticipating for 2027 takes its cues from modern art galleries, where prized possessions are treated less like furnishings and more like objets d’art. Photo: Clément Pascal",
+   "text": "Neither minimalist nor maximalist, a new look we’re anticipating for 2027 takes its cues from modern art galleries, where prized possessions are treated less like furnishings and more like objets d’art. Photo: Clément Pascal",
+   "img": "https://i.pinimg.com/736x/d1/0b/f6/d10bf6474fd699e024588751e9ca8982.jpg",
+   "out": "",
+   "date": "2026-12-18T14:02:21.000Z",
+   "board": "archdigest",
+   "cat": "Interiors"
+  },
   {
    "id": "https://www.pinterest.com/pin/238761217741764842/",
    "link": "https://www.pinterest.com/pin/238761217741764842/",
@@ -6682,6 +6693,28 @@
    "cat": "Lighting design"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwdEmv6giVdWAK1VukQ0D23kbQ-7SXZDX-dUobzjVCgHTA/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwdEmv6giVdWAK1VukQ0D23kbQ-7SXZDX-dUobzjVCgHTA/",
+   "title": "The Cairn collection is inspired by the ancient tradition of stacking stones.",
+   "text": "The Cairn collection is inspired by the ancient tradition of stacking stones.",
+   "img": "https://i.pinimg.com/736x/52/70/35/5270359a9d424a8e2b4ad3cf8c521e36.jpg",
+   "out": "",
+   "date": "2025-03-14T05:22:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxny4L1bqmFSX95RzSVHq40Ab0iCc2D5A4sHLLXl7igulw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxny4L1bqmFSX95RzSVHq40Ab0iCc2D5A4sHLLXl7igulw/",
+   "title": "The collection's largest pieces measure over six metres.",
+   "text": "The collection&#39;s largest pieces measure over six metres.",
+   "img": "https://i.pinimg.com/736x/0b/61/4d/0b614dc44e9b2544c785cf936e800bbb.jpg",
+   "out": "",
+   "date": "2025-03-14T04:36:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxGhbzIHt582WRXtCYnmE1iosYeNbg1oiBGlvW-clsPbCA/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxGhbzIHt582WRXtCYnmE1iosYeNbg1oiBGlvW-clsPbCA/",
    "title": "Laurids Gallée also joined Rotterdam's first design biennale as one of their ambassadorial hosts.",
@@ -7320,6 +7353,17 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzyMx0tnO_CZj7uETJQtrn-kBRzqWJHyofOMG7PpunEFpw/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzyMx0tnO_CZj7uETJQtrn-kBRzqWJHyofOMG7PpunEFpw/",
+   "title": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "text": "Builtin Studio combines and renovates two Upper West Side apartments",
+   "img": "https://i.pinimg.com/736x/16/79/cb/1679cb08f69837222536b7c3f5745136.jpg",
+   "out": "",
+   "date": "2024-11-11T12:15:56.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzLpXIXQ-54Vgw94vHLcXXVko80DFVReXQuQFJLqIKXoh0/",
    "title": "Builtin Studio combines and renovates two Upper West Side apartments",
@@ -7342,6 +7386,17 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShymeVy-EU_NDcyZsZrKCoXiNO2rfnBtiMoPkfCbqsuhMq4/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShymeVy-EU_NDcyZsZrKCoXiNO2rfnBtiMoPkfCbqsuhMq4/",
+   "title": "Aprdelesp forefronts \"overlooked\" electrical accessories",
+   "text": "Aprdelesp forefronts &quot;overlooked&quot; electrical accessories",
+   "img": "https://i.pinimg.com/736x/ad/1a/37/ad1a37360e17a2820d5bd1f9e00b0b15.jpg",
+   "out": "",
+   "date": "2024-11-11T09:33:28.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzeyqcNnljBTv8HC0rcaxObo5fPFiL8Xap1W1THeXyFNnM/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShzeyqcNnljBTv8HC0rcaxObo5fPFiL8Xap1W1THeXyFNnM/",
    "title": "MacKay-Lyons Sweetapple adds concrete extension to Québec spa",
@@ -7351,6 +7406,17 @@
    "date": "2024-10-29T15:54:34.000Z",
    "board": "dezeen/swimming-pools",
    "cat": "Pools"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShy53UtFmE-Yfb6MX6zhuLnaO-N3pZDXvCnBrObRYTXkUyQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShy53UtFmE-Yfb6MX6zhuLnaO-N3pZDXvCnBrObRYTXkUyQ/",
+   "title": "Belgian lighting design brand Modular Lighting Instruments and designer Maarten De Ceulaer have released a wall lamp that casts a gradient of geometric-shaped light across walls.",
+   "text": "Belgian lighting design brand Modular Lighting Instruments and designer Maarten De Ceulaer have released a wall lamp that casts a gradient of geometric-shaped light across walls.",
+   "img": "https://i.pinimg.com/736x/b5/e5/d2/b5e5d20909c77f25f9c7e14734cb3d6c.jpg",
+   "out": "",
+   "date": "2024-10-24T23:00:01.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShyM11zr2Lz-UT6H2gi0essai4_kpVAjimkN75arDEQcqRs/",
@@ -7540,6 +7606,28 @@
    "cat": "Concrete houses"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzzqNFZylsRTZyHQNhUJvzAftMJ1WF5dDf0mZLHLAWCEEQ/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzzqNFZylsRTZyHQNhUJvzAftMJ1WF5dDf0mZLHLAWCEEQ/",
+   "title": "Samer Selbak creates lights from \"almost forgotten\" luffa",
+   "text": "Samer Selbak creates lights from &quot;almost forgotten&quot; luffa",
+   "img": "https://i.pinimg.com/736x/80/ed/08/80ed0829b27e1f0f1a320f4bc0375f4f.jpg",
+   "out": "",
+   "date": "2024-09-20T10:32:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyqLH6uuxditHK3F1GVvo3Q558vuEIIv1n5J5b7tyCIonM/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyqLH6uuxditHK3F1GVvo3Q558vuEIIv1n5J5b7tyCIonM/",
+   "title": "Samer Selbak creates lights from \"almost forgotten\" luffa",
+   "text": "Samer Selbak creates lights from &quot;almost forgotten&quot; luffa",
+   "img": "https://i.pinimg.com/736x/ca/26/eb/ca26eb9fb889d8ac940d544c66c47c6a.jpg",
+   "out": "",
+   "date": "2024-09-20T10:31:59.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxM_xOSd03f5UHRzcrN9pOFnsBBG9dqGQjSJxcNiiNKE6U/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxM_xOSd03f5UHRzcrN9pOFnsBBG9dqGQjSJxcNiiNKE6U/",
    "title": "Samer Selbak creates lights from \"almost forgotten\" luffa",
@@ -7569,6 +7657,17 @@
    "img": "https://i.pinimg.com/736x/88/f8/c6/88f8c601a40b42aa8e9c2b000319990a.jpg",
    "out": "",
    "date": "2024-09-20T10:31:18.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShyo1_5VS6EDV5TItdyzJmWXLUnX6m0AGL-NUCf8ymvM4R0/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShyo1_5VS6EDV5TItdyzJmWXLUnX6m0AGL-NUCf8ymvM4R0/",
+   "title": "Samer Selbak creates lights from \"almost forgotten\" luffa",
+   "text": "Samer Selbak creates lights from &quot;almost forgotten&quot; luffa",
+   "img": "https://i.pinimg.com/736x/10/df/e6/10dfe6e0638e5c7b22af6a20eb4c7bd8.jpg",
+   "out": "",
+   "date": "2024-09-20T10:31:15.000Z",
    "board": "dezeen/lighting",
    "cat": "Lighting design"
   },
@@ -7837,6 +7936,28 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzN7_Mt-qghPMFoWuX369bgzT4sJ3wbdraz2v7513XbGus/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzN7_Mt-qghPMFoWuX369bgzT4sJ3wbdraz2v7513XbGus/",
+   "title": "Sullivan's Fish Camp restaurant designed by SDCO and Basic Projects",
+   "text": "Sullivan&#39;s Fish Camp restaurant designed by SDCO and Basic Projects",
+   "img": "https://i.pinimg.com/736x/8d/cf/5a/8dcf5a1b4147f52fb9d38d733e2a6a26.jpg",
+   "out": "",
+   "date": "2024-07-30T10:54:12.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzXYkxhytXoj_zfN12RpCxS1dp_G984qnHlLiWrE6560Ek/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzXYkxhytXoj_zfN12RpCxS1dp_G984qnHlLiWrE6560Ek/",
+   "title": "Sullivan's Fish Camp restaurant designed by SDCO and Basic Projects",
+   "text": "Sullivan&#39;s Fish Camp restaurant designed by SDCO and Basic Projects",
+   "img": "https://i.pinimg.com/736x/37/c9/e6/37c9e68ce3dca82bbea19bf6dbb205bf.jpg",
+   "out": "",
+   "date": "2024-07-30T10:54:06.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShw_2nL2FcSL96euXCBNs39RFdZsKsPay8hfwI-VvCRCxL4/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShw_2nL2FcSL96euXCBNs39RFdZsKsPay8hfwI-VvCRCxL4/",
    "title": "",
@@ -7881,6 +8002,28 @@
    "cat": "Kitchens"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwPLpjMRDDCNcORKMAh93zPHSAoWzFXt9245Q6IodoZXUk/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwPLpjMRDDCNcORKMAh93zPHSAoWzFXt9245Q6IodoZXUk/",
+   "title": "",
+   "text": "",
+   "img": "https://i.pinimg.com/736x/87/5e/cb/875ecbc23d8ab48ddfb5b7311a42f103.jpg",
+   "out": "",
+   "date": "2024-07-26T12:48:00.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxn9XBrIFo7nB1eNkHHPMkob7KKDAtUnO6JJUyrPi9w50E/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxn9XBrIFo7nB1eNkHHPMkob7KKDAtUnO6JJUyrPi9w50E/",
+   "title": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "text": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "img": "https://i.pinimg.com/736x/6f/d8/36/6fd836ce52b0dc8fa6b2660b3ffc968c.jpg",
+   "out": "",
+   "date": "2024-07-25T22:00:02.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShz0lrHKta9ExZZ4fodfmI_1HHC_qoypXgDOj28L5BTrzI0/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShz0lrHKta9ExZZ4fodfmI_1HHC_qoypXgDOj28L5BTrzI0/",
    "title": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
@@ -7888,6 +8031,28 @@
    "img": "https://i.pinimg.com/736x/c1/84/ee/c184ee734d9e28a17d13a8b9986d7f85.jpg",
    "out": "",
    "date": "2024-07-25T21:00:02.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxtNmJWHMY7Xkj4Ey9V122BowvsVBIPdXWAiWBuSZrlc8k/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxtNmJWHMY7Xkj4Ey9V122BowvsVBIPdXWAiWBuSZrlc8k/",
+   "title": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "text": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "img": "https://i.pinimg.com/736x/53/8c/cb/538ccbc80adfacf0bd3672ecf7bfb977.jpg",
+   "out": "",
+   "date": "2024-07-25T20:00:02.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwh4VlBK5qUvobWUvq5icTPpl4wFeZM5GXwq6YLaT1O2eI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwh4VlBK5qUvobWUvq5icTPpl4wFeZM5GXwq6YLaT1O2eI/",
+   "title": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "text": "A globe-shaped acoustic light fixture made partially from recycled plastic bottles is among 11 new products featured on Dezeen Showroom.",
+   "img": "https://i.pinimg.com/736x/db/6e/0c/db6e0cdfc78ee9134696a7ff64d52b78.jpg",
+   "out": "",
+   "date": "2024-07-25T19:00:02.000Z",
    "board": "dezeen/lighting",
    "cat": "Lighting design"
   },
@@ -8046,6 +8211,28 @@
    "cat": "Chairs"
   },
   {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwA7DKVzBgwrx-7LdrGtrLO6I86ot_OiErGo9teZR373ik/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwA7DKVzBgwrx-7LdrGtrLO6I86ot_OiErGo9teZR373ik/",
+   "title": "Lanterns dangle through hole between floors in Aragawa restaurant",
+   "text": "Lanterns dangle through hole between floors in Aragawa restaurant",
+   "img": "https://i.pinimg.com/736x/7a/7d/2b/7a7d2b3f32bb10c764c6fda83c4f859f.jpg",
+   "out": "",
+   "date": "2024-05-24T08:21:54.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShxUiq12XWoOHNwKa6H_iEDW3nSOBrt4LmrdmTbpmv81sPE/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShxUiq12XWoOHNwKa6H_iEDW3nSOBrt4LmrdmTbpmv81sPE/",
+   "title": "Lisbon by Design showcases contemporary Portuguese furniture",
+   "text": "Lisbon by Design showcases contemporary Portuguese furniture",
+   "img": "https://i.pinimg.com/736x/4f/77/83/4f7783a2c0ee26745b0f477733ac4e0c.jpg",
+   "out": "",
+   "date": "2024-05-23T09:54:29.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxUDf6ZbwcMq7wlHuPnCT6Ss58vKdJS83wAXNqOvOeYrOw/",
    "link": "https://www.pinterest.com/pin/e1_AfqPShxUDf6ZbwcMq7wlHuPnCT6Ss58vKdJS83wAXNqOvOeYrOw/",
    "title": "Black wood lines the kitchen island and cabinets",
@@ -8055,6 +8242,28 @@
    "date": "2024-05-22T16:38:00.000Z",
    "board": "dezeen/kitchens",
    "cat": "Kitchens"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShwaQ25pvNoqydf1Q7Krwb1HGLmPgRWoznwF8BZfSzVRlOs/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShwaQ25pvNoqydf1Q7Krwb1HGLmPgRWoznwF8BZfSzVRlOs/",
+   "title": "Lee Broom unveils lighting informed by \"mythology\" in New York penthouse",
+   "text": "Lee Broom unveils lighting informed by &quot;mythology&quot; in New York penthouse",
+   "img": "https://i.pinimg.com/736x/bc/4d/86/bc4d86681add57c5756b670f51808b7f.jpg",
+   "out": "",
+   "date": "2024-05-17T11:29:21.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/e1_AfqPShw3pHoN6n9VfB-S7EfqYhkJofTK5tzDGyDk0VSuCtCo9II/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShw3pHoN6n9VfB-S7EfqYhkJofTK5tzDGyDk0VSuCtCo9II/",
+   "title": "Lee Broom unveils lighting informed by \"mythology\" in New York penthouse",
+   "text": "Lee Broom unveils lighting informed by &quot;mythology&quot; in New York penthouse",
+   "img": "https://i.pinimg.com/736x/13/34/7c/13347c1cb47d6208caac5638b414c6f1.jpg",
+   "out": "",
+   "date": "2024-05-17T11:29:16.000Z",
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShzp-3x6bNctxJoE_2fpK1b917OadPnXVcQLEXHO-GwFogc/",
@@ -8541,15 +8750,15 @@
    "cat": "Pools"
   },
   {
-   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
-   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
    "title": "Georgian design duo Rooms has furnished the entire front room.",
    "text": "Georgian design duo Rooms has furnished the entire front room.",
    "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
    "out": "",
    "date": "2023-04-20T03:00:02.000Z",
-   "board": "dezeen/lighting",
-   "cat": "Lighting design"
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
