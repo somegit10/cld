@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:00:40.083Z",
+ "updated": "2026-12-18T16:39:04.912Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 971,
+  "kept": 972,
   "dropped": {
    "noimage": 12,
-   "duplicate": 22,
+   "duplicate": 23,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 25,
+   "dezeen/kitchens": 24,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/404198135333515087/",
+   "link": "https://www.pinterest.com/pin/404198135333515087/",
+   "title": "From Viking runes carved into Istanbul’s Hagia Sophia to a mysterious stone that may hold clues to the Lost Colony of Roanoke, cryptic inscriptions offer fascinating glimpses into the past.",
+   "text": "From Viking runes carved into Istanbul’s Hagia Sophia to a mysterious stone that may hold clues to the Lost Colony of Roanoke, cryptic inscriptions offer fascinating glimpses into the past.",
+   "img": "https://i.pinimg.com/736x/af/7d/79/af7d79e54b3c174bd3a8b1a58241128f.jpg",
+   "out": "",
+   "date": "2026-12-18T16:35:02.000Z",
+   "board": "atlasobscura",
+   "cat": "Curious places"
+  },
   {
    "id": "https://www.pinterest.com/pin/59883870041264185/",
    "link": "https://www.pinterest.com/pin/59883870041264185/",
@@ -8794,15 +8805,15 @@
    "cat": "Pools"
   },
   {
-   "id": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
-   "link": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
    "title": "Georgian design duo Rooms has furnished the entire front room.",
    "text": "Georgian design duo Rooms has furnished the entire front room.",
    "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
    "out": "",
    "date": "2023-04-20T03:00:02.000Z",
-   "board": "dezeen/kitchens",
-   "cat": "Kitchens"
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
