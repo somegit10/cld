@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:39:04.912Z",
+ "updated": "2026-12-18T17:17:14.692Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 972,
+  "kept": 973,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/256283035041022019/",
+   "link": "https://www.pinterest.com/pin/256283035041022019/",
+   "title": "Writer Sophia Herring and gallerist Paul Henkel’s eclectic SoHo apartment is a celebration of their heritage. Photo by Björn Wallander, Styled by Madeline O'Malley",
+   "text": "Writer Sophia Herring and gallerist Paul Henkel’s eclectic SoHo apartment is a celebration of their heritage. Photo by Björn Wallander, Styled by Madeline O'Malley",
+   "img": "https://i.pinimg.com/736x/58/57/5d/58575d1d55813035494211240d425826.jpg",
+   "out": "",
+   "date": "2026-12-18T17:03:46.000Z",
+   "board": "archdigest",
+   "cat": "Interiors"
+  },
   {
    "id": "https://www.pinterest.com/pin/404198135333515087/",
    "link": "https://www.pinterest.com/pin/404198135333515087/",
