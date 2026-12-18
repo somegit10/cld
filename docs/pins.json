@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:22:43.518Z",
+ "updated": "2026-12-18T15:57:20.348Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 967,
+  "kept": 968,
   "dropped": {
    "noimage": 12,
-   "duplicate": 22,
+   "duplicate": 23,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 25,
+   "dezeen/kitchens": 24,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/282530576621907979/",
+   "link": "https://www.pinterest.com/pin/282530576621907979/",
+   "title": "\"I’m an eater, not a baker, but I had the time of my life,\" says Lonely Planet managing editor Melinda Anderson who recently got a behind-the-scenes look at baking panettone at the Olivieri 1882 bakery in Arzignano, Italy with Olivieri 1882. Fifth generation Head Baker and owner Nicola Olivieri walked Melinda through the process of making the classic Italian sweet bread with raisins and candied orange peel. Interested in trying some? Add Arzignano, just outside Vicenza, to your itinerary. Or you can order one to try at home – they ship worldwide and have varied flavors, including a new savory collab with spicy Fly by Jing 🤤 #italy #panettone #holidays",
+   "text": "\"I’m an eater, not a baker, but I had the time of my life,\" says Lonely Planet managing editor Melinda Anderson who recently got a behind-the-scenes look at baking panettone at the Olivieri 1882 bakery in Arzignano, Italy with Olivieri 1882. Fifth generation Head Baker and owner ",
+   "img": "https://i.pinimg.com/736x/e8/ed/4c/e8ed4c8f7108b55c0ff84a3af20edb22.jpg",
+   "out": "",
+   "date": "2026-12-18T15:56:49.000Z",
+   "board": "lonelyplanet",
+   "cat": "Travel"
+  },
   {
    "id": "https://www.pinterest.com/pin/256283035041021685/",
    "link": "https://www.pinterest.com/pin/256283035041021685/",
@@ -8750,15 +8761,15 @@
    "cat": "Pools"
   },
   {
-   "id": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
-   "link": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
+   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
    "title": "Georgian design duo Rooms has furnished the entire front room.",
    "text": "Georgian design duo Rooms has furnished the entire front room.",
    "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
    "out": "",
    "date": "2023-04-20T03:00:02.000Z",
-   "board": "dezeen/kitchens",
-   "cat": "Kitchens"
+   "board": "dezeen/lighting",
+   "cat": "Lighting design"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
