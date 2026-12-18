@@ -1,0 +1,619 @@
+{
+ "slug": "29-dipole-in-a-field",
+ "number": 29,
+ "title": "Why a field turns a dipole, and a charge pulls it in",
+ "topic": "Electric dipole: force, torque and attraction to a point charge",
+ "course": "8.02",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "8.02X Spring 2005, Problem Set 2, Problem 3",
+  "url": "https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/6f2ae0f49725bc048955254e222f4928_802x_05_pset2.pdf",
+  "credit": "MIT OpenCourseWare, 8.02X Electricity & Magnetism (Spring 2005) / 8.02 Physics II (Spring 2007), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "Two small charges, +q and −q, are fixed a distance d apart, forming an electric dipole. First put it in a uniform electric field: what total force and what total torque does it feel, for each angle between the dipole and the field? Then put it near a fixed point charge Q, lined up so that +q is at distance r from Q and −q is at distance r + d. It starts to accelerate toward Q. What sign does Q have, and, if the dipole's total mass is m, how big is that first acceleration?",
+ "givens": [
+  {
+   "sym": "q",
+   "meaning": "size of each charge of the dipole",
+   "value": "5.00 nC (our example)"
+  },
+  {
+   "sym": "d",
+   "meaning": "distance between the two charges",
+   "value": "4.00 cm (our example)"
+  },
+  {
+   "sym": "E",
+   "meaning": "uniform field (steps 1–4)",
+   "value": "1.00 × 10⁵ N/C (our example)"
+  },
+  {
+   "sym": "Q",
+   "meaning": "fixed point charge (steps 5–8); its sign is to be found",
+   "value": "200 nC in size (our example)"
+  },
+  {
+   "sym": "r",
+   "meaning": "distance from Q to +q",
+   "value": "20.0 cm (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "total mass of the dipole",
+   "value": "1.00 g (our example)"
+  },
+  {
+   "sym": "k",
+   "meaning": "constant in Coulomb's law",
+   "value": "8.99 × 10⁹ N·m²/C²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Picture the dipole and name the angle",
+   "say": "A dipole is two small balls with opposite charges, [[+q|given]] and [[−q|given]] (q = 5.00 nC), held [[d = 4.00 cm|given]] apart by a light rod. We draw an arrow [[from −q to +q|law]]. In a uniform field [[E = 1.00 × 10⁵ N/C|given]], only one thing about how the dipole is placed matters: the [[angle φ]] between that arrow and the field.",
+   "math": "\\hl{\\varphi} = \\text{angle between the arrow } (-q\\to+q) \\text{ and } \\vec E, \\qquad \\given{q = 5.00\\ \\text{nC}}, \\ \\given{d = 4.00\\ \\text{cm}}",
+   "whatIf": [
+    {
+     "change": "If we drew the arrow from +q to −q instead",
+     "effect": "an angle of 30° would be called 150°. The dipole would behave the same; only the label changes. Pointing it toward +q is the usual convention in physics."
+    },
+    {
+     "change": "If the charges were twice as far apart (8.00 cm)",
+     "effect": "the product qd, called the dipole moment, would double from 2.00 × 10⁻¹⁰ to 4.00 × 10⁻¹⁰ C·m, and so would the torque at every angle."
+    }
+   ],
+   "measure": [
+    "Before the balls go on the rod, lower each one on an insulating thread deep into a metal cup (a Faraday cup) connected to an electrometer set to coulombs, without touching the cup: the meter reads the ball's charge, sign included, and the ball keeps it.",
+    "Measure d between the ball centres with calipers: read outside edge to outside edge, then subtract one ball diameter (for equal balls).",
+    "Photograph the dipole with the camera looking straight down on the plane in which it turns, next to a line marking the field direction, and read φ with a protractor."
+   ],
+   "note": "We treat the balls as points and the rod as rigid and uncharged. The MIT problem uses letters only; every number here is our example, chosen so that air would not spark.",
+   "whys": [
+    {
+     "claim": "Why is the single angle φ enough to describe how the dipole sits in a uniform field?",
+     "because": [
+      "Because two dipoles with the same tilt feel turning effects of the same size, wherever they are and whichever side of the field line they lean to.",
+      "They feel the same size because one arrangement is just the other one moved, or swung round the direction of the field, as a whole.",
+      "The field does not spoil this, because a uniform field is the same at every place, and swinging round the field's own direction leaves the field's arrow as it was.",
+      "So the only difference left is where the whole set-up is and which way it faces, and that cannot change the size of the turning effect, because the turning effect is simply carried along with the set-up.",
+      "It is carried along because no place and no direction in space is special to the electric force: an experiment moved or rotated as a whole gives the same result, moved or rotated."
+     ],
+     "root": {
+      "key": "space-symmetry",
+      "kind": "symmetry",
+      "text": "The laws of physics are the same at every place and in every direction. This is an observed fact, not something physics derives; through Noether's theorem it is also the reason momentum and angular momentum are conserved."
+     }
+    },
+    {
+     "claim": "Why do we draw the arrow from −q to +q, and not the other way?",
+     "because": [
+      "Because then the rule is easy to remember: a dipole that is free to turn settles with its arrow along the field's arrow.",
+      "It settles that way round because the field pulls the +q end along E and the −q end against E, so the +q end ends up at the front.",
+      "The +q end is pulled along E because the direction of E is defined as the direction of the force on a positive charge.",
+      "One kind of charge is enough for that definition because the force on a negative charge at the same place is always exactly opposite, so a single choice fixes both.",
+      "Which of the two kinds is called positive is itself only a historical label: if the names were swapped, every arrow would flip and every experiment would come out the same."
+     ],
+     "root": {
+      "key": "def-charge-field",
+      "kind": "definition",
+      "text": "The electric and magnetic fields are defined by the force they put on a test charge: F = q(E + v × B). The field idea is kept because fields carry energy and momentum, so they are physically real."
+     }
+    },
+    {
+     "claim": "Why may we treat each charged ball as a point?",
+     "because": [
+      "Because the balls are small (we picture a radius of 0.50 cm) compared with the distance over which the outside field changes: the fixed charge Q used later is 20.0 cm away.",
+      "Small size helps because over a small ball the outside field is then nearly the same everywhere, so every bit of its charge feels nearly the same push per coulomb, as if all the charge sat at the centre.",
+      "The field is nearly the same across the ball because Q's field goes as 1/r², and going 0.50 cm farther out from 20.0 cm lowers 1/r² by only about 5% (a truly uniform field would not change at all).",
+      "That change is small but not zero because a real ball has some width; only something with no width at all, a point, would make it exactly zero.",
+      "We use points all the same because it keeps the problem simple: calling the balls points is our choice, not a fact about them."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 335
+  },
+  {
+   "title": "The net force in a uniform field",
+   "say": "The field pushes +q [[along E|law]] with qE = 5.00 × 10⁻⁴ N, and pushes −q [[against E|law]] with exactly the same strength. Add the two arrows and they [[cancel: the net force is zero|unknown]], at every angle φ.",
+   "math": "\\law{\\vec F = q\\vec E}: \\quad \\vec F_{+} + \\vec F_{-} = q\\vec E + (-q)\\vec E = \\unknown{0}",
+   "whatIf": [
+    {
+     "change": "If the charges were unequal, +6.00 nC and −5.00 nC",
+     "effect": "the forces would no longer cancel: a net force of 1.00 × 10⁻⁴ N along E would be left, the field acting on the leftover 1.00 nC."
+    },
+    {
+     "change": "If the field were doubled",
+     "effect": "each force would double to 1.00 × 10⁻³ N, but the net force would still be exactly zero."
+    },
+    {
+     "change": "If the field were stronger at one ball than at the other",
+     "effect": "the forces would not cancel. That is exactly what happens near a point charge, in step 5."
+    }
+   ],
+   "measure": [
+    "Hang the dipole level, by its middle, from a long insulating thread between two large upright charged plates: the thread stays vertical, showing no sideways net force, even while the dipole turns.",
+    "Make the field with parallel plates 10.0 cm apart: a high-voltage probe and voltmeter read the potential difference between them, 10.0 kV here, and E = voltage ÷ gap = 1.00 × 10⁵ V/m (the same as N/C).",
+    "Replace the dipole by a single ball of charge q and known weight W on the thread: it hangs at an angle with tan(angle) = qE/W, which gives the single force 5.00 × 10⁻⁴ N."
+   ],
+   "note": "Exactly zero only for a truly uniform field and exactly opposite charges. Near the edges of real plates the field varies and a small force appears. The plates must also be large and far enough away that the dipole hardly disturbs their charge.",
+   "whys": [
+    {
+     "claim": "Why are the two forces exactly equal in size and opposite in direction?",
+     "because": [
+      "Because each force is charge × field, the two charges are +q and −q, and the field E is the same at both, so the forces are +qE and −qE.",
+      "E is the same at both because the problem says the field is uniform, which means the same size and direction at every place.",
+      "Force is charge × field because the field at a place is defined as the force on a small test charge there divided by that charge.",
+      "That one division works for every charge, positive or negative, because the force on a charge at a given place is proportional to the charge, sign included.",
+      "It is proportional, sign included, because the field comes from other charges, and the electric force between two resting charges is found to be proportional to the product of the charges, with like signs repelling and unlike signs attracting."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why does the dipole's centre of mass not accelerate, although each ball is being pushed?",
+     "because": [
+      "Because the acceleration of the centre of mass is (total outside force) ÷ (total mass), and the total outside force is qE − qE = 0.",
+      "Only outside forces count because the forces the balls put on each other, directly and through the rod, cancel in the total.",
+      "They cancel because they come in equal and opposite pairs: whatever one part does to another, the other does back.",
+      "They must come in such pairs because otherwise a dipole alone in empty space would start moving by itself, its total momentum growing from nothing.",
+      "That never happens: the total momentum of a body that nothing outside acts on stays constant."
+     ],
+     "root": {
+      "key": "momentum-conservation",
+      "kind": "symmetry",
+      "text": "Momentum is conserved because the laws of physics are the same at every place (Noether's theorem). That the laws are the same everywhere is an observed fact, not something physics derives."
+     }
+    }
+   ],
+   "secs": 239
+  },
+  {
+   "title": "The net torque: the field turns the dipole",
+   "say": "The two forces do not act at the same place, so together they [[turn|law]] the dipole. Measured from its centre, each force has a lever arm [[(d/2) sin φ]], and both turn it the [[same way|warn]]: toward lining up with E. Two equal contributions add to [[τ = qEd sin φ|unknown]]. At φ = 30° that is 1.00 × 10⁻⁵ N·m.",
+   "math": "\\tau = 2\\times \\law{qE}\\cdot\\hl{\\tfrac{d}{2}\\sin\\varphi} = \\unknown{qEd\\,\\sin\\varphi} \\;\\;(= 1.00\\times10^{-5}\\ \\text{N}{\\cdot}\\text{m at } 30^\\circ)",
+   "whatIf": [
+    {
+     "change": "If we counted only one ball's force",
+     "effect": "we would get half the true torque, 5.00 × 10⁻⁶ N·m: −q is pushed the other way, but it also sits on the other side of the centre, so it helps."
+    },
+    {
+     "change": "If we took the whole length d as each lever arm, forgetting sin φ and the ½",
+     "effect": "we would get 4.00 × 10⁻⁵ N·m at 30°, which is 4 times too big. The true lever arm there is only 1.00 cm."
+    },
+    {
+     "change": "If we measured the torque about one of the balls instead of the centre",
+     "effect": "that ball's lever arm would be 0 and the other's would be d sin φ = 2.00 cm, giving the same 1.00 × 10⁻⁵ N·m."
+    }
+   ],
+   "measure": [
+    "Hang the dipole at its centre from a thin torsion fibre and turn the fibre's top until the dipole is held at angle φ: the torque equals the fibre's stiffness (known beforehand, in N·m per radian) × its twist. The twist is how far the top has been turned minus how far the dipole has turned, both counted from their positions with the field off.",
+    "Let the dipole swing through small angles about the field direction on a fibre too soft to matter, and time the swings: period T = 2π√(I/(qEd)), with I its moment of inertia. With 1.00 g in all, split equally between the two balls (taken as points), T would be 0.889 s.",
+    "Compute it as qEd sin φ from separate readings: charge from an electrometer, d from calipers, E from plate voltage ÷ plate gap, and φ from a photograph."
+   ],
+   "note": "Written with arrows: τ = p × E, where p = qd points from −q to +q. Whether that points into or out of the page depends on which side the dipole leans; MIT's 'out of the page' is for its own sketch.",
+   "whys": [
+    {
+     "claim": "Why is each force's lever arm (d/2) sin φ?",
+     "because": [
+      "Because the lever arm is the distance from the centre to the line along which the force acts, measured at right angles to that line; the half-rod, d/2 long, makes the angle φ with that line, so this distance is (d/2) × sin φ.",
+      "The distance at right angles is the one that counts because only the part of the force across the rod, qE sin φ, turns the rod; it acts d/2 from the centre, and qE sin φ × d/2 is the same product as qE × (d/2) sin φ.",
+      "The other part, along the rod, does not turn it because in a turn the ball moves at right angles to the rod, so a pull along the rod does no work.",
+      "A force that does no work in a turn has no turning effect because the work done in a small turn is torque × angle: no work means no torque.",
+      "The work is torque × angle because a ball at distance R from the centre moves along an arc of length R × angle, so a force F across the rod does the work F × R × angle, and F × R is exactly what we call the torque."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why do the two turning effects add instead of cancelling like the forces?",
+     "because": [
+      "Because both balls are pushed so as to turn the rod the same way: toward lining up with the field.",
+      "They turn it the same way because the −q ball differs from the +q ball in two respects at once: it is on the opposite side of the centre, and it is pushed in the opposite direction.",
+      "Two reversals leave the turning direction unchanged because torque is a product of position and force, and (−1) × (−1) = +1.",
+      "Torque is a product of position and force because a push turns a body better both when it is stronger and when it is applied farther from the pivot, each in proportion.",
+      "We know it is in proportion because of how things balance: on a seesaw, half the force at twice the distance balances the original force, so the product of the two is the useful quantity, and it is the one named torque."
+     ],
+     "root": {
+      "key": "def-torque-inertia",
+      "kind": "definition",
+      "text": "Torque (force × lever arm) and moment of inertia (sum of mass × distance²) are defined quantities, chosen so that rotation about a fixed axis, or about the centre of mass, obeys a law, τ = Iα, with the same shape as F = ma."
+     }
+    },
+    {
+     "claim": "Why does it not matter which point we measure the torque about?",
+     "because": [
+      "Because moving the reference point changes the total torque by (the shift) × (the total force), with × the vector product, and the total force here is zero.",
+      "The change is (shift) × (total force) because every ball's position, measured from the new point, differs by the same shift, so each force contributes an extra shift × force, and these extras add up.",
+      "They add up to shift × (sum of forces) because the common shift can be taken outside the sum.",
+      "It can be taken outside because the vector product is built from ordinary products of components, and ordinary multiplication spreads over addition: a × (b + c) = a × b + a × c.",
+      "Multiplication spreads over addition because a rectangle a wide and b + c tall can be cut into one a by b and one a by c, with the same total area (and the rules for multiplying negative numbers are set up so that this keeps working)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 403
+  },
+  {
+   "title": "How the torque depends on the angle",
+   "say": "The torque is [[largest at φ = 90°|unknown]], 2.00 × 10⁻⁵ N·m, when the rod lies straight across the field. It is [[zero at φ = 0° and 180°|unknown]], where both forces act along the rod. But these differ: lined up (0°) is [[stable|law]], reversed (180°) is [[unstable|warn]].",
+   "math": "\\tau(0^\\circ)=0,\\quad \\tau(30^\\circ)=1.00\\times10^{-5},\\quad \\hl{\\tau(90^\\circ)=qEd=2.00\\times10^{-5}\\ \\text{N}{\\cdot}\\text{m}},\\quad \\tau(180^\\circ)=0",
+   "whatIf": [
+    {
+     "change": "If the dipole were at 150° instead of 30°",
+     "effect": "the torque would be the same size, 1.00 × 10⁻⁵ N·m, since sin 150° = sin 30°. It would still turn toward 0°, with much farther to go."
+    },
+    {
+     "change": "If the dipole were turned from 0° to 180° by hand, slowly",
+     "effect": "you would have to do 2qEd = 4.00 × 10⁻⁵ J of work; the field would give it back when the dipole flipped home."
+    },
+    {
+     "change": "If φ were 1° away from 180°",
+     "effect": "the torque would be only 3.49 × 10⁻⁷ N·m, but it pushes the dipole away from 180°, so the tilt grows and it swings over."
+    }
+   ],
+   "measure": [
+    "Use the torsion-fibre set-up at several angles and plot torque against sin φ: the points should fall on a straight line through zero, whose slope is qEd. Beyond 90° the fibre must be stiffer than qEd = 2.00 × 10⁻⁵ N·m per radian, or the dipole can flip away from the angle you set.",
+    "Hang the dipole on a very soft fibre, release it at rest from different angles and film it from above: it always starts turning toward the field direction, never away.",
+    "Look for the two balance directions: placed exactly at 180° it stays only until a tiny disturbance, while at 0° it returns after a nudge."
+   ],
+   "note": "With no friction the dipole would swing back and forth through φ = 0 for ever; air drag and losses in the fibre make it settle there.",
+   "whys": [
+    {
+     "claim": "Why is the torque biggest when the dipole is at right angles to the field?",
+     "because": [
+      "Because the torque is qEd sin φ, and sin φ has its largest value, 1, at φ = 90°.",
+      "It cannot be larger than 1 because sin φ is one side of a right-angled triangle divided by the longest side.",
+      "That side is never longer than the longest side because of Pythagoras' theorem: (longest side)² = (one side)² + (other side)², and the other square is never negative.",
+      "The squares add like that because four copies of the triangle can be laid inside one big square in two ways: one way leaves a tilted square on the longest side uncovered, the other way leaves the two squares on the shorter sides uncovered.",
+      "The uncovered areas are equal because both times it is the same big square minus the same four triangles (this is flat geometry; space in a laboratory is flat to far better than we could notice here)."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is the torque zero at φ = 0° and at φ = 180°?",
+     "because": [
+      "Because there the line along which each force acts passes through the centre of the rod, so both lever arms are zero.",
+      "The lines pass through the centre because at these two angles the rod is parallel to the field, and each force is also parallel to the field, so the force on each ball lies along the rod itself.",
+      "A force along the rod cannot turn it because in a turn each ball moves at right angles to the rod, and a force has no effect on motion at right angles to itself.",
+      "Each ball moves at right angles to the rod because the rod keeps it at the fixed distance d/2 from the centre, so its path is a circle, and a tiny step along a circle is at right angles to the radius.",
+      "It is at right angles because a tiny step with any part along the radius would take the ball nearer to the centre or farther from it, and then it would no longer be on the circle."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is lined-up (φ = 0) a stable position but reversed (φ = 180°) an unstable one, though the torque is zero in both?",
+     "because": [
+      "Because the torque always turns the dipole toward φ = 0, so a small tilt away from 0 is undone, while a small tilt away from 180° is made larger.",
+      "It turns it toward φ = 0 because the dipole's energy in the field, U = −qEd cos φ, is lowest there, and the torque acts in the direction in which the energy falls.",
+      "U is lowest at φ = 0 because there +q is as far along the field, and −q as far back against it, as the rod allows, so the field has no more work left to do.",
+      "Compared with φ = 180°, each ball has been moved a distance d in the direction it is pushed, so the field has done work 2qEd = 4.00 × 10⁻⁵ J, and that is how much lower the energy is.",
+      "The work is simply force × distance because the force qE on each ball is the same all the way, and only the movement along the force counts."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    }
+   ],
+   "secs": 370
+  },
+  {
+   "title": "Near a point charge: what sign is Q?",
+   "say": "Now the dipole sits near a fixed point charge Q, with [[+q nearer, at r = 20.0 cm|given]], and −q at r + d = 24.0 cm, all in one line. Q's field is [[stronger at the nearer ball]], so the force on +q wins. The dipole is seen to accelerate [[toward Q|given]], so +q must be attracted: [[Q is negative|unknown]].",
+   "math": "\\law{E_Q \\propto \\frac{1}{\\text{distance}^2}} \\;\\Rightarrow\\; |F_{+q}| > |F_{-q}|, \\qquad \\text{net force toward } Q \\;\\Rightarrow\\; \\unknown{Q < 0}",
+   "whatIf": [
+    {
+     "change": "If Q were positive, with +q still nearer",
+     "effect": "+q would be repelled more strongly than −q is attracted, and the dipole would accelerate away from Q, with the same size of acceleration."
+    },
+    {
+     "change": "If −q were the nearer ball and the dipole still accelerated toward Q",
+     "effect": "Q would have to be positive, because then the winning force is the one on −q."
+    },
+    {
+     "change": "If a dipole free to turn were released near any Q",
+     "effect": "it would tend to turn its unlike charge toward Q, and when it has lined up that way it is always pulled in. So this attraction needs no luck with the sign of Q."
+    }
+   ],
+   "measure": [
+    "Touch Q's sphere with a small metal-coated ball on an insulating handle, lower that ball into a Faraday cup on an electrometer, and read the sign of the transferred charge.",
+    "Bring a ball of known positive charge near Q on an insulating thread: if it swings toward Q more than it does toward an uncharged sphere of the same size, Q is negative (a plain weak attraction is not proof, since neutral metal also attracts).",
+    "Hang the dipole with +q nearer Q, each ball on a pair of threads spread sideways in a V, so that it can swing toward or away from Q but cannot turn round; then film which way it moves when Q is charged. On a single thread the test fails: the dipole can turn, and it would end up being attracted whatever the sign of Q."
+   ],
+   "note": "This assumes that Q is the only thing pushing or pulling the dipole along this line, and that +q really is the nearer charge. MIT's solution also finds Q negative.",
+   "whys": [
+    {
+     "claim": "Why does the force on the nearer charge win?",
+     "because": [
+      "Because the field of Q is stronger at the nearer ball (4.49 × 10⁴ N/C) than at the farther one (3.12 × 10⁴ N/C), and the two balls have charges of equal size.",
+      "The field is stronger nearer to Q because the field of a point charge falls off as 1/(distance)².",
+      "It falls as 1/(distance)² because the same total flux (the number of field lines, in the usual picture) passes, evenly spread, through every sphere centred on Q, and a sphere's area grows as (distance)², so the lines thin out in that proportion.",
+      "The same flux passes through every such sphere because field lines begin and end only on charges, and there is no charge in the space between one sphere and the next (the dipole's own field is counted separately).",
+      "Field lines begin and end only on charges because that is what Gauss's law says."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    },
+    {
+     "claim": "Why must Q be negative?",
+     "because": [
+      "Because the winning force, the one on the nearer charge +q, has to be an attraction, and a positive charge is attracted only by a negative one.",
+      "It has to be an attraction because the dipole starts to accelerate toward Q, so the net force points toward Q, and the net force always points the way the bigger of the two forces does.",
+      "It points the way of the bigger force because the two forces pull in opposite directions along one line, so adding them means taking the smaller from the bigger.",
+      "They are in opposite directions because +q and −q answer to the same Q with opposite signs: one is attracted and the other is repelled.",
+      "That unlike signs attract and like signs repel is what experiments on charged bodies show; it is part of the electric force law."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why does Q not turn the dipole when they lie on one line?",
+     "because": [
+      "Because both forces act along the rod, so their lines pass through its centre and the lever arm is zero.",
+      "They act along the rod because the force between two resting point charges acts along the line joining them, and Q, +q and −q are all on one line.",
+      "It acts along the joining line because any sideways part would have to point to one particular side of that line.",
+      "No side can be preferred because two points at rest have nothing that marks one side: turn the pair about its joining line and it looks exactly the same.",
+      "An arrangement that looks the same after turning must have the same force after turning, because the laws of physics do not prefer any direction, and only a force along the line is unchanged by that turn."
+     ],
+     "root": {
+      "key": "space-symmetry",
+      "kind": "symmetry",
+      "text": "The laws of physics are the same at every place and in every direction. This is an observed fact, not something physics derives; through Noether's theorem it is also the reason momentum and angular momentum are conserved."
+     }
+    }
+   ],
+   "secs": 348
+  },
+  {
+   "title": "Add the two Coulomb forces",
+   "say": "Measure positions from Q, with [[+x pointing from Q to the dipole|law]]. Take [[Q = −200 nC|given]]. It pulls +q toward itself with [[2.25 × 10⁻⁴ N]] and pushes −q away with [[1.56 × 10⁻⁴ N]]. The difference is the net force: [[6.87 × 10⁻⁵ N toward Q|unknown]].",
+   "math": "F = \\law{\\frac{kqQ}{r^2}} - \\law{\\frac{kqQ}{(r+d)^2}} = \\hl{kqQ\\left(\\frac{1}{r^2}-\\frac{1}{(r+d)^2}\\right)} = -6.87\\times10^{-5}\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If we ignored −q because it is farther away",
+     "effect": "we would get 2.25 × 10⁻⁴ N, 3.27 times the true net force. The far charge cancels most of the pull."
+    },
+    {
+     "change": "If the balls were 8.00 cm apart instead of 4.00 cm, with +q still at 20.0 cm",
+     "effect": "the net force would grow to 1.10 × 10⁻⁴ N, because −q would be farther away and cancel less of the pull."
+    },
+    {
+     "change": "If d shrank to zero",
+     "effect": "the two forces would cancel completely and the net force would be 0: a single point with no net charge and no separated charges feels no force."
+    }
+   ],
+   "measure": [
+    "Stand the dipole upright, +q on top, on a tall insulating stand on a precision balance, with Q fixed above it: turning Q on lowers the reading by 7.0 mg-equivalent (force ÷ g). The balance needs a grounded metal screen, well below the dipole, or Q pulls on it too; and the small change seen with the balls uncharged (Q's weak pull on the neutral stand) must be subtracted.",
+    "Measure each force separately: put a single charged ball in the same set-up, first +q at distance r (the reading drops by 22.9 mg) and then −q at r + d (it rises by 15.9 mg). The net pull is the drop minus the rise.",
+    "Measure r and d with a ruler from centre to centre, the two charges with a Faraday cup and electrometer, and compute the force from Coulomb's law."
+   ],
+   "note": "Coulomb's law in this form is for point charges in vacuum; air changes it by less than 0.1%. Q could be a metal sphere of radius 3.00 cm, far from other objects, at −59.9 kV; the dipole would shift the sphere's charge a little, which changes the force by less than 0.1%.",
+   "whys": [
+    {
+     "claim": "Why can we find the net force by simply adding two Coulomb forces?",
+     "because": [
+      "Because the force from Q on one ball is the same whether or not the other ball is there (and the forces of the balls on each other cancel in the total).",
+      "It is the same because that force is the ball's charge × the field Q makes at its place, and the other ball does not change the field Q makes.",
+      "It does not change it because Q is a fixed point charge, and the field each charge makes is just added to the fields of the others, without altering them.",
+      "Fields just add because the equations that govern them are linear: if two sets of charges each give a field that fits the equations, then the sum of the two fields fits the equations for both sets together.",
+      "We trust that the equations are linear because experiments agree with it: in empty space, for example, two beams of light cross without disturbing each other."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    },
+    {
+     "claim": "Why is there a minus sign in front of the second force?",
+     "because": [
+      "Because the second force acts on the far charge, which is −q, so it is kQ × (−q) ÷ (r+d)².",
+      "We may put the charge in with its sign because, measured along our axis, k × (product of the two charges) ÷ (distance)² then gives the direction by itself: plus for a push away from Q, minus for a pull toward it.",
+      "Plus means away from Q because we let +x point from Q to the dipole, and both balls are on that side of Q.",
+      "The sign of the product fits the direction because it is plus for two charges of the same sign and minus for opposite signs, just as like charges repel and unlike charges attract.",
+      "That charges behave in this way, with two kinds whose effects cancel like plus and minus numbers, is what experiments show."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    },
+    {
+     "claim": "Why is the net force only about 30.6% of the pull on +q alone?",
+     "because": [
+      "Because the push on −q (1.56 × 10⁻⁴ N) cancels 69.4% of the pull on +q (2.25 × 10⁻⁴ N), and 100% − 69.4% = 30.6%.",
+      "The push is 69.4% of the pull because the two charges have equal size but −q is 1.2 times as far from Q (24.0 cm against 20.0 cm), and 1 ÷ 1.2² = 0.694.",
+      "The ratio of distances is squared because the force on a given charge goes as 1/(distance)².",
+      "It goes as 1/(distance)² because the field of a point charge spreads evenly over spheres around it, and the area of a sphere grows as (distance)².",
+      "That the field thins out in just this way, with an exponent of 2 and not 1.9 or 2.1, is what experiments on the electric force find, with extreme precision."
+     ],
+     "root": {
+      "key": "coulomb",
+      "kind": "law",
+      "text": "Coulomb's law (force between charges ∝ q₁q₂/r²) is an experimental law, contained in Maxwell's equations. The 1/r² shape is tested to extreme precision; why charges exist and why their strength has the value it has are not explained by current physics."
+     }
+    }
+   ],
+   "secs": 348
+  },
+  {
+   "title": "Newton's second law gives the acceleration",
+   "say": "The rod makes both balls move together, so the net force accelerates the [[whole mass m = 1.00 g|given]]. Dividing: [[a = 0.0687 m/s², toward Q|unknown]]. This is the acceleration [[at the first moment|warn]]; it grows as the dipole gets closer.",
+   "math": "\\law{F = ma} \\;\\Rightarrow\\; \\unknown{a = \\frac{kqQ}{m}\\left(\\frac{1}{r^2}-\\frac{1}{(r+d)^2}\\right)} = -0.0687\\ \\text{m/s}^2 \\;\\;(\\text{minus: toward } Q)",
+   "whatIf": [
+    {
+     "change": "If the dipole were twice as heavy (2.00 g)",
+     "effect": "the same force would give half the acceleration, 0.0343 m/s²."
+    },
+    {
+     "change": "If it started at r = 15.0 cm",
+     "effect": "the acceleration would be 0.150 m/s², 2.19 times as large, though it is only 5.00 cm closer."
+    },
+    {
+     "change": "If we divided by the mass of one ball only",
+     "effect": "taking half of m we would get 0.137 m/s², twice the true value: the rod makes the force move both balls."
+    }
+   ],
+   "measure": [
+    "Hang the dipole level on two parallel insulating threads 1.00 m long, pointing at Q, and let it settle with +q at distance r from Q: it hangs 7.0 mm to the side. Then a = g × tan(thread angle), here 0.40°.",
+    "Weigh the dipole, uncharged, on a balance to get m, measure the force as in step 6, and divide.",
+    "Hang it on the same threads, hold it so that they are vertical and +q is at distance r from Q, let go, and film it close up with a high-speed camera: plotted against time², the distance moved starts as a straight line with slope a/2. Use only about the first 0.5 mm (0.12 s), because by then the tilting threads already cancel 7% of the pull."
+   ],
+   "note": "Gravity is left out: the threads (or another support) balance it, and it has no part along the level line to Q. Air drag is zero at the first moment, because the dipole starts from rest. The electric acceleration is only about 0.007 of g. MIT's solution has the same expression; the sign in front depends on which way the x-axis points and on whether Q stands for the signed charge or its size.",
+   "whys": [
+    {
+     "claim": "Why do we divide the net force by the whole mass m?",
+     "because": [
+      "Because the two balls and the rod move together with one and the same acceleration, so the net outside force has to accelerate all of the mass.",
+      "They share one acceleration because the rod keeps the distance between the balls fixed at d and, with both forces along the rod, nothing makes it turn.",
+      "The rod keeps the distance fixed because, as soon as the balls try to move apart, it stretches very slightly and pulls them back.",
+      "It pulls back because stretching moves its atoms away from the spacing at which the forces between them balance.",
+      "There is such a balanced spacing because the atoms attract when slightly too far apart and repel when squeezed, through electric forces between their electrons and nuclei obeying quantum mechanics."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is this only the initial acceleration?",
+     "because": [
+      "Because the acceleration depends on the distance r, and r shrinks as soon as the dipole moves; at r = 15.0 cm it would already be 0.150 m/s².",
+      "It is larger closer in because the two forces, one on each ball, then differ by more.",
+      "They differ by more because the curve 1/r², which sets both forces, is steeper at small r, so the same separation d makes a bigger difference.",
+      "It is steeper there because its slope is −2/r³, which grows in size as r shrinks.",
+      "The slope is −2/r³ because stepping from r to r + h changes 1/r² by −(2rh + h²)/(r²(r + h)²), and dividing by h and letting h shrink to zero leaves −2r/r⁴."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does the minus sign of a mean 'toward Q'?",
+     "because": [
+      "Because a comes out negative, and a negative value means the direction opposite to +x, which is from the dipole back to Q.",
+      "It comes out negative because Q is negative, while q and the bracket 1/r² − 1/(r+d)² are positive.",
+      "The bracket is positive because the term with the plus sign belongs to the nearer ball, and the smaller distance gives the larger 1/(distance)².",
+      "The nearer ball's term has the plus sign because each term carries the sign of its own ball's charge, +q for the near one and −q for the far one, and a product of charges that is positive (a repulsion) counts as a force along +x.",
+      "A repulsion counts as +x because it drives a ball away from Q, and away from Q is the direction we chose to label +x; with the opposite choice every sign would flip, and the dipole would still move toward Q."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 309
+  },
+  {
+   "title": "Far away: a simpler formula, and its limit",
+   "say": "When Q is [[much farther away than the dipole is long|warn]] (r ≫ d), the difference of the two terms becomes very nearly [[2d/r³|law]], giving [[a ≈ 2kq|Q|d/(mr³)|unknown]]. For our numbers it gives 0.0899 m/s², which is [[31% too big|warn]], because 4.00 cm is not small next to 20.0 cm. At r = 2.00 m the error is only 3.0%.",
+   "math": "\\frac{1}{r^2}-\\frac{1}{(r+d)^2} \\approx \\frac{2d}{r^3} \\;\\;(r\\gg d) \\;\\Rightarrow\\; \\unknown{|a| \\approx \\frac{2kq|Q|\\,d}{m\\,r^3}}",
+   "whatIf": [
+    {
+     "change": "If r were doubled to 40.0 cm",
+     "effect": "the exact acceleration would fall to 0.00975 m/s², 7.04 times smaller. The far-away formula predicts 8 times smaller; a single charge would lose only a factor of 4."
+    },
+    {
+     "change": "If you wanted the simple formula to be within 1%",
+     "effect": "you would need r of at least 6.01 m, about 150 times d."
+    },
+    {
+     "change": "If we rounded 1/(r+d)² all the way down to 1/r²",
+     "effect": "we would get zero force. The first correction, 2d/r³, is what gives nearly the whole effect far away, so it must be kept."
+    }
+   ],
+   "measure": [
+    "Measure the force with the balance of step 6 at several distances and plot it against r on paper with logarithmic scales on both axes. Between 20.0 and 40.0 cm our dipole gives an average slope of −2.82, and the slope gets closer to −3 farther out; a single charge gives −2. (At 40.0 cm the change is only about 0.99 mg, so a balance that reads 0.01 mg is needed.)",
+    "Compare the two formulas at one distance with the hanging dipole: at r = 20.0 cm the far-away formula predicts a shift of 9.2 mm on 1.00 m threads, the exact one 7.0 mm. (r is the distance after the dipole has settled.)"
+   ],
+   "note": "Use the exact formula whenever d is not tiny compared with r. MIT's solution gives both the exact difference and this approximation.",
+   "whys": [
+    {
+     "claim": "Why does the difference 1/r² − 1/(r+d)² become 2d/r³ when r is much bigger than d?",
+     "because": [
+      "Because over the short distance d the curve 1/r² is nearly a straight line, so going out by d changes it by nearly slope × d = −2d/r³; the near value minus the far value is then +2d/r³.",
+      "The curve is nearly straight there because its slope, −2/r³, hardly changes between r and r + d.",
+      "The slope hardly changes because it goes as 1/(distance)³, and the distance itself changes only by the small fraction d/r.",
+      "The slope goes as 1/(distance)³ because the rate of change of rⁿ is n·rⁿ⁻¹, with n = −2 here.",
+      "That rule comes from taking the change in rⁿ over a small step, dividing by the step, and letting the step shrink to zero, which is what a rate of change means."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the far-away formula too big here, by 31%?",
+     "because": [
+      "Because (approximate ÷ exact) works out as (1 + d/r)² ÷ (1 + d/2r), with all charges and masses cancelled, and with d/r = 0.200 that is 1.44 ÷ 1.1 = 1.31.",
+      "The ratio is bigger than 1 because the approximation uses the slope of 1/r² at the near ball for the whole length of the rod, and that is where the curve is steepest.",
+      "It is steepest there because the slope goes as 1/(distance)³, so it weakens along the rod: at the far ball, 1.2 times as far away, it is only 1/1.2³ = 0.579 of its near value.",
+      "The slope goes as 1/(distance)³ because a tiny step h outward lowers 1/r² by 2rh/r⁴ = 2h/r³, and the slope is that change divided by h.",
+      "The change is 2rh/r⁴ because (r + h)² = r² + 2rh + h², where h² becomes negligible as h shrinks, so 1/r² − 1/(r + h)² = (2rh + h²) ÷ (r²(r + h)²) tends to 2rh ÷ r⁴."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does the pull on a distant dipole fall off as 1/r³, faster than the pull on a single charge?",
+     "because": [
+      "Because it is the difference between two 1/r² forces that nearly cancel, and that difference is the pull on one charge times a factor of about 2d/r (for r much bigger than d), which itself shrinks with distance.",
+      "The forces nearly cancel because the dipole's total charge is +q − q = 0, so only the separation of the charges is left to give a force.",
+      "The separation gives a factor of about 2d/r because going a small fraction d/r farther out lowers 1/r² by about twice that fraction.",
+      "It is twice the fraction because distance appears squared: (1 + x)² = 1 + 2x + x², and for small x the x² is negligible.",
+      "(1 + x)² has the 2x because multiplying out (1 + x)(1 + x) gives one x from each bracket."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 340
+  }
+ ],
+ "answer": "F_{\\text{uniform}} = 0,\\quad \\tau = qEd\\sin\\varphi;\\qquad Q<0,\\quad |a| = \\frac{kq|Q|}{m}\\left(\\frac{1}{r^2}-\\frac{1}{(r+d)^2}\\right) \\approx \\frac{2kq|Q|d}{m r^3}\\ (r\\gg d),\\ \\text{toward } Q",
+ "official": "MIT's solution finds equal and opposite forces, so no net force, a torque of size qdE times the sine of the angle, a negative Q, and for the acceleration the difference of the two Coulomb terms divided by m, simplified for r much larger than d to 2kqQd/(mr³) in size. Our results agree. The numbers, the stability of the two balance directions and the test of how good the far-away formula is are our additions."
+}

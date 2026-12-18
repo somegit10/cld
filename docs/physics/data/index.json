@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:54:46.612026+00:00",
+ "updated": "2026-12-18T05:50:49.411753+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -223,6 +223,14 @@
    "title": "The window washer who lifts himself",
    "topic": "Newton's laws: pulleys",
    "course": "8.01",
+   "steps": 8
+  },
+  {
+   "slug": "29-dipole-in-a-field",
+   "number": 29,
+   "title": "Why a field turns a dipole, and a charge pulls it in",
+   "topic": "Electric dipole: force, torque and attraction to a point charge",
+   "course": "8.02",
    "steps": 8
   }
  ]
