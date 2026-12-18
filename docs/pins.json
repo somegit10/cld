@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:59:46.382Z",
+ "updated": "2026-12-18T00:56:15.267Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 811,
-  "kept": 941,
+  "kept": 942,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,17 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/330803535156409109/",
+   "link": "https://www.pinterest.com/pin/330803535156409109/",
+   "title": "“Dune Messiah,” described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, “Dune: Part Three” fulfills the book’s promise better than author Frank Herbert ever could.",
+   "text": "“Dune Messiah,” described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, “Dune: Part Three” fulfills the book’s promise better than author Frank Herbert ever could.",
+   "img": "https://i.pinimg.com/736x/96/58/6b/96586bd5231262ee7c1fec400d25902f.jpg",
+   "out": "",
+   "date": "2026-12-18T00:08:42.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
   {
    "id": "https://www.pinterest.com/pin/256283035041020046/",
    "link": "https://www.pinterest.com/pin/256283035041020046/",
