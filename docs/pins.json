@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:10:16.828Z",
+ "updated": "2026-12-18T04:57:01.053Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,8 +36,8 @@
   "wired"
  ],
  "stats": {
-  "fetched": 811,
-  "kept": 942,
+  "fetched": 812,
+  "kept": 943,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -68,7 +68,7 @@
    "skyandtelescope": 10,
    "natgeo": 24,
    "audubonsociety": 25,
-   "bonsaiempire": 24,
+   "bonsaiempire": 25,
    "atlasobscura": 7,
    "smithsonianmag": 24,
    "lonelyplanet": 25,
@@ -2577,6 +2577,17 @@
    "date": "2026-11-20T16:39:34.000Z",
    "board": "nasa",
    "cat": "Space"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/90212798782826964/",
+   "link": "https://www.pinterest.com/pin/90212798782826964/",
+   "title": "Learn all about substrates, grafting, pest control and so many other essential bonsai techniques - from experts like Bjorn Bjorholm and Michael Hagedorn! For curriculums of our online courses, and free previews, see: https://www.bonsaiempire.com/courses/explore",
+   "text": "Learn all about substrates, grafting, pest control and so many other essential bonsai techniques - from experts like Bjorn Bjorholm and Michael Hagedorn! For curriculums of our online courses, and free previews, see: https://www.bonsaiempire.com/courses/explore",
+   "img": "https://i.pinimg.com/736x/5a/9d/2b/5a9d2bfea0e45d1e266060c4653f4d9a.jpg",
+   "out": "",
+   "date": "2026-11-17T19:10:05.000Z",
+   "board": "bonsaiempire",
+   "cat": "Bonsai"
   },
   {
    "id": "https://www.pinterest.com/pin/90212798782814270/",
