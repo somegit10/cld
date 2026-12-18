@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:21:57.094Z",
+ "updated": "2026-12-18T20:39:06.973Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -40,7 +40,7 @@
   "kept": 973,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
