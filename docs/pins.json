@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:20:56.844Z",
+ "updated": "2026-12-18T07:34:31.569Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 943,
+  "kept": 948,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,61 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/238761217741764842/",
+   "link": "https://www.pinterest.com/pin/238761217741764842/",
+   "title": "This week of our Nike release round-up is all about performance tech that is also perfect for the streets.",
+   "text": "This week of our Nike release round-up is all about performance tech that is also perfect for the streets.",
+   "img": "https://i.pinimg.com/736x/5f/ec/ed/5feced0417753d9a098c9b87fe891c20.jpg",
+   "out": "",
+   "date": "2026-12-18T06:41:55.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741764840/",
+   "link": "https://www.pinterest.com/pin/238761217741764840/",
+   "title": "This week was so chock-full of adidas standouts, we picked... seven of them.",
+   "text": "This week was so chock-full of adidas standouts, we picked... seven of them.",
+   "img": "https://i.pinimg.com/736x/40/74/c5/4074c5de635e9dc11ce869cd99c06a98.jpg",
+   "out": "",
+   "date": "2026-12-18T06:41:54.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741764839/",
+   "link": "https://www.pinterest.com/pin/238761217741764839/",
+   "title": "Celebrating a 40-year milestone, New Balance taps the UK’s oldest skate shop for the Slam City Skates x New Balance Numeric 440.",
+   "text": "Celebrating a 40-year milestone, New Balance taps the UK’s oldest skate shop for the Slam City Skates x New Balance Numeric 440.",
+   "img": "https://i.pinimg.com/736x/8f/61/9d/8f619d317487cb34dc201e880a3f8ec8.jpg",
+   "out": "",
+   "date": "2026-12-18T06:41:53.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741764838/",
+   "link": "https://www.pinterest.com/pin/238761217741764838/",
+   "title": "Borrowing a signature cue straight from its heritage football line, Nike unveils the women's Nike Air Force 1 Low '07 WRM Mink Brown.",
+   "text": "Borrowing a signature cue straight from its heritage football line, Nike unveils the women's Nike Air Force 1 Low '07 WRM Mink Brown.",
+   "img": "https://i.pinimg.com/736x/8f/c8/17/8fc81778a41444ef2c34d4456a61cd59.jpg",
+   "out": "",
+   "date": "2026-12-18T06:41:52.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741764837/",
+   "link": "https://www.pinterest.com/pin/238761217741764837/",
+   "title": "BLACKPINK star LISA’s custom BABY MILO collab puts her in the company of Pusha T, Pharrell, Playboi Carti, and other world-shaping BAPE partners.",
+   "text": "BLACKPINK star LISA’s custom BABY MILO collab puts her in the company of Pusha T, Pharrell, Playboi Carti, and other world-shaping BAPE partners.",
+   "img": "https://i.pinimg.com/736x/92/09/a5/9209a5588a3daf7c605d27224e0283ab.jpg",
+   "out": "",
+   "date": "2026-12-18T06:41:52.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
   {
    "id": "https://www.pinterest.com/pin/330803535156409109/",
    "link": "https://www.pinterest.com/pin/330803535156409109/",
