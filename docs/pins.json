@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:57:20.348Z",
+ "updated": "2026-12-18T16:00:40.083Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,10 +37,10 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 968,
+  "kept": 971,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -81,6 +81,39 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/59883870041264185/",
+   "link": "https://www.pinterest.com/pin/59883870041264185/",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. \n\nCheck out more of this project or hire Roger on #Behance.",
+   "text": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. Check out more of this project or hire Roger on #Behance.",
+   "img": "https://i.pinimg.com/736x/59/93/42/5993423091c53fe54835af3dd48079c4.jpg",
+   "out": "",
+   "date": "2026-12-18T16:00:01.000Z",
+   "board": "behance",
+   "cat": "Illustration"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/59883870041264184/",
+   "link": "https://www.pinterest.com/pin/59883870041264184/",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. \n\nCheck out more of this project or hire Roger on #Behance.",
+   "text": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. Check out more of this project or hire Roger on #Behance.",
+   "img": "https://i.pinimg.com/736x/41/7a/73/417a7313121b3f8787be714f0e203665.jpg",
+   "out": "",
+   "date": "2026-12-18T16:00:01.000Z",
+   "board": "behance",
+   "cat": "Illustration"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/59883870041264183/",
+   "link": "https://www.pinterest.com/pin/59883870041264183/",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. \n\nCheck out more of this project or hire Roger on #Behance.",
+   "text": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete with kawaii characters, colorful accessories and dreamy pastel hues. Check out more of this project or hire Roger on #Behance.",
+   "img": "https://i.pinimg.com/736x/34/40/d5/3440d594e1b8988362f991011c01e4d7.jpg",
+   "out": "",
+   "date": "2026-12-18T16:00:01.000Z",
+   "board": "behance",
+   "cat": "Illustration"
+  },
   {
    "id": "https://www.pinterest.com/pin/282530576621907979/",
    "link": "https://www.pinterest.com/pin/282530576621907979/",
@@ -8761,15 +8794,15 @@
    "cat": "Pools"
   },
   {
-   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
-   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
    "title": "Georgian design duo Rooms has furnished the entire front room.",
    "text": "Georgian design duo Rooms has furnished the entire front room.",
    "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
    "out": "",
    "date": "2023-04-20T03:00:02.000Z",
-   "board": "dezeen/lighting",
-   "cat": "Lighting design"
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
