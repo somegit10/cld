@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:15:28.365Z",
+ "updated": "2026-12-18T21:53:52.412Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -40,7 +40,7 @@
   "kept": 973,
   "dropped": {
    "noimage": 12,
-   "duplicate": 23,
+   "duplicate": 22,
    "word": 1
   },
   "bySource": {
@@ -54,7 +54,7 @@
    "dwellmagazine/prefab": 25,
    "dezeen/chairs": 25,
    "dezeen/lighting": 25,
-   "dezeen/kitchens": 24,
+   "dezeen/kitchens": 25,
    "dezeen/swimming-pools": 25,
    "archdigest": 25,
    "kinfolk": 25,
@@ -8816,15 +8816,15 @@
    "cat": "Pools"
   },
   {
-   "id": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
-   "link": "https://www.pinterest.com/pin/e1_AfqPShzTjFMKX6KzoFEjq61AO9gnis7WiI4kVuKlWiAFq10CXJU/",
+   "id": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
+   "link": "https://www.pinterest.com/pin/e1_AfqPShx_QncHZJGn9JYM6f28y6Hb2ZqOp17hKpzG_oT_cf7Z1wI/",
    "title": "Georgian design duo Rooms has furnished the entire front room.",
    "text": "Georgian design duo Rooms has furnished the entire front room.",
    "img": "https://i.pinimg.com/736x/e4/29/9c/e4299c30f14f47d62386ac340ab6ef7d.jpg",
    "out": "",
    "date": "2023-04-20T03:00:02.000Z",
-   "board": "dezeen/lighting",
-   "cat": "Lighting design"
+   "board": "dezeen/kitchens",
+   "cat": "Kitchens"
   },
   {
    "id": "https://www.pinterest.com/pin/e1_AfqPShxf6OsBCrU4KNW7PzTdfOG-zza-iraULOTmy9MyFgOHlCM/",
