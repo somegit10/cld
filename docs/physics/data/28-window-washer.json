@@ -1,0 +1,613 @@
+{
+ "slug": "28-window-washer",
+ "number": 28,
+ "title": "The window washer who lifts himself",
+ "topic": "Newton's laws: pulleys",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "PS.2.3 Window Washer Problem",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-3-window-washer-problem/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A window washer (mass m) lifts himself on a platform so light that we ignore its mass. Two ropes and two pulleys hold him up. Rope A links the platform to pulley 1, which is free to move up and down. Rope B is tied to the ceiling, goes down around pulley 1, up over pulley 2 (fixed to the ceiling), and comes down to his hand. When he hauls rope B down, he and the platform gain upward speed at a steady rate a. The ropes and pulleys have no mass and no friction. How hard does he pull on rope B, and how hard does rope A pull on the platform?",
+ "givens": [
+  {
+   "sym": "m",
+   "meaning": "mass of the washer",
+   "value": "75 kg (our example)"
+  },
+  {
+   "sym": "a",
+   "meaning": "upward acceleration",
+   "value": "0.4 m/s² (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "acceleration of free fall",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Trace the ropes before writing any equation",
+   "say": "A [[75 kg|given]] window washer is on a very light platform. [[Rope A]] ties the platform to [[pulley 1]], which can move. [[Rope B]] starts at the ceiling, goes down and around pulley 1, back up over [[pulley 2]] (fixed to the ceiling), and down to his hand. He pulls rope B down, and he, the platform, rope A and pulley 1 all speed up together, [[upward at 0.4 m/s²|given]]. We call [[up positive|law]].",
+   "math": "\\text{rope B: ceiling}\\to\\text{pulley 1}\\to\\text{pulley 2}\\to\\text{hand} \\qquad \\given{a=+0.4\\ \\text{m/s}^2}",
+   "whatIf": [
+    {
+     "change": "If we called down positive",
+     "effect": "the acceleration would be written −0.4 m/s² and every force would change sign too. The pull on the rope would come out the same size."
+    },
+    {
+     "change": "If the platform rose at a steady speed instead",
+     "effect": "a would be 0, and we would get the same pull as for hanging still: 245 N, as step 6 will show."
+    },
+    {
+     "change": "If he started from rest and kept this up for 2 s",
+     "effect": "he would be 0.8 m higher and moving at 0.8 m/s."
+    }
+   ],
+   "measure": [
+    "Film the platform next to a tape measure: from rest, height = ½·a·t², so a = 2 × height ÷ t².",
+    "Lay a phone flat on the platform and open a sensor app. A raw accelerometer reads about 9.8 m/s² at rest and g + a = 10.2 m/s² here, so subtract the at-rest reading to get a.",
+    "Read the washer's mass from a bathroom scale while he stands still on solid ground."
+   ],
+   "note": "Assumed: ropes vertical, no friction in the pulleys, rope A pulling where the platform stays level, and only the washer has mass. We treat his body as one block, ignoring the motion of his arms. The route of the ropes is in MIT's figure and video; we describe it here in words.",
+   "whys": [
+    {
+     "claim": "Why do the washer, the platform, rope A and pulley 1 all share the same acceleration?",
+     "because": [
+      "Things that always stay the same distance above one another rise equally far in every second, so they have the same speed and the same acceleration.",
+      "Their distances stay the same because rope A, which ties the platform to pulley 1, keeps its length (and the washer's feet stay on the platform).",
+      "Rope A keeps its length because it is taut, and a good rope stretches by only a tiny fraction under a load like this; we treat that stretch as zero.",
+      "It stretches so little because pulling its atoms even slightly farther apart makes them pull back strongly.",
+      "They pull back because of the electric forces between the electrons and nuclei of neighbouring atoms, which hold the atoms near a preferred spacing."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why are we allowed to call 'up' positive?",
+     "because": [
+      "Either choice leads to the same physical answer, so we may pick the handier one; up is handy because the platform accelerates upward.",
+      "Either choice gives the same answer because reversing the axis changes the sign of every force and of the acceleration together, and an equation with every sign reversed says the same thing.",
+      "They all change together because each of them is an arrow measured along the same vertical line, and its sign only says 'along the axis' or 'against it'.",
+      "The sign says only that, and nothing about the size or real direction of the push, because the arrow was there before we drew any axis.",
+      "It was there before because the pushes come from ropes, feet and the Earth, and none of those depends on how we label directions."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why may we pretend the ropes, pulleys and platform have no mass?",
+     "because": [
+      "The problem says so, and it is a fair simplification when those parts are much lighter than the washer, because then they change the answer very little.",
+      "They change it little because lifting a light part takes little force: its mass × (g + a), so about 10.2 N for each kilogram.",
+      "It takes mass × (g + a) because the upward force must first cancel the part's weight, mass × g, and then still have mass × a left over.",
+      "The leftover is needed because the part is speeding up, and speeding up needs a net force.",
+      "That net force is mass × a because this is how much force it takes to speed up that much mass by a metres per second in every second."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 299
+  },
+  {
+   "title": "One light rope, one pull: call it T",
+   "say": "Rope B is [[one]] rope with almost no mass, running over freely turning pulleys. So it pulls [[equally hard everywhere]] along its length. We call that pull [[T|unknown]]. The washer pulls the rope down with T, and the rope pulls [[his hand up with T|law]]. So T is exactly what we are asked for.",
+   "math": "F_{\\text{washer on B}} = F_{\\text{B on washer}} = \\unknown{T} \\quad \\text{everywhere in rope B}",
+   "whatIf": [
+    {
+     "change": "If he pulled 30 N harder than needed",
+     "effect": "T would rise by 30 N in all three strands, 90 N in total, and the acceleration would jump from 0.4 to 1.6 m/s²."
+    },
+    {
+     "change": "If each pulley passed on only 95% of the pull",
+     "effect": "the strands would no longer pull equally, and he would need 268 N at his hand instead of 255 N."
+    },
+    {
+     "change": "If he let go of rope B",
+     "effect": "T would drop to 0 at once and he would fall with the platform at g = 9.8 m/s² (which is why real rigs have a brake or a lock)."
+    }
+   ],
+   "measure": [
+    "Tie a spring scale (a luggage scale) into rope B, more than 3 m above his hands, so that it does not reach him during the first 2 s. It shows the pull in the rope at that point, which is T (multiply by 9.8 if it displays kilograms).",
+    "Put a load cell where rope B is tied to the ceiling. It reads the pull at that end; comparing it with the scale above his hands shows how much the real pulleys lose."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why is the pull the same all along a straight stretch of rope B?",
+     "because": [
+      "Picture a short piece of the rope: its two neighbours pull it in opposite directions, and those two pulls must be equal because the net force on the piece is zero.",
+      "The net force is zero because net force = mass × acceleration, and we take the rope's mass to be zero; then it is zero however the rope speeds up.",
+      "We can take the mass to be zero because the rope is light: 3 m of rope at 0.08 kg per metre (our guess for a climbing-type rope) weighs 2.35 N, tiny next to a pull of hundreds of newtons.",
+      "The weight is the right thing to compare because, in a rope hanging still, the pull at the top differs from the pull at the bottom by exactly the weight of the rope in between (when it speeds up, by a slightly different but similarly small amount).",
+      "It differs by that weight because the top must hold up the load and also all the rope below it.",
+      "It must hold up both because a rope hanging still is not accelerating, so the forces on it have to add up to zero."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is the pull the same on both sides of a pulley?",
+     "because": [
+      "The two sides try to turn the wheel in opposite ways at the same distance from the axle (the wheel's radius), so equal pulls are exactly what it takes for the two twists to cancel.",
+      "The twists must cancel because total twist = (moment of inertia) × (how quickly the spin changes), and here the moment of inertia is zero. (We also assume the axle has no friction, which would add a twist of its own.)",
+      "The moment of inertia is zero because it adds up mass × distance² over the parts of the wheel, and we take the wheel's mass to be zero.",
+      "We take it as zero because a good pulley wheel is light and needs only a small extra pull to spin up, so leaving that out changes the answer little.",
+      "Leaving out the wheel's mass and the axle's friction is still a simplification. Real pulleys need a slightly bigger pull on the side the rope moves towards: if each one lost 5%, the washer would need 268 N instead of 255 N."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does rope B pull the hand up exactly as hard as the hand pulls the rope down?",
+     "because": [
+      "The two forces are the two sides of one single grip: what the hand does to the rope and what the rope does to the hand.",
+      "The two sides must be equal and opposite, because otherwise hand and rope together would gain momentum (mass × velocity) just by gripping each other.",
+      "They would gain momentum because a force is a rate of change of momentum, so two unequal opposite forces give changes that do not cancel.",
+      "Gaining momentum with no outside help never happens: in every experiment the total momentum of things left to themselves stays constant.",
+      "It stays constant because the laws of physics are the same at every place in space, and a mathematical theorem (Noether's) turns that sameness into a conserved quantity, momentum."
+     ],
+     "root": {
+      "key": "momentum-conservation",
+      "kind": "symmetry",
+      "text": "Momentum is conserved because the laws of physics are the same at every place (Noether's theorem). That the laws are the same everywhere is an observed fact, not something physics derives."
+     }
+    }
+   ],
+   "secs": 356
+  },
+  {
+   "title": "The washer alone: three forces, two unknowns",
+   "say": "Three forces act on him. [[Gravity|law]] pulls down with m g = [[735 N|given]]. Rope B pulls up with [[T|unknown]]. The platform pushes his feet up with [[N|unknown]]. He accelerates upward, so the upward forces must beat gravity by m a = 30 N. That makes [[T + N = 765 N]]: one equation, two unknowns. We need to look at something else as well.",
+   "math": "T + N - mg = ma \\;\\Rightarrow\\; \\hl{T+N = m(g+a)} = 765\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If we forgot the rope and wrote N − m g = m a",
+     "effect": "we would get N = 765 N, as in a lift. Here the rope at his hands carries part of that, so N is smaller."
+    },
+    {
+     "change": "If he had a mass of 90 kg",
+     "effect": "T + N would have to be 918 N instead of 765 N."
+    },
+    {
+     "change": "If the platform hung still",
+     "effect": "T + N would be just his weight, 735 N: 30 N less."
+    }
+   ],
+   "measure": [
+    "Have him stand on a bathroom scale on the platform: it responds to the push between it and his feet, N. If it displays kilograms, multiply by 9.8 to get newtons. Use one with a needle and film it, because many digital ones freeze on one reading.",
+    "Read T from a spring scale in rope B at the same moment, and add the two.",
+    "Get m g on the ground: hang him in a harness from a crane scale while he is at rest."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why is the washer's weight 735 N, even though he is not falling?",
+     "because": [
+      "Weight is the force of gravity on him, and that force is mass × g = 75 × 9.8 = 735 N whether he falls or not.",
+      "It is the same either way because gravity's pull depends only on his mass, the Earth's mass and the distance to the Earth's centre, not on what else touches him or how he moves.",
+      "Near the ground that makes a fixed pull of about 9.8 N on each kilogram. It does not noticeably change while he rises, because a few metres is nothing compared with the roughly 6.4 million metres to the Earth's centre.",
+      "We know the pull on each kilogram from watching things fall: when only gravity acts, net force ÷ mass is the falling acceleration g.",
+      "That acceleration is found to be about 9.8 m/s² for every object, heavy or light, so each kilogram is pulled with about 9.8 N."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why must the upward forces add up to 765 N, more than his weight?",
+     "because": [
+      "After cancelling his 735 N weight, they must leave a net upward force of 30 N.",
+      "A net upward force is needed because he accelerates upward, and an object always accelerates in the direction of the net force.",
+      "They point the same way because of one rule, which also gives the size: net force = mass × acceleration = 75 × 0.4 = 30 N upward.",
+      "We multiply because the force needed grows in step with both: twice the mass, or twice the change in velocity per second, needs twice the force.",
+      "We know it grows in step because experiments with carts, weights, planets and rockets at everyday speeds keep finding exactly this pattern."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why can't we find T from the washer alone?",
+     "because": [
+      "Nothing about the washer by himself says how the upward force is shared between the rope and the platform.",
+      "That is because his equation contains only the sum, T + N = 765 N, and many pairs fit: 100 + 665 works just as well as 300 + 465.",
+      "It contains only the sum because his acceleration depends only on the net force, not on which object supplies each part.",
+      "It depends only on the net force because forces acting on one object add up like arrows, and the object responds to the total.",
+      "We know forces add like arrows from measurement: pull a ring with two spring scales at once, and a single third scale can balance them only when it pulls with their arrow-sum, reversed."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 301
+  },
+  {
+   "title": "Pulley 1: two strands up, rope A down",
+   "say": "Now look at [[pulley 1]], together with the bit of rope touching it. Rope B leaves it on [[both sides|given]], going up, so it is pulled up by [[2T]]. Rope A pulls it [[down]] with a force we call S. The pulley has almost no mass, so it needs no net force: the pulls must [[balance|law]].",
+   "math": "2T - S = 0 \\;\\Rightarrow\\; \\hl{S = 2T}",
+   "whatIf": [
+    {
+     "change": "If rope B, coming down from pulley 2, were simply tied to pulley 1 instead of going around it and up to the ceiling",
+     "effect": "only one strand would pull it up, so S would equal T instead of 2T. The moving pulley is what doubles the pull."
+    },
+    {
+     "change": "If pulley 1 had a mass of 1 kg",
+     "effect": "rope A would no longer get all of 2T. T would be 258.4 N and S would be 506.6 N, which is 10.2 N less than 2T."
+    },
+    {
+     "change": "If we wrote S = T by mistake",
+     "effect": "T + S = 765 N would give T = 382.5 N, which is 50% too big."
+    }
+   ],
+   "measure": [
+    "Put one load cell in rope A and one in rope B. Each reads the pull in its own rope; with good pulleys the first reads about twice the second.",
+    "Build a small model: let a light pulley ride in a hanging loop of string, with one string end tied to a hook and the other held up by a spring scale. With a 1 kg load under the pulley the scale reads about 4.9 N, half the load's weight."
+   ],
+   "note": "S is the pull in rope A. It is also the force rope A exerts on the platform, which we are asked for too.",
+   "whys": [
+    {
+     "claim": "Why does rope B pull pulley 1 up twice?",
+     "because": [
+      "Rope B goes down one side of the wheel, under it, and up the other side, so two strands lead upward from it, and each pulls it up.",
+      "Each pulls it up, never down, because a rope can only pull an object toward itself, and both strands run upward from the wheel.",
+      "A rope can only pull because it is floppy: if you push on its end it bends aside instead of pushing back.",
+      "It bends so easily because its fibres are very thin, and bending a thin fibre stretches and squashes its material only a tiny amount.",
+      "So tiny a stretch meets little resistance because the electric forces between atoms pull back only in proportion to how far the atoms are displaced. Pulling along the fibre displaces all of them at once, so there the rope resists strongly."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why do the forces on pulley 1 balance, even though it is speeding up?",
+     "because": [
+      "Speeding up needs a net force of mass × acceleration, and we take the pulley's mass to be zero, so it needs a net force of zero.",
+      "Taking the mass as zero changes little because a real 1 kg pulley would need only 10.2 N left over to carry and speed it up, small next to the hundreds of newtons in the ropes.",
+      "It would need that much because 9.8 N must cancel its own weight and 0.4 N must speed it up.",
+      "The speeding-up part is as small as 0.4 N because the acceleration is gentle, 0.4 m/s², and the mass is only 1 kg.",
+      "Small mass and small acceleration give a small force because force is their product."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does rope A pull pulley 1 downward?",
+     "because": [
+      "Pulley 1 sits at the top end of rope A, and a taut rope pulls on whatever is at each end toward the middle of the rope, which here means down.",
+      "It pulls inward because every stretched piece of the rope pulls its neighbours toward itself.",
+      "It does so because the atoms in a stretched rope are slightly farther apart than their preferred spacing, and at that distance they attract each other.",
+      "The preferred spacing is where attraction and repulsion between atoms are equal; a little farther out attraction wins, because the repulsion fades faster with distance.",
+      "The repulsion fades faster because it comes from the overlap of the atoms' electron clouds, and that overlap shrinks very quickly as the atoms separate."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    }
+   ],
+   "secs": 302
+  },
+  {
+   "title": "The platform: rope A up, feet down",
+   "say": "Two forces act on the [[platform]]. Rope A pulls it up with [[S]]. The washer's feet push it down with [[N|law]], the same size as the platform's push on him. It has almost no mass, so these two [[balance]]: S = N. Together with S = 2T, the platform pushes on his feet with [[twice]] the pull in his hands.",
+   "math": "S - N = 0 \\;\\Rightarrow\\; \\hl{N = S = 2T}",
+   "whatIf": [
+    {
+     "change": "If the platform had a mass of 15 kg",
+     "effect": "rope A would have to carry the platform as well: S would be 612 N while N would be only 459 N, 153 N less."
+    },
+    {
+     "change": "If he pulled so gently that T were 0",
+     "effect": "then S = 2T = 0 and N = 0: rope A would be slack and the platform would push on nothing. He and the platform would be falling freely."
+    }
+   ],
+   "measure": [
+    "Place a thin scale between his shoes and the platform: it responds to N, the push between them.",
+    "Put a load cell where rope A meets the platform: it reads S. With a light platform the two readings agree; the difference between them is the platform's mass × (g + a)."
+   ],
+   "note": "",
+   "whys": [
+    {
+     "claim": "Why do the washer's feet push the platform down with the same N that the platform pushes him up with?",
+     "because": [
+      "Both forces belong to one contact, the soles against the boards, seen from its two sides.",
+      "The two sides must match because a force is momentum handed over each second: whatever the platform gives to the washer, it loses itself.",
+      "It is handed over, not created, because the total momentum of two things that only push on each other never changes.",
+      "We know it never changes from experiment: in collisions, recoils and explosions, the gains and losses always cancel.",
+      "For a contact like this one, that experimental pattern is exactly Newton's third law: equal sizes, opposite directions."
+     ],
+     "root": {
+      "key": "newton3",
+      "kind": "law",
+      "text": "Newton's third law, forces come in equal and opposite pairs, is an experimental law for contact and gravitational forces. At the deepest level it is a consequence of momentum conservation, which in turn comes from the fact that the laws of physics are the same everywhere in space. It can fail for magnetic forces between moving charges; there only total momentum, including the momentum carried by the fields, is conserved."
+     }
+    },
+    {
+     "claim": "Why does rope A pull the platform up exactly as hard as the feet push it down?",
+     "because": [
+      "Those are the only two forces on the platform, and they must cancel because the platform needs no net force.",
+      "It needs none because net force = mass × acceleration and the problem gives the platform (almost) no mass.",
+      "That is only fair for a very light platform: a real 15 kg platform would need 153 N of its own.",
+      "It would need that because rope A would have to hold the platform's weight of 147 N and have 6 N left over.",
+      "The 6 N must be left over because the platform has to speed up together with the washer, and 15 kg × 0.4 m/s² is the net force this takes."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 200
+  },
+  {
+   "title": "Draw one line around everything that rises",
+   "say": "Here is the shortcut. Treat the washer, platform, rope A and pulley 1 as [[one object]]. N and S are now [[inside]] and cancel. From outside, only gravity pulls down, and rope B pulls up in [[three places]]: twice at pulley 1 and once at his hand. So 3T − m g = m a, and the pull is [[T = 255 N|unknown]].",
+   "math": "3T - mg = ma \\;\\Rightarrow\\; \\unknown{T = \\dfrac{m(g+a)}{3}} = \\dfrac{75\\times 10.2}{3} = 255\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If he only wanted to hang still",
+     "effect": "a = 0 gives T = m g ÷ 3 = 245 N. Pulling with 255 N, just 10 N more, gives the 0.4 m/s²."
+    },
+    {
+     "change": "If a helper on the ground pulled rope B instead",
+     "effect": "only two strands would hold the group, and the helper would need 382.5 N. Pulling on his own rope gives the washer a third strand."
+    },
+    {
+     "change": "If he pulled with only 200 N",
+     "effect": "3T would be 600 N, less than his weight, and the acceleration would be −1.8 m/s²: downward."
+    }
+   ],
+   "measure": [
+    "Read a spring scale tied into rope B above his hands while he speeds up steadily: it should show about 255 N.",
+    "Work backwards from a video: measure a, then compute m(g + a) ÷ 3 and compare with the scale.",
+    "To feel the size of it, hold up a bucket of mass 26 kg: its weight is about 255 N."
+   ],
+   "note": "If the platform's mass is not negligible, use the total mass: a 15 kg platform raises T to 306 N.",
+   "whys": [
+    {
+     "claim": "Why is the upward force on the whole group 3T?",
+     "because": [
+      "The line we draw around the group is crossed by rope B three times, and at each crossing the rope outside pulls the group up with T.",
+      "It is crossed three times because rope B comes down from the ceiling to pulley 1, goes back up to pulley 2, and comes down again to the hand.",
+      "We count crossings because the outside world can pull on the group with a rope only where that rope crosses the line; a rope wholly inside, like rope A, does not add to the total.",
+      "Rope A adds nothing because it pulls the platform up and pulley 1 down equally hard, and both are inside the group, so the two pulls cancel.",
+      "They are equally hard because a rope without mass passes on a pull unchanged, and at each end the rope and the object it holds pull on each other equally and oppositely."
+     ],
+     "root": {
+      "key": "newton3",
+      "kind": "law",
+      "text": "Newton's third law, forces come in equal and opposite pairs, is an experimental law for contact and gravitational forces. At the deepest level it is a consequence of momentum conservation, which in turn comes from the fact that the laws of physics are the same everywhere in space. It can fail for magnetic forces between moving charges; there only total momentum, including the momentum carried by the fields, is conserved."
+     }
+    },
+    {
+     "claim": "Why may we treat four different things as one object?",
+     "because": [
+      "If we write force = mass × acceleration for each part and add the equations, we get an equation of the same form for the whole group.",
+      "It has the same form because all parts share the same acceleration, so their masses simply add, and because the forces between the parts drop out.",
+      "They drop out because each appears twice with opposite signs: the platform pushes the feet up with N, and the feet push the platform down with N.",
+      "The signs are opposite and the sizes equal because a push between two parts only passes momentum from one to the other; it makes no new momentum for the group.",
+      "It makes none because total momentum changes only through forces from outside."
+     ],
+     "root": {
+      "key": "momentum-conservation",
+      "kind": "symmetry",
+      "text": "Momentum is conserved because the laws of physics are the same at every place (Noether's theorem). That the laws are the same everywhere is an observed fact, not something physics derives."
+     }
+    },
+    {
+     "claim": "Why is the pull only 255 N, about a third of his weight?",
+     "because": [
+      "Three equal strands share the total of 765 N, so each carries 765 ÷ 3 = 255 N.",
+      "The total is 765 N because the strands must cancel his weight of 735 N and still leave 30 N.",
+      "The 30 N must be left because the group is speeding up upward at 0.4 m/s², and its whole mass is the washer's 75 kg.",
+      "Speeding up needs a leftover force because without one the velocity would not change: the platform would hang still or drift at a steady speed.",
+      "Velocity changes only when there is a net force, and by an amount per second equal to net force ÷ mass."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 290
+  },
+  {
+   "title": "Rope A's pull, and a check on the washer",
+   "say": "Rope A pulls the platform with S = 2T = [[510 N|unknown]], and N is the same size. Now check with the washer, whom the shortcut never looked at by himself: T + N = 255 + 510 = [[765 N]], exactly the m(g + a) that step 3 asks for. Two thirds of it comes from the [[platform]] and one third from [[rope B in his hands]].",
+   "math": "\\unknown{S = \\tfrac{2}{3}\\,m(g+a)} = 510\\ \\text{N}, \\qquad T+N = 255+510=765\\ \\text{N}\\ \\checkmark",
+   "whatIf": [
+    {
+     "change": "If he stopped accelerating and hung still",
+     "effect": "rope A would pull with 490 N and rope B with 245 N, adding up to his weight, 735 N."
+    },
+    {
+     "change": "If he accelerated at 2 m/s² instead",
+     "effect": "the pull would be T = 295 N and S = 590 N. Both grow with g + a, so 5 times the acceleration does not mean 5 times the pull."
+    },
+    {
+     "change": "If he stood on a scale that shows kilograms",
+     "effect": "it would show about 52 kg instead of 75 kg, because the rope in his hands carries the rest."
+    }
+   ],
+   "measure": [
+    "A load cell in rope A reads its pull directly: about 510 N.",
+    "A bathroom scale under his feet responds to N, here also 510 N (a display in kilograms would show 52 kg)."
+   ],
+   "note": "We ignore the air: it lifts him by about 0.9 N and drags him down by very roughly 0.4 N at 0.8 m/s. The scale is assumed light. The equality of S and N holds only because we neglect the platform's mass.",
+   "whys": [
+    {
+     "claim": "Why does rope A pull with twice the washer's pull, 510 N?",
+     "because": [
+      "Rope A holds pulley 1 down against two strands of rope B, so it must match both of them together.",
+      "Both strands pull with the same 255 N because they are the two sides of one rope passing around a freely turning wheel.",
+      "They would have to be equal even while the wheel turns, because any difference would be a net twist on the wheel.",
+      "A net twist is impossible here because a wheel with no mass and no friction would respond by spinning up infinitely quickly.",
+      "The wheel has no mass and no friction because we chose to leave them out. Real wheels have a little of both, so on a real rig the two strands differ slightly and 'exactly twice' becomes 'about twice'."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does a scale under his feet read less than his weight, although he accelerates upward?",
+     "because": [
+      "The scale reads only the push between it and his feet, N = 510 N, and that is not the only thing holding him up.",
+      "Rope B holds him up too, with 255 N at his hands, so the platform only has to supply the rest of the 765 N.",
+      "Rope B pulls him up because he pulls it down, and the rope pulls back on him equally hard in the opposite direction.",
+      "It pulls back equally because his grip on the rope is one interaction with two sides, and neither side can be stronger than the other.",
+      "If one side were stronger, hand and rope together would start moving on their own, which is never observed."
+     ],
+     "root": {
+      "key": "newton3",
+      "kind": "law",
+      "text": "Newton's third law, forces come in equal and opposite pairs, is an experimental law for contact and gravitational forces. At the deepest level it is a consequence of momentum conservation, which in turn comes from the fact that the laws of physics are the same everywhere in space. It can fail for magnetic forces between moving charges; there only total momentum, including the momentum carried by the fields, is conserved."
+     }
+    },
+    {
+     "claim": "Why are T and N the only upward forces on the washer?",
+     "because": [
+      "Only the rope and the platform hold him: an everyday force comes either from something touching him or from gravity, and gravity pulls down.",
+      "The air touches him too and does push him up a little, but we leave it out because that push is only about 0.9 N, against the 765 N he needs.",
+      "It is so small because the air lifts him only by the weight of the air whose place he takes (Archimedes' principle): about 0.075 m³ of air, with a mass of only 0.09 kg.",
+      "That air weighs so little because air has a mass of only about 1.2 kg per cubic metre, while his body has roughly 1000 kg per cubic metre, like water.",
+      "Air is so light because its molecules are far apart: on average roughly 10 times as far from each other as the molecules in water, which practically touch."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 288
+  },
+  {
+   "title": "Check it with energy: nothing comes for free",
+   "say": "A third of the force sounds too good, so look at the distance. In the first 2 s from rest he rises [[0.8 m]], but all three strands shorten by that much, so he hauls in [[3 × 0.8 = 2.4 m|given]] of rope. His work is 255 N × 2.4 m = [[612 J|unknown]]. He gains 588 J of height energy and 24 J of motion energy: together [[612 J|unknown]]. It matches.",
+   "math": "\\hl{T\\cdot 3h} = 612\\ \\text{J} \\;=\\; mgh+\\tfrac12 mv^2 = 588+24\\ \\text{J}",
+   "whatIf": [
+    {
+     "change": "If only two strands held him up (as with a helper on the ground pulling)",
+     "effect": "the pull would be 382.5 N, but with only 2 m of rope per metre risen. The work would be 382.5 × 1.6 = 612 J: the same."
+    },
+    {
+     "change": "If he climbed 10 m this way",
+     "effect": "he would have to pull 30 m of rope through his hands. The force is a third, the distance is three times as long."
+    },
+    {
+     "change": "If friction in the pulleys wasted energy",
+     "effect": "his work would have to be more than 612 J for the same motion, so T would be more than 255 N."
+    }
+   ],
+   "measure": [
+    "Put tape marks on rope B every 10 cm and count how many pass through his hands while a tape measure shows how far the platform rises. The ratio should be 3.",
+    "Read the pull from a spring scale in rope B and multiply by the length of rope hauled in: that is the work in joules.",
+    "Film the platform: the height gives m g h, and the distance moved between frames ÷ time between frames gives v for ½ m v²."
+   ],
+   "note": "This counts the mechanical work his arms deliver. His body uses several times more energy than that, most of which ends up as heat.",
+   "whys": [
+    {
+     "claim": "Why must 3 metres of rope pass through his hands for every metre he rises?",
+     "because": [
+      "Three strands of rope B hang between the ceiling and the moving group, and each gets 1 m shorter when the group rises 1 m.",
+      "Each gets shorter because its lower end (at pulley 1 or at his hands) rises with the group while its upper end stays at ceiling height.",
+      "The 3 m that the strands lose must come out at his hands, because the rope keeps its total length and its other end is tied to the ceiling.",
+      "It keeps its length because a taut rope stretches only very little, and here the pull hardly changes while he climbs.",
+      "It stretches very little because the forces between its atoms strongly resist being pulled apart."
+     ],
+     "root": {
+      "key": "contact-em",
+      "kind": "law",
+      "text": "Normal forces, tension and friction all come from electromagnetic forces between the atoms of the two surfaces, together with the Pauli exclusion principle and, for materials like rubber or gases, the thermal jiggling of their molecules (the exclusion principle stops electrons being squeezed into the same state, and is itself a consequence of the spin-statistics theorem of relativistic quantum field theory). Electromagnetism and quantum mechanics are fundamental laws: physics does not explain why charge exists or why the electromagnetic force has the strength it has."
+     }
+    },
+    {
+     "claim": "Why is the work 255 N × 2.4 m?",
+     "because": [
+      "His arms pull with 255 N over a total of 2.4 m, and work is force × distance along the force.",
+      "The total is 2.4 m because his arms do two things with that same force: they pull the rope 1.6 m down and his own body 0.8 m up.",
+      "The rope comes down 1.6 m because the two strands at pulley 1 each get 0.8 m shorter, and that length runs over pulley 2 to his side.",
+      "They get 0.8 m shorter because pulley 1 rises 0.8 m toward the ceiling in the first 2 s.",
+      "It rises 0.8 m because its speed grows evenly from 0 to 0.8 m/s, so its average speed is 0.4 m/s, and 0.4 × 2 = 0.8 m.",
+      "The speed reaches 0.8 m/s because an acceleration of 0.4 m/s² means gaining 0.4 m/s in every second, for 2 s."
+     ],
+     "root": {
+      "key": "def-acceleration",
+      "kind": "definition",
+      "text": "Acceleration is defined as the rate of change of velocity. Like any definition, it has no deeper cause; it is chosen because Newton's laws are stated in terms of it."
+     }
+    },
+    {
+     "claim": "Why is the energy he gains 588 J of height energy plus 24 J of motion energy?",
+     "because": [
+      "The 765 N holding him up does two jobs over the same 0.8 m: 735 N cancels his weight, which gives 735 × 0.8 = 588 J, and 30 N speeds him up, which gives 30 × 0.8 = 24 J.",
+      "The first job counts as height energy, m g h, because it is the work done against gravity, and gravity can give it back if he comes down again.",
+      "The second job counts as motion energy because it equals ½ m v² = ½ × 75 × 0.8² = 24 J.",
+      "They are equal because, starting from rest, force × distance = (m a) × (½ a t²), which is the same as ½ m (a t)², and a t is his speed v.",
+      "We give ½ m v² its own name, kinetic energy, because this always works out: the work done by the net force equals the change in ½ m v²."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why must the work equal the energy he gains?",
+     "because": [
+      "The energy his arms put into the rope can only show up as his height (m g h) and his speed (½ m v²).",
+      "It can go nowhere else because our ropes, pulleys and platform have no mass to carry energy and no friction to turn it into heat.",
+      "Friction would matter because it turns part of the work into heat, and that part would be missing from height and speed.",
+      "It would be missing there, but not gone, because energy can change form and never disappears.",
+      "It never disappears because the laws of physics do not change as time passes, and a mathematical theorem (Noether's) turns that into a conserved quantity: energy."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 384
+  }
+ ],
+ "answer": "F_{\\text{washer on B}} = T = \\dfrac{m(g+a)}{3}, \\qquad F_{\\text{A on platform}} = 2T = \\dfrac{2m(g+a)}{3}",
+ "official": "Pull on rope B: matches MIT. MIT's solution video uses the same combined system and gets (m_platform + m_washer)(g + a)/3; the problem sets the platform's mass to zero, which gives our m(g + a)/3. Pull of rope A: MIT asks for it too, but the solution video does not state a value. Our 2m(g + a)/3 is our own step: rope B pulls the moving pulley up on both sides (as MIT's setup video also says), and rope A must balance both pulls. Solving object by object gives the same two results, and an energy balance and a step-by-step simulation confirm the pull on rope B."
+}
