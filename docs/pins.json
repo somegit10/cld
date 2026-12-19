@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:01:57.563Z",
+ "updated": "2026-12-19T00:51:22.342Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -37,7 +37,7 @@
  ],
  "stats": {
   "fetched": 812,
-  "kept": 973,
+  "kept": 983,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -81,6 +81,116 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415022/",
+   "link": "https://www.pinterest.com/pin/330803535156415022/",
+   "title": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it. Here are our favorites.",
+   "text": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it. Here are our favorites.",
+   "img": "https://i.pinimg.com/736x/49/46/5c/49465c7b66d8066ff838b4b5501b011c.jpg",
+   "out": "",
+   "date": "2026-12-19T00:10:22.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415021/",
+   "link": "https://www.pinterest.com/pin/330803535156415021/",
+   "title": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+   "text": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+   "img": "https://i.pinimg.com/736x/cd/7b/3b/cd7b3bb48af9fa8f608ddb670944b3a9.jpg",
+   "out": "",
+   "date": "2026-12-19T00:10:21.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415019/",
+   "link": "https://www.pinterest.com/pin/330803535156415019/",
+   "title": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+   "text": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
+   "img": "https://i.pinimg.com/736x/04/1a/ed/041aedb58daf938389a7e1386876eaeb.jpg",
+   "out": "",
+   "date": "2026-12-19T00:10:19.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415015/",
+   "link": "https://www.pinterest.com/pin/330803535156415015/",
+   "title": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+   "text": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+   "img": "https://i.pinimg.com/736x/ef/99/fb/ef99fb2c3bf6305e01058b099df7e24b.jpg",
+   "out": "",
+   "date": "2026-12-19T00:08:04.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415013/",
+   "link": "https://www.pinterest.com/pin/330803535156415013/",
+   "title": "I’d never ridden an ebike before this one, and now I never want to go back.",
+   "text": "I’d never ridden an ebike before this one, and now I never want to go back.",
+   "img": "https://i.pinimg.com/736x/d4/bb/f7/d4bbf787ee8befb5e1b4d9859199e6a5.jpg",
+   "out": "",
+   "date": "2026-12-19T00:08:01.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415012/",
+   "link": "https://www.pinterest.com/pin/330803535156415012/",
+   "title": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+   "text": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+   "img": "https://i.pinimg.com/736x/05/fe/77/05fe774dcb7ae6ea97ec557dd2d293e3.jpg",
+   "out": "",
+   "date": "2026-12-19T00:07:59.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415011/",
+   "link": "https://www.pinterest.com/pin/330803535156415011/",
+   "title": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+   "text": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+   "img": "https://i.pinimg.com/736x/65/d0/3a/65d03a41cfcec0bc44cba05b5fbfca57.jpg",
+   "out": "",
+   "date": "2026-12-19T00:07:58.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415008/",
+   "link": "https://www.pinterest.com/pin/330803535156415008/",
+   "title": "I compared five offers for everyone from college students to families with a drawer full of connected devices.",
+   "text": "I compared five offers for everyone from college students to families with a drawer full of connected devices.",
+   "img": "https://i.pinimg.com/736x/5d/7b/0a/5d7b0a8f8197ec887eee1e04add4a5e4.jpg",
+   "out": "",
+   "date": "2026-12-19T00:07:54.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415007/",
+   "link": "https://www.pinterest.com/pin/330803535156415007/",
+   "title": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
+   "text": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
+   "img": "https://i.pinimg.com/736x/b3/05/7a/b3057ab1079104ed4ae1452bd1484a8f.jpg",
+   "out": "",
+   "date": "2026-12-19T00:07:53.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/330803535156415006/",
+   "link": "https://www.pinterest.com/pin/330803535156415006/",
+   "title": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+   "text": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+   "img": "https://i.pinimg.com/736x/5e/45/e3/5e45e38227abaf9fa50682c49b1b7d7c.jpg",
+   "out": "",
+   "date": "2026-12-19T00:07:52.000Z",
+   "board": "wired",
+   "cat": "Tech"
+  },
   {
    "id": "https://www.pinterest.com/pin/256283035041022019/",
    "link": "https://www.pinterest.com/pin/256283035041022019/",
