@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:31:50.624Z",
+ "updated": "2026-12-19T07:28:23.488Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,12 +36,12 @@
   "wired"
  ],
  "stats": {
-  "fetched": 812,
-  "kept": 983,
+  "fetched": 813,
+  "kept": 992,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
-   "word": 1
+   "word": 2
   },
   "bySource": {
    "dezeen/brutalism": 25,
@@ -81,6 +81,105 @@
   "failed": []
  },
  "pins": [
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797912/",
+   "link": "https://www.pinterest.com/pin/238761217741797912/",
+   "title": "Handing the sleeper classic its loudest modern stage yet, Drake’s sub-label drops the NOCTA x Nike Air Max BW Dusty Cactus.",
+   "text": "Handing the sleeper classic its loudest modern stage yet, Drake’s sub-label drops the NOCTA x Nike Air Max BW Dusty Cactus.",
+   "img": "https://i.pinimg.com/736x/16/cc/f6/16ccf606ccdfeb05411d9012d40e7619.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:23.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797910/",
+   "link": "https://www.pinterest.com/pin/238761217741797910/",
+   "title": "In this edit of December 16's Shopper newsletter, Senior Shopping Editor Max Migowski talks socks and how to dress from the ankle down.",
+   "text": "In this edit of December 16's Shopper newsletter, Senior Shopping Editor Max Migowski talks socks and how to dress from the ankle down.",
+   "img": "https://i.pinimg.com/736x/5a/fb/78/5afb782f3c0b042afa649b080694931a.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:18.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797908/",
+   "link": "https://www.pinterest.com/pin/238761217741797908/",
+   "title": "Guitarricadelafuente went from ballad musician to potential Oscar contender virtually overnight.",
+   "text": "Guitarricadelafuente went from ballad musician to potential Oscar contender virtually overnight.",
+   "img": "https://i.pinimg.com/736x/72/42/e4/7242e4f2f5d0c92715ca234963ca88b7.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:15.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797906/",
+   "link": "https://www.pinterest.com/pin/238761217741797906/",
+   "title": "adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworldly balletcore model.",
+   "text": "adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworldly balletcore model.",
+   "img": "https://i.pinimg.com/736x/b9/d9/ce/b9d9ce179c62c68ba27f39b6efcba627.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:13.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797905/",
+   "link": "https://www.pinterest.com/pin/238761217741797905/",
+   "title": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet.",
+   "text": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet.",
+   "img": "https://i.pinimg.com/736x/76/57/70/7657704d5fc8a4dfd57ea64d205ca3fb.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:09.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797902/",
+   "link": "https://www.pinterest.com/pin/238761217741797902/",
+   "title": "Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model.",
+   "text": "Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model.",
+   "img": "https://i.pinimg.com/736x/be/56/85/be5685075a1607f20382d9217f7d31da.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:04.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797899/",
+   "link": "https://www.pinterest.com/pin/238761217741797899/",
+   "title": "adidas releases a new \"Noble Maroon\" Tokyo MJ, which marries rich wine-level flavor with the model's signature balletcore energy.",
+   "text": "adidas releases a new \"Noble Maroon\" Tokyo MJ, which marries rich wine-level flavor with the model's signature balletcore energy.",
+   "img": "https://i.pinimg.com/736x/9f/ae/d4/9faed4b57365977cd7bd5d018d36ee17.jpg",
+   "out": "",
+   "date": "2026-12-19T06:42:03.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797898/",
+   "link": "https://www.pinterest.com/pin/238761217741797898/",
+   "title": "Nike's Cordura chronicles continues in 2027 with the release of the Air Max Plus Cordura \"Baroque Brown\" sneaker.",
+   "text": "Nike's Cordura chronicles continues in 2027 with the release of the Air Max Plus Cordura \"Baroque Brown\" sneaker.",
+   "img": "https://i.pinimg.com/736x/ed/75/86/ed758691509322f5cf079de40919dde9.jpg",
+   "out": "",
+   "date": "2026-12-19T06:41:56.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/238761217741797896/",
+   "link": "https://www.pinterest.com/pin/238761217741797896/",
+   "title": "Gucci x Supreme was too good to be true. But the hype was real, and we spoke with Martin Uhrecky, the artist who brought the hoax \"to life.\"",
+   "text": "Gucci x Supreme was too good to be true. But the hype was real, and we spoke with Martin Uhrecky, the artist who brought the hoax \"to life.\"",
+   "img": "https://i.pinimg.com/736x/e1/78/c2/e178c263a58663c985736aeb00f9b708.jpg",
+   "out": "",
+   "date": "2026-12-19T06:41:52.000Z",
+   "board": "highsnobiety",
+   "cat": "Streetwear"
+  },
   {
    "id": "https://www.pinterest.com/pin/330803535156415022/",
    "link": "https://www.pinterest.com/pin/330803535156415022/",
