@@ -1,0 +1,679 @@
+{
+ "slug": "33-pendulum-moving-top",
+ "number": 33,
+ "title": "A pendulum whose top is moved to and fro",
+ "topic": "Driven, damped pendulum: start-up, steady swing and phase",
+ "course": "8.03",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "RES.8-005 Fall 2012, Driven Harmonic Oscillators (problem 2 of the video)",
+  "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/driven-harmonic-oscillators-1/",
+  "credit": "MIT OpenCourseWare, 8.03SC Vibrations and Waves (Fall 2016) / RES.8-005 Vibrations and Waves Problem Solving (Fall 2012), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A small mass hangs on a light string. The hand holding the top moves sideways as x₀ sin ωt. At t = 0 the mass is at rest straight below the hand and is let go. Friction is proportional to its speed, and the swings stay small. Find the sideways position y(t) of the mass.",
+ "givens": [
+  {
+   "sym": "L",
+   "meaning": "length of the string",
+   "value": "1 m (our example)"
+  },
+  {
+   "sym": "m",
+   "meaning": "the mass",
+   "value": "0.2 kg (our example)"
+  },
+  {
+   "sym": "b",
+   "meaning": "friction: force per speed",
+   "value": "0.04 kg/s (our example)"
+  },
+  {
+   "sym": "x₀",
+   "meaning": "how far the hand moves to each side",
+   "value": "2 cm (our example)"
+  },
+  {
+   "sym": "ω",
+   "meaning": "the hand's rate (angular frequency)",
+   "value": "2.5 rad/s, one full cycle in 2.51 s (our example)"
+  },
+  {
+   "sym": "g",
+   "meaning": "free-fall acceleration",
+   "value": "9.8 m/s²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "Two sideways positions, one fixed line",
+   "say": "Draw a vertical line fixed in the room. Call the hand's sideways position [[x = x₀ sin ωt|given]] and the mass's sideways position [[y|unknown]], both measured from this line, with [[right as positive|law]]. The string of length [[L = 1 m|given]] leans by θ, and its sideways gap is x − y, so [[sin θ = (x − y)/L]]. At t = 0 the mass is let go [[at rest, straight below the hand|given]].",
+   "math": "\\sin\\theta=\\frac{x-y}{L},\\qquad x=\\given{x_0\\sin\\omega t},\\qquad \\given{y(0)=0,\\ \\dot y(0)=0}",
+   "whatIf": [
+    {
+     "change": "If at some moment the hand is at +2 cm and the mass at −1 cm",
+     "effect": "the gap is 2 − (−1) = 3 cm, so sin θ = 0.03 and the string leans 1.72°. Forgetting the sign would give 1 cm and a third of the lean."
+    },
+    {
+     "change": "If we measured the mass from the hand instead",
+     "effect": "it would seem to start with −x₀ω = −5 cm/s although nobody touches it, because the hand is moving right at that speed at t = 0."
+    },
+    {
+     "change": "If the string were twice as long",
+     "effect": "the same 3 cm gap would give half the lean: sin θ = 0.015."
+    }
+   ],
+   "measure": [
+    "Film from the front with a ruler taped behind the pendulum at the same height as the mass. Each frame shows the mass's position on the ruler; keep the camera far away so the view is straight on.",
+    "Use free video-tracking software: mark the hand and the mass in every frame and it returns x and y against time, once you tell it the real length of something in the picture.",
+    "For the string's lean, read a protractor fixed to the hand or slider that holds the top, with its zero line vertical."
+   ],
+   "note": "The string is ideal: no mass, no stretch, always tight. The hand moves only sideways. x and y are both horizontal positions here, not the usual x and y axes.",
+   "whys": [
+    {
+     "claim": "Why do we measure the mass's position from a fixed line and not from the moving hand?",
+     "because": [
+      "Because we want to use F = ma with only the real forces, and that works only in a frame that is not accelerating.",
+      "In an accelerating frame it fails because even an object with no force on it seems to change its velocity.",
+      "It seems to because its velocity is compared with something whose own velocity is changing: here the hand, which speeds up and slows down all the time.",
+      "Seen from the fixed line, the same object would keep its velocity, so the odd acceleration belongs to the hand and not to any force.",
+      "A frame in which force-free objects keep their velocity is called inertial; the room is one to a very good approximation."
+     ],
+     "root": {
+      "key": "newton1",
+      "kind": "law",
+      "text": "Newton's first law, an object with no net force keeps its velocity, is an experimental law. Within classical mechanics nothing derives it; it defines which reference frames we may use (inertial frames). It holds to very high precision at everyday speeds."
+     }
+    },
+    {
+     "claim": "Why is sin θ = (x − y)/L?",
+     "because": [
+      "Because sin θ is the side opposite θ divided by the longest side of a right triangle: here the sideways gap x − y, divided by the string length L.",
+      "The string is that longest side because it runs in a straight slanted line from the mass to the hand, with one sideways and one vertical line completing the triangle.",
+      "It is straight because it is pulled tight and we treat it as weightless.",
+      "A tight weightless string cannot sag, because in a bent piece the pulls at its two ends would not be in line and would leave a net force on a piece with no mass.",
+      "No net force may be left over, because by F = ma even a tiny one would give a piece with no mass an infinite acceleration."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why is the mass still at rest just after t = 0, although the hand is already moving at 5 cm/s?",
+     "because": [
+      "Because its velocity can change only by acceleration × time, and just after t = 0 hardly any time has passed and the acceleration is still almost zero.",
+      "The acceleration is almost zero because it is force ÷ mass, and the sideways forces are almost zero: friction needs a moving mass, and the string's sideways pull is T sin θ.",
+      "T sin θ is almost zero because θ is: the string starts straight down, and the hand has had no time to get far from the middle.",
+      "The hand's own speed does not matter here, only how far it has gone, because the string is the hand's only link to the mass, and it pulls sideways only by leaning.",
+      "So the moving hand gives the mass no sudden push, and it is a force, not the speed of something nearby, that changes a velocity."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 328
+  },
+  {
+   "title": "Up and down: the string just carries the weight",
+   "say": "The string pulls along its own length with tension T. Its upward part, T cos θ, must [[balance the weight|law]], because the mass hardly moves up or down. For small leans cos θ ≈ 1, so [[T ≈ mg]] = 0.2 kg × 9.8 m/s² = [[1.96 N|unknown]].",
+   "math": "T\\cos\\theta-mg\\approx0,\\quad \\cos\\theta\\approx1\\;\\Rightarrow\\;\\hl{T\\approx mg}=1.96\\ \\text{N}",
+   "whatIf": [
+    {
+     "change": "If the string leaned 30°",
+     "effect": "cos θ would be 0.866, and calling it 1 would be 13 % wrong. At the largest lean here, 3.6°, the same step is only 0.2 % wrong."
+    },
+    {
+     "change": "If the mass were 0.4 kg",
+     "effect": "the tension would double to 3.92 N."
+    },
+    {
+     "change": "If T were a little less than the weight",
+     "effect": "the mass would accelerate downwards: with T cos θ 1 % below mg, at 0.098 m/s²."
+    }
+   ],
+   "measure": [
+    "Put a force sensor between the hand and the string: it reads the tension directly (set it to zero before hanging the string on it). A full calculation without the small-angle step says it would stay between 1.96 N and 1.97 N, so most sensors will show hardly any change.",
+    "Hang the still mass from a spring scale. It reads 1.96 N, or 200 g if it is marked in grams (it really senses force).",
+    "Weigh the mass on a kitchen scale and multiply the kilograms by 9.8 m/s². If the mass carries a magnet (step 3), put a thick block of foam or wood under it and press tare first, so that the magnet does not pull on steel parts of the scale."
+   ],
+   "note": "This is an approximation, good while the swing is small compared with the string. In our example the full calculation keeps T within 0.3 % of mg.",
+   "whys": [
+    {
+     "claim": "Why is the string's tension practically equal to the weight?",
+     "because": [
+      "Because the upward part of the string's pull, T cos θ, has to balance the weight mg, and cos θ is practically 1.",
+      "It has to balance it because the mass hardly accelerates up or down.",
+      "It hardly does because it hardly rises: compared with the lowest point below the hand it climbs at most 1.9 mm, and it takes about half a second or more to do so.",
+      "The climb is so small because the mass hangs L cos θ below the hand, and the tilt never exceeds 3.6°, where cos θ = 0.9981.",
+      "cos θ stays so close to 1 because it leaves 1 very slowly: for a small angle it is about 1 − θ²/2 (θ in radians), and the square of a small number is tiny."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the string pull only along its own length?",
+     "because": [
+      "Because a string cannot push or pull sideways at its ends: it simply bends until it lies along the pull.",
+      "It bends because bending a thin cord takes hardly any force.",
+      "It takes hardly any because a fibre resists in proportion to how much it is stretched, and in a bend the fibres of a thin cord are hardly stretched.",
+      "They are hardly stretched because the outside of a bend is longer than the inside only by an amount proportional to the cord's thickness.",
+      "For our ideal string we take the thickness as zero, so there is no stiffness at all and only the pull along the length is left."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why is the weight m × g = 1.96 N?",
+     "because": [
+      "Because if the mass were falling freely, the weight would be the only force on it, and it would accelerate at g.",
+      "Then F = ma gives force = m × g, and this is the weight.",
+      "The weight is the same when the mass hangs on a string, because gravity's pull depends on the mass and on where it is, not on what else touches it.",
+      "It accelerates at g = 9.8 m/s² in free fall because that is what is measured near Earth's surface, for every object once air drag is removed.",
+      "Every object gives the same number because gravity pulls twice as hard on twice the mass, which is exactly what a twice as heavy object needs for the same acceleration."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    }
+   ],
+   "secs": 294
+  },
+  {
+   "title": "Sideways: Newton's second law for the mass",
+   "say": "Two sideways forces act. The string pulls the mass [[towards the hand]] with T sin θ ≈ mg(x − y)/L, and friction pushes [[against the motion|warn]] with −bẏ. Set mass × acceleration equal to their sum, divide by m and collect the y terms on the left. With [[ω₀² = g/L|law]], [[γ = b/m|law]] and f = gx₀/L, the moving hand appears as a [[driving term f sin ωt]].",
+   "math": "\\begin{gathered}m\\ddot y=\\frac{mg}{L}(x-y)-b\\dot y\\\\ \\hl{\\ddot y+\\gamma\\dot y+\\omega_0^2\\,y=f\\sin\\omega t}\\\\ \\omega_0=3.13\\ \\text{rad/s},\\ \\gamma=0.2\\ \\text{s}^{-1},\\ f=0.196\\ \\text{m/s}^2\\end{gathered}",
+   "whatIf": [
+    {
+     "change": "If the string were 4 m long",
+     "effect": "ω₀ would halve to 1.57 rad/s, slower than the hand's 2.5 rad/s. That changes the motion completely (step 8)."
+    },
+    {
+     "change": "If the mass were 0.4 kg with the same b",
+     "effect": "ω₀ would stay 3.13 rad/s but γ would halve to 0.1 s⁻¹: heavy masses are slowed less by the same friction."
+    },
+    {
+     "change": "If we wrote the string's pull as mg(y − x)/L",
+     "effect": "the string would push the mass away from the hand, and the smallest gap would grow without limit. Testing the sign with the hand to the right catches this."
+    }
+   ],
+   "measure": [
+    "For ω₀: hold the top still, let the mass swing gently and time 10 full swings. Divide by 10 to get the period, about 2.01 s, and take 2π ÷ period. Do not count many more: after 10 swings friction has already shrunk the swing to about 13 % of its first width.",
+    "For γ: with the top still, time how long the swing takes to shrink to half its width. Here about 6.9 s; then γ = 2 ln 2 ÷ that time.",
+    "For the string's pull: hold the mass 1 cm to the side with a sensitive force gauge pushing horizontally. It reads about 19.6 mN, which is mg × 1 cm ÷ L. That is like the weight of 2 g, so the gauge must show steps of 1 mN or finer."
+   ],
+   "note": "Friction proportional to speed is an assumption of the problem. A magnet swinging above an aluminium plate comes close to it, and the gap to the plate sets b; plain air drag on a ball of this size grows faster than the speed.",
+   "whys": [
+    {
+     "claim": "Why is the string's sideways pull mg(x − y)/L?",
+     "because": [
+      "Because it is T sin θ, and we found T ≈ mg in step 2 and sin θ = (x − y)/L in step 1.",
+      "The sideways part is T sin θ because the pull points along the string, which leans by θ away from the vertical. It points right when the hand is to the right of the mass, and then x − y is positive too, so the sign fits.",
+      "Leaning by θ gives exactly the fraction sin θ because the pull and its sideways and vertical parts form a right triangle with the same shape as the string's triangle.",
+      "The shape is the same because both triangles have a right angle and a longest side along the string, so all their angles are equal.",
+      "Equal angles are enough because triangles with equal angles have equal side ratios, whatever their size: a theorem of geometry."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the friction term carry a minus sign?",
+     "because": [
+      "Because friction pushes against the motion: if the mass moves right (positive velocity), friction pushes left.",
+      "It pushes against the motion because it takes energy out of the swing, and the energy a force gives per second is force × velocity, which is negative only when the two point opposite ways.",
+      "It takes energy out because the moving mass stirs up something else: the air, or electric currents in a metal plate near a magnet.",
+      "Stirring these up costs energy because the air and the moving charges gain energy of their own, which soon ends as heat.",
+      "That energy has to come out of the swing because energy cannot appear from nothing: the total stays the same."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why may the friction be proportional to the speed?",
+     "because": [
+      "Because in our example the mass carries a magnet and swings just above a fixed aluminium plate, and at such low speeds that brake's force is proportional to speed (the MIT problem simply assumes such friction).",
+      "It is proportional to speed because the force comes from electric currents swirling in the plate, and those currents grow in proportion to the speed.",
+      "The currents do because the voltages that drive them do, and in a metal the current is proportional to the voltage (Ohm's law).",
+      "The voltages do because a magnet passing twice as fast changes the magnetic flux through each bit of plate twice as fast.",
+      "A changing flux makes a voltage equal to its rate of change: Faraday's law, one of Maxwell's equations."
+     ],
+     "root": {
+      "key": "maxwell",
+      "kind": "law",
+      "text": "Maxwell's equations are the fundamental laws of classical electromagnetism. They are not derived from anything deeper in classical physics; they are confirmed by every electrical, magnetic and optical experiment at everyday scales, and are refined by quantum electrodynamics at the smallest scales."
+     }
+    },
+    {
+     "claim": "Why is the mass missing from ω₀² = g/L?",
+     "because": [
+      "Because we divide the whole equation by m, and the string's pull mg(x − y)/L already contains m, so it cancels.",
+      "The pull contains m because it is a fraction (x − y)/L of the weight, and the weight is mg.",
+      "The weight is proportional to m because all objects fall with the same acceleration, so twice the mass must be pulled with twice the force.",
+      "Twice the force is needed for that because twice the mass is twice as hard to accelerate: F = ma.",
+      "That gravity's pull doubles in exactly the same way as this resistance, so that all objects really do fall alike, does not follow from F = ma. It is an experimental finding."
+     ],
+     "root": {
+      "key": "gravity-g",
+      "kind": "experiment",
+      "text": "Near Earth's surface everything falls with the same acceleration, about 9.8 m/s², whatever its mass. This is a measured fact (it varies by about 0.5% between the equator and the poles). Why gravitational mass equals inertial mass is the equivalence principle: it is tested to better than 1 part in 10¹⁴, and general relativity builds on it, but no deeper reason for it is known."
+     }
+    },
+    {
+     "claim": "Why does the moving hand show up as a driving term f sin ωt on the right side?",
+     "because": [
+      "Because the string's pull splits into mgx/L and −mgy/L, and the first part contains no y: divided by m it is (g/L) × x₀ sin ωt = f sin ωt.",
+      "It splits because the pull is simply proportional to the gap x − y, so the hand's position and the mass's position each give their own share.",
+      "It is simply proportional to the gap because the tension is ≈ mg however the string leans, and only sin θ = (x − y)/L changes.",
+      "The tension is ≈ mg because the string only has to carry the weight and cos θ ≈ 1 (step 2).",
+      "cos θ ≈ 1 holds because we assume small swings: the hand moves little compared with the string's length and the pendulum never swings far."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 454
+  },
+  {
+   "title": "The steady part: same rate as the hand, its own size and lag",
+   "say": "Try a swing at the [[hand's own rate ω|given]]: y = A sin(ωt − δ). Put into the equation, the parts in step with y must match, and so must the parts a quarter cycle away. That gives the size [[A = 5.47 cm|unknown]], 2.73 times the hand's 2 cm, and the lag [[δ = 8.02°|unknown]].",
+   "math": "\\begin{gathered}y_\\text{steady}=A\\sin(\\omega t-\\delta)\\\\ \\hl{A=\\frac{g x_0/L}{\\sqrt{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}}},\\qquad \\hl{\\tan\\delta=\\frac{\\gamma\\omega}{\\omega_0^2-\\omega^2}}\\end{gathered}",
+   "whatIf": [
+    {
+     "change": "If the hand moved very slowly, at 0.5 rad/s",
+     "effect": "A would be 2.05 cm with a lag of 0.6°: the mass would simply follow the hand."
+    },
+    {
+     "change": "If the hand moved twice as far (4 cm)",
+     "effect": "A would double to 10.9 cm, while the lag would stay 8.02°."
+    },
+    {
+     "change": "If the hand moved at 4 rad/s, faster than ω₀",
+     "effect": "A would be 3.14 cm and the lag 173°, nearly half a cycle: the mass would go the opposite way to the hand."
+    }
+   ],
+   "measure": [
+    "Wait until the swing no longer changes, then film the mass in front of a ruler. Half the distance between its left and right turning points is A.",
+    "For the lag, film the hand and the mass together and find how long after the hand the mass crosses the fixed line in the same direction (crossings are sharp in time, turning points are not). The lag is 360° × that time ÷ the period. Here the time is only 0.056 s, about 3.4 frames at 60 frames per second, so average over many crossings or use a faster camera.",
+    "For the rate ω itself, drive the top with a slider and a motor crank instead of a hand, which cannot keep a steady rate and width. A long connecting rod keeps the motion close to a sine. Time 10 turns, 25.1 s here; then ω = 2π × 10 ÷ that time."
+   ],
+   "note": "This uses the small-angle equation. Very close to ω = ω₀ with little friction, the predicted swing becomes large and the small-angle step itself fails.",
+   "whys": [
+    {
+     "claim": "Why does the steady swing have the hand's frequency and not the pendulum's own?",
+     "because": [
+      "Because the left-side terms must add up to f sin ωt at every moment, forever.",
+      "Only a swing at ω can do that, because taking rates of change of a sine shifts and rescales it but never alters its frequency: a swing at ω gives only terms at ω.",
+      "A steady swing at any other frequency would leave terms at that other frequency (at least the friction term, which y and ÿ can never cancel), and nothing on the right side could balance them.",
+      "They could not balance f sin ωt because waves of different frequency drift in and out of step, so no fixed mix of them stays equal for all time.",
+      "They are truly independent because, over a long time, the product of two sines of different frequency averages to zero, while a sine times itself does not: so neither can be built from the other."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the mass swing 2.73 times as far as the hand?",
+     "because": [
+      "Because A/x₀ = ω₀² ÷ √((ω₀² − ω²)² + γ²ω²) = 9.8 ÷ 3.59, and the bottom number is small.",
+      "It is small because most of the term ω₀²y is cancelled by ÿ: 9.8 − 6.25 leaves only 3.55 per unit of y, so even a weak drive keeps a big swing going.",
+      "ÿ cancels part of ω₀²y because in the steady swing ÿ = −ω²y: the acceleration always points opposite to the displacement.",
+      "ÿ is −ω²y because each rate of change multiplies a sine by ω and shifts it by a quarter cycle, and two quarter cycles turn it upside down.",
+      "The factor ω is the chain rule, and the quarter-cycle shift is the derivative of the sine, which is the cosine; both are proved from the definition of a limit."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does the mass lag the hand by δ = 8.02°?",
+     "because": [
+      "Because the friction term γẏ must be balanced too, and it is a quarter cycle out of step with y.",
+      "With no lag, the hand's term f sin ωt would be exactly in step with y and could balance only the terms in step with y, leaving γẏ over.",
+      "With a lag δ, a part f sin δ of it is in step with ẏ and balances friction: Aγω = f sin δ. The rest gives A(ω₀² − ω²) = f cos δ. Dividing the two: tan δ = 0.141. (Squaring and adding them instead gives the formula for A.)",
+      "The terms split so neatly because sin(u + δ) = sin u cos δ + cos u sin δ, with u = ωt − δ.",
+      "That is the angle-addition rule for the sine, a theorem of geometry."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 341
+  },
+  {
+   "title": "The second part: the pendulum's own fading swing",
+   "say": "The steady part cannot be everything: it has no freedom to match the start. With the hand held still, the pendulum has its own swing, at [[ω′ = 3.129 rad/s]], which shrinks as [[e^(−γt/2)]]. Adding it still satisfies the full equation, because it contributes [[zero|law]] to the right side. Its size [[K|unknown]] and starting angle [[φ|unknown]] are still free.",
+   "math": "y(t)=A\\sin(\\omega t-\\delta)+\\hl{K\\,e^{-\\gamma t/2}\\cos(\\omega' t+\\varphi)},\\qquad \\omega'=\\sqrt{\\omega_0^2-\\tfrac{\\gamma^2}{4}}",
+   "whatIf": [
+    {
+     "change": "If the friction were doubled to b = 0.08 kg/s",
+     "effect": "the second part would shrink to half in 3.47 s instead of 6.93 s, but ω′ would only change to 3.124 rad/s."
+    },
+    {
+     "change": "If b were above about 1.25 kg/s",
+     "effect": "the mass on a still hand would not swing past the middle again and again; it would creep back, and this cosine form would no longer apply."
+    },
+    {
+     "change": "If there were no friction at all",
+     "effect": "this part would never fade, and the motion would stay a mixture of two rates for ever."
+    }
+   ],
+   "measure": [
+    "Hold the top still, pull the mass a few centimetres aside, let go, and film it: this is the second part on its own.",
+    "Read the successive turning points on one side from the video. Each is smaller than the one before by the same factor, here e^(−γT′/2) = 0.818, where T′ = 2π/ω′ is the time of one full swing.",
+    "Put a photogate at the lowest point, set to pendulum mode: it reports the time of one full swing, from which ω′ = 2π ÷ time. The swing must stay wide enough for the mass to leave the light beam completely on both sides."
+   ],
+   "note": "Light friction is assumed: γ/2 = 0.1 s⁻¹ is far below ω₀ = 3.13 s⁻¹.",
+   "whys": [
+    {
+     "claim": "Why may we add a second part that ignores the hand completely?",
+     "because": [
+      "Because the sum still satisfies the full equation: the left side gives f sin ωt for the steady part and 0 for the second part (which is a swing with the hand held still), so f sin ωt in total.",
+      "The left side may be worked out part by part because it contains only y, ẏ and ÿ times constants, with no y² or y × ẏ.",
+      "There are no such products because both sideways forces are simply proportional: the string's pull to the gap x − y, the friction to the speed.",
+      "The string's pull is proportional to the gap because the tension stays ≈ mg, so only sin θ = (x − y)/L varies.",
+      "The tension stays ≈ mg because the tilts are small. With large swings it would change during the swing, the equation would no longer be linear, and the two parts could not simply be added."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    },
+    {
+     "claim": "Why does this part shrink like e^(−γt/2)?",
+     "because": [
+      "Because the hand-still equation is solved by e^(st), where s is a number that may contain √−1. That √−1 part only makes the solution swing to and fro; the ordinary (real) part sets how the size changes, and it is −γ/2.",
+      "The real part is −γ/2 because s = −γ/2 ± √(γ²/4 − ω₀²), and for light friction the number under the root is negative, so the root belongs entirely to the √−1 part.",
+      "That formula for s is the solution of the quadratic equation s² + γs + ω₀² = 0.",
+      "s must obey this equation because the rates of change of e^(st) are s and s² times e^(st) itself, so e^(st) divides out of every term of ÿ + γẏ + ω₀²y = 0.",
+      "They are because an exponential is exactly the function whose rate of change is proportional to itself."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does it swing at ω′ = 3.129 rad/s, practically the pendulum's own ω₀ = 3.130 rad/s?",
+     "because": [
+      "Because this part solves the equation with the hand held still, so only the pendulum's own g, L and friction enter, not ω, and friction hardly changes the rate: ω′ = √(ω₀² − γ²/4).",
+      "That is the rate because in s = −γ/2 ± √(γ²/4 − ω₀²) the part with √−1 is what swings to and fro, and its size is √(ω₀² − γ²/4).",
+      "It is almost ω₀ because γ²/4 = 0.01 s⁻² is tiny next to ω₀² = 9.8 s⁻².",
+      "γ²/4 is tiny because γ = b/m is only 0.2 s⁻¹: the friction is weak compared with the string's pull back to the middle.",
+      "It is weak because we chose b and m that way for our example."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 324
+  },
+  {
+   "title": "Use the start to fix K and φ",
+   "say": "At t = 0 the two parts together must give [[position 0|given]] and [[velocity 0|given]]. The steady part alone would have the mass at −0.762 cm, moving at 13.5 cm/s, so the second part must cancel both. That gives K cos φ = 0.762 cm and K sin φ = 4.3 cm, so [[K = 4.37 cm|unknown]] and [[φ = 79.9°|unknown]].",
+   "math": "\\hl{K\\cos\\varphi=A\\sin\\delta},\\qquad \\hl{K\\sin\\varphi=\\frac{A}{\\omega'}\\left(\\omega\\cos\\delta-\\tfrac{\\gamma}{2}\\sin\\delta\\right)}",
+   "whatIf": [
+    {
+     "change": "If the mass were let go at −0.762 cm, already moving at 13.5 cm/s",
+     "effect": "K would be 0: no start-up at all, and the steady swing from the first moment."
+    },
+    {
+     "change": "If the mass were let go at rest from +3 cm instead of 0",
+     "effect": "K would be 5.64 cm and φ 48.2°. A and δ would not change."
+    },
+    {
+     "change": "If there were no friction",
+     "effect": "K would be A₀ω/ω₀ = 4.41 cm, with A₀ = 5.52 cm the steady size without friction, and φ exactly 90°."
+    }
+   ],
+   "measure": [
+    "Hold the mass from behind with an electromagnet (put a small steel screw in the back of the mass) and switch it off just as the slider passes the middle, moving right: the mass starts at rest, without a push from fingers. From behind, any leftover magnetic pull acts across the swing and not along it. Keep the brake magnet well away from the electromagnet's iron core, which would attract it even when switched off.",
+    "Film the release and check the first frames: the mass's position should not change between them by more than the reading error.",
+    "To find K and φ from data, fit a steady sine to the late part of the video data, extend it back to t = 0 and subtract it. What is left is the second part; its first value should be about +0.762 cm."
+   ],
+   "note": "MIT's video names these two conditions and leaves the algebra to the viewer. The formulas for K and φ are ours, checked by a step-by-step simulation from rest.",
+   "whys": [
+    {
+     "claim": "Why must the second part start at +0.762 cm?",
+     "because": [
+      "Because the two parts together must give y = 0 at the start, and the steady part, which lags the hand by δ, alone gives −A sin δ = −0.762 cm.",
+      "Together they must give 0 because their sum is the mass's real position, and that is 0 just after the release.",
+      "It is 0 just after the release because it was 0 at the release and a position cannot jump.",
+      "It was 0 at the release because the mass is let go straight below the hand, and the hand passes x = 0 at t = 0. It cannot jump because it changes only by velocity × time, which is almost nothing in almost no time.",
+      "Velocity × time is the only way for it to change because velocity is nothing other than how fast the position changes."
+     ],
+     "root": {
+      "key": "def-velocity",
+      "kind": "definition",
+      "text": "Velocity is defined as the rate of change of position. A definition is not explained by anything deeper; it is a choice of what to measure, kept because it makes the laws of motion simple."
+     }
+    },
+    {
+     "claim": "Why do we need the starting velocity as well as the starting position?",
+     "because": [
+      "Because there are two unknown constants, K and φ, and one condition can fix only one of them.",
+      "There are two because F = ma tells us only the acceleration, and going from acceleration back to position means undoing a rate of change twice.",
+      "Each undoing leaves one constant open (first the starting velocity, then the starting position), because adding a constant to a function does not alter its rate of change.",
+      "It does not alter the rate of change because a constant never changes: its own rate of change is zero, and rates of change of a sum simply add.",
+      "Nothing else is left open because two functions with the same rate of change everywhere have a difference that never changes, so they can differ only by a constant."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is K sin φ = 4.3 cm?",
+     "because": [
+      "Because the second part must start with the velocity −13.5 cm/s, which cancels the steady part's 13.5 cm/s and leaves the mass at rest.",
+      "Its starting velocity is −(γ/2)K cos φ − ω′K sin φ, so ω′K sin φ = 13.53 − 0.1 × 0.762 = 13.46 cm/s, and dividing by ω′ = 3.13 rad/s gives 4.3 cm.",
+      "The starting velocity has two terms because the second part is a product, K e^(−γt/2) × cos(ω′t + φ), and both factors change with time: the first gives the term with γ/2, the second the term with ω′.",
+      "Each factor gives its own term because of the product rule: the rate of change of a product is (rate of the first × second) + (first × rate of the second).",
+      "That rule holds because in a tiny time each factor changes by a tiny amount, and the product of the two tiny changes is so much smaller still that it vanishes in the limit."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does φ come out at 79.9°, not far from 90°?",
+     "because": [
+      "Because tan φ = K sin φ ÷ K cos φ = 4.3 ÷ 0.762 = 5.64, with both numbers positive, and a large positive tangent means an angle not far below 90°.",
+      "K cos φ is the smaller number because it only has to cancel the steady part's starting position, −0.762 cm.",
+      "That starting position is small because the steady swing passes close to the middle at t = 0: it lags the hand by only 8.02°, and the hand is exactly in the middle.",
+      "The lag is small because friction is weak: tan δ = γω/(ω₀² − ω²) = 0.5 ÷ 3.55.",
+      "Friction is weak because we chose b = 0.04 kg/s and m = 0.2 kg for our example."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 404
+  },
+  {
+   "title": "The whole motion: an irregular start, then steady",
+   "say": "At first the two swings have different rates and drift in and out of step, so the motion looks irregular. At 4.5 s they add up to the largest swing, [[8.14 cm|warn]], 1.49 times the steady size. By about [[46 s]] the second part is down to 1 % of its starting size, and the mass swings steadily by [[5.47 cm|unknown]]. [[How it was started no longer matters.]]",
+   "math": "\\hl{y(t)=A\\sin(\\omega t-\\delta)+K e^{-\\gamma t/2}\\cos(\\omega't+\\varphi)}\\;\\xrightarrow{\\ t\\gg 2/\\gamma\\ }\\;A\\sin(\\omega t-\\delta)",
+   "whatIf": [
+    {
+     "change": "If the friction were doubled to b = 0.08 kg/s",
+     "effect": "the 1 % time would halve to 23 s and the largest swing would be 6.94 cm."
+    },
+    {
+     "change": "If the hand moved at 3 rad/s, closer to ω₀",
+     "effect": "the two parts would drift apart more slowly, and the swing would build up to 21.8 cm, at about 19 s."
+    },
+    {
+     "change": "If we judged the final size at 4.5 s",
+     "effect": "we would be wrong by 49 %. Waiting for the second part to fade is what makes the reading of A correct."
+    }
+   ],
+   "measure": [
+    "Track the mass on video from the release for a full minute and plot y against time. You read off position versus time, and the changing turning points show the start-up.",
+    "Put an ultrasonic distance sensor to one side, about half a metre from the middle, level with the mass and facing it along its path. It must stay outside the swing, and most such sensors cannot measure closer than about 15 cm. It reports the distance to the mass many times per second; the change from the reading for the mass at rest in the middle is y (with the sensor on the left, farther away means positive y).",
+    "Compare two runs with different starts: after a minute, at the same point of the hand's cycle, the two records should agree within the reading error."
+   ],
+   "note": "The largest lean is 3.6°. A simulation of the full pendulum, without the small-angle step, differs from this formula by at most 0.006 cm in the first minute.",
+   "whys": [
+    {
+     "claim": "Why can the mass reach 8.14 cm, when the steady swing is only 5.47 cm?",
+     "because": [
+      "Because at that moment the two parts point the same way and simply add: −5.427 cm and −2.715 cm.",
+      "They point the same way then because they started nearly opposite (they had to cancel) but drift into step: the second part gains 36° every second on the first and is in step near 5.1 s. The largest swing is at 4.5 s and not exactly then, because a turning point comes only about once a second and the second part is shrinking all the time.",
+      "They drift because they swing at different rates, the steady part at ω and the second part at ω′.",
+      "The rates differ because the hand sets the first one, while the string's length and gravity set the second one.",
+      "Both swings can go on side by side, each at its own rate, because the equation is linear: neither part alters the other."
+     ],
+     "root": {
+      "key": "superposition",
+      "kind": "law",
+      "text": "Superposition, adding the effects of several causes, works because the governing equations are linear (Maxwell's equations, the wave equation, a spring with small stretches). Linearity holds for classical electromagnetism in vacuum (quantum electrodynamics adds a tiny, usually unmeasurable nonlinearity) and is an approximation for springs and strings at small amplitudes."
+     }
+    },
+    {
+     "claim": "Why does the start-up last about 46 s?",
+     "because": [
+      "Because the second part shrinks as e^(−γt/2), and that factor is 1 % when γt/2 = ln 100 = 4.61, so t = 2 × 4.61 ÷ 0.2 s⁻¹ ≈ 46 s.",
+      "It shrinks this slowly because friction takes only about a fraction γ of the swing's energy per second, and the size shrinks at half that rate, γ/2, because the energy goes with the square of the size.",
+      "The fraction is γ = b/m because friction drains bv² per second, while the swing's energy, ½mv² plus height energy, averages mv² over a cycle.",
+      "Friction drains bv² per second because its force is bv, the mass moves v metres each second against it, and energy is force × distance.",
+      "This energy does not come back to the swing because it has become heat, and the total is conserved: what the heat has gained, the swing has lost."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    },
+    {
+     "claim": "Why does the mass forget how it was started?",
+     "because": [
+      "Because the steady part is fixed completely by the hand, g, L and the friction, so the starting position and velocity enter only through K and φ, and the part containing them fades away.",
+      "It fades because it loses energy to friction and nothing refills it.",
+      "Nothing refills it because it is the swing of a pendulum whose hand is held still, and a still hand does no work.",
+      "A still hand does no work because work is force × distance moved, and the hand does not move.",
+      "Without work coming in, the energy lost to heat cannot be replaced, because energy is conserved."
+     ],
+     "root": {
+      "key": "energy-conservation",
+      "kind": "symmetry",
+      "text": "Energy is conserved because the laws of physics do not change with time (Noether's theorem, a mathematical result). That the laws do not change with time is itself an observed fact, checked by comparing light from distant galaxies with light from labs today."
+     }
+    }
+   ],
+   "secs": 333
+  },
+  {
+   "title": "Slow hand: together. Fast hand: opposite",
+   "say": "The sign of [[ω₀² − ω²]] decides the steady motion. Here the hand is [[slower than ω₀]], so the mass goes [[with the hand|law]], as if it hung on a [[longer string]], 1.57 m, from a still point [[0.568 m above the hand|unknown]]. A hand [[faster than ω₀]] makes the mass go [[against it|warn]], as if on a shorter string.",
+   "math": "\\gamma\\to0:\\quad \\frac{y}{x}=\\frac{\\omega_0^2}{\\omega_0^2-\\omega^2}=2.76,\\qquad \\hl{L_\\text{eff}=\\frac{g}{\\omega^2}}=1.57\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the hand moved at 4 rad/s",
+     "effect": "the effective length would be 0.613 m, shorter than the string: the still point would lie on the string itself, 0.387 m below the hand, and the mass would go opposite to the hand, 1.58 times as far."
+    },
+    {
+     "change": "If the hand moved at 1 rad/s",
+     "effect": "the effective length would be 9.8 m and the mass would go with the hand, only 1.11 times as far."
+    },
+    {
+     "change": "If the hand shook at 10 rad/s",
+     "effect": "the mass would hardly move: 0.22 cm against the hand's 2 cm. A mass that stays nearly still while its support shakes is the basis of many seismographs."
+    }
+   ],
+   "measure": [
+    "Film the steady swing from the front and, in several frames, draw the string's line and extend it. The lines cross close to one point: above the hand for a slow hand, on the string for a fast one.",
+    "Hold a washer on the end of a thread, move your hand slowly, then quickly, and watch whether the washer goes with your hand or against it.",
+    "Change the slider's rate in small steps, wait each time for the swing to settle, and note the size and direction. The switch from 'with' to 'against' happens around ω₀."
+   ],
+   "note": "The still point is exact only without friction. With our friction the mass lags by 8.02° and swings 2.73 instead of 2.76 times as far, so that point still moves by about 0.4 cm to each side. The switch is then gradual: at ω = ω₀ the lag is 90°.",
+   "whys": [
+    {
+     "claim": "Why does the mass move the same way as the hand when the hand is slow (ω < ω₀)?",
+     "because": [
+      "Because the mass then needs a weaker sideways pull than a still hand would give it, and the pull is proportional to the gap, so the hand weakens it by being on the same side as the mass.",
+      "A weaker pull is needed because a swing at ω has the acceleration −ω²y, while a still hand would give −ω₀²y, which is larger when ω < ω₀.",
+      "The acceleration is smaller at a smaller ω because a slow swing of the same width has lower speeds and also more time to turn them round: that gives one factor ω for each.",
+      "A smaller acceleration means a weaker pull because, friction left aside, the string's pull is the only sideways force on the mass.",
+      "The only force must then equal mass × acceleration exactly: with a stronger pull the mass would swing to and fro faster than the hand."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the mass move opposite to the hand when the hand is fast (ω > ω₀)?",
+     "because": [
+      "Because now the mass needs a stronger pull than a still hand would give (its acceleration −ω²y is larger than −ω₀²y), and the hand gives it by being on the other side, which widens the gap.",
+      "A wider gap gives a stronger pull because the string leans more, and the sideways pull is T sin θ.",
+      "More lean is the only way to get more pull, because the tension T itself stays at about mg.",
+      "The tension stays there because the mass hardly moves up or down, so the string only has to carry the weight.",
+      "If it pulled harder than the weight, the mass would accelerate upwards."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    },
+    {
+     "claim": "Why does the mass swing as if it hung from a still point 0.568 m above the hand?",
+     "because": [
+      "Because without friction the mass swings 2.76 times as far as the hand and in step with it, so the straight line through the string always crosses one still point: (0.568 m + 1 m) ÷ 0.568 m = 2.76.",
+      "It has to be that point, because a string hung there would be 1.57 m long, and the natural rate of such a pendulum is √(g/1.57 m) = 2.5 rad/s: exactly the hand's rate.",
+      "The rates have to agree because the mass cannot tell the two cases apart: a longer string from the still point would pull it in the same direction with the same force.",
+      "The force is the same because it depends only on the string's direction and on the tension, and the tension is ≈ mg in both cases.",
+      "The same force on the same mass, with the same position and velocity at the start, gives the same motion."
+     ],
+     "root": {
+      "key": "newton2",
+      "kind": "law",
+      "text": "Newton's second law, F = ma, is an experimental law. Classical mechanics does not derive it from anything deeper. It has been tested to great precision for everyday speeds and sizes, and it is replaced by relativity near light speed and by quantum mechanics at atomic scales."
+     }
+    }
+   ],
+   "secs": 333
+  }
+ ],
+ "answer": "\\begin{aligned}y(t)&=A\\sin(\\omega t-\\delta)+K e^{-\\gamma t/2}\\cos(\\omega' t+\\varphi)\\\\ A&=\\frac{g x_0/L}{\\sqrt{(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2}},\\quad \\tan\\delta=\\frac{\\gamma\\omega}{\\omega_0^2-\\omega^2}\\\\ \\omega_0^2&=\\frac gL,\\quad \\gamma=\\frac bm,\\quad \\omega'=\\sqrt{\\omega_0^2-\\tfrac{\\gamma^2}{4}}\\\\ K\\cos\\varphi&=A\\sin\\delta,\\quad K\\sin\\varphi=\\frac{A}{\\omega'}\\left(\\omega\\cos\\delta-\\tfrac{\\gamma}{2}\\sin\\delta\\right)\\end{aligned}",
+ "official": "Our equation of motion, the steady size A, the lag δ, the fading second part and the with/against behaviour (longer or shorter string) agree with MIT's video. MIT states that y(0) = 0 and dy/dt(0) = 0 fix the two constants and leaves that algebra to the viewer, so the formulas for K and φ, and the exact position of the still point, are ours, not MIT's. The build confirms them by simulating the forces step by step from rest for ten different cases, and it also simulates the full pendulum without the small-angle step. The problem is symbolic; the numbers are our example."
+}
