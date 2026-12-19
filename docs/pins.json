@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:44:26.533Z",
+ "updated": "2026-12-19T12:16:17.925Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,7 +36,7 @@
   "wired"
  ],
  "stats": {
-  "fetched": 814,
+  "fetched": 813,
   "kept": 993,
   "dropped": {
    "noimage": 12,
@@ -70,7 +70,7 @@
    "audubonsociety": 25,
    "bonsaiempire": 25,
    "atlasobscura": 7,
-   "smithsonianmag": 25,
+   "smithsonianmag": 24,
    "lonelyplanet": 25,
    "voguemagazine": 23,
    "highsnobiety": 24,
