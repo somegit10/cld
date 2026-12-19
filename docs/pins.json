@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:10:56.918Z",
+ "updated": "2026-12-19T11:44:26.533Z",
  "sources": [
   "dezeen/brutalism",
   "dezeen/japanese-houses",
@@ -36,8 +36,8 @@
   "wired"
  ],
  "stats": {
-  "fetched": 813,
-  "kept": 992,
+  "fetched": 814,
+  "kept": 993,
   "dropped": {
    "noimage": 12,
    "duplicate": 23,
@@ -70,7 +70,7 @@
    "audubonsociety": 25,
    "bonsaiempire": 25,
    "atlasobscura": 7,
-   "smithsonianmag": 24,
+   "smithsonianmag": 25,
    "lonelyplanet": 25,
    "voguemagazine": 23,
    "highsnobiety": 24,
@@ -10572,6 +10572,17 @@
    "img": "https://i.pinimg.com/736x/42/46/73/424673dbd182fc8c871951a8983da2b6.jpg",
    "out": "",
    "date": "2017-08-18T18:51:03.000Z",
+   "board": "smithsonianmag",
+   "cat": "History"
+  },
+  {
+   "id": "https://www.pinterest.com/pin/256423772517611390/",
+   "link": "https://www.pinterest.com/pin/256423772517611390/",
+   "title": "Read the heartwarming story on smithsonianmag.com | History | Amazing People |",
+   "text": "Read the heartwarming story on smithsonianmag.com | History | Amazing People |",
+   "img": "https://i.pinimg.com/736x/4b/32/d2/4b32d27c2979c5c59d56d3638d273f24.jpg",
+   "out": "",
+   "date": "2017-08-18T18:26:46.000Z",
    "board": "smithsonianmag",
    "cat": "History"
   },
