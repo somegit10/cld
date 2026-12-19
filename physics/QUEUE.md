@@ -29,13 +29,13 @@ How to use (the hourly job follows this):
 - [x] #25 week-3-circular-motion/ps-3-1-worked-example-orbital-circular-motion/ | parts (a), (b) match MIT transcripts; part (c) transcript unreachable, derived independently and confirmed by reviewer
 - [x] #28 week-2-newtons-laws/ps-2-3-window-washer-problem/ | rope B force matches MIT's solution transcript (the .srt file, found by web search); MIT's videos do not state rope A's value, derived and confirmed by reviewer
 - [x] #31 week-4-drag-forces-constraints-and-continuous-systems/12-5-worked-example-2-blocks-and-2-pulleys/ | string constraint, force equations and T_A = T_B = 2T match MIT's transcript; MIT stops before the closed forms, derived and confirmed by reviewer
+- [x] #34 week-5-momentum-and-impulse/17-5-worked-example-center-of-mass-of-a-uniform-rod/ | checked against MIT's written solution in the course textbook (Chapter 10, Example 10.3, uniform and x² rods), confirmed by reviewer; the video transcript was not reachable, so not compared
 
 ## 8.01 Classical Mechanics (8.01SC Fall 2016)
 Base for short paths: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/
 ### Worked examples [official: answer is in the linked transcript PDF]
-- [ ] week-3-circular-motion/10-3-worked-example-angular-position-from-angular-acceleration/ | skipped: problem statement read, but MIT's transcript PDF (the official answer) could not be fetched (run of 2026-12-17); retry when the transcript is reachable | retried 2026-12-18: PDF still not fetchable; a web search for the .srt transcript did not turn it up
-- [ ] week-5-momentum-and-impulse/17-2-worked-example-center-of-mass-of-3-objects/
-- [ ] week-5-momentum-and-impulse/17-5-worked-example-center-of-mass-of-a-uniform-rod/
+- [ ] week-3-circular-motion/10-3-worked-example-angular-position-from-angular-acceleration/ | skipped: problem statement read, but MIT's transcript PDF (the official answer) could not be fetched (run of 2026-12-17); retry when the transcript is reachable | retried 2026-12-18: PDF still not fetchable; a web search for the .srt transcript did not turn it up | retried 2026-12-19: PDF fetch needs a permission nobody is present to grant
+- [ ] week-5-momentum-and-impulse/17-2-worked-example-center-of-mass-of-3-objects/ | skipped: the page has no problem statement (it is only in the video and its transcript PDF), and the PDF fetch needs a permission nobody was present to grant (2026-12-19); retry when the transcript is reachable
 - [ ] week-6-continuous-mass-transfer/ps-6-1-rocket-sled-problem/
 - [ ] week-6-continuous-mass-transfer/ps-6-2-snowplow-problem/
 - [ ] week-7-kinetic-energy-and-work/ps-7-1-worked-example-collision-and-sliding-on-a-rough-surface/

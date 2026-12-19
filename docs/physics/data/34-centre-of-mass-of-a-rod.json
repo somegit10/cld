@@ -1,0 +1,595 @@
+{
+ "slug": "34-centre-of-mass-of-a-rod",
+ "number": 34,
+ "title": "Where does a rod balance?",
+ "topic": "Centre of mass",
+ "course": "8.01",
+ "verified": "Matches MIT's official solution.",
+ "source": {
+  "title": "17.5 Worked Example: Center of Mass of a Uniform Rod (with Example 10.3 of the course textbook, Chapter 10)",
+  "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/17-5-worked-example-center-of-mass-of-a-uniform-rod/",
+  "credit": "MIT OpenCourseWare, 8.01SC Classical Mechanics (Fall 2016), CC BY-NC-SA 4.0. Problem restated; explanations are original."
+ },
+ "problem": "A thin straight rod has length L and mass M. (a) Its mass is spread evenly. How far from the left end is its centre of mass? (b) Another rod has the same L and M, but its mass per metre grows from the left end as λ(x) = λ₀x²/L². Find λ₀ and the new centre of mass.",
+ "givens": [
+  {
+   "sym": "L",
+   "meaning": "length of the rod",
+   "value": "1.2 m (our example)"
+  },
+  {
+   "sym": "M",
+   "meaning": "mass of the rod",
+   "value": "0.6 kg (our example)"
+  },
+  {
+   "sym": "λ(x)",
+   "meaning": "mass per metre of the second rod",
+   "value": "λ₀x²/L²"
+  }
+ ],
+ "steps": [
+  {
+   "title": "What we are looking for: an average position",
+   "say": "The [[centre of mass]] is the average position of an object's mass, where [[heavier pieces count more|law]]. Warm-up: put 0.1 kg at 0 and 0.2 kg at 1.2 m. Multiply each position by its mass, add, and divide by the total mass. The result is [[0.8 m|unknown]], closer to the heavier lump.",
+   "math": "\\law{x_\\text{cm} = \\frac{m_1x_1+m_2x_2}{m_1+m_2}} = \\frac{0.1\\times 0 + 0.2\\times 1.2}{0.3} = \\unknown{0.8\\ \\text{m}}",
+   "whatIf": [
+    {
+     "change": "If both lumps were equally heavy",
+     "effect": "the centre of mass would be halfway, at 0.6 m."
+    },
+    {
+     "change": "If we swapped the two lumps",
+     "effect": "it would move to 0.4 m: still twice as close to the heavy lump as to the light one."
+    },
+    {
+     "change": "If we added a 0.3 kg lump at 0.6 m",
+     "effect": "the average would be pulled toward that lump, from 0.8 m to 0.7 m."
+    }
+   ],
+   "measure": [
+    "Tape two lumps to a very light stick, lay it across a pencil and slide it until it balances; measure from the middle of the lighter lump (our x = 0) to the pencil with a ruler.",
+    "Weigh each lump on a kitchen scale, measure its position with a tape, and calculate the average."
+   ],
+   "note": "Balancing finds the centre of gravity. It is the same point as the centre of mass when gravity is equally strong all along the object, which is true to extreme accuracy for a hand-sized rod.",
+   "whys": [
+    {
+     "claim": "Why weight each position by its mass, instead of taking a plain average?",
+     "because": [
+      "Because the centre of mass is meant to be the one point that moves as if all the mass were gathered there, and the mass-weighted average is the point that does this.",
+      "It does this because total mass × its velocity equals the total momentum of all the pieces.",
+      "That equality holds because, if you ask how fast the sum of (mass × position) changes, each term changes at the rate mass × velocity, which is that piece's momentum.",
+      "Each piece's momentum contains its mass because momentum is mass × velocity: at the same velocity, a piece with twice the mass carries twice the momentum.",
+      "Momentum is built with that mass factor because mass × velocity, added over all the pieces, is the total that stays constant when nothing outside pushes; plain velocities added together do not."
+     ],
+     "root": {
+      "key": "def-momentum",
+      "kind": "definition",
+      "text": "Momentum is defined as mass × velocity. It is chosen because it is a quantity that stays constant in isolated systems (as are energy and angular momentum)."
+     }
+    },
+    {
+     "claim": "Why divide by the total mass?",
+     "because": [
+      "Because then the weights are shares of the whole (each mass ÷ total mass), and those shares add up to 1.",
+      "Shares must add up to 1 because an average has to pass a simple test: if every piece sat at the same place X, the answer must be X.",
+      "Dividing by the total passes the test because the sum is then (m₁X + m₂X) ÷ (m₁ + m₂), and the top equals (m₁ + m₂)X.",
+      "The top equals (m₁ + m₂)X because a shared factor can be pulled out of a sum.",
+      "A shared factor can be pulled out because a rectangle X tall and m₁ + m₂ wide is exactly an X-by-m₁ rectangle next to an X-by-m₂ rectangle: the same area counted two ways."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the example land at 0.8 m, nearer the heavier lump?",
+     "because": [
+      "Because the heavier lump holds 0.2 of the 0.3 kg, two thirds of the mass, so the average lies two thirds of the way from the light lump to the heavy one.",
+      "The share of the mass equals the share of the way because only the heavy lump adds anything to the sum: the result is (its share) × (its position).",
+      "The light lump adds nothing because its position is 0, and any mass × 0 is 0.",
+      "Its position is 0 because we chose to start measuring at that lump.",
+      "We may start anywhere because moving the starting point shifts the label of each lump and of their average by the same amount, so the average stays at the same physical place."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    }
+   ],
+   "secs": 271
+  },
+  {
+   "title": "Lay a ruler along the rod",
+   "say": "Our rod is thin and [[1.2 m|given]] long. We put [[x = 0 at its left end|law]] and let x grow toward the right end, which is then at x = L. Because the rod is thin, [[one number, x,]] says where each bit of it is.",
+   "math": "\\text{left end: } x=0 \\qquad \\text{right end: } x=\\given{L}=1.2\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If x = 0 were at the middle instead",
+     "effect": "the ends would be at −0.6 m and +0.6 m. The numbers change; the rod does not. We use this choice as a check in step 6."
+    },
+    {
+     "change": "If x grew toward the left, still from the left end",
+     "effect": "the right end would be at −1.2 m and our final answers would become negative, but mark the same spots on the rod."
+    }
+   ],
+   "measure": [
+    "Lay a tape measure along the rod with its zero at the left end and read the right end.",
+    "Use calipers for the thickness, to confirm it is much smaller than the length."
+   ],
+   "note": "We picture a round rod about 1 cm thick. For a short, fat object you would also need the sideways positions.",
+   "whys": [
+    {
+     "claim": "Why put x = 0 at the left end?",
+     "because": [
+      "Because then the rod simply runs from x = 0 to x = L, which makes the later sum start at 0 and stop at L.",
+      "It runs from 0 to L because the left end is our zero mark and the right end is one rod length away, on the positive side.",
+      "The right end is on the positive side because we chose positive to point from the left end to the right end.",
+      "We had to choose because the rod itself carries no zero mark and no plus sign.",
+      "It carries none because positions are numbers people attach to places; another choice would change the numbers but not the spot on the rod."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why is one number, x, enough to say where a bit of the rod is?",
+     "because": [
+      "Because a thin straight rod is spread out along one direction only; sideways, every bit is practically at zero.",
+      "Sideways they are practically at zero because the axis runs down the rod's middle, and a round rod 1 cm thick has no bit farther than about 0.5 cm from it.",
+      "That small distance can be ignored because it is only about 0.42% of the rod's length.",
+      "It is such a small share because we chose to study a rod that is thin compared with its length.",
+      "We chose a thin rod because it turns a three-dimensional problem into a sum along one line, which is the simplest case with mass spread out."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 186
+  },
+  {
+   "title": "How much mass is in each metre?",
+   "say": "The rod is [[uniform|given]]: the same all along. So its mass [[M = 0.6 kg|given]] is shared equally over its length. The mass per metre, called [[λ]] (lambda), is M ÷ L = [[0.5 kg/m|unknown]]. It is the same at every point, so half of the rod would have the same λ.",
+   "math": "\\hl{\\lambda = \\frac{M}{L}} = \\frac{0.6}{1.2} = \\unknown{0.5\\ \\text{kg/m}}",
+   "whatIf": [
+    {
+     "change": "If the same 0.6 kg were stretched to 2.4 m",
+     "effect": "each metre would hold only 0.25 kg."
+    },
+    {
+     "change": "If we cut the rod in half",
+     "effect": "each half would have 0.3 kg and 0.6 m, and still 0.5 kg/m."
+    },
+    {
+     "change": "If the mass were doubled at the same length",
+     "effect": "λ would double to 1 kg/m."
+    }
+   ],
+   "measure": [
+    "Weigh the rod on a kitchen scale, measure its length with a tape, and divide.",
+    "Cut a spare piece 10 cm long from the same stock and weigh it: it should read 50 g."
+   ],
+   "note": "A kitchen scale actually senses the downward push on it and converts that push into kilograms.",
+   "whys": [
+    {
+     "claim": "Why is the mass per metre simply M ÷ L?",
+     "because": [
+      "Because the rod is uniform: every metre holds the same mass, so the total is shared out equally over the length.",
+      "Every metre holds the same mass because the material and the thickness are the same all along, so equal lengths contain equal volumes of the same stuff.",
+      "Equal volumes of the same solid have the same mass because they contain practically the same number of the same atoms.",
+      "They contain practically the same number because the atoms in a solid sit at nearly fixed distances from their neighbours.",
+      "The distances are nearly fixed because the atoms attract each other when slightly too far apart and repel when pressed too close, so they settle in between.",
+      "They attract and repel this way because of how their electrons and nuclei arrange themselves: electric forces, acting under the rules of quantum mechanics."
+     ],
+     "root": {
+      "key": "quantum",
+      "kind": "law",
+      "text": "Quantum mechanics is the fundamental theory of matter at atomic and smaller scales. It is not derived from anything deeper, and its predictions are confirmed to extraordinary precision. What its mathematics means physically (its interpretation), and how to combine it with gravity, are still open questions."
+     }
+    },
+    {
+     "claim": "Why would half of the rod still have λ = 0.5 kg/m?",
+     "because": [
+      "Because half the rod has half the mass and half the length, 0.3 kg over 0.6 m, and the two halvings cancel in the division.",
+      "Half the length has half the mass because cutting in the middle gives two pieces of equal length, and here equal lengths have equal mass.",
+      "Equal lengths have equal mass because the problem says the rod is uniform.",
+      "We can treat 'uniform' as exact because a carefully made rod comes close to it, and small flaws move the balance point only a little.",
+      "They move it only a little because each bit of extra or missing mass counts only by its share of the whole rod's mass; calling that effect zero is our simplification."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    }
+   ],
+   "secs": 194
+  },
+  {
+   "title": "Cut the rod into thin slices",
+   "say": "The averaging rule needs one position per piece, so we [[cut the rod into thin slices]]. A slice at position x with length dx has mass [[dm = λ dx|law]]. For example, a 1 cm slice has mass 0.5 × 0.01 = [[0.005 kg|unknown]], or 5 grams.",
+   "math": "\\hl{dm = \\lambda\\,dx} \\qquad 0.5\\times0.01 = \\unknown{0.005\\ \\text{kg}}",
+   "whatIf": [
+    {
+     "change": "If we used only 4 slices and labelled each by its left edge",
+     "effect": "the average would come out as 0.45 m instead of 0.6 m: too far left, because each slice's mass really lies to the right of its left edge."
+    },
+    {
+     "change": "If we used 120 slices, labelled the same way",
+     "effect": "we would get 0.595 m. Thinner slices shrink the mistake."
+    },
+    {
+     "change": "If a slice were 2 cm long",
+     "effect": "it would have 10 g: twice the length, twice the mass."
+    }
+   ],
+   "measure": [
+    "Saw 10 pieces off a spare rod, each 1 cm long once it is cut, and weigh them together: 50 g in total means 5 g each.",
+    "Without cutting: weigh the rod and multiply by the slice's share of the length, dx ÷ L."
+   ],
+   "note": "The symbol dx means a length that we will make smaller and smaller.",
+   "whys": [
+    {
+     "claim": "Why cut the rod into slices at all?",
+     "because": [
+      "Because the averaging rule needs one position for each piece, and the whole rod has no single position: its bits lie everywhere from 0 to L.",
+      "A thin slice solves this because all its bits lie within dx of each other, so one label x is nearly right for all of them.",
+      "Nearly right is good enough because the mistake in each slice's position is never more than dx.",
+      "So the mistake in the final average is never more than dx either, because an average of mistakes cannot be bigger than the biggest one.",
+      "That mistake can be removed completely because we may cut thinner and thinner, making dx as small as we like; the value the sum settles on is the integral."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why does a slice have mass λ × dx?",
+     "because": [
+      "Because λ is the mass of each metre, and the slice is dx metres long.",
+      "We may multiply like this because equal slices have equal masses and the masses of slices placed side by side add up, so mass grows in step with length.",
+      "The masses add up because joining pieces of solid changes their total mass by far too little to notice.",
+      "The change is that small because, by E = mc², mass can only change if energy is given off or taken in, and joining two pieces involves only the energy of the bonds across the join, at most a few electronvolts for each atom there.",
+      "A few electronvolts is tiny here because one atom's own mass corresponds to about a billion electronvolts or more (about a billion for hydrogen, about 50 billion for iron)."
+     ],
+     "root": {
+      "key": "measurement",
+      "kind": "experiment",
+      "text": "This is a measured fact about our world. Physics can describe it precisely but does not explain it from anything deeper; we know it because careful experiments keep finding it."
+     }
+    }
+   ],
+   "secs": 207
+  },
+  {
+   "title": "Add up all the slices: the uniform rod",
+   "say": "Now use step 1's rule with slices: multiply each slice's mass by its position, add from 0 to L, and divide by M. The [[same λ is in every slice]], so it comes outside. The sum of x·dx is the area of a [[triangle]], L²/2. The total mass M cancels, leaving [[L/2 = 0.6 m|unknown]].",
+   "math": "x_\\text{cm} = \\frac1M\\int_0^L x\\,\\lambda\\,dx = \\frac{\\lambda}{M}\\cdot\\frac{L^2}{2} = \\unknown{\\frac L2} = 0.6\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the rod weighed 1.2 kg instead",
+     "effect": "the answer would still be 0.6 m: every slice is twice as heavy, but so is the total."
+    },
+    {
+     "change": "If the rod were 1.8 m long",
+     "effect": "the centre of mass would be at 0.9 m, again the middle."
+    },
+    {
+     "change": "If a small 0.2 kg lump were glued to the right end",
+     "effect": "the whole thing would average to 0.75 m, pulled to the right by 15 cm."
+    }
+   ],
+   "measure": [
+    "Balance the rod on a pencil and measure from the left end to the pencil: 60 cm.",
+    "Rest each end on its own kitchen scale. Each scale should show 300 g; the right reading ÷ the sum of both readings is the centre of mass as a fraction of L.",
+    "Hold the rod level on two fingers and slide them slowly together: they meet under the centre of mass."
+   ],
+   "note": "For the two scales, each end should rest on a narrow edge so the supports are exactly L apart.",
+   "whys": [
+    {
+     "claim": "Why does adding up x·dx from 0 to L give L²/2?",
+     "because": [
+      "Because each x·dx is the area of a thin strip, x tall and dx wide, so the total is the area under the line y = x.",
+      "That area is L²/2 because the line climbs steadily from 0 to L, making a right triangle with base L and height L, and such a triangle has half the area of an L-by-L square.",
+      "It is half the square because the square's diagonal splits it into two triangles of equal area.",
+      "The two triangles have equal area because one is the mirror image of the other across the diagonal.",
+      "Mirror images have equal area because reflecting a shape keeps every distance inside it the same."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why can λ be taken outside the sum?",
+     "because": [
+      "Because every slice of this uniform rod has the same λ, and a factor shared by every term can be pulled out.",
+      "It can be pulled out even with endlessly thin slices because it can be pulled out of every sum with a limited number of slices; if each of those sums is multiplied by λ, the value they settle on is multiplied by λ too.",
+      "It can be pulled out of a sum with any number of slices because we can add the slices on one at a time, each time using the rule for two terms: λ·a + λ·b = λ·(a + b).",
+      "The rule for two terms holds because a rectangle λ tall and a + b wide is the two rectangles λ-by-a and λ-by-b put side by side.",
+      "Putting them side by side gives the same total because area only counts how much surface is covered, and cutting a rectangle in two neither adds nor removes any."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why does the rod's total mass M drop out of the answer?",
+     "because": [
+      "Because M appears once on top, inside λ = M/L, and once underneath, where we divide by the total mass.",
+      "It appears on top because making the rod twice as heavy makes every slice twice as heavy.",
+      "That changes nothing in the average because each slice's share of the total stays the same.",
+      "Only the shares matter because the average is the sum of (share × position) over the slices.",
+      "The average can be written that way because dividing a whole sum by M is the same as dividing each term by M first."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 274
+  },
+  {
+   "title": "Check it without calculus",
+   "say": "A uniform rod looks [[the same with its ends swapped|law]], so its centre of mass must be in the [[middle]]. Now put x = 0 at the middle: each slice on the right is matched by an equal slice on the left, and they [[cancel]]. The average is 0, which is the [[same spot|unknown]] as L/2 from the left end.",
+   "math": "x'_\\text{cm} = \\frac1M\\int_{-L/2}^{L/2} x'\\,\\lambda\\,dx' = \\unknown{0} \\quad(\\text{measured from the middle})",
+   "whatIf": [
+    {
+     "change": "If we measured from the right end, with x growing to the left",
+     "effect": "we would get 0.6 m again, because the middle is equally far from both ends."
+    },
+    {
+     "change": "If only the right half of the rod existed",
+     "effect": "there would be nothing on the left to cancel it: measured from the rod's old middle, its centre of mass would be at +0.3 m."
+    },
+    {
+     "change": "If a calculation gave L/3 = 0.4 m for a uniform rod",
+     "effect": "we would know at once it was wrong: swapping the ends would move that point to 0.8 m, yet the rod would be the same."
+    }
+   ],
+   "measure": [
+    "Balance the rod and measure from its left end to the pencil. Turn it end for end, balance it again, and measure from the end that is now on the left: a uniform rod gives 60 cm both times (the next rod would give 90 cm and 30 cm).",
+    "Fold a string as long as the rod in half to find the middle, then compare it with the balance point."
+   ],
+   "note": "The symmetry shortcut only works when the mass itself is arranged symmetrically, not just the shape. The next rod is different.",
+   "whys": [
+    {
+     "claim": "Why must a uniform rod's centre of mass be in the middle, even without a calculation?",
+     "because": [
+      "Because swapping the rod's two ends gives an identical rod, so the swap must leave the centre of mass where it was, and the middle is the only point on the rod that the swap leaves in place.",
+      "Only the middle stays because the swap sends a point at distance x from the left end to distance x from the right end, which is L − x from the left, and x = L − x only when x = L/2.",
+      "It lands at distance x from the right end because the end it was measured from has moved there, and the point's distance to that end did not change.",
+      "That distance did not change because turning a rod around only points it another way; it does not stretch or squeeze it.",
+      "Pointing it another way does not stretch it because the forces that set the spacing of its atoms work the same in every direction (we ignore gravity's tiny bending or stretching of the rod)."
+     ],
+     "root": {
+      "key": "space-symmetry",
+      "kind": "symmetry",
+      "text": "The laws of physics are the same at every place and in every direction. This is an observed fact, not something physics derives; through Noether's theorem it is also the reason momentum and angular momentum are conserved."
+     }
+    },
+    {
+     "claim": "Why do the two halves cancel when we measure from the middle?",
+     "because": [
+      "Because for every slice a distance s to the right there is an equally heavy slice a distance s to the left, and their contributions, +s × mass and −s × mass, add to zero.",
+      "Their signs are opposite because positions to the right of zero count as positive and positions to the left as negative.",
+      "The two slices fall on opposite sides of zero because this time we put zero at the middle of the rod.",
+      "We may put zero there because the choice of origin is ours and can be made again for a second calculation.",
+      "We can choose again because an origin is only a label: a correct result must point to the same spot on the rod for every choice."
+     ],
+     "root": {
+      "key": "def-coordinates",
+      "kind": "definition",
+      "text": "Coordinates (where zero is, which way is positive) are labels we attach to places. Choosing them is a definition, not a fact of nature; any choice gives the same physical predictions."
+     }
+    },
+    {
+     "claim": "Why do 'L/2 from the left end' and '0 from the middle' mean the same spot?",
+     "because": [
+      "Because moving the zero mark 0.6 m to the right lowers every slice's position number by 0.6 m, and lowers the average by 0.6 m too: from 0.6 m to 0.",
+      "The average drops by the full amount because each slice passes on the drop in proportion to its share of the mass, and the shares add up to 1.",
+      "The shares add up to 1 because the slices together make up the whole rod, nothing missing and nothing counted twice.",
+      "Nothing is missing or doubled because each slice starts exactly where the one before it ends.",
+      "They join up exactly because that is how we cut: neighbouring slices share the same cutting mark."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    }
+   ],
+   "secs": 312
+  },
+  {
+   "title": "A harder rod: light on the left, heavy on the right",
+   "say": "Now take a rod with the same L and M whose mass per metre grows like x²: [[λ(x) = λ₀x²/L²|given]]. First find λ₀, the value at the right end. [[All the slices must add up to M|law]]. The sum of x²·dx is L³/3, so M = λ₀L/3, and [[λ₀ = 3M/L = 1.5 kg/m|unknown]], three times the uniform rod's value.",
+   "math": "M=\\int_0^L \\lambda_0\\frac{x^2}{L^2}\\,dx = \\frac{\\lambda_0 L}{3} \\;\\Rightarrow\\; \\hl{\\lambda_0=\\frac{3M}{L}} = \\unknown{1.5\\ \\text{kg/m}}",
+   "whatIf": [
+    {
+     "change": "At the middle of this rod",
+     "effect": "the density is only 0.375 kg/m: half the distance from the left end gives a quarter of the right end's value."
+    },
+    {
+     "change": "If the density grew in a straight line, λ₀x/L",
+     "effect": "the right end would need only 2M/L = 1 kg/m to give the same 0.6 kg."
+    },
+    {
+     "change": "If we wrongly used λ₀ = M/L = 0.5 kg/m",
+     "effect": "the slices would add up to only 0.2 kg, a third of the rod."
+    }
+   ],
+   "measure": [
+    "Cut the last 1 cm off the right end of a spare copy and weigh it on a scale that shows tenths of a gram: about 15 g. The 1 cm just right of the middle should be about 3.8 g. Use a thin saw: whatever turns to sawdust is missing from the reading.",
+    "If the rod is one solid material, measure its cross-section area with calipers at several places and multiply by the material's density (kg/m³): area × density = mass per metre."
+   ],
+   "note": "You could make such a rod as a solid cone with its point at the left: its cross-section area grows like x². When we say this rod's density, we mean its mass per metre; that is exactly zero only at the very tip.",
+   "whys": [
+    {
+     "claim": "Why must all the slice masses add up to M?",
+     "because": [
+      "Because the slices together are the rod, and M is what we called the mass of the whole rod.",
+      "The slices together are the rod because the sum runs from one end, x = 0, to the other, x = L, without gaps.",
+      "We stop at those two marks because there is no rod beyond them, so there is no mass to count there.",
+      "There is nothing else to count because the problem describes one bare rod: no handle, no hook, no end caps.",
+      "We keep it bare because then the density formula describes every bit of mass there is; a real tapered rod would only follow such a formula approximately."
+     ],
+     "root": {
+      "key": "model",
+      "kind": "model",
+      "text": "This is a simplifying assumption we chose so the problem can be solved exactly. Real objects differ; the step's note says how, and when the assumption breaks."
+     }
+    },
+    {
+     "claim": "Why does adding up x²·dx from 0 to L give L³/3?",
+     "because": [
+      "Because x³/3 is the quantity whose rate of change is x², so building up x² from 0 to L builds up L³/3.",
+      "Its rate of change is x² because when x grows by a small step h, x³/3 grows by x²h + xh² + h³/3, and dividing by h leaves x² + xh + h²/3.",
+      "The extra parts xh and h²/3 do not count because they shrink to nothing as h shrinks to nothing.",
+      "We let h shrink to nothing because a rate of change at a point means the value reached with ever smaller steps.",
+      "That meaning is what ties it to the sum: across one thin slice x³/3 grows by almost exactly x² × dx, so adding up all the slices gives its whole growth, and the small errors vanish as the slices get thinner without end."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is the right end 3 times as dense as the uniform rod (1.5 instead of 0.5 kg/m)?",
+     "because": [
+      "Because the factor x²/L² averages only 1/3 along the rod, so the peak density must be 3 times the average density to give the same total mass.",
+      "It averages 1/3 because its sum along the rod is L/3, and an average is the sum divided by the length L.",
+      "Its sum is L/3 because adding up x² gives L³/3, and the formula also divides by L².",
+      "Adding up x² gives L³/3 because x³/3 is the quantity whose rate of change is x², and it grows from 0 to L³/3 along the rod.",
+      "Knowing the rate of change is enough because each small growth of x³/3 is very nearly x² × dx, so adding up all those pieces gives back its whole growth, exactly so as the slices get endlessly thin."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    }
+   ],
+   "secs": 294
+  },
+  {
+   "title": "Find the heavy-ended rod's centre of mass",
+   "say": "Same rule, but each slice now has mass λ₀x²dx/L². Multiplying by the position x gives [[x³]], whose sum is L⁴/4. The result is [[3L/4 = 0.9 m|unknown]], well [[to the right of the middle]]. Notice that only [[42.2% of the mass|warn]] lies to the left of this point, yet the rod balances there.",
+   "math": "x_\\text{cm}=\\frac1M\\int_0^L x\\,\\lambda_0\\frac{x^2}{L^2}\\,dx=\\frac{\\lambda_0L^2}{4M}=\\unknown{\\frac{3L}{4}} = 0.9\\ \\text{m}",
+   "whatIf": [
+    {
+     "change": "If the density grew like x instead of x²",
+     "effect": "the centre of mass would be at 2L/3 = 0.8 m: the mass is less crowded toward the right end."
+    },
+    {
+     "change": "If it grew like x³",
+     "effect": "it would move on to 4L/5 = 0.96 m, closer still to the right end."
+    },
+    {
+     "change": "If we looked for the point with half the mass on each side",
+     "effect": "we would get 0.952 m, which is 5.2 cm too far right. The rod would not balance there."
+    }
+   ],
+   "measure": [
+    "Balance the rod on a pencil: it should balance 90 cm from the light end.",
+    "Rest each end on its own kitchen scale: the heavy end's scale should show 450 g and the light end's 150 g. The heavy-end reading ÷ the total is 0.75, the centre of mass as a fraction of L.",
+    "Hang the rod level from a single string and slide the loop until the rod stays level; measure from the light end to the loop."
+   ],
+   "note": "Check on the size: the answer must lie between the middle and the right end, because density only ever increases to the right. It does.",
+   "whys": [
+    {
+     "claim": "Why does adding up x³·dx from 0 to L give L⁴/4?",
+     "because": [
+      "Because x⁴/4 is the quantity whose rate of change is x³.",
+      "Its rate of change is x³ because when x grows by a small step h, x⁴ grows by 4x³h plus pieces containing h², h³ and h⁴, and a quarter of 4x³h is x³h.",
+      "The main piece is 4x³h because (x + h)⁴ is four brackets multiplied together, and there are exactly four ways to take h from one bracket and x from the other three.",
+      "Only that piece survives because after dividing by h every other piece still contains h, and h shrinks to nothing.",
+      "We let h shrink to nothing because that is what a rate of change at a point means; it also ties it to the sum, since across one thin slice x⁴/4 grows by almost exactly x³ × dx, and adding up the slices gives its whole growth, L⁴/4."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    },
+    {
+     "claim": "Why is there one more factor x here than in the mass sum of step 7?",
+     "because": [
+      "Because step 7 added up slice masses, while here each slice mass is also multiplied by its position x.",
+      "We multiply by position because the centre of mass is an average of positions, with the masses only acting as weights.",
+      "Both are needed because mass alone says how much there is, not where it is: the same total mass could be anywhere along the rod.",
+      "Where it is matters because the total momentum of the moving pieces is total mass × the velocity of this weighted average, and the velocity of a point is how its position changes.",
+      "The total momentum has that form because each piece's entry in the sum, mass × position, changes at the rate mass × velocity, and that is exactly the piece's momentum."
+     ],
+     "root": {
+      "key": "def-momentum",
+      "kind": "definition",
+      "text": "Momentum is defined as mass × velocity. It is chosen because it is a quantity that stays constant in isolated systems (as are energy and angular momentum)."
+     }
+    },
+    {
+     "claim": "Why does the rod balance at 0.9 m although only 42.2% of its mass is on the left of that point?",
+     "because": [
+      "Because balancing compares mass × distance from the support on the two sides, not just mass; the left side has less mass, but on average it sits farther away.",
+      "Mass × distance is what must match because the rod stays balanced only if, in a tiny tip, gravity does no work in total: what it gives to the sinking side it takes back from the rising side.",
+      "That makes mass × distance count because gravity's work on each bit is its weight × how far it sinks, and in a tiny tip a bit twice as far from the support moves twice as far up or down.",
+      "It moves twice as far because the stiff rod turns as one piece: every bit turns through the same small angle, and the path it follows is that angle × its distance from the support.",
+      "Weight × that movement is the right thing to add up because work is defined as force × distance along the force, and work is what becomes energy of motion; with no work in total, nothing sets the rod turning."
+     ],
+     "root": {
+      "key": "def-work-energy",
+      "kind": "definition",
+      "text": "Work (force × distance along the force) and kinetic energy (½mv²) are defined quantities. They were chosen because, with these definitions, the work-energy theorem follows directly from Newton's second law."
+     }
+    },
+    {
+     "claim": "Why is the centre of mass to the right of the middle?",
+     "because": [
+      "Because every slice left of the middle has a heavier partner equally far to the right of it, so measured from the middle the right side wins the average. (In total the right half holds 87.5% of the mass.)",
+      "The partner on the right is heavier because it has the larger x, and this rod's mass per metre, λ₀x²/L², is larger wherever x is larger.",
+      "It is larger there because λ₀ and L are the same all along the rod, while x² grows when x grows.",
+      "x² grows with x because it is the area of a square with side x, and a square with a longer side covers the smaller square completely with some area left over.",
+      "Some is left over because the longer side sticks out past the shorter one, and that extra strip has an area bigger than zero."
+     ],
+     "root": {
+      "key": "math",
+      "kind": "math",
+      "text": "This is a fact of mathematics, proved by logic from definitions. It would be true in any universe; no experiment can overturn it."
+     }
+    },
+    {
+     "claim": "Why is 42.2% of the mass to the left of 0.9 m?",
+     "because": [
+      "Because the mass between the left end and x is the fraction (x/L)³ of the whole, and here x/L is 0.75, whose cube is about 0.422.",
+      "That fraction is a cube because adding up λ₀x²/L² from 0 to x gives λ₀x³/(3L²), and dividing by the whole mass, λ₀L/3, leaves x³/L³.",
+      "Adding up gives x³/3 (times λ₀/L²) because x³/3 is the quantity that starts at 0 and whose rate of change is x².",
+      "We look for that quantity because the mass counted so far grows at exactly the rate λ: moving the mark on by a small dx adds one more slice, λ dx.",
+      "Matching the start and the rate is enough because two quantities that start equal and always change at the same rate can never drift apart."
+     ],
+     "root": {
+      "key": "math-calculus",
+      "kind": "math",
+      "text": "Adding up infinitely many tiny pieces (an integral) and taking rates of change (a derivative) undo each other: the fundamental theorem of calculus. It is proved from the definition of a limit, so it is a mathematical truth, not a physical one."
+     }
+    }
+   ],
+   "secs": 462
+  }
+ ],
+ "answer": "\\text{(a) } x_\\text{cm}=\\frac L2 \\qquad \\text{(b) } \\lambda_0=\\frac{3M}{L},\\;\\; x_\\text{cm}=\\frac{3L}{4}\\quad(\\text{from the left end})",
+ "official": "All three results, L/2, λ₀ = 3M/L and 3L/4, agree with MIT's written solution in the course textbook (Chapter 10, Example 10.3), which is what we compared against. MIT's video 17.5 covers the uniform rod; we could not open its transcript, so we have not compared with the video itself. The example numbers are ours."
+}

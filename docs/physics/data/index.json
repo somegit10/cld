@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:50:45.865682+00:00",
+ "updated": "2026-12-19T05:57:51.743121+00:00",
  "exercises": [
   {
    "slug": "01-braking-car",
@@ -263,6 +263,14 @@
    "title": "A pendulum whose top is moved to and fro",
    "topic": "Driven, damped pendulum: start-up, steady swing and phase",
    "course": "8.03",
+   "steps": 8
+  },
+  {
+   "slug": "34-centre-of-mass-of-a-rod",
+   "number": 34,
+   "title": "Where does a rod balance?",
+   "topic": "Centre of mass",
+   "course": "8.01",
    "steps": 8
   }
  ]
