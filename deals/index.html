@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Port deals, good and bad</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6e6df);--soft:light-dark(#5b4a45,#c9b0a7);--good:light-dark(#0d7680,#0b5f67);--bad:light-dark(#990f3d,#85103a);--goodbg:light-dark(#d9efee,#12292b);--badbg:light-dark(#fbd0d3,#34141e);--goodt:light-dark(#0a5f67,#7fd3da);--badt:light-dark(#990f3d,#ff9db6);--line:light-dark(#d9aea3,#4b3831)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+header,section{padding:24px max(2vw,16px)}
+header{padding-bottom:12px}
+h1{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-weight:800;font-size:24px;line-height:1.15;margin:0 0 16px}
+p{margin:0;max-width:70ch}
+a{color:inherit;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;align-items:center}
+.bar div{display:flex;flex-wrap:wrap;gap:6px}
+button,select{font:600 15px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+select{font-size:16px;background:var(--bg)}
+label{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.scroll{overflow-x:auto;border-block:2px solid var(--ink)}
+table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:calc(96px + 10*300px)}
+col.k{width:96px}
+th,td{vertical-align:top;text-align:left;padding:12px;border-right:1px solid var(--line)}
+thead th{font-weight:400;font-size:13px;line-height:1.4}
+thead b{display:block;font-weight:800;font-size:17px;line-height:1.15;margin-bottom:4px}
+tbody th{position:sticky;left:0;z-index:1;color:#fff;font-weight:800;font-size:18px;line-height:1.15}
+.k0{position:sticky;left:0;z-index:1;background:var(--bg)}
+.g th{background:var(--good)}.g td{background:var(--goodbg)}
+.b th{background:var(--bad)}.b td{background:var(--badbg)}
+.m th{background:var(--bg);color:var(--ink);font-size:15px}.m td{font-size:13px;line-height:1.45;color:var(--soft)}
+.i{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.i:last-child{border:0;margin:0;padding:0}
+.i h3{font-weight:800;font-size:16px;line-height:1.2;margin:0 0 4px}
+.i p{font-size:14px;line-height:1.45}
+.i small{display:block;font-size:13px;line-height:1.4;margin-top:5px}
+.g small b{color:var(--goodt)}.b small b{color:var(--badt)}
+.dim{opacity:.22}
+.fit table{width:100%;min-width:1180px}.fit col.k{width:70px}
+.fit th,.fit td{padding:8px 7px}.fit thead b{font-size:15px}.fit thead span{font-size:13px}
+.fit tbody th{font-size:15px}
+.fit .i{padding-bottom:7px;margin-bottom:7px}.fit .i p,.fit .src,.fit .m{display:none}
+.fit .i h3{font-weight:600;font-size:14px;margin:0}.fit .i small{margin-top:2px;line-height:1.25}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+.three b{display:block;font-weight:800;font-size:44px;line-height:1;margin-bottom:8px}
+.three h3{margin:0 0 6px;font-size:18px;line-height:1.25}
+.how{background:var(--ink);color:var(--bg)}.how li{max-width:75ch;margin-bottom:6px}.how ul{margin:0;padding-left:20px}
+details{margin-top:4px}summary{cursor:pointer;font-size:14px;font-weight:600;padding:8px 0;text-decoration:underline;text-underline-offset:2px}
+details ul{list-style:none;margin:0;padding:0}details li{font-size:14px;line-height:1.45;padding:8px 0;border-top:1px solid var(--line)}details i{font-style:normal;font-size:13px;color:var(--soft)}details a{font-weight:600}.fit details{display:none}
+</style></head><body>
+<header>
+<h1>Ten port deals, side by side</h1>
+<p id="intro"></p>
+<div class="bar"><div role="group" aria-label="View"><button id="v-fit" aria-pressed="false">All ten at once</button><button id="v-full" aria-pressed="true">Full details</button><button id="open" aria-pressed="false">Open every voice</button></div>
+<label for="who">Highlight news for <select id="who"></select></label></div>
+</header>
+<div class="scroll" id="wrap" tabindex="0" role="region" aria-label="Comparison of ten port deals"><table id="t"></table></div>
+<div id="notes"></div>
+<script src="../lock.js?v=b8d9da01"></script>
+<script>fetch("deals.json").then(r=>{if(!r.ok)throw r;return r.json()}).then(({intro,notes,deals:D})=>{
+// item: [headline, detail, who, sources]. A source is [name, url] or [name, type, url, what it says].
+// v:1 marks a deal whose wider set of voices has been read.
+const $=i=>document.getElementById(i);
+$("intro").innerHTML=intro;$("notes").innerHTML=notes;
+const u=s=>s.length>2?s[2]:s[1],num=n=>n+(n==1?" source":" sources");
+const srcs=d=>new Set([...d.g,...d.b].flatMap(i=>i[3].map(u)).concat(d.m.match(/https:[^']+/g)||[])).size;
+const item=i=>{const v=i[3],w=v[0].length>2;return `<div class="i" data-w="${i[2]}"><h3>${i[0]}</h3><p>${i[1]}</p><small><b>${i[2]}</b> · ${num(v.length)}<span class="src">${w?"":": "+v.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(", ")}</span></small>${w?`<details><summary>What ${v.length>1?"each one says":"it says"}</summary><ul>${v.map(s=>`<li><a href="${s[2]}" target="_blank" rel="noopener">${s[0]}</a> <i>${s[1]}</i><br>${s[3]}</li>`).join("")}</ul></details>`:""}</div>`};
+$("t").innerHTML=`<colgroup><col class="k">${D.map(()=>"<col>").join("")}</colgroup><thead><tr><td class="k0"></td>${D.map(d=>`<th scope="col"><b>${d.n}</b><span>${d.s}, ${d.y}<br>${d.p}<span class="src"><br>${d.w}</span><br><strong>${num(srcs(d))}</strong></span></th>`).join("")}</tr></thead><tbody><tr class="g"><th scope="row">Good news</th>${D.map(d=>`<td>${d.g.map(item).join("")}</td>`).join("")}</tr><tr class="b"><th scope="row">Bad news</th>${D.map(d=>`<td>${d.b.map(item).join("")}</td>`).join("")}</tr><tr class="m"><th scope="row">What's missing</th>${D.map(d=>`<td>${d.m}</td>`).join("")}</tr></tbody>`;
+const whos=[...new Set(D.flatMap(d=>[...d.g,...d.b].map(i=>i[2])))].sort();
+$("who").innerHTML=["Everyone",...whos].map(w=>`<option>${w}</option>`).join("");
+$("who").addEventListener("change",e=>document.querySelectorAll(".i").forEach(i=>i.classList.toggle("dim",e.target.value!=="Everyone"&&i.dataset.w!==e.target.value&&!(i.dataset.w==="Both sides"&&/Buyer|Seller/.test(e.target.value)))));
+const view=f=>{$("wrap").classList.toggle("fit",f);$("v-fit").setAttribute("aria-pressed",f);$("v-full").setAttribute("aria-pressed",!f)};
+$("open").addEventListener("click",()=>{const o=$("open").getAttribute("aria-pressed")!=="true";if(o)view(false);$("open").setAttribute("aria-pressed",o);document.querySelectorAll("details").forEach(d=>d.open=o)});
+$("v-fit").addEventListener("click",()=>view(true));$("v-full").addEventListener("click",()=>view(false));
+view(innerWidth>=1180);
+}).catch(()=>{document.getElementById("intro").textContent="Couldn't load the deals. Reload the page to try again."});</script></body></html>

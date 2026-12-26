@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>fn curation</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171a);--ink:light-dark(#14171a,#e9edf0);--soft:light-dark(#51595f,#a9b3ba);--line:light-dark(#ccd3d8,#363d43);--bad:light-dark(#990f3d,#ff9db6);--good:light-dark(#0a5f67,#7fd3da);--open:light-dark(#7a4b00,#f0bd68);--band:light-dark(#eef2f4,#1d2226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+main{max-width:1180px;margin:auto;padding:32px max(2vw,16px) 64px}
+h1{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-weight:800;font-size:26px;line-height:1.15;margin:56px 0 8px}
+h3{font-weight:800;font-size:20px;line-height:1.2;margin:0 0 4px}
+h4{font-weight:800;font-size:16px;margin:0 0 4px}
+p{margin:0 0 8px;max-width:72ch}a{color:inherit;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.soft,small{color:var(--soft);font-size:14px}
+.scroll{overflow-x:auto;margin-top:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;border-bottom:2px solid var(--ink)}
+#back table{min-width:760px}#pay table{min-width:720px}
+.kind{border-top:2px solid var(--ink);padding:18px 0 24px;margin-top:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:14px}
+.col>b{display:block;font-size:14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.col.t>b{color:var(--bad)}.col.f>b{color:var(--good)}
+.case{padding:12px 0;border-bottom:1px solid var(--line)}
+.case p{margin-bottom:4px}.case .then{margin:8px 0 0;padding-left:18px;position:relative}
+.case .then:before{content:"↓";position:absolute;left:0;font-weight:800}
+.apart{margin-top:14px;background:var(--band);padding:12px 14px;max-width:none}
+.case small a{white-space:normal}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:600 15px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#nums table{font-variant-numeric:tabular-nums;white-space:nowrap}
+#nums td,#nums th{text-align:right;padding:8px 0 8px 18px}
+#nums th:first-child{text-align:left;position:sticky;left:0;background:var(--bg);padding:8px 12px 8px 0;font-weight:600;white-space:normal;width:190px;min-width:150px}
+.neg{color:var(--bad)}
+label{display:inline-flex;gap:8px;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+input{width:20px;height:20px;accent-color:var(--ink)}
+.hard{opacity:.4}
+.watch li{margin-bottom:8px;max-width:72ch}
+li{max-width:75ch;margin-bottom:6px}ul{padding-left:20px}
+@media(max-width:720px){.two{grid-template-columns:1fr;gap:18px}#nums th:first-child{width:120px;min-width:120px}}
+@media print{.bar,label{display:none}.kind{break-inside:avoid}main{padding:0}}
+</style></head><body><main>
+<h1 id="title">fn curation</h1><p id="intro">Loading.</p><div id="app"></div>
+</main>
+<script src="../lock.js?v=b8d9da01"></script>
+<script>fetch("feed.json").then(r=>{if(!r.ok)throw r;return r.json()}).then(F=>{
+const el=(t,a,...k)=>{const e=document.createElement(t);for(const x in a||{})x==="on"?e.addEventListener("click",a.on):e.setAttribute(x,a[x]);e.append(...k.filter(x=>x!=null));return e};
+const T=(t,...k)=>el(t,null,...k),app=document.getElementById("app");
+document.getElementById("title").textContent=F.title;document.getElementById("intro").textContent=F.intro;
+const link=(u,t)=>el("a",{href:u,target:"_blank",rel:"noopener"},t);
+const src=s=>{const k=[];if(s.grid)k.push(el("a",{href:"#nums"},s.label));else k.push(link(s.url+(s.find?"#:~:text="+encodeURIComponent(s.find).replace(/-/g,"%2D"):""),s.label));if(s.find)k.push(". Search it for “"+s.find+"”");
+ const e=T("small",...k);if(s.grid)e.firstChild.addEventListener("click",()=>pick(s.grid));return e};
+const section=(id,h,...k)=>{const s=el("section",{id},T("h2",h),...k);app.append(s);return s};
+const table=(heads,rows)=>el("div",{class:"scroll",tabindex:0,role:"region","aria-label":heads.join(", ")},T("table",T("thead",T("tr",...heads.map(h=>el("th",{scope:"col"},h)))),T("tbody",...rows)));
+// The person's own "too hard" marks stay in this browser.
+let hard=new Set();try{hard=new Set(JSON.parse(localStorage.getItem("signals-too-hard")||localStorage.getItem("filings-too-hard")||"[]"))}catch{}
+const mark=()=>document.querySelectorAll("[data-co]").forEach(e=>e.classList.toggle("hard",hard.has(e.dataset.co)));
+
+section("back",F.ui.back[0],T("p",F.lesson),table(["Company","Turning point","First sign","Filed","Ahead by","Result"],F.backtest.map(b=>el("tr",{"data-co":b.co},el("th",{scope:"row"},b.co),T("td",b.turn),T("td",b.sign),T("td",b.first?link(b.first.url,b.first.label):"–"),T("td",b.lead||"–"),T("td",b.verdict)))));
+
+const K=section("kinds",F.ui.kinds[0],T("p",F.ui.kinds[1]));
+const one=c=>el("div",{class:"case","data-co":c.co},T("h4",c.co),T("p",c.said.text),src(c.said),...c.then.map(t=>el("div",{class:"then"},T("p",t.text),src(t))));
+const col=(k,cls,h,none)=>{const e=el("div",{class:"col "+cls},T("b",h));e.append(...(k.length?k.map(one):[el("p",{class:"soft",style:"padding-top:12px"},none)]));return e};
+for(const k of F.kinds)K.append(el("article",{class:"kind",id:k.id},T("h3",k.name),T("p",k.look),T("small",`Trouble followed in ${k.cases.filter(c=>c.kind==="trouble").length} of ${k.cases.filter(c=>c.kind!=="open").length} cases with a known outcome.`),el("div",{class:"two"},col(k.cases.filter(c=>c.kind==="trouble"),"t","Trouble followed"),col(k.cases.filter(c=>c.kind==="fine"),"f","It did not","No example among these companies.")),el("p",{class:"apart"},k.apart)));
+
+const open=F.kinds.flatMap(k=>k.cases.filter(c=>c.kind==="open").map(c=>[k,c]));
+section("watch",F.ui.watch[0],T("p",F.ui.watch[1]),...open.map(([k,c])=>el("div",{class:"case","data-co":c.co},T("h4",c.co+": "+k.name.toLowerCase()),T("p",c.said.text),src(c.said))));
+
+const N=section("nums",F.ui.nums[0]),bar=el("div",{class:"bar",role:"group","aria-label":"Company"}),box=T("div");N.append(T("p",F.ui.nums[1]),bar,box);
+const m=x=>x==null?"–":(x<0?"−":"")+Math.abs(Math.round(x/1e6)).toLocaleString("en"),pc=x=>x==null?"–":(x<0?"−":"")+Math.abs(Math.round(x*100))+"%";
+const L=[["Revenue",r=>m(r.revenue),r=>r.revenue],["Profit",r=>m(r.net),r=>r.net],["Operating margin",r=>pc(r.margin),r=>r.margin],["Return on capital, before tax",r=>pc(r.return),r=>r.return],["Free cash flow",r=>m(r.fcf),r=>r.fcf],["Free cash flow as a share of profit",r=>Math.abs(r.fcf_to_net)>3?"–":pc(r.fcf_to_net),r=>r.fcf_to_net],["Owner earnings, low end",r=>m(r.owner&&r.owner[0]),r=>r.owner&&r.owner[0]],["Owner earnings, high end",r=>m(r.owner&&r.owner[1]),r=>r.owner&&r.owner[1]],["Buybacks and dividends",r=>m(r.paid),()=>0],["Debt",r=>m(r.debt),()=>0],["Shareholders' equity",r=>m(r.equity),r=>r.equity]];
+function pick(cik){const g=F.grid.find(g=>g.cik===cik);[...bar.children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.c==cik));
+ const t=table(["",...g.rows.map(r=>r.year+(r.restated.length?"*":""))],L.map(([n,f,v])=>T("tr",el("th",{scope:"row"},n),...g.rows.map(r=>el("td",v(r)<0?{class:"neg"}:{},f(r))))));t.setAttribute("aria-label","Yearly numbers for "+g.co);
+ const c=el("input",{type:"checkbox"});c.checked=hard.has(g.co);c.addEventListener("change",()=>{c.checked?hard.add(g.co):hard.delete(g.co);try{localStorage.setItem("signals-too-hard",JSON.stringify([...hard]))}catch{}mark()});
+ box.replaceChildren(t,T("label",c,"Too hard for me. Fade "+g.co+" on this page"));t.scrollLeft=1e5}
+F.grid.forEach(g=>bar.append(el("button",{"data-c":g.cik,"aria-pressed":"false",on:()=>pick(g.cik)},g.co)));pick(F.grid[0].cik);
+
+section("pay",F.ui.pay[0],T("p",F.ui.pay[1]),table(["Company","Pay depended on","What to notice"],F.pay.map(p=>el("tr",{"data-co":p.co},el("th",{scope:"row"},p.co,T("br"),T("small",link(p.url,p.year))),T("td",p.on),T("td",p.note)))));
+
+section("outside",F.ui.outside[0],T("p",F.ui.outside[1]),...F.outside.map(o=>el("div",{class:"case","data-co":o.co},T("h4",o.co),T("p",o.text),T("p",o.adds),T("small",link(o.url,o.who)))));
+
+section("alarms",F.ui.alarms[0],T("p",F.ui.alarms[1]),...F.alarms.map(a=>{const d=el("details",{"data-co":a.co,class:"case"},T("summary",T("b",a.co),` ${a.hits.length} of ${a.all} notices`));d.append(T("ul",...a.hits.map(h=>T("li",link(h.url,h.day),": "+h.what.join(", ")))));return d}));
+
+section("limits",F.ui.limits[0],T("ul",...F.limits.map(x=>T("li",x))));
+mark();
+}).catch(()=>{document.getElementById("intro").textContent="Couldn't load the page. Reload to try again."});</script></body></html>

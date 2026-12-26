@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>mix</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0d;--ink:#f3f3f5;--soft:#a9a9b3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.35 Archivo,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1320px;margin:auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(32px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1{font-size:40px;font-weight:800;font-stretch:120%;letter-spacing:-.03em;line-height:1;margin:0 0 12px}
+#sum{margin:0 0 24px;color:var(--soft);max-width:60ch}#sum b{color:var(--ink);font-size:20px;font-weight:700}#sum:empty{display:none}
+section{margin-bottom:22px}
+h2{font-size:16px;font-weight:600;margin:0 0 8px;color:var(--c)}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.tiles a{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:84px;padding:11px 12px;border-radius:10px;background:var(--c);color:#0b0b0d;text-decoration:none}
+.tiles b{font-size:18px;font-weight:800;line-height:1.1;letter-spacing:-.01em;overflow-wrap:anywhere}
+.tiles .n{font-size:13px;margin-top:auto;padding-top:6px;border-top:1px solid rgba(11,11,13,.28)}.tiles .n b{display:block;font-size:15px;font-weight:700;letter-spacing:0}.tiles a>span:nth-child(2){flex:1}
+.tiles span{font-size:14px;line-height:1.25}
+.tiles a{position:relative}.tiles a::after{content:"↗"/"opens in a new tab";position:absolute;right:6px;top:4px;font-size:13px;font-weight:700;line-height:1}
+.tiles a:hover{filter:brightness(1.14)}
+.tiles a:active{filter:brightness(.88)}
+.tiles a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#note{color:var(--soft)}
+.tip{margin:32px 0 14px;font-size:18px;font-weight:700}
+.cmd{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:6px 6px 6px 14px;border:1px solid #3a3a42;border-radius:10px}
+.cmd code{font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;padding:6px 0}
+.cmd button{font:700 15px Archivo,system-ui,sans-serif;min-width:84px;min-height:44px;border:0;border-radius:7px;background:var(--ink);color:var(--bg);cursor:pointer}
+.cmd button:focus-visible{outline:3px solid #5aa5f5;outline-offset:2px}
+@media(min-width:760px){
+main{padding-top:36px}h1{font-size:56px;margin-bottom:14px}#sum{margin-bottom:32px}
+section{display:grid;grid-template-columns:170px 1fr;gap:16px}h2{margin:10px 0 0}
+.tip{margin-left:186px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.tiles a{min-height:92px;padding:13px 14px}.tiles b{font-size:20px}
+}
+</style></head><body><main>
+<h1>mix</h1><p id="sum"></p><p id="note" role="status">Loading.</p><div id="app"></div>
+</main>
+<script src="../lock.js?v=b8d9da01"></script>
+<script>
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw r;return r.json()});
+// Made when the sites are published: publish/counts.py. The page works without them.
+const counts=Promise.all(["noted.json","counts.json","mathtube.json","physicstube.json"].map(f=>get(f).catch(()=>({})))).then(a=>Object.assign({},...a));
+// These two keep their items in this browser only, so they note the count here whenever they are opened or find something.
+const LOCAL=["/cld/faxian/","/tube/axiom/"],noted=u=>{try{const c=JSON.parse(localStorage.getItem("mix:"+u));return c&&c.n>=0&&!isNaN(new Date(c.at))?c:null}catch{return null}};
+Promise.all([get("pages.json"),counts]).then(([{pages,commands=[],commandNote},counts])=>{
+const el=(t,p,...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e},groups=new Map();
+const colors=["#5aa5f5","#f2974a","#4fbd80","#f3777d","#e3c04b","#b79af2"];      // one for each group, in order
+const num=n=>n.toLocaleString("en"),many=(n,what="video")=>num(n)+" "+what+(n===1?"":"s");
+const when=t=>new Date(t).toLocaleString("en",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",...(new Date(t).getFullYear()===new Date().getFullYear()?{}:{year:"numeric"})});
+const change=c=>[c.new&&num(c.new)+" new",c.gone&&num(c.gone)+" removed"].filter(Boolean).join(", ");
+const feeds=pages.filter(p=>counts[p[3]]?.what==="video");
+if(feeds.length){const last=feeds.reduce((a,b)=>new Date(counts[b[3]].at)>new Date(counts[a[3]].at)?b:a),c=counts[last[3]];
+ document.getElementById("sum").append(el("b",{textContent:many(feeds.reduce((n,p)=>n+counts[p[3]].n,0))}),` in ${feeds.length} video feeds. Some are in more than one.`,el("br"),`Last updated ${when(c.at)}: ${change(c)} in ${last[1]}.`)}
+for(const [group,name,about,url,same] of pages){const c=counts[same||url]||(LOCAL.includes(url)?noted(url):null);
+ if(!groups.has(group)){const tiles=el("div",{className:"tiles"}),s=el("section",{},el("h2",{textContent:group}),tiles);s.style.setProperty("--c",colors[groups.size%colors.length]);document.getElementById("app").append(s);groups.set(group,tiles)}
+ groups.get(group).append(el("a",{href:url,target:"_blank",rel:"noopener",title:"Opens in a new tab"},el("b",{textContent:name}),el("span",{textContent:about}),...(c?[el("span",{className:"n"},el("b",{textContent:(c.about?"About ":"")+many(c.n,c.what)}),`Updated ${when(c.at)}`,el("br"),change(c),...(c.checked?[el("br"),`Not live. Checked ${when(c.checked)}`]:[]))]:LOCAL.includes(url)?[el("span",{className:"n",textContent:"Open it once to count it here"})]:[])));
+}
+// Commands to copy, always at the very bottom.
+if(commandNote)document.getElementById("app").append(el("p",{className:"tip",textContent:commandNote}));
+for(const [label,command] of commands){const code=el("code",{textContent:command}),b=el("button",{type:"button",textContent:"Copy"}),s=el("section",{},el("h2",{textContent:label}),el("div",{className:"cmd"},code,b));
+ b.setAttribute("aria-label","Copy: "+label);b.setAttribute("aria-live","polite");s.style.setProperty("--c","var(--ink)");document.getElementById("app").append(s);
+ b.onclick=async()=>{try{await navigator.clipboard.writeText(command);b.textContent="Copied"}catch{getSelection().selectAllChildren(code);b.textContent="Selected"}clearTimeout(b.t);b.t=setTimeout(()=>b.textContent="Copy",2000)}}
+document.getElementById("note").remove();
+// mix stays open behind the page it opened, so show a new count from there on the way back.
+const local=()=>LOCAL.map(u=>JSON.stringify(noted(u))).join(),shown=local();
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&local()!==shown)location.reload()});
+}).catch(()=>{document.getElementById("note").textContent="Couldn't load the pages. Reload to try again."});</script></body></html>

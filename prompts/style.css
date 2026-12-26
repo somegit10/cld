@@ -1,0 +1,72 @@
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:swap}
+:root{color-scheme:dark;--ink:#fbf9f4;--soft:rgba(251,249,244,.78);--line:rgba(251,249,244,.22);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--top:calc(52px + var(--st))}
+/* one ground and one accent for each kind of prompt */
+.core{--bg:#12402f;--hi:#9fe3b8}.addon{--bg:#40265a;--hi:#dcbcff}.make{--bg:#5a2028;--hi:#ffb9b4}.look{--bg:#1c3553;--hi:#a9d0ff}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-snap-type:y proximity;background:#0b0b0d}
+body{margin:0;color:var(--ink);font:17px/1.5 Archivo,system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+p,h2,h3,h4,ul,ol,table{margin:0;padding:0;font-weight:inherit}
+button,input,textarea,select{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+#bar{position:fixed;z-index:2;inset:0 0 auto;height:var(--top);padding:var(--st) calc(20px + var(--sr)) 0 calc(20px + var(--sl));display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--bg,#0b0b0d)}
+#now{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#all{flex:none;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+/* closed, a prompt is exactly one screen; "Read it all" lets it grow */
+.card{background:var(--bg);height:100vh;height:100dvh;scroll-snap-align:start;padding:calc(var(--top) + 12px) calc(20px + var(--sr)) calc(20px + var(--sb)) calc(20px + var(--sl));display:grid;grid-template-rows:auto minmax(0,1fr);gap:20px;overflow:hidden}
+.card.open{height:auto;min-height:100dvh;overflow:visible}
+.lead{display:grid;gap:14px;align-content:start}
+.meta{color:var(--soft);font-size:15px}.meta b{color:var(--hi);font-weight:600}
+h2{font-size:clamp(28px,7.6vw,38px);font-weight:750;font-stretch:108%;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere}
+.about{text-wrap:pretty;font-size:16px;line-height:1.42}
+.fields{display:grid;gap:10px}
+label{display:grid;gap:4px;font-size:15px;font-weight:600}
+textarea,select{width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--hi);background:rgba(0,0,0,.28);font-size:17px;font-weight:400;line-height:1.35;resize:none;field-sizing:content;max-height:30dvh}
+select{min-height:44px}select option{background:#1a1a1f}
+::placeholder{color:rgba(251,249,244,.66);opacity:1}
+.pair{align-items:start;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.do{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.copy{min-height:48px;padding:0 24px;border-radius:24px;background:var(--hi);color:var(--bg);font-weight:700}
+.sub{min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.panel{display:grid;gap:12px}
+.panel a{display:block;font-size:15px;padding:7px 0;overflow-wrap:anywhere}
+.check{display:flex;align-items:center;gap:10px;min-height:40px;font-weight:500}.check input{width:20px;height:20px;flex:none;accent-color:var(--hi)}
+
+.read{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;border-top:1px solid var(--line);max-width:760px;width:100%}
+.text{overflow:hidden;padding-top:14px;font-size:16px;overflow-wrap:anywhere}
+.cut .text{-webkit-mask:linear-gradient(#000 calc(100% - 72px),transparent);mask:linear-gradient(#000 calc(100% - 72px),transparent)}
+.text p,.text ul,.text ol{margin-bottom:10px}.text ul,.text ol{padding-left:22px}.text li{margin-top:3px}.text li::marker{color:var(--hi)}
+.text h3{font-size:20px;font-weight:700;line-height:1.25;margin:24px 0 8px;letter-spacing:-.01em}.text h4{font-size:17px;font-weight:700;margin:16px 0 6px;color:var(--hi)}
+.text>:first-child{margin-top:0}
+.text table{border-collapse:collapse;width:100%;margin-bottom:12px;font-size:15px}.text td,.text th{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:1px solid var(--line)}
+/* the owner's reading key: keyword, cause, effect */
+.k{font-weight:700}.w{color:#ffd98a}.e{color:#a8dcff}
+.look .e,.look .w{font-weight:600}
+
+#note{position:fixed;inset:0;display:grid;place-content:center;padding:24px;text-align:center;background:#0b0b0d}
+#list{border:0;padding:0 20px calc(24px + var(--sb));margin:auto auto 0;width:100%;max-width:720px;height:92dvh;max-height:none;overflow-y:auto;overscroll-behavior:contain;border-radius:16px 16px 0 0;background:#1a1a1f;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.tools{position:sticky;top:0;background:#1a1a1f;padding:12px 0 10px;display:grid;grid-template-columns:1fr auto;gap:8px 14px;z-index:1}
+.tools input{min-height:46px;padding:0 14px;border-radius:10px;border:1px solid #6b6b76;background:#0f0f13;font-size:17px;width:100%}
+.tools button{min-height:44px;font-weight:600}
+#rows h3{font-size:15px;font-weight:600;color:var(--hi);margin:22px 0 4px}
+.go{display:block;width:100%;text-align:left;padding:11px 0;border-top:1px solid var(--line);font-size:17px;font-weight:600;line-height:1.3}
+.go span{display:block;font-size:15px;font-weight:400;color:var(--soft)}
+#rows p{padding:20px 0;color:var(--soft)}
+@media(min-width:760px){#list{margin:auto;height:84dvh;border-radius:16px}}
+/* the title and the fields stay beside the text */
+@media(min-width:1000px){
+  #bar{padding-left:40px;padding-right:40px}
+  .card{padding:calc(var(--top) + 28px) 40px 36px;grid-template:minmax(0,1fr)/minmax(0,5fr) minmax(0,8fr);gap:72px}
+  .open .lead{position:sticky;top:calc(var(--top) + 28px)}
+  .lead{align-self:start;gap:18px;max-height:calc(100dvh - var(--top) - 64px);overflow-y:auto;scrollbar-width:none;padding:3px}
+  .read{border-top:0}.text{padding-top:0;font-size:17px}
+  h2{font-size:42px}
+}
+@media(max-height:560px) and (max-width:999px){.card{height:auto;min-height:100dvh}.read{min-height:200px;max-height:80dvh}.card.open .read{max-height:none}}
+@media(hover:hover){.go:hover,#all:hover,.sub:hover{color:var(--hi,#fff)}.copy:hover{filter:brightness(1.12)}}
+@media(prefers-reduced-motion:reduce){html{scroll-snap-type:none}}
+.card.open:not(.full) .read{max-height:60dvh}
