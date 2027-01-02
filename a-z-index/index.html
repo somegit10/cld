@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self' https://api.s417f46c421.workers.dev; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A-Z index</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffd23f">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14150f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="../fonts/libre-franklin.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header>
+  <strong>A-Z index</strong>
+  <input id="find" type="search" placeholder="Search" aria-label="Search" autocomplete="off" spellcheck="false">
+  <select id="jump" aria-label="Jump to a section"></select>
+  <span id="count" role="status"></span>
+</header>
+<main id="app"><p role="status">Loading.</p></main>
+<aside id="source" aria-live="polite" hidden><p></p><button type="button" aria-label="Close">✕</button></aside>
+<noscript>A-Z index needs JavaScript.</noscript>
+<script src="../lock.js?v=682852da"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

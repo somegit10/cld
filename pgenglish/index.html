@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self' https://api.s417f46c421.workers.dev; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PgEnglish</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c0f12">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="../fonts/figtree.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.200v15.600a.8.800 0 0 0 1.200.7l12.600-7.800a.8.800 0 0 0 0-1.400L8.200 3.500a.8.800 0 0 0-1.200.7z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-hear" viewBox="0 0 24 24"><path d="M11 5v14l-5-4H3V9h3z"/><path class="ln" d="M15 9.200a4 4 0 0 1 0 5.600M17.800 6.500a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path class="ln" d="M6 4h12v16l-6-4.500L6 20z"/></symbol>
+  <symbol id="i-saved" viewBox="0 0 24 24"><path d="M5 3h14v19l-7-5.200L5 22z"/></symbol>
+  <symbol id="i-done" viewBox="0 0 24 24"><path class="ln" d="m4.500 12.500 5 5 10-11"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path class="ln" d="m4 20 1-4.500L16.500 4 20 7.500 8.500 19zM14 6.500l3.500 3.500"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><path class="ln" d="M4 7h16M7 12h10M10 17h4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path class="ln" d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<header id="top">
+  <div role="tablist" aria-label="PgEnglish" id="tabs">
+    <button type="button" role="tab" id="tab-english" aria-controls="english" data-tab="english">English</button>
+    <button type="button" role="tab" id="tab-reddit" aria-controls="reddit" data-tab="reddit">PG Reddit</button>
+  </div>
+  <button type="button" id="count" aria-haspopup="dialog"><span></span><svg aria-hidden="true"><use href="#i-find"/></svg></button>
+</header>
+<main id="english" role="tabpanel" aria-labelledby="tab-english" hidden>
+  <div id="feed" tabindex="0" aria-label="Cards"></div>
+  <div id="empty" hidden></div>
+  <div id="clock" aria-hidden="true"><i></i></div>
+  <nav id="bar" aria-label="Card">
+    <button type="button" data-act="hear"><svg aria-hidden="true"><use href="#i-hear"/></svg>Hear</button>
+    <button type="button" data-act="save" aria-pressed="false"><svg aria-hidden="true"><use href="#i-save"/></svg><span>Save</span></button>
+    <button type="button" data-act="done" aria-pressed="false"><svg aria-hidden="true"><use href="#i-done"/></svg>Mastered</button>
+    <button type="button" data-act="play" aria-pressed="false"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Play</span></button>
+    <button type="button" data-act="practise"><svg aria-hidden="true"><use href="#i-pen"/></svg>Practise</button>
+  </nav>
+</main>
+<section id="reddit" role="tabpanel" aria-labelledby="tab-reddit" tabindex="0" hidden></section>
+<p id="note" role="status">Loading.</p>
+<p id="toast" role="status"></p>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<noscript>PgEnglish needs JavaScript.</noscript>
+<script src="../lock.js?v=682852da"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

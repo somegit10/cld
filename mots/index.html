@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src data:; connect-src 'self' https://api.s417f46c421.workers.dev; frame-src https://www.youtube-nocookie.com https://www.youtube.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>MotTok</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101418">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="../fonts/archivo.css"><link rel="stylesheet" href="../fonts/noto-sans-ipa.css">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 5v14l-5-4H3V9h3z"/><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M15 9.200a4 4 0 0 1 0 5.600M17.800 6.500a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-guide" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="M12 6c-2-1.500-5-2-9-2v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<main><div id="feed" tabindex="0" role="region" aria-label="Cards"></div><div id="videos" tabindex="0" role="region" aria-label="Videos" hidden></div><div id="table" tabindex="0" role="region" aria-label="All words in a table" hidden></div></main>
+<nav id="tabs" aria-label="Parts of MotTok" hidden><button type="button" data-t="words">TEF words</button><button type="button" data-t="videos">Videos</button><button type="button" data-t="other">Other words</button><button type="button" data-t="table">Table</button></nav>
+<button type="button" id="guide" hidden><svg aria-hidden="true"><use href="#i-guide"/></svg>Guide</button>
+<button type="button" id="count" aria-label="All words"></button>
+<p id="note" role="status">Loading.</p>
+<dialog id="sheet"></dialog>
+<noscript>MotTok needs JavaScript.</noscript>
+<script src="../lock.js?v=682852da"></script>
+<script src="../yt.js?v=1"></script>
+<script src="videos.js?v=2"></script>
+<script src="table.js?v=1"></script>
+<script src="app.js?v=8"></script>
+</body>
+</html>

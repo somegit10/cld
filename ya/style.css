@@ -1,0 +1,85 @@
+:root{color-scheme:dark;--ink:#fbf9f4;--soft:rgba(251,249,244,.74);--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);
+  --han:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+/* one ground and one accent for each category, in the order they first appear */
+.g0{--bg:#0d3a3d;--hi:#86e0d3}.g1{--bg:#521a2c;--hi:#ffb0bd}.g2{--bg:#202a63;--hi:#b9c4ff}.g3{--bg:#48310c;--hi:#f7cb71}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{background:#0b0b0d;color:var(--ink);font:16px/1.4 Archivo,system-ui,"PingFang SC","Noto Sans SC",sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+svg{width:22px;height:22px;fill:currentColor;display:block;flex:none}
+.sprite{position:absolute}
+p,h1,h2,h3{margin:0;font-weight:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#feed:focus{outline:none}
+
+#feed{height:100dvh;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer}
+#feed::-webkit-scrollbar{display:none}
+.card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:var(--bg);padding:calc(60px + var(--st)) calc(22px + var(--sr)) calc(84px + var(--sb)) calc(22px + var(--sl))}
+/* The example is the largest text on a card. app.js sets --x, the size of its characters in px, to the most that fits; the word above it
+   is always a step smaller. --k shrinks the small text, only on screens too small for the rest. */
+.fit{height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:calc(14px*var(--k,1));max-width:760px;margin:auto}
+.top{display:grid;gap:calc(9px*var(--k,1))}
+.kind{font-size:max(11px,calc(13px*var(--k,1)));color:var(--soft)}
+.kind b{color:var(--hi);font-weight:600}
+.kind span{white-space:nowrap}
+.head{font-size:inherit;display:flex;gap:4px 16px}
+.head span{display:flex;flex-direction:column}
+.head u{text-decoration:none;color:var(--hi);font-weight:600;font-size:max(12px,calc(15px*var(--k,1)))}
+.head b{font:700 calc(var(--x)*.84px)/1.2 var(--han);white-space:nowrap}
+.head i{font-style:normal;color:var(--soft);font-size:max(11px,calc(12px*var(--k,1)));line-height:1.25;overflow-wrap:break-word}
+.mean{font-size:max(12px,calc(15px*var(--k,1)));line-height:1.36;text-wrap:pretty}
+.ex{display:grid;align-content:center;gap:calc(var(--x)*.36px)}
+.il{display:flex;flex-wrap:wrap;gap:10px 9px}
+.il span{display:flex;flex-direction:column;align-items:center;line-height:1.25}
+.il u{text-decoration:none;font-size:13px;color:var(--soft)}
+.il b{font:500 22px/1.25 var(--han);white-space:nowrap}
+.il i{font-style:normal;font-size:12px;color:var(--soft);text-align:center;max-width:9.5em}
+.il .hit b{color:var(--hi);font-weight:700}
+.card .il{gap:calc(var(--x)*.24px) calc(var(--x)*.3px)}
+.card .il b{font-size:calc(var(--x)*1px);line-height:1.2}
+.card .il u{font-size:max(12px,calc(var(--x)*.38px))}
+.card .il i{font-size:max(11px,calc(var(--x)*.33px))}
+.ex p{font-size:max(16px,calc(var(--x)*.5px));font-weight:500;line-height:1.3;text-wrap:pretty}
+
+#clock{position:fixed;left:0;right:0;top:0;height:calc(4px + var(--st));padding-top:var(--st);background:rgba(0,0,0,.28);pointer-events:none}
+#clock i{display:block;height:4px;background:#fff;transform-origin:0 0;transform:scaleX(0)}
+body.held #clock i{opacity:.5}
+#count{position:fixed;right:calc(12px + var(--sr));top:calc(10px + var(--st));min-width:44px;height:44px;padding:0 10px;font-weight:600;font-variant-numeric:tabular-nums}
+#bar{position:fixed;left:calc(12px + var(--sl));right:calc(12px + var(--sr));bottom:calc(14px + var(--sb));max-width:640px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#bar button{height:52px;border-radius:12px;background:rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px;white-space:nowrap}
+body.held #pause{background:#fff;color:#111}
+#note{position:fixed;inset:0;display:grid;place-content:center;padding:24px;text-align:center;background:#0b0b0d}
+#note:empty{display:none}
+
+dialog{border:0;padding:0 18px calc(28px + var(--sb));margin:auto auto 0;width:100%;max-width:680px;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:18px 18px 0 0;background:var(--bg,#1b1b20);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.x{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:12px 0 10px;background:var(--bg,#1b1b20)}
+.x h2{font:700 28px/1.2 var(--han)}.x h2 small{font:500 16px Archivo,sans-serif;color:var(--hi);margin-left:8px}
+.x button{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+dialog section{padding:16px 0;border-top:1px solid rgba(255,255,255,.2);display:grid;gap:12px}
+dialog h3{font-weight:700;font-size:17px;color:var(--hi)}
+dialog .t{display:flex;align-items:center;justify-content:space-between;gap:12px}
+dialog .t button{display:flex;align-items:center;gap:6px;min-height:44px;font-weight:600;font-size:14px}
+dialog .t button svg{width:18px;height:18px}
+.go{display:grid;grid-template-columns:5.2em 1fr;gap:12px;align-items:center;width:100%;min-height:58px;padding:8px 0;text-align:left;border-top:1px solid rgba(255,255,255,.14)}
+.go b{font:700 20px/1.3 var(--han)}.go span{font-size:14px;color:#cfcdc8;line-height:1.35}.go u{display:block;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.go[aria-current] b{color:#f7cb71}
+
+@media (max-height:620px) and (orientation:portrait){.card{padding-top:calc(16px + var(--st));padding-bottom:calc(70px + var(--sb))}.kind{margin-right:68px}#bar{bottom:calc(10px + var(--sb))}}
+@media (max-width:350px){#bar button{font-size:14px;gap:5px}#bar svg{width:18px;height:18px}}
+
+/* room beside the example: big screens, and phones turned sideways */
+@media (min-width:900px),(orientation:landscape) and (max-height:560px){
+  .fit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:4vw;align-content:center;max-width:1400px}
+  .top{align-self:center}.head{flex-wrap:wrap}
+}
+@media (min-width:900px) and (min-height:561px){
+  .kind{font-size:15px}.mean{font-size:18px}.head u{font-size:18px}.head i{font-size:14px}
+  dialog{margin:auto;border-radius:16px}
+}
+@media (orientation:landscape) and (max-height:560px){
+  .card{padding-right:calc(92px + var(--sr));padding-top:calc(14px + var(--st));padding-bottom:calc(62px + var(--sb))}
+  #bar{bottom:calc(8px + var(--sb))}#bar button{height:44px}
+}
+@media (hover:hover){#feed,dialog:not([class=""]) .x button,#bar [data-act=pause],#bar [data-act=full]{cursor:default}#bar button:hover{background:rgba(0,0,0,.5)}body.held #pause:hover{background:#fff}.go:hover u{text-decoration:underline}}
